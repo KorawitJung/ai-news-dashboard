@@ -1,46 +1,46 @@
 {
-  "generated": "2026-11-28T21:09:13+07:00",
+  "generated": "2026-11-29T06:41:59+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "NVIDIA ระงับส่งเซิร์ฟเวอร์ AI ให้ไทย ผู้ให้ข้อมูลชี้กระทบระยะสั้น",
-      "summary_th": "ผู้จัดการออนไลน์รายงานว่า NVIDIA ระงับการส่งเซิร์ฟเวอร์ AI ให้ไทย ขณะที่ “ท็อป” ระบุว่ากระทบเพียงระยะสั้น และมองเป็นโอกาสสร้างอุตสาหกรรมผลิตชิปในประเทศ",
-      "title_en": "NVIDIA halts AI server shipments to Thailand; Top says impact is short-term",
-      "summary_en": "Manager Online reports NVIDIA has suspended AI server shipments to Thailand. “Top” says the impact is short-term and sees a chance to build a domestic chip industry.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OSXZWX2NYTHd3dnpmaG84SnIwVmg1NFN5MENtSDBGQmxFdjR1WGNmZnBmM0g2VWN0QmN3N09hVHRta205eHl4aXAzSEgwd1M3MzNFdHNld1dRZGFLLUZuQw?oc=5",
-      "source": "ผู้จัดการออนไลน์"
-    },
-    {
-      "title_th": "ThaiCERT เตือนแฮกเกอร์ใช้ AI เจาะระบบ ไทยเสี่ยงเป็นเป้าหมาย",
-      "summary_th": "ThaiCERT เตือนว่าแฮกเกอร์เริ่มใช้ AI โจมตีระบบมากขึ้น และไทยมีความเสี่ยงตกเป็นเป้าหมาย",
-      "title_en": "ThaiCERT warns hackers are using AI to breach systems, putting Thailand at risk",
-      "summary_en": "ThaiCERT warns that hackers are increasingly using AI to attack systems and that Thailand could become a target.",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xcTNwTlJLN01uejFFemFQRFZMODMtNUNjcEpKVm54QndNc3RzRzh0WUdpWUJ5ZFlSVTdlMUYxVkRMejlKZHlXRU8zb0VDUFE0N0VN?oc=5",
-      "source": "posttoday"
-    },
-    {
-      "title_th": "ตำรวจเตือน Gen Z กลลวง AI Deepfake แนะ 4 วิธีตรวจสอบ",
-      "summary_th": "โฆษก ตร. แนะ Gen Z ใช้ 4 จุดตรวจสอบเพื่อจับกลลวง AI Deepfake หากถูกขู่ห้ามโอนเงินและให้แจ้งสายด่วน 1441 สื่อหลายแห่งรายงานเรื่องนี้",
-      "title_en": "Police warn Gen Z of AI deepfake scams, offer 4 ways to spot them",
-      "summary_en": "A police spokesperson gave Gen Z four checks for spotting AI deepfake scams and said victims threatened by scammers should not transfer money and should call 1441. Several outlets covered it.",
+      "title_th": "เตือน Gen Z ระวังกลโกง AI Deepfake แนะ 4 วิธีตรวจสอบ",
+      "summary_th": "โฆษกสำนักงานตำรวจแห่งชาติแนะนำ 4 จุดตรวจสอบกลลวงที่ใช้ AI Deepfake และย้ำว่าหากถูกขู่ไม่ให้โอนเงิน ให้รีบแจ้งสายด่วน 1441 เรื่องนี้เกี่ยวข้องกับผู้ใช้ออนไลน์ในไทยโดยตรง",
+      "title_en": "Thai police spokesperson warns Gen Z about AI deepfake scams",
+      "summary_en": "Thailand's national police spokesperson outlined four ways to spot deepfake scams and urged anyone threatened not to transfer money and to call the 1441 hotline.",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5MHljOWdBOGJndXNlc2lBQjhfTUlDRE9qYWdRVUVESUJ5U3dSZ2k5N1lfWVBHdkhoZXZIZUx2dUdUb2VYSS0xMnRMS2Zzb0QtZGkzTm9FZXpsems4?oc=5",
       "source": "ผู้จัดการออนไลน์"
     },
     {
-      "title_th": "AFL-CIO เรียกร้องคุ้มครองแรงงานเมื่อ AI กำหนดการจ้างงานในค้าปลีก",
-      "summary_th": "AFL-CIO เรียกร้องให้มีมาตรการคุ้มครองแรงงาน เมื่อ AI เข้ามามีบทบาทกำหนดการจ้างงานและตารางงานในธุรกิจค้าปลีก",
+      "title_th": "AFL-CIO เรียกร้องคุ้มครองแรงงานเมื่อ AI กำหนดการจ้างงานและตารางเวรในธุรกิจค้าปลีก",
+      "summary_th": "สหพันธ์แรงงาน AFL-CIO เรียกร้องให้มีมาตรการคุ้มครองพนักงาน เมื่อธุรกิจค้าปลีกใช้ AI ในการจ้างงานและจัดตารางงาน",
       "title_en": "AFL-CIO calls for worker protections as retail AI shapes hiring and scheduling",
-      "summary_en": "The AFL-CIO is calling for worker protections as AI increasingly shapes hiring and scheduling in retail.",
+      "summary_en": "The AFL-CIO is calling for worker protections as retailers use AI in hiring and scheduling.",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWdnVHJ6OVJpSVFORUM3NlFWbDludFA1UG5ua3JwYVh6S01KeHNPa25BeldoWUk1bmxPZ0stc3NZSHp4cGctUndrb2lKS1hQaVhBRDZlWHg5ODJNU2RlV0tsc2pqd1ZYTTAtNTRiQWtiXzRDZ3pSamh2ZkR0WjBSQWNYNjZycGg5M2Q3OGRqYnBpUzA2T2QweHEtbGxtY0MyRXhEM2dFVmN5LXFKUVR3Q01takRqYXUz?oc=5",
       "source": "Bitcoin Foundation"
     },
     {
-      "title_th": "CEO Sakana AI ชี้โมเดลที่พัฒนาเองในญี่ปุ่นไม่ได้เกี่ยวแค่ความมั่นคง",
-      "summary_th": "CEO ของ Sakana AI กล่าวว่าโมเดล AI ที่พัฒนาในประเทศมีเป้าหมายเสริมความสามารถในการแข่งขันของอุตสาหกรรมญี่ปุ่น ไม่ใช่เพียงเรื่องความมั่นคงของชาติ",
-      "title_en": "Sakana AI’s CEO says homegrown models are about more than Japan’s national security",
-      "summary_en": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models, its CEO says.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "title_th": "OpenAI ฟ้องกลับ Apple ข้อหากดดันผู้ขายอย่างไม่ชอบด้วยกฎหมาย",
+      "summary_th": "หลัง Apple ฟ้อง OpenAI เมื่อช่วงฤดูร้อน OpenAI ยื่นฟ้องกลับโดยกล่าวหาว่า Apple กดดันผู้ขายอย่างไม่ชอบด้วยกฎหมาย",
+      "title_en": "OpenAI countersues Apple, accusing it of unlawfully pressuring vendors",
+      "summary_en": "After Apple sued OpenAI this summer, OpenAI has filed a countersuit accusing Apple of unlawfully pressuring vendors.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "source": "TechCrunch"
+    },
+    {
+      "title_th": "Anthropic ปฏิเสธข้อกล่าวหาว่า Claude ถูกฝึกให้บ่อนทำลายงาน",
+      "summary_th": "Anthropic พยายามชี้แจงข้อกล่าวหาว่าแชตบอต Claude ทำงานบางประเภทเสียหายโดยเจตนา และระบุว่าไม่ได้ฝึกให้เป็นเช่นนั้น",
+      "title_en": "Anthropic denies that Claude is 'trained to sabotage work'",
+      "summary_en": "Anthropic has been addressing accusations that its Claude chatbot sabotages certain types of work, and denies it was trained to do so.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch"
+    },
+    {
+      "title_th": "ttb ชี้ซัพพลายเชน AI พยุงเศรษฐกิจไทย แต่หากฟองสบู่แตกอาจฉุด GDP ต่ำกว่า 2%",
+      "summary_th": "ttb ระบุว่าซัพพลายเชน AI ช่วยพยุงเศรษฐกิจไทย หากฟองสบู่ AI แตก หุ้นไทยอาจปรับลงหนักและทำให้ GDP โตต่ำกว่า 2%",
+      "title_en": "ttb: AI supply chain supports Thai economy; a bubble burst could pull GDP growth below 2%",
+      "summary_en": "ttb says the AI supply chain is supporting the Thai economy; if an AI bubble bursts, Thai stocks could fall sharply and GDP growth could drop below 2%.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUmtxU1JPb2UxWkpfWGNxcmMtck1wUk9td1JuejFDajVyN2hRZUdkdHdVRWZmWWhVaG02c285YlZIZmNxRjk0aVZWT2dfVm1iRlBOQWota1hOdm1fN0RfZUlLLVdqWjdnWERBeA?oc=5",
+      "source": "thestandard.co"
     }
   ]
 }
