@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:41:24+07:00",
+ "generated": "2026-11-29T06:42:21+07:00",
  "articles": [
   {
    "title": "โฆษกสำนักงานตำรวจแห่งชาติ ร่วมเสวนาภัยออนไลน์กลุ่ม Gen Z แนะ 4 จุดตรวจสอบกลลวง AI Deepfake พร้อมวิธีเก็บหลักฐานและขั้นตอนขอความช่วยเหลือ | สวพ.FM91",
@@ -314,19 +314,19 @@
    "published": "2026-11-28T11:57:48+00:00"
   },
   {
-   "title": "Keel อดีต Bitfarms ขาย Bitcoin ทั้งคลัง 2,520 BTC มูลค่า $192 ล้าน เพื่อหันไปทำศูนย์ข้อมูล AI",
-   "source": "Siam Blockchain",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRmc4SFgtc1RYNDZrR1VzWlljTWM2dl9tQzZlSDdSbHdHdmhKN25BUTNZbUN1enRwaWlXdkktYzNLWUdNOHRxU1hyZGNxLWo0SDZNc1k3eG0tTjNCMTVmVTBlQ1ZuY2x6UUdFNmFBSnlUUWpUM2kwY3hiMWZkbkpONExIT1hRZUhsT0lXMXZRVk1kZDRpSDFCNldhTjZCdw?oc=5",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "source": "Hacker News",
+   "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 247 # Comments: 80",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
    "coverage": 1,
-   "published": "2026-11-28T11:54:11+00:00"
+   "published": "2026-11-28T11:57:04+00:00"
   }
  ],
  "brief_urls": [
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OSXZWX2NYTHd3dnpmaG84SnIwVmg1NFN5MENtSDBGQmxFdjR1WGNmZnBmM0g2VWN0QmN3N09hVHRta205eHl4aXAzSEgwd1M3MzNFdHNld1dRZGFLLUZuQw?oc=5",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xcTNwTlJLN01uejFFemFQRFZMODMtNUNjcEpKVm54QndNc3RzRzh0WUdpWUJ5ZFlSVTdlMUYxVkRMejlKZHlXRU8zb0VDUFE0N0VN?oc=5",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5MHljOWdBOGJndXNlc2lBQjhfTUlDRE9qYWdRVUVESUJ5U3dSZ2k5N1lfWVBHdkhoZXZIZUx2dUdUb2VYSS0xMnRMS2Zzb0QtZGkzTm9FZXpsems4?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWdnVHJ6OVJpSVFORUM3NlFWbDludFA1UG5ua3JwYVh6S01KeHNPa25BeldoWUk1bmxPZ0stc3NZSHp4cGctUndrb2lKS1hQaVhBRDZlWHg5ODJNU2RlV0tsc2pqd1ZYTTAtNTRiQWtiXzRDZ3pSamh2ZkR0WjBSQWNYNjZycGg5M2Q3OGRqYnBpUzA2T2QweHEtbGxtY0MyRXhEM2dFVmN5LXFKUVR3Q01takRqYXUz?oc=5",
-  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+  "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUmtxU1JPb2UxWkpfWGNxcmMtck1wUk9td1JuejFDajVyN2hRZUdkdHdVRWZmWWhVaG02c285YlZIZmNxRjk0aVZWT2dfVm1iRlBOQWota1hOdm1fN0RfZUlLLVdqWjdnWERBeA?oc=5"
  ]
 }
