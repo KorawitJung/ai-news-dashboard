@@ -1,46 +1,46 @@
 {
- "generated": "2026-11-29T21:09:23+07:00",
- "model": "claude-sonnet-5-5 (routine)",
- "items": [
-  {
-   "title_th": "Trump กล่าวว่า Paul Atkins ประธาน SEC จะบังคับใช้คำว่า 'Super Intelligence' แทนคำว่า AI",
-   "summary_th": "ตามพาดหัวข่าว Trump ระบุว่า Paul Atkins ประธาน SEC จะกำหนดให้ใช้คำว่า 'Super Intelligence' แทน AI ซึ่งมีผู้ตั้งข้อสังเกตเรื่องเสรีภาพในการแสดงออก",
-   "title_en": "Trump: SEC chair Paul Atkins to make the term 'Super Intelligence' mandatory in place of AI",
-   "summary_en": "According to the headlines, Trump said SEC chair Paul Atkins will make 'Super Intelligence' the required term in place of AI, and some have raised free-speech concerns.",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOLWNMWTk0em9NREU3bjRJaVVfMy1ISnlmT0N6U0ROYWdiaGVfRmUyU25GcHBTZE5ic1BoWXhvVEpWM3ZMZFZWR1pIT01KWDFOb2RCU2QzdmZvX1Z2ZkdtN3oxd0ZELXIyMWZjYlpZamd3M051M2RsLXJOZ09oSHBsUjZ6VUNtMVJZLU1JR3RhS083U1ZEUndIeGFOUXJYLWctTWVRSG5SZUtzajdsZmNPQ0lBTHhBRjhOeFlTbnZESW45UFBfZV93QVRVUUtUMWpOYUFQT3ctY1MxOWlBSTc5YXNLVzYxVTIwV3pNNGVpTEw5VjE5NXVOM2pJZG1BeVlLUGxVOTNXMFB4bl9aSG9aVU1B?oc=5",
-   "source": "TradingView"
-  },
-  {
-   "title_th": "SAP พิจารณาลดพนักงานราว 10,000 ตำแหน่ง ขณะ AI เปลี่ยนโฉมอุตสาหกรรมซอฟต์แวร์ยุโรป",
-   "summary_th": "SAP กำลังพิจารณาลดพนักงานราว 10,000 ตำแหน่ง ท่ามกลางการที่ AI เปลี่ยนโครงสร้างอุตสาหกรรมซอฟต์แวร์ในยุโรป",
-   "title_en": "SAP weighs 10,000 job cuts as AI reshapes Europe's software industry",
-   "summary_en": "SAP is weighing about 10,000 job cuts as AI reshapes the European software industry.",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5",
-   "source": "EU Today"
-  },
-  {
-   "title_th": "ADVANC ร่วมกับ Singtel ลงทุนเคเบิลใต้น้ำ 2,500 กม. เชื่อม 3 ประเทศ รองรับดีมานด์ AI-Cloud",
-   "summary_th": "ADVANC ร่วมลงทุนกับ Singtel ในเคเบิลใต้น้ำยาว 2,500 กม. เชื่อม 3 ประเทศ เพื่อรองรับความต้องการใช้งาน AI และคลาวด์ที่เพิ่มขึ้น",
-   "title_en": "ADVANC and Singtel invest in 2,500 km undersea cable linking three countries for AI-cloud demand",
-   "summary_en": "ADVANC is investing with Singtel in a 2,500 km undersea cable connecting three countries, to meet rising AI and cloud demand.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNSFZGdDBFSC1SWV92WERQSTFDVWV4SGQ5c1JhMk9NbEIwV2EtRURPS1JvbFR5SUVnVUdQTnFMLUMtaHlfenlFc0Ffb3N1OENmZjVTdWZ3?oc=5",
-   "source": "LINE TODAY"
-  },
-  {
-   "title_th": "Google ระงับการก่อสร้างศูนย์ข้อมูล AI ในเบลเยียม",
-   "summary_th": "Google ระงับการก่อสร้างศูนย์ข้อมูลที่รองรับงาน AI ในเบลเยียม",
-   "title_en": "Google halts construction of AI data center in Belgium",
-   "summary_en": "Google has halted construction of an AI data center in Belgium.",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYldfR1JKWXowdjBCSnpSN0pMS0FaaU90QURNbkt4Q1VuOVdYYzYyNzMxRThTb21kSHA1bm9ZR0YtTUdQU1BfSWxVYUVCS0NsVU9QcFZCWVdlNm5aeGpsVFlYRkxnWUtFMXMtc1VLWU5vT0Y5dl9RakJNWHR3czU2bkJaOXg2bXBDNGZ4R183SDBLNllaTnk1QnVrRUd0TTNjVTB3cXlBZjZ2Rjg?oc=5",
-   "source": "Dukagjini - Lajmet e fundit"
-  },
-  {
-   "title_th": "Google เจอกระแสต้านจากการควบคุมการเข้าถึง Gmail ของ AI Agent",
-   "summary_th": "Google ถูกวิจารณ์จากการจำกัดทางเข้า Gmail ของ AI Agent",
-   "title_en": "Google faces backlash over controlling AI agents' access to Gmail",
-   "summary_en": "Google is facing criticism over its restrictions on AI agents' access to Gmail.",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZWV8wa2tnYV8zcXJyYk9nUVRUVUVQWHRfLU0tamVvbFJROHBjcGRTbHQ3MTE4YXBDVWlBb3BoYUlJcXI5Rmk5TGM4N3NzZUp4MEJwLQ?oc=5",
-   "source": "วารสารการเงินธนาคาร"
-  }
- ]
+  "generated": "2026-11-30T06:42:15+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "items": [
+    {
+      "title_th": "ทรัมป์โจมตีผู้ประกาศ Fox News ที่ใช้คำว่า “ปัญญาประดิษฐ์”",
+      "summary_th": "สื่อรายงานว่า Donald Trump วิจารณ์ Shannon Bream ของ Fox News เรื่องการใช้คำว่า Artificial Intelligence ขณะที่พิธีกรรายนี้ยังคงใช้คำเดิมต่อไป เรื่องนี้ถูกรายงานโดยหลายสำนักข่าว",
+      "title_en": "Trump slams Fox News host over use of the term “artificial intelligence”",
+      "summary_en": "Media report that Donald Trump criticized Fox News' Shannon Bream over her use of the term artificial intelligence; the host reportedly kept using it. Several outlets covered the story.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnJ0WFg1eXdfajRaSUJQV2NnOHVHb0lGbTd0MjRZRFBycDhxOHd6aGh4WnoxWGFZWHhFSXN4YVdXVkFDemRzT3ZDQVZpVmdQY2t4d0EzeXlfdno0bkJ4SG9Ta0RDaHNSQ0pWT2lDcS11OG5rSThaN1VsNTh6QmYzRXZFblpCa3hxTXhTdEVFVmNoazE1N0pSWkVB?oc=5",
+      "source": "TV Insider"
+    },
+    {
+      "title_th": "ซีอีโอ Take-Two ระบุ GTA VI ไม่ได้ใช้ generative AI ในการพัฒนา",
+      "summary_th": "ซีอีโอของ Take-Two กล่าวว่า generative AI ไม่มีส่วนในการสร้างเกม GTA VI ซึ่งสะท้อนจุดยืนของผู้พัฒนาเกมรายใหญ่ต่อการใช้ AI",
+      "title_en": "Take-Two CEO says generative AI played no part in building GTA VI",
+      "summary_en": "Take-Two's CEO said generative AI had no part in building GTA VI, a stance from a major game publisher on AI use.",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpNWdVVFR2bWJiQzFvNnk4SWNBMFRfTjdPcVRVMExpZHVvYkM5b1BQZ2JGeEVISXY2S0phaTB1V3pleUVRejE3YVVvQTFWbDFTS3FyaFlRdzhqZ1pVdXJUczVsZ0VvdDdnNE56eUl5YVNnY21V?oc=5",
+      "source": "Crypto Briefing"
+    },
+    {
+      "title_th": "TDRI เตือนความเสี่ยงฟองสบู่ AI กระทบการลงทุนและการส่งออกของไทย",
+      "summary_th": "TDRI เตือนว่าความเสี่ยงฟองสบู่ AI อาจฉุดการลงทุนและการส่งออกของไทย และแนะนำให้ภาครัฐเตรียมแผนรับมือ",
+      "title_en": "TDRI warns AI bubble risk could weigh on Thai investment and exports",
+      "summary_en": "TDRI warned that the risk of an AI bubble could drag on Thailand's investment and exports, and advised the government to prepare a response plan.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYaFdHS1VpRTl3cG1hdkNUaFZPYnpSZlBYQ0xlaFVsRWpNbFBuRkduMFUtWHFhd25DT08zZVM5WUUtS1VPa3lnWTMwdlRaMzFUUkFqdllyM25tLWdG?oc=5",
+      "source": "bangkokbiznews"
+    },
+    {
+      "title_th": "สหรัฐฯ คุมส่งออกเซิร์ฟเวอร์ NVIDIA กระทบ 4 ชาติอาเซียน หวั่นเปิดทางให้ Huawei รุกตลาดไทย",
+      "summary_th": "รายงานระบุว่าสหรัฐฯ ควบคุมการส่งออกเซิร์ฟเวอร์ NVIDIA ซึ่งกระทบ 4 ประเทศอาเซียน และมีความกังวลว่าผู้ประกอบการอาจหันไปใช้ Huawei แทน",
+      "title_en": "US export controls on NVIDIA servers hit 4 ASEAN countries, raising fears of a Huawei opening in Thailand",
+      "summary_en": "A report says US controls on NVIDIA server exports affect four ASEAN countries, with concern that businesses may turn to Huawei instead.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SRU9BME5mdFF2UkltbnUxMmJqY2JQQmJMV0xPdXJ5NUhGeWZ0RXZGV2EtLUI2TnE4ZUw0ckl1cE1XM3MyWld0TTNlRTlmSmZoX2pQdw?oc=5",
+      "source": "thestatestimes"
+    },
+    {
+      "title_th": "Jensen Huang มีกำหนดให้ถ้อยคำต่อสภาคองเกรสสัปดาห์นี้",
+      "summary_th": "CEO ของ Nvidia มีกำหนดให้ถ้อยคำต่อสภาคองเกรสทั้งสองสภาในสัปดาห์นี้ และ Tim Teter ที่ปรึกษากฎหมายของบริษัทจะถูกซักถามในการประชุมปิดของคณะกรรมาธิการสภาผู้แทนราษฎรวันพุธ",
+      "title_en": "Jensen Huang scheduled to testify before Congress this week",
+      "summary_en": "Nvidia's CEO is scheduled to testify before both houses of Congress this week, and General Counsel Tim Teter will face questioning from House select committees in a closed-door session on Wednesday.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge"
+    }
+  ]
 }
