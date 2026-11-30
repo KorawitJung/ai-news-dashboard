@@ -1,46 +1,46 @@
 {
-  "generated": "2026-11-30T06:42:15+07:00",
+  "generated": "2026-11-30T21:10:01+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "ทรัมป์โจมตีผู้ประกาศ Fox News ที่ใช้คำว่า “ปัญญาประดิษฐ์”",
-      "summary_th": "สื่อรายงานว่า Donald Trump วิจารณ์ Shannon Bream ของ Fox News เรื่องการใช้คำว่า Artificial Intelligence ขณะที่พิธีกรรายนี้ยังคงใช้คำเดิมต่อไป เรื่องนี้ถูกรายงานโดยหลายสำนักข่าว",
-      "title_en": "Trump slams Fox News host over use of the term “artificial intelligence”",
-      "summary_en": "Media report that Donald Trump criticized Fox News' Shannon Bream over her use of the term artificial intelligence; the host reportedly kept using it. Several outlets covered the story.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnJ0WFg1eXdfajRaSUJQV2NnOHVHb0lGbTd0MjRZRFBycDhxOHd6aGh4WnoxWGFZWHhFSXN4YVdXVkFDemRzT3ZDQVZpVmdQY2t4d0EzeXlfdno0bkJ4SG9Ta0RDaHNSQ0pWT2lDcS11OG5rSThaN1VsNTh6QmYzRXZFblpCa3hxTXhTdEVFVmNoazE1N0pSWkVB?oc=5",
-      "source": "TV Insider"
+      "title_th": "Amazon เปิดตัว Quick Docs, Sheets และ Slides ท้าชน Microsoft และ Google",
+      "summary_th": "AWS ประกาศอัปเดต AWS Quick พื้นที่ทำงานแบบ agentic AI โดยเพิ่มแอปเอกสาร สเปรดชีต และสไลด์ที่ใช้ AI เป็นแกนหลัก เพื่อแข่งกับ Microsoft 365 และ Google Workspace",
+      "title_en": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+      "summary_en": "AWS announced updates to AWS Quick, its agentic AI workspace, adding AI-powered document, spreadsheet and slide apps to compete with Microsoft 365 and Google Workspace.",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "ซีอีโอ Take-Two ระบุ GTA VI ไม่ได้ใช้ generative AI ในการพัฒนา",
-      "summary_th": "ซีอีโอของ Take-Two กล่าวว่า generative AI ไม่มีส่วนในการสร้างเกม GTA VI ซึ่งสะท้อนจุดยืนของผู้พัฒนาเกมรายใหญ่ต่อการใช้ AI",
-      "title_en": "Take-Two CEO says generative AI played no part in building GTA VI",
-      "summary_en": "Take-Two's CEO said generative AI had no part in building GTA VI, a stance from a major game publisher on AI use.",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpNWdVVFR2bWJiQzFvNnk4SWNBMFRfTjdPcVRVMExpZHVvYkM5b1BQZ2JGeEVISXY2S0phaTB1V3pleUVRejE3YVVvQTFWbDFTS3FyaFlRdzhqZ1pVdXJUczVsZ0VvdDdnNE56eUl5YVNnY21V?oc=5",
-      "source": "Crypto Briefing"
-    },
-    {
-      "title_th": "TDRI เตือนความเสี่ยงฟองสบู่ AI กระทบการลงทุนและการส่งออกของไทย",
-      "summary_th": "TDRI เตือนว่าความเสี่ยงฟองสบู่ AI อาจฉุดการลงทุนและการส่งออกของไทย และแนะนำให้ภาครัฐเตรียมแผนรับมือ",
-      "title_en": "TDRI warns AI bubble risk could weigh on Thai investment and exports",
-      "summary_en": "TDRI warned that the risk of an AI bubble could drag on Thailand's investment and exports, and advised the government to prepare a response plan.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYaFdHS1VpRTl3cG1hdkNUaFZPYnpSZlBYQ0xlaFVsRWpNbFBuRkduMFUtWHFhd25DT08zZVM5WUUtS1VPa3lnWTMwdlRaMzFUUkFqdllyM25tLWdG?oc=5",
+      "title_th": "True Digital Cybersecurity จับมือ CrowdStrike เปิด Agentic SOC ใช้ AI รับมือภัยไซเบอร์",
+      "summary_th": "True Digital Cybersecurity ร่วมกับ CrowdStrike เปิดศูนย์ปฏิบัติการความมั่นคงปลอดภัย (SOC) แบบ Agentic ที่ใช้ AI ช่วยทีมงานชาวไทยตรวจจับภัยไซเบอร์ได้เร็วขึ้น",
+      "title_en": "True Digital Cybersecurity and CrowdStrike launch an Agentic SOC using AI against cyber threats",
+      "summary_en": "True Digital Cybersecurity is working with CrowdStrike on an agentic security operations center (SOC) that uses AI to help Thai teams detect cyber threats faster.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HZTRvUUJWUWcwVHVlV3c4ZmZxU0hRWTJHamZYX1ZJenNjRGw5ek53aXZfVFNRSXNhMS1JTW1USDFoM2N6aEc5bjd5LWNiZmczYkhYb2dNZ0thQQ?oc=5",
       "source": "bangkokbiznews"
     },
     {
-      "title_th": "สหรัฐฯ คุมส่งออกเซิร์ฟเวอร์ NVIDIA กระทบ 4 ชาติอาเซียน หวั่นเปิดทางให้ Huawei รุกตลาดไทย",
-      "summary_th": "รายงานระบุว่าสหรัฐฯ ควบคุมการส่งออกเซิร์ฟเวอร์ NVIDIA ซึ่งกระทบ 4 ประเทศอาเซียน และมีความกังวลว่าผู้ประกอบการอาจหันไปใช้ Huawei แทน",
-      "title_en": "US export controls on NVIDIA servers hit 4 ASEAN countries, raising fears of a Huawei opening in Thailand",
-      "summary_en": "A report says US controls on NVIDIA server exports affect four ASEAN countries, with concern that businesses may turn to Huawei instead.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SRU9BME5mdFF2UkltbnUxMmJqY2JQQmJMV0xPdXJ5NUhGeWZ0RXZGV2EtLUI2TnE4ZUw0ckl1cE1XM3MyWld0TTNlRTlmSmZoX2pQdw?oc=5",
-      "source": "thestatestimes"
+      "title_th": "NVIDIA ประกาศหยุดส่งชิป AI เข้าไทย หวั่นชิปรั่วไหลไปจีน",
+      "summary_th": "NVIDIA ประกาศหยุดส่งชิป AI เข้าประเทศไทย เพื่อลดความเสี่ยงที่ชิปจะรั่วไหลไปยังประเทศจีน",
+      "title_en": "NVIDIA to halt AI chip shipments to Thailand to reduce risk of leakage to China",
+      "summary_en": "NVIDIA announced it will stop shipping AI chips to Thailand to reduce the risk of chips leaking to China.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3BXa09icEttNDdoWE5IX3h3amF4NG1hRjRrR3pBQmFOVHQwUTdOMHB1Q0w0TWVkdDR3blBnSmZwLTMtVnV6RVZKMGJneUY5aWpTWF9oUE5kdmtuazFJX3ZmTXFaazFDMkhVTlZvdXd0d1FoSW11VlBZUGVyTkhNclA0RnhBSnVBSFlsMXVDU3NWVS1MSnRONw?oc=5",
+      "source": "DroidSans"
     },
     {
-      "title_th": "Jensen Huang มีกำหนดให้ถ้อยคำต่อสภาคองเกรสสัปดาห์นี้",
-      "summary_th": "CEO ของ Nvidia มีกำหนดให้ถ้อยคำต่อสภาคองเกรสทั้งสองสภาในสัปดาห์นี้ และ Tim Teter ที่ปรึกษากฎหมายของบริษัทจะถูกซักถามในการประชุมปิดของคณะกรรมาธิการสภาผู้แทนราษฎรวันพุธ",
-      "title_en": "Jensen Huang scheduled to testify before Congress this week",
-      "summary_en": "Nvidia's CEO is scheduled to testify before both houses of Congress this week, and General Counsel Tim Teter will face questioning from House select committees in a closed-door session on Wednesday.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "The Verge"
+      "title_th": "Nuvacore ระดมทุนกว่า 200 ล้านดอลลาร์ มูลค่า 2.2 พันล้านดอลลาร์ เพื่อพัฒนา CPU ใหม่",
+      "summary_th": "สตาร์ทอัพชิป Nuvacore ระดมทุนได้มากกว่า 200 ล้านดอลลาร์ ที่มูลค่ากิจการ 2.2 พันล้านดอลลาร์ เพื่อสร้าง CPU รุ่นใหม่",
+      "title_en": "Chip startup Nuvacore raises over $200 million at $2.2 billion valuation to build new CPU",
+      "summary_en": "Chip startup Nuvacore raised more than $200 million at a $2.2 billion valuation to build a new CPU.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFJHc292a0ExNlJpUTBINW8wZW5lTXF4SXZiLVN4TDU2Qk1XTld3LVJKeVBEeXA1SmFsQWU2aG0xOC1lcTVrOFRDM2NkMzJpY3ZIczZadVhVZmh0cHgxM2phNVotbWlhdFk1Q0ViMmJEOUFXNEM1OGhhTjdyVDlhXzFwQlN5QVdsN1BZclZQTmpCblZIQXphUEROT2xlY294Z3loNUxFWWxxRlBYbDNzUDBoR3VrU2FQdUFyblc2clM5SGliXzdwMVJlSzlHZw?oc=5",
+      "source": "Reuters"
+    },
+    {
+      "title_th": "วิศวกร Google DeepMind ลาออกเพราะสัญญากับกระทรวงกลาโหมสหรัฐฯ",
+      "summary_th": "Military.com รายงานว่าวิศวกรของ Google DeepMind ลาออกเพราะสัญญากับเพนตากอน ขณะที่ซีอีโอบริษัทโดรนมองว่า AI ทางการทหารหยุดไม่ได้",
+      "title_en": "Google DeepMind engineers quit over Pentagon contracts",
+      "summary_en": "Military.com reports Google DeepMind engineers are quitting over Pentagon contracts, while a drone CEO says military AI is unstoppable.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZnN1ejNtN0RseHl5RE1aeDN5UXhQdnM2SHNZY3JuTVFwbU44M1hfek1jRXRzQU90c242TDBoX0JkYXhNZV9JSUR2RWlaVDFzM2h2WG5OeVB5QUsxa0tldjdmY0FXRkV0RGFOVW1UdjA3eUd4OHl4clpNSUIzX21TNW4zV09fMld4TndCQlAyczJJZ1VyUWxXM09jcUI1YnM?oc=5",
+      "source": "Military.com"
     }
   ]
 }
