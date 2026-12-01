@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-01T06:41:45+07:00",
+  "generated": "2026-12-01T21:09:50+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "Apple ทำข้อตกลงกับสำนักข่าว เพื่อให้ Siri AI ตอบได้แม่นยำขึ้น",
-      "summary_th": "Apple ประกาศความร่วมมือเชิงพาณิชย์กับสำนักข่าวหลายแห่ง เพื่อขยายความสามารถของ Siri AI ในการตอบคำถาม ตามรอย Meta, Anthropic และ OpenAI ที่ทำข้อตกลงลักษณะเดียวกัน",
-      "title_en": "Apple signs licensing deals with news publishers to improve Siri AI responses",
-      "summary_en": "Apple announced commercial partnerships with several news publishers to expand Siri AI's ability to respond to queries, following similar moves by Meta, Anthropic and OpenAI.",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "source": "The Verge"
+      "title_th": "Nvidia เตรียมส่งชิป AI กว่า 200,000 ตัวไปอิสราเอล ขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
+      "summary_th": "รายงานระบุว่า Nvidia ร่วมกับพันธมิตรสี่ราย ได้แก่ Crusoe, Highrise AI, Nebius และ SDS AI วางแผนติดตั้ง GPU ในอิสราเอล เป็นโครงการดาต้าเซ็นเตอร์ AI มูลค่ากว่าพันล้านดอลลาร์ ใช้งานภายในปี 2030 แม้มีแรงต้านจากสงครามกาซา",
+      "title_en": "Nvidia to send over 200,000 AI chips to Israel for data center expansion",
+      "summary_en": "Nvidia and four partners (Crusoe, Highrise AI, Nebius, SDS AI) plan to install GPUs in Israel as part of an AI data center project worth over $1 billion, to be used by 2030, despite opposition over the Gaza war.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnZHMxNnlPUlNuVTRxNkdTYm1jb2M0cHFKT19CV3JJMlJmS3VxWGlqcUlxNFdBRnQ0cWxMZDkzSGl4d3FXWkZ2UzM0aVBQV0hRdjhvWURqUGJhc1NnZVE?oc=5",
+      "source": "ผู้จัดการออนไลน์"
     },
     {
-      "title_th": "Amazon เปิดแอป Docs, Sheets, Slides ที่ใช้ AI ท้าชน Microsoft และ Google",
-      "summary_th": "AWS เปิดตัว Quick Docs, Quick Sheets และ Quick Slides ชุดแอปสำนักงานใหม่ เพื่อแข่งกับ Microsoft 365 และ Google Workspace",
-      "title_en": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "summary_en": "AWS introduced Quick Docs, Quick Sheets and Quick Slides, a new suite of office apps aimed at competing with Microsoft 365 and Google Workspace.",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "source": "The Verge"
+      "title_th": "Anthropic เริ่มซื้อขายในตลาด หลังเป็น IPO ใหญ่ที่สุดเท่าที่เคยมีมา",
+      "summary_th": "Anthropic เข้าซื้อขายในตลาดหุ้นด้วย IPO ที่ถูกระบุว่าใหญ่ที่สุดในประวัติศาสตร์ ท่ามกลางความกังวลเกี่ยวกับ AI",
+      "title_en": "Anthropic begins trading in the biggest IPO on record",
+      "summary_en": "Anthropic began trading in what is described as the biggest IPO on record, amid fears surrounding AI.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1hic2xXa1NraldtT19JdGlVTVRGWFZLZjFBWUtqOFpyWHRaUmZxaDYyeUU4dW1hMWppU1VDZE9xamU0QmUxMWFJVWdUX1dVOFU3dzVhcF8wYU9mek5nRG13RFhRb0QtNVp0TllSODlNejVjNkNTdllsejFrM19DVzU4V040RkpfeWRjUUNmZTdyaTZpdndFSzdLMUpNOUYweG5jN2JFVnVidjM0N3U3Ug?oc=5",
+      "source": "WBAY"
     },
     {
-      "title_th": "Jensen Huang ประกาศเข้มงวดการควบคุมส่งออกชิป AI ของ Nvidia",
-      "summary_th": "ซีอีโอ Nvidia ระบุว่าบริษัทจะเสริมกระบวนการด้านการปฏิบัติตามกฎ การฝึกอบรม และการดำเนินงาน เพื่อป้องกันไม่ให้ประเทศที่ถูกห้ามเข้าถึงชิป AI ระดับสูง",
-      "title_en": "Jensen Huang says Nvidia will get tougher on AI export controls",
-      "summary_en": "Nvidia's CEO said the company will enhance the compliance, training and operations processes meant to stop banned countries from accessing its most advanced chips.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "source": "The Verge"
+      "title_th": "Anthropic ระงับการเปิดตัวโมเดลระดับแนวหน้า และเรียกร้องให้มีกฎควบคุม AI",
+      "summary_th": "Computerworld รายงานว่า Anthropic หยุดปล่อยโมเดลระดับ frontier และเรียกร้องให้มีการกำกับดูแล AI",
+      "title_en": "Anthropic pauses frontier model releases, seeks AI regulation",
+      "summary_en": "Computerworld reports that Anthropic is pausing releases of frontier models and is calling for AI regulation.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFhWbDVBSzFhRGJBWnYtZWFJMWpRdFlfTVVHQ3hSVWUtLXJMQjVlTmxvdENyZV9taHRUT255U3BQZzRURVljQTR1LUFXU1RaS3ljTHhPbE12RnhKdUlLUTJnaURzdndKZmpOX2NRYW95eTY4YU50dm95LTBGVzl2U0E0c081MzVKcExnenJhVzhQcmw4Q05mN0g4SWVWMHRaQTNkTkd5RXNWdm96bHZiMA?oc=5",
+      "source": "Computerworld"
     },
     {
-      "title_th": "OpenAI สนับสนุนข้อเสนอของ Anthropic ให้ชะลอการพัฒนา AI แต่ไม่ให้รายละเอียด",
-      "summary_th": "ไม่กี่ชั่วโมงหลัง Dario Amodei เสนอกฎหมายเพื่อควบคุมจังหวะการพัฒนา AI ฝั่ง OpenAI คือ Sam Altman และ Greg Brockman เรียกร้องให้จำกัด superintelligence แต่ไม่ระบุบทบาทของรัฐหรือการบังคับใช้",
-      "title_en": "OpenAI echoes Anthropic's call to pace AI, minus the details",
-      "summary_en": "Hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title_th": "AWS ให้ใช้ Claude ของ Anthropic บนระบบในองค์กรเป็นครั้งแรก",
+      "summary_th": "Claude จะเป็นตัวเลือกในโครงสร้างพื้นฐาน AI Factories แบบ fully managed ของ AWS ทำให้ Anthropic นำ Claude เข้าไปอยู่ในดาต้าเซ็นเตอร์ของลูกค้าได้เป็นครั้งแรก",
+      "title_en": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary_en": "Claude becomes an option in AWS's fully managed AI Factories infrastructure, putting it in customers' own data centers for the first time.",
+      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch"
     },
     {
-      "title_th": "Nuvacore สตาร์ตอัป CPU รุ่นใหม่ มูลค่ากิจการแตะ 2.2 พันล้านดอลลาร์",
-      "summary_th": "Nuvacore ซึ่งก่อตั้งมาได้แปดเดือน ระดมทุน Series A 200 ล้านดอลลาร์ นำโดย Coatue",
-      "title_en": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "summary_en": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "source": "TechCrunch"
+      "title_th": "Ericsson: ทราฟฟิกมือถือจาก Generative AI เพิ่มขึ้นห้าเท่าใน 18 เดือน",
+      "summary_th": "Ericsson ระบุว่าปริมาณข้อมูลบนเครือข่ายมือถือจากการใช้งาน generative AI เพิ่มขึ้นราวห้าเท่าในช่วง 18 เดือน",
+      "title_en": "Generative AI mobile traffic rises fivefold in 18 months, Ericsson says",
+      "summary_en": "Ericsson says mobile data traffic from generative AI has risen about fivefold over 18 months.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUU0QWQyeEhBdTk2b2lSN01IcGQya1lkNzdYWkdQSjdyX1ZJWWJzc2hNWUlDWGZiVUM3bWZnWDFuUEZVT3d0UWV2bXJ1VzYwVWw2bE9RVzFNR2gzd1lpNFBUQ3lNMnJFMUF3akY2R0s0UVZBSHh6STdRNVJHLU41bTFWcTl1cUlsNGZpTVB3V19Sc1ZOT1E?oc=5",
+      "source": "Dataconomy"
     }
   ]
 }
