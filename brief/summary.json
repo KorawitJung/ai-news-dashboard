@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-01T21:09:50+07:00",
+  "generated": "2026-12-02T06:42:24+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "Nvidia เตรียมส่งชิป AI กว่า 200,000 ตัวไปอิสราเอล ขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
-      "summary_th": "รายงานระบุว่า Nvidia ร่วมกับพันธมิตรสี่ราย ได้แก่ Crusoe, Highrise AI, Nebius และ SDS AI วางแผนติดตั้ง GPU ในอิสราเอล เป็นโครงการดาต้าเซ็นเตอร์ AI มูลค่ากว่าพันล้านดอลลาร์ ใช้งานภายในปี 2030 แม้มีแรงต้านจากสงครามกาซา",
-      "title_en": "Nvidia to send over 200,000 AI chips to Israel for data center expansion",
-      "summary_en": "Nvidia and four partners (Crusoe, Highrise AI, Nebius, SDS AI) plan to install GPUs in Israel as part of an AI data center project worth over $1 billion, to be used by 2030, despite opposition over the Gaza war.",
+      "title_th": "Amazon เปิดตัว Ergo โมเดล open-weight ตัวแรกของ AWS",
+      "summary_th": "AWS เปิดตัว Ergo โมเดล AI แบบ open-weight ที่พัฒนาเองภายในบริษัทเป็นครั้งแรก โดยวางเป็นโมเดลสัญชาติสหรัฐฯ เพื่อให้องค์กรไม่ต้องส่งพรอมป์และข้อมูลให้ผู้พัฒนาโมเดลปิด",
+      "title_en": "Amazon releases Ergo, its first open-weight model",
+      "summary_en": "AWS released Ergo, its first internally developed open-weight AI model, pitched as a U.S. model so enterprises need not share prompts and data with proprietary model makers.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch"
+    },
+    {
+      "title_th": "Meta วางขาย Muse Charm อุปกรณ์สวมใส่ AI ราคา 299 ดอลลาร์",
+      "summary_th": "Meta เปิดขาย Muse Charm อุปกรณ์ AI ราคา 299 ดอลลาร์ โดยสั่งซื้อได้ทันทีผ่าน Muse AI agent และจะวางขายในร้านของ Meta วันพฤหัสบดี ตามรายงานของ Bloomberg",
+      "title_en": "Meta puts $299 Muse Charm AI gadget on sale",
+      "summary_en": "Meta's Muse Charm AI gadget costs $299 and can be ordered now by asking the Muse AI agent. It reaches Meta's stores on Thursday, according to Bloomberg.",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "source": "The Verge"
+    },
+    {
+      "title_th": "AWS เปิดตัว Quick Docs, Sheets และ Slides ชุดโปรแกรมสำนักงาน AI",
+      "summary_th": "AWS เปิดตัวชุดโปรแกรมสำนักงาน Quick Docs, Sheets และ Slides ที่ใช้ AI เพื่อแข่งกับ Microsoft และ Google",
+      "title_en": "AWS launches AI-powered Quick Docs, Sheets and Slides",
+      "summary_en": "AWS launched Quick Docs, Sheets and Slides, AI-powered office apps that compete with Microsoft and Google.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54Z0dES01scVc4MHhEekZyUDN5bW9sWWdrTlBHY1N2SUYxYXJkU2hVakNVRzhJdVFLYzB2a1I3NW1mUHBzTFgwejRMU3NGOU15RkRvNHhWTEhSdEEzMzVhc05IMXUza1h1QnB1YmxKWHlpVmpSbERReUJrY3c?oc=5",
+      "source": "Techsauce"
+    },
+    {
+      "title_th": "Nvidia เตรียมส่งชิป AI กว่า 200,000 ตัวไปอิสราเอล",
+      "summary_th": "Nvidia ประกาศแผนส่งชิป AI กว่า 200,000 ตัวไปอิสราเอล ร่วมกับพันธมิตร Crusoe, Highrise AI, Nebius และ SDS AI ในโครงการโครงสร้างพื้นฐานดาต้าเซ็นเตอร์ AI มูลค่าหลายพันล้านดอลลาร์ ท่ามกลางแรงต้านเรื่องสงครามกาซา",
+      "title_en": "Nvidia to send over 200,000 AI chips to Israel",
+      "summary_en": "Nvidia plans to ship more than 200,000 AI chips to Israel with partners Crusoe, Highrise AI, Nebius and SDS AI, in an AI data center project worth billions of dollars, despite opposition over the Gaza war.",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnZHMxNnlPUlNuVTRxNkdTYm1jb2M0cHFKT19CV3JJMlJmS3VxWGlqcUlxNFdBRnQ0cWxMZDkzSGl4d3FXWkZ2UzM0aVBQV0hRdjhvWURqUGJhc1NnZVE?oc=5",
       "source": "ผู้จัดการออนไลน์"
     },
     {
-      "title_th": "Anthropic เริ่มซื้อขายในตลาด หลังเป็น IPO ใหญ่ที่สุดเท่าที่เคยมีมา",
-      "summary_th": "Anthropic เข้าซื้อขายในตลาดหุ้นด้วย IPO ที่ถูกระบุว่าใหญ่ที่สุดในประวัติศาสตร์ ท่ามกลางความกังวลเกี่ยวกับ AI",
-      "title_en": "Anthropic begins trading in the biggest IPO on record",
-      "summary_en": "Anthropic began trading in what is described as the biggest IPO on record, amid fears surrounding AI.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1hic2xXa1NraldtT19JdGlVTVRGWFZLZjFBWUtqOFpyWHRaUmZxaDYyeUU4dW1hMWppU1VDZE9xamU0QmUxMWFJVWdUX1dVOFU3dzVhcF8wYU9mek5nRG13RFhRb0QtNVp0TllSODlNejVjNkNTdllsejFrM19DVzU4V040RkpfeWRjUUNmZTdyaTZpdndFSzdLMUpNOUYweG5jN2JFVnVidjM0N3U3Ug?oc=5",
-      "source": "WBAY"
-    },
-    {
-      "title_th": "Anthropic ระงับการเปิดตัวโมเดลระดับแนวหน้า และเรียกร้องให้มีกฎควบคุม AI",
-      "summary_th": "Computerworld รายงานว่า Anthropic หยุดปล่อยโมเดลระดับ frontier และเรียกร้องให้มีการกำกับดูแล AI",
-      "title_en": "Anthropic pauses frontier model releases, seeks AI regulation",
-      "summary_en": "Computerworld reports that Anthropic is pausing releases of frontier models and is calling for AI regulation.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFhWbDVBSzFhRGJBWnYtZWFJMWpRdFlfTVVHQ3hSVWUtLXJMQjVlTmxvdENyZV9taHRUT255U3BQZzRURVljQTR1LUFXU1RaS3ljTHhPbE12RnhKdUlLUTJnaURzdndKZmpOX2NRYW95eTY4YU50dm95LTBGVzl2U0E0c081MzVKcExnenJhVzhQcmw4Q05mN0g4SWVWMHRaQTNkTkd5RXNWdm96bHZiMA?oc=5",
-      "source": "Computerworld"
-    },
-    {
-      "title_th": "AWS ให้ใช้ Claude ของ Anthropic บนระบบในองค์กรเป็นครั้งแรก",
-      "summary_th": "Claude จะเป็นตัวเลือกในโครงสร้างพื้นฐาน AI Factories แบบ fully managed ของ AWS ทำให้ Anthropic นำ Claude เข้าไปอยู่ในดาต้าเซ็นเตอร์ของลูกค้าได้เป็นครั้งแรก",
-      "title_en": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary_en": "Claude becomes an option in AWS's fully managed AI Factories infrastructure, putting it in customers' own data centers for the first time.",
-      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "Ericsson: ทราฟฟิกมือถือจาก Generative AI เพิ่มขึ้นห้าเท่าใน 18 เดือน",
-      "summary_th": "Ericsson ระบุว่าปริมาณข้อมูลบนเครือข่ายมือถือจากการใช้งาน generative AI เพิ่มขึ้นราวห้าเท่าในช่วง 18 เดือน",
-      "title_en": "Generative AI mobile traffic rises fivefold in 18 months, Ericsson says",
-      "summary_en": "Ericsson says mobile data traffic from generative AI has risen about fivefold over 18 months.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUU0QWQyeEhBdTk2b2lSN01IcGQya1lkNzdYWkdQSjdyX1ZJWWJzc2hNWUlDWGZiVUM3bWZnWDFuUEZVT3d0UWV2bXJ1VzYwVWw2bE9RVzFNR2gzd1lpNFBUQ3lNMnJFMUF3akY2R0s0UVZBSHh6STdRNVJHLU41bTFWcTl1cUlsNGZpTVB3V19Sc1ZOT1E?oc=5",
-      "source": "Dataconomy"
+      "title_th": "Oxford เลือก ‘Slopaganda’ เป็นคำแห่งปี 2026",
+      "summary_th": "Oxford เลือกคำว่า ‘Slopaganda’ เป็นคำศัพท์แห่งปี 2026 คำนี้ผสมระหว่าง AI slop กับ propaganda สะท้อนการใช้ AI ปั่นคอนเทนต์และข่าวลวง",
+      "title_en": "Oxford names ‘Slopaganda’ its 2026 Word of the Year",
+      "summary_en": "Oxford chose ‘Slopaganda’, a mashup of AI slop and propaganda, as its 2026 Word of the Year, reflecting AI-generated content used to push narratives.",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJbUhHdXlKMVJEZHIwbmJPUHZzSlNJb19KckdSU0wycnJoM0J5eFlhaE4tODNhTThoOU40RG1tdEFvMm9XQ3EyWjVVQzZBUHFjdjliSm9IWQ?oc=5",
+      "source": "bangkokbiznews"
     }
   ]
 }
