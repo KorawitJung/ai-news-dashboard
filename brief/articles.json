@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-03T06:41:33+07:00",
+ "generated": "2026-12-03T06:42:25+07:00",
  "articles": [
+  {
+   "title": "Google เปิดตัวฟีเจอร์ Favorites ติดตามเว็บไซต์โปรดบน Search, AI Mode และ Discover",
+   "source": "iMoD",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnZvMEdXSFRQX3dtc3Qxd0FVT0pULW5WMS00dlhvQmM3N3l6WDhNZWo2ZjAxY0lUR2JKYkxKLXkwdUFnS2dlb1dwOXBvLVpaZWtmdEgweTRZeW1KYUlvZF9Zbk5iREM0cTJyUzBvZURoam8wd3FRalY5YjU1aTFVdzdKWmx1SVNPVVE?oc=5",
+   "coverage": 2,
+   "published": "2026-12-02T17:09:07+00:00"
+  },
   {
    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
    "source": "The Verge",
@@ -24,6 +32,14 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFd2ZnJsUzA5a0MxSGVmNzUxeHBRVVktOTAtajNmTndjOFU0djl3TGt5RGRhWWpHaDNnVDRTVFItRHdoRjZXcUhOcXVYT09tYlc2LWlCNllLT0VfWXotbTZYbWVWMXRLYzlCOXJPa21nNXZxVFktS2J2TWZXbHpnZ3lNLXVtQ1RpSU1idk5pSzFidHV2TmNBN0t4cjZ3N1BzZkV1V19UX2tPaXJTa3FqbERYSUltcGxweGc?oc=5",
    "coverage": 2,
    "published": "2026-12-02T12:50:00+00:00"
+  },
+  {
+   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "source": "The Verge",
+   "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites…",
+   "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+   "coverage": 2,
+   "published": "2026-12-02T12:27:57+00:00"
   },
   {
    "title": "Artificial Intelligence Technology Solutions to Demonstrate RAIA at Permian Basin Oil Fields",
@@ -136,6 +152,14 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbC16X1kyc1VUTkd1emZuYmV4V0hLNUppZVNaSUQwNWcwV0pNeUtia2YtbFJuS180aERwR2dhd0lSTFltcGo2NEtjTUZabS1SSUJtYmNiREhlbUExdUs3OHlhWkQ0WkFyQldZT1U5WG4wY2x3T09VVUxxZ3YwREpDM3lsLWczOVloTVZnMTlvZHBXVXlPeV9VVkVFUUk?oc=5",
    "coverage": 1,
    "published": "2026-12-02T21:27:00+00:00"
+  },
+  {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "source": "Hacker News",
+   "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 307 # Comments: 61",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "coverage": 1,
+   "published": "2026-12-02T21:26:00+00:00"
   },
   {
    "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Distribution",
@@ -296,37 +320,13 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uaG52R2dfVzhXdXBwYXdtRWJPSXJka0ZzM1BGN0JIbFkyaFpGWjY2d21FMkpROEpTdkZqNWt5cGFrZFVTRWFDdGVtVkVPUjVST3hwa3VQZDAtSndEaWh0Y0FwWEFZTHkwdUE?oc=5",
    "coverage": 1,
    "published": "2026-12-02T18:59:08+00:00"
-  },
-  {
-   "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
-   "source": "Reuters",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
-   "coverage": 1,
-   "published": "2026-12-02T18:19:41+00:00"
-  },
-  {
-   "title": "Novarc เพิ่ม AI สำหรับการเชื่อมแบบปรับตามสภาพงานให้หุ่นยนต์ต่อเรือของ Valstad",
-   "source": "Unite.AI",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjI5aWE4Tm1jX1kxXzhSWDBNR2I3bWFWNnUxYkkzZnFsNEdpa215Wk9OSHFxS3BnUF9FbWRDajBXWFNGekoyVTJOQUdpVTlGSzYzQXBQYWRXeEZVNWRwbDdhaFVSM2VwRWVxM29vSldqc25mTlo3aVoyM3JVSVA1ejNidEhBVXZ3bGlfcGJaSzRuVUFS?oc=5",
-   "coverage": 1,
-   "published": "2026-12-02T18:15:01+00:00"
-  },
-  {
-   "title": "Artificial intelligence, human beings & sinkholes: What could go wrong?",
-   "source": "Ceres Courier",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1VQMGZyNy1WQ3hhanhBQzJpRmRmS0hlOUNQa3ZXUlFwZTJaazAyc2lBSTdSLXc3NlVJeTAtM3NGY3o2MEJqWFhhNGJ6SmtZVGVwY0RPbVU1OGFrTnN2QjhPcEQ4Z0tJY1hUeVBWMGxvOEJLcE5tZEtfQ19BZVl6N0tNM0txV3QyWjVnMGRuV1I4eTYxZDBvZzB5UkxNRWFJTDQwSDJXamNoYnRjWnUzbnR4dzM?oc=5",
-   "coverage": 1,
-   "published": "2026-12-02T18:05:00+00:00"
   }
  ],
  "brief_urls": [
-  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtRm1ZRWt6TjlNWVg0VDF0M3l4S1RGOXVPemx4aV8wVTVjWDlDUGRGV3dqMWh1TG9JaW15VWVrRkhONUhUbHFWWFoyLWpwQWYxdjFncFo4NHRBTFY1NHNSZXl5NDBMR2xUN3hzZlRvUGdrWXBqWjhWcGhR?oc=5",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxObVlFN0hZT1N2dDl2VkxEdWdIRmpkdFlyOTltM3dsampveFZ5UzVEdFRUaVBYQXJrbm1DRW5GWG45bmNwZzUwUWExSURqdlhTTHYtTzl2WFp2MF9WcjU5MGs1TWYyT1ZadVRXU09BMk5HZkVVN2FjOGZhYTBtRkNJbDhVdlBPX3k2a1ZUSGdIYXcxWks1aVhv0gGXAUFVX3lxTE5tWUU3SFlPU3Z0OXZWTER1Z0hGamR0WXI5OW0zd2xqam94VnlTNUR0VFRpUFhBcmtubUNFbkZYbjluY3BnNTBRYTFJRGp2WFNMdi1POXZYWnYwX1ZyNTkwazVNZjJPVlp1VFdTT0EyTkdmRVU3YWM4ZmFhMG1GQ0lsOFV2UE9feTZrVlRIZ0hhdzFaSzVpWG8?oc=5",
-  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+  "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NY0d5SlZ4eldwdW14TVBlSjcxendteWVmRG04VG5CaUZaTTBBbExEX3VFN2JpRmhFdG9SOHg4NF9FSkF6SW1yX3dfa01zYTBSS1ZLckRtSHAtaEE2TTVNQ0NR?oc=5",
+  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
  ]
 }
