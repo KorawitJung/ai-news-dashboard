@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-03T21:09:24+07:00",
+  "generated": "2026-12-04T06:41:59+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "OpenAI เปิดตัวเอเจนต์ Dots ให้ผู้ใช้ ChatGPT Plus",
-      "summary_th": "OpenAI เริ่มให้ผู้ใช้ ChatGPT Plus ใช้เอเจนต์ Dots พร้อมปรับดีไซน์แอป ChatGPT บนมือถือโดยเพิ่มแท็บสำหรับ Dots",
-      "title_en": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary_en": "OpenAI is rolling out the Dots agent to ChatGPT Plus users and updating the mobile app's design with a tab for Dots.",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "source": "TechCrunch"
+      "title_th": "OpenAI ขยาย ‘dot’ ผู้ช่วย AI สู่ผู้ใช้ ChatGPT Plus ทั่วโลก",
+      "summary_th": "OpenAI เปิดให้ผู้ใช้แพ็กเกจ ChatGPT Plus ทั่วโลกใช้ dot ผู้ช่วย AI ที่ช่วยติดตามงานต่อได้แม้ผู้ใช้ปิดหน้าแชตไปแล้ว",
+      "title_en": "OpenAI expands its 'dot' AI assistant to ChatGPT Plus users worldwide",
+      "summary_en": "OpenAI has opened dot, an AI assistant that keeps tracking tasks even after the chat is closed, to ChatGPT Plus subscribers worldwide.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OENjQ3pvNUhNYUJ0V0ZrcTJzMkV4VTdYVC1BU1dZQnhLWTNLYlNyTXhwWFgzbXFjcGxuWnlMRVpSTVlueE9JY2plTnhqYWt0b256MktVaVNlc3FDM1U2NjM2cEFUQQ?oc=5",
+      "source": "thestandard.co"
     },
     {
-      "title_th": "Anthropic, OpenAI และบริษัทเทคฯ ใหญ่ร่วมเรียกร้องให้เร่งอัปเกรดการเข้ารหัส",
-      "summary_th": "กลุ่มบริษัทเทคโนโลยีใหญ่ของสหรัฐฯ เรียกร้องให้องค์กรเร่งใช้มาตรฐานการเข้ารหัสขั้นสูง สนับสนุนแนวทางของรัฐบาลสหรัฐฯ เพื่อเสริมการป้องกันความปลอดภัย",
-      "title_en": "Anthropic, OpenAI and others push for urgent encryption upgrade",
-      "summary_en": "An alliance of major US tech companies is urging organizations to quickly adopt advanced encryption standards, backing US government guidance on strengthening protections.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "title_th": "Amazon แบนของเล่น AI หลังพบสอนเด็กเรื่องมีดและเรื่องทางเพศ",
+      "summary_th": "Amazon เข้มงวดการขายของเล่นที่ใช้แชตบอตหลังนักวิจัยพบว่าบางรุ่นไม่มีมาตรการป้องกันที่เหมาะสมเมื่อคุยกับเด็ก ผู้ขายต้องผ่านการอนุมัติล่วงหน้าและมีการกรองเนื้อหา",
+      "title_en": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "summary_en": "Amazon is cracking down on AI-enabled toys after researchers found several lacked proper guardrails for children. Sellers now need pre-approval and content filtering.",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
       "source": "The Verge"
     },
     {
-      "title_th": "เรื่องอื้อฉาวของ Jensen Huang ยังขยายตัว ขณะให้การต่อสภาคองเกรส",
-      "summary_th": "ซีอีโอ Nvidia ให้การต่อสภาคองเกรสในสัปดาห์นี้ และมีข้อมูลเพิ่มเติมเกี่ยวกับความเกี่ยวข้องที่ถูกกล่าวหาของเขาและ Nvidia",
-      "title_en": "The Jensen Huang scandal has only gotten worse",
-      "summary_en": "As the Nvidia CEO testifies before Congress this week, more information has emerged about his and Nvidia's alleged entanglements.",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "title_th": "ร้องเรียน UN ปมการปล่อยมลพิษของ OpenAI ละเมิดสิทธิมนุษยชน",
+      "summary_th": "มีการยื่นข้อร้องเรียนต่อคณะมนตรีสิทธิมนุษยชนแห่งสหประชาชาติ ระบุว่า OpenAI ไม่ป้องกันผลกระทบด้านสิทธิมนุษยชนจากศูนย์ข้อมูลที่ใช้พลังงานสูง และประเมินว่าภายในปี 2030 อาจปล่อยก๊าซในระดับเทียบเท่าประเทศขนาดกลาง",
+      "title_en": "Human rights complaint at the UN targets OpenAI's emissions",
+      "summary_en": "A complaint filed with the UN Human Rights Council says OpenAI is failing to prevent human rights harms from energy-hungry data centers, estimating its emissions could match a medium-size country's by 2030.",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
       "source": "Wired"
     },
     {
-      "title_th": "พระสันตะปาปาลีโอที่ 14 เรียกร้องผู้ได้รับรางวัลโนเบลให้ทำให้ AI เป็น “เครื่องมือเพื่อสันติภาพ”",
-      "summary_th": "พระสันตะปาปาลีโอที่ 14 ทรงเรียกร้องให้ผู้ได้รับรางวัลโนเบลดูแลให้ AI เป็นเครื่องมือเพื่อสันติภาพ",
-      "title_en": "Pope Leo XIV urges Nobel laureates to make AI 'an instrument of peace'",
-      "summary_en": "Pope Leo XIV urged Nobel laureates to ensure AI becomes an instrument of peace.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMks1ZkJyaU9GWDA2WHFDMDBMb01mQk03X2JWY09QVzR0aGs1emg3VEQtNUcxaTd1bjVTbDFXbktld05ndl9lSVh6RTMxazl0NkZxZG5LLUplUlI5MkV6WjZ5ZjNBXzVYMGtUYjUwZzV6eUN2MkVTNDUySUFuQ1MtdEhHdTlvWnFGMjJJRkhJSkhFNDY4Q2x0LW9uTmhiMms2MWFvR1lWSFZ6RHZPeU5CX2Zn?oc=5",
-      "source": "Catholic Standard"
+      "title_th": "Cognition ระดมทุน 3 พันล้านดอลลาร์ ประเมินมูลค่า 7.8 หมื่นล้านดอลลาร์",
+      "summary_th": "สตาร์ตอัป AI อย่าง Cognition ปิดรอบระดมทุน 3 พันล้านดอลลาร์ ทำให้มูลค่ากิจการอยู่ที่ 7.8 หมื่นล้านดอลลาร์ ตามรายงานของ Reuters",
+      "title_en": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "summary_en": "Cognition raised $3 billion at a $78 billion valuation, Reuters reports.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+      "source": "Reuters"
     },
     {
-      "title_th": "เปิดตัว iMoochi หุ่นยนต์สัตว์เลี้ยง AI ราคาในไทยเริ่ม 1,999 บาท",
-      "summary_th": "iMoochi เป็นหุ่นยนต์สัตว์เลี้ยง AI ที่จดจำเสียงเจ้าของ รับรู้ความรู้สึกและส่งเสียงตอบได้ ราคาในไทยเริ่มต้น 1,999 บาท",
-      "title_en": "iMoochi AI pet robot launches, from 1,999 baht in Thailand",
-      "summary_en": "iMoochi is an AI pet robot that recognizes its owner's voice, senses feelings and makes sounds, priced from 1,999 baht in Thailand.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TQUxJak9RcWsxMVZ5N1Y5eDY3QWlhcDlRN01NeUtpYjhJRG5GQzNLZ28wTUZENk1RYlktbmYydG1IeG5TWjE2SmE2SGQ1LVV4S2RWLTZIcVpGNVJZSzExZnRn?oc=5",
-      "source": "DroidSans"
+      "title_th": "CEO Nvidia ชี้ ‘ช่องรั่ว’ ในห่วงโซ่อุปทานคือสาเหตุชิปถูกลักลอบ",
+      "summary_th": "Jensen Huang ให้การต่อวุฒิสภาสหรัฐฯ ว่า Nvidia ไม่สามารถติดตามชิปได้อย่างน่าเชื่อถือหากลูกค้านำไปขายต่อ",
+      "title_en": "Nvidia CEO Jensen Huang blames supply chain 'leakages' for chip smuggling",
+      "summary_en": "Huang told a US Senate hearing that Nvidia cannot reliably track its chips once customers resell them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch"
     }
   ]
 }
