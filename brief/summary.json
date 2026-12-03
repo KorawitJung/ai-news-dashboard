@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-03T06:42:01+07:00",
+  "generated": "2026-12-03T21:09:24+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "Instagram ห้ามแนะนำคอนเทนต์ AI สมจริงที่ไม่ติดป้าย",
-      "summary_th": "Meta ออกกฎใหม่บน Instagram และ Facebook เพื่อลดการเห็นภาพ AI ปลอมในฟีด โดยคอนเทนต์ AI ที่อาจถูกเข้าใจผิดว่าเป็นภาพจริงต้องมีการเปิดเผยว่าสร้างด้วย AI",
-      "title_en": "Instagram bars unlabeled realistic AI content from recommendations",
-      "summary_en": "Meta is introducing new rules on Instagram and Facebook to reduce unlabeled AI fakes in feeds; AI content that could be mistaken for an authentic photo needs an AI disclosure.",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "Amazon เปิดตัวโมเดล AI แบบ open-weight ชื่อ “Ergo”",
-      "summary_th": "Amazon เปิดตัวโมเดล AI ใหม่แบบ open-weight พร้อมชิปเร่งความเร็วประมวลผลในงานประชุมประจำปี โดยรายงานระบุว่าช่วยลดการพึ่งพา AI จีน",
-      "title_en": "Amazon launches open-weight AI model \"Ergo\"",
-      "summary_en": "Amazon unveiled a new open-weight AI model and accelerator chips at its annual conference; reports say it helps reduce reliance on Chinese AI.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NY0d5SlZ4eldwdW14TVBlSjcxendteWVmRG04VG5CaUZaTTBBbExEX3VFN2JpRmhFdG9SOHg4NF9FSkF6SW1yX3dfa01zYTBSS1ZLckRtSHAtaEE2TTVNQ0NR?oc=5",
-      "source": "efin.finance"
-    },
-    {
-      "title_th": "Google เปิดตัว Gemini 4 Live โมเดลเสียงที่ตอบเร็วขึ้น",
-      "summary_th": "Google เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate โดยระบุว่าตอบสนองเร็วกว่ารุ่นก่อนสามเท่า และสามารถเริ่มพูดก่อนผู้ใช้พูดจบได้",
-      "title_en": "Google launches Gemini 4 Live voice model with faster responses",
-      "summary_en": "Google launched Gemini 4 Live and Gemini 4 Live Translate, saying they respond three times faster than the previous generation and can speak before the user does.",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "Jeff Dean อดีตหัวหน้านักวิทยาศาสตร์ Google ระดมทุนซีดสตาร์ตอัป AI 1.2 พันล้านดอลลาร์",
-      "summary_th": "Discovery Loop สตาร์ตอัป AI ของ Jeff Dean อดีตหัวหน้านักวิทยาศาสตร์ของ Google ระดมทุนรอบซีดได้ 1.2 พันล้านดอลลาร์ ตามรายงานของ Reuters",
-      "title_en": "Ex-Google chief scientist Jeff Dean's startup Discovery Loop raises $1.2 billion seed",
-      "summary_en": "Discovery Loop, the AI startup of former Google chief scientist Jeff Dean, raised $1.2 billion in a seed round, Reuters reports.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title_th": "Bernie Sanders ประกาศ AI เป็น “ภาวะฉุกเฉินระดับชาติ”",
-      "summary_th": "วุฒิสมาชิกสหรัฐ Bernie Sanders เรียกร้องให้รัฐสภาป้องกันหายนะจาก AI ท่ามกลางที่ Jensen Huang ซีอีโอ Nvidia ขึ้นให้การต่อสภานิติบัญญัติ",
-      "title_en": "Bernie Sanders declares AI a \"national emergency\"",
-      "summary_en": "Sen. Bernie Sanders urged Congress to prevent an AI catastrophe, as Nvidia CEO Jensen Huang testifies before legislators.",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "title_th": "OpenAI เปิดตัวเอเจนต์ Dots ให้ผู้ใช้ ChatGPT Plus",
+      "summary_th": "OpenAI เริ่มให้ผู้ใช้ ChatGPT Plus ใช้เอเจนต์ Dots พร้อมปรับดีไซน์แอป ChatGPT บนมือถือโดยเพิ่มแท็บสำหรับ Dots",
+      "title_en": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary_en": "OpenAI is rolling out the Dots agent to ChatGPT Plus users and updating the mobile app's design with a tab for Dots.",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
       "source": "TechCrunch"
+    },
+    {
+      "title_th": "Anthropic, OpenAI และบริษัทเทคฯ ใหญ่ร่วมเรียกร้องให้เร่งอัปเกรดการเข้ารหัส",
+      "summary_th": "กลุ่มบริษัทเทคโนโลยีใหญ่ของสหรัฐฯ เรียกร้องให้องค์กรเร่งใช้มาตรฐานการเข้ารหัสขั้นสูง สนับสนุนแนวทางของรัฐบาลสหรัฐฯ เพื่อเสริมการป้องกันความปลอดภัย",
+      "title_en": "Anthropic, OpenAI and others push for urgent encryption upgrade",
+      "summary_en": "An alliance of major US tech companies is urging organizations to quickly adopt advanced encryption standards, backing US government guidance on strengthening protections.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge"
+    },
+    {
+      "title_th": "เรื่องอื้อฉาวของ Jensen Huang ยังขยายตัว ขณะให้การต่อสภาคองเกรส",
+      "summary_th": "ซีอีโอ Nvidia ให้การต่อสภาคองเกรสในสัปดาห์นี้ และมีข้อมูลเพิ่มเติมเกี่ยวกับความเกี่ยวข้องที่ถูกกล่าวหาของเขาและ Nvidia",
+      "title_en": "The Jensen Huang scandal has only gotten worse",
+      "summary_en": "As the Nvidia CEO testifies before Congress this week, more information has emerged about his and Nvidia's alleged entanglements.",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "source": "Wired"
+    },
+    {
+      "title_th": "พระสันตะปาปาลีโอที่ 14 เรียกร้องผู้ได้รับรางวัลโนเบลให้ทำให้ AI เป็น “เครื่องมือเพื่อสันติภาพ”",
+      "summary_th": "พระสันตะปาปาลีโอที่ 14 ทรงเรียกร้องให้ผู้ได้รับรางวัลโนเบลดูแลให้ AI เป็นเครื่องมือเพื่อสันติภาพ",
+      "title_en": "Pope Leo XIV urges Nobel laureates to make AI 'an instrument of peace'",
+      "summary_en": "Pope Leo XIV urged Nobel laureates to ensure AI becomes an instrument of peace.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMks1ZkJyaU9GWDA2WHFDMDBMb01mQk03X2JWY09QVzR0aGs1emg3VEQtNUcxaTd1bjVTbDFXbktld05ndl9lSVh6RTMxazl0NkZxZG5LLUplUlI5MkV6WjZ5ZjNBXzVYMGtUYjUwZzV6eUN2MkVTNDUySUFuQ1MtdEhHdTlvWnFGMjJJRkhJSkhFNDY4Q2x0LW9uTmhiMms2MWFvR1lWSFZ6RHZPeU5CX2Zn?oc=5",
+      "source": "Catholic Standard"
+    },
+    {
+      "title_th": "เปิดตัว iMoochi หุ่นยนต์สัตว์เลี้ยง AI ราคาในไทยเริ่ม 1,999 บาท",
+      "summary_th": "iMoochi เป็นหุ่นยนต์สัตว์เลี้ยง AI ที่จดจำเสียงเจ้าของ รับรู้ความรู้สึกและส่งเสียงตอบได้ ราคาในไทยเริ่มต้น 1,999 บาท",
+      "title_en": "iMoochi AI pet robot launches, from 1,999 baht in Thailand",
+      "summary_en": "iMoochi is an AI pet robot that recognizes its owner's voice, senses feelings and makes sounds, priced from 1,999 baht in Thailand.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TQUxJak9RcWsxMVZ5N1Y5eDY3QWlhcDlRN01NeUtpYjhJRG5GQzNLZ28wTUZENk1RYlktbmYydG1IeG5TWjE2SmE2SGQ1LVV4S2RWLTZIcVpGNVJZSzExZnRn?oc=5",
+      "source": "DroidSans"
     }
   ]
 }
