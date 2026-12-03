@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:41:25+07:00",
+ "generated": "2026-12-04T06:42:33+07:00",
  "articles": [
   {
    "title": "\"OpenAI\" ปลดล็อก “dot” ผู้ช่วย AI อัจฉริยะ ลงแพ็กเกจ ChatGPT Plus ทั่วโลก",
@@ -98,12 +98,28 @@
    "published": "2026-12-03T23:20:33+00:00"
   },
   {
+   "title": "Silicon Valley, is this your king?",
+   "source": "The Verge",
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "coverage": 1,
+   "published": "2026-12-03T23:15:00+00:00"
+  },
+  {
    "title": "สงครามอัลกอริทึม: จาก NAZA ถึงธุรกิจ AI และคำถามเรื่องความรับผิดชอบ ตอนที่ 2 | ธุรกิจ AI สงคราม และ “ความธรรมดาสามัญของความชั่วร้าย”",
    "source": "สยามรัฐ",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNUV9vRFZfWUZWSHhuZzNkLUxxNk4xSkNRcl9BSk1rbDRjSVZsNjRmazh3RFdXaEFSS3duMmdFUk5YT3g4QWdTRHJPRllBcVllbnh2VGxCYzVQbzNCZks1ampZZ3hwQQ?oc=5",
    "coverage": 1,
    "published": "2026-12-03T23:00:00+00:00"
+  },
+  {
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "source": "The Verge",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "coverage": 1,
+   "published": "2026-12-03T22:59:14+00:00"
   },
   {
    "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence",
@@ -128,6 +144,14 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16U1JGWlZKM1hJYmlNUFNBRjFqT3lHcFBFNFY3RDl6Wnhqb25aLWtTdVd5bWpyaU5tbFZaZ1ZiZnhxSDlTSlVOX0FfT21vcVdkSXpFbml4WGZkS0RQbWdPMDZZNl9NQWFkWkczaGRTcVpOUkE?oc=5",
    "coverage": 1,
    "published": "2026-12-03T22:48:00+00:00"
+  },
+  {
+   "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems",
+   "source": "Auburn University",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWxPdjNOUkktRUZ6T0xsUGdvTmJNRXd0STE0ZHlyVHNzRTQ5c3lKVlpkaXRTQllRYXkwOHhWajdrRGwyMV9mZUszQVFCR2JocHI4Sm94dmxPa0hzSUcteC1iY3pWZnlyZVhLUHdDV1ZKaEFQUHBIRVJJbnNnYmVhZ1diY0NoYXR4U3hWc2htR3Z5OHRZSVR3YmpSSldpdVNkRjdkUDBUQlRWTmZH?oc=5",
+   "coverage": 1,
+   "published": "2026-12-03T22:34:37+00:00"
   },
   {
    "title": "How AI Became the Newest Wedge Between Us",
@@ -296,37 +320,13 @@
    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
    "coverage": 1,
    "published": "2026-12-03T18:39:06+00:00"
-  },
-  {
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "source": "Google AI",
-   "summary": "Mid-conversation instruction and tool changes preview",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "coverage": 1,
-   "published": "2026-12-03T18:00:00+00:00"
-  },
-  {
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "source": "The Verge",
-   "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that…",
-   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-   "coverage": 1,
-   "published": "2026-12-03T18:00:00+00:00"
-  },
-  {
-   "title": "Sen. Bernie Sanders (I-VT) spoke on the Senate floor on Dec. 2, warning that artificial intelligence was a “national emergency” and calling on Congress to pass legislation that pauses advanced AI and bans superintelligence.",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbmphc2NOQkl6d3pYZG5qc0JDV3Z2ZHluTWJfbjJOR1QyM1B3Mm56VV9ranJZTmtyaFktejBpaml3Wlk4QnJ5eEFaQXk1Ri1PanBVU2h3Yjc1TmctRWRNSUQwbnpHNkVCQ1d1b2N3QUE1dWpRaGMyck1kTTUwci1wV29lMWp6enhKWk5KUzZCRGtwMDZRbTUxUkRYamlVUElsdllKMGl3TEQxYThyRnBxblNjREw4UTg4eUtKbUtVc19hWmIwSFFxQzI2Um1LT3B2aTFRSnBoazRiQUh5?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T17:46:10+00:00"
   }
  ],
  "brief_urls": [
-  "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-  "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-  "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMks1ZkJyaU9GWDA2WHFDMDBMb01mQk03X2JWY09QVzR0aGs1emg3VEQtNUcxaTd1bjVTbDFXbktld05ndl9lSVh6RTMxazl0NkZxZG5LLUplUlI5MkV6WjZ5ZjNBXzVYMGtUYjUwZzV6eUN2MkVTNDUySUFuQ1MtdEhHdTlvWnFGMjJJRkhJSkhFNDY4Q2x0LW9uTmhiMms2MWFvR1lWSFZ6RHZPeU5CX2Zn?oc=5",
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TQUxJak9RcWsxMVZ5N1Y5eDY3QWlhcDlRN01NeUtpYjhJRG5GQzNLZ28wTUZENk1RYlktbmYydG1IeG5TWjE2SmE2SGQ1LVV4S2RWLTZIcVpGNVJZSzExZnRn?oc=5"
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OENjQ3pvNUhNYUJ0V0ZrcTJzMkV4VTdYVC1BU1dZQnhLWTNLYlNyTXhwWFgzbXFjcGxuWnlMRVpSTVlueE9JY2plTnhqYWt0b256MktVaVNlc3FDM1U2NjM2cEFUQQ?oc=5",
+  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+  "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
  ]
 }
