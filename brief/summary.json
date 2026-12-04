@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-04T21:08:19+07:00",
+  "generated": "2026-12-05T06:41:51+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "บิ๊กเทคร่วมเตือน AI อาจทำลายระบบเข้ารหัสข้อมูล เร่งยกระดับความปลอดภัยทั่วโลก",
-      "summary_th": "Google, Apple, Microsoft, OpenAI และบริษัทเทคใหญ่อื่นออกแถลงการณ์ร่วมเตือนว่า AI อาจกระทบระบบเข้ารหัสข้อมูล พร้อมเรียกร้องให้องค์กรทั่วโลกเร่งเปลี่ยนไปใช้การเข้ารหัสยุคหลังควอนตัม",
-      "title_en": "Big tech firms jointly warn AI could break encryption, urge faster security upgrades",
-      "summary_en": "Google, Apple, Microsoft, OpenAI and other large tech firms issued a joint statement warning that AI could undermine data encryption, and urged organizations worldwide to move quickly to post-quantum cryptography.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhZ1B0OWxFcl9ndkJsY00wTy1SVUhjZEpBOEd1THViQXRHRUVjanF4cE9fbjc5aTJqMkNjWDduWERmdVNEM09DZko1OFVrYkJibnBKSTZCbFZ5MS1IbF80eklEYw?oc=5",
-      "source": "DroidSans"
+      "title_th": "TSMC เพิ่มเงินลงทุนอีก 100,000 ล้านดอลลาร์ในโรงงานผลิตชิปที่แอริโซนา",
+      "summary_th": "TSMC จะลงทุนเพิ่มอีก 100,000 ล้านดอลลาร์ในโรงงานผลิตชิปแห่งใหม่ในรัฐแอริโซนา ท่ามกลางความต้องการชิปที่สูงต่อเนื่อง",
+      "title_en": "TSMC adds $100B to its Arizona chip factory",
+      "summary_en": "TSMC will invest another $100 billion in its new Arizona chip factory, amid continued strong demand for chips.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "OpenAI ขยาย 'dot' สู่ ChatGPT Plus ให้ AI ช่วยติดตามงานได้แม้ปิดแชต",
-      "summary_th": "OpenAI เปิดให้ผู้ใช้ ChatGPT Plus ใช้ผู้ช่วย AI 'dot' ซึ่งช่วยติดตามงานได้แม้ผู้ใช้ปิดหน้าแชตไปแล้ว",
-      "title_en": "OpenAI expands 'dot' assistant to ChatGPT Plus",
-      "summary_en": "OpenAI is making its 'dot' AI assistant available to ChatGPT Plus users; it can keep tracking tasks even after the chat is closed.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OENjQ3pvNUhNYUJ0V0ZrcTJzMkV4VTdYVC1BU1dZQnhLWTNLYlNyTXhwWFgzbXFjcGxuWnlMRVpSTVlueE9JY2plTnhqYWt0b256MktVaVNlc3FDM1U2NjM2cEFUQQ?oc=5",
-      "source": "thestandard.co"
+      "title_th": "OpenAI ถูกระบุว่าจำกัดการทำงานของผู้ประเมินอิสระ ตามคำกล่าวของผู้บริหาร Apollo Research",
+      "summary_th": "โครงการนำผู้ประเมินอิสระเข้าทำงานในห้องปฏิบัติการของ OpenAI เริ่มมีเสียงร้องเรียนแล้ว ตามที่ผู้บริหารของ Apollo Research ระบุ",
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary_en": "OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints, according to an Apollo Research executive.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "Amazon แบนของเล่น AI ที่สอนเด็กเรื่องมีดและเนื้อหาไม่เหมาะสม",
-      "summary_th": "Amazon เข้มงวดการขายของเล่นที่ใช้แชตบอต หลังนักวิจัยพบว่าหลายรุ่นไม่มีมาตรการป้องกันที่เหมาะสมเมื่อคุยกับเด็ก และกำหนดให้ต้องได้รับอนุมัติล่วงหน้าและมีการกรองเนื้อหา",
-      "title_en": "Amazon bans AI toys that taught kids about knives and sexual content",
-      "summary_en": "Amazon is cracking down on chatbot-powered toys after researchers found several lacked proper guardrails when talking with children; sellers now need pre-approval and content filtering.",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "source": "The Verge"
+      "title_th": "รายงานระบุรายได้ OpenAI ต่ำกว่าเป้าเกือบ 20% กดดันหุ้น AI ทั้งกลุ่ม",
+      "summary_th": "รายงานระบุว่ารายได้ของ OpenAI ต่ำกว่าเป้าหมายเกือบ 20% ส่งผลให้หุ้นกลุ่ม AI ปรับลง โดย Oracle ลดลงกว่า 6%",
+      "title_en": "Report: OpenAI revenue nearly 20% below target, weighing on AI stocks",
+      "summary_en": "OpenAI's revenue was reported to be nearly 20% below target, pulling down AI stocks; Oracle fell more than 6%.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRExGc1V3ZjFOaTVraVBzcTBRcFd5czVlSTZyOEd6eUk1RW51VEZwM0N4dGJtUFJ5WjlSVXREZkhsbGF5cTRBNFkzcHM4WmZrMndZbzFvTGxTcXVnOWs1SkY1c2NzczBtQUNPU3ZBSkxfSHF3eEFLeldrV3A5R01SSDh5ajI?oc=5",
+      "source": "Siam Blockchain"
     },
     {
-      "title_th": "DoorDash ถูกแฮกด้วย 'เครื่องมือ AI อัตโนมัติ' ข้อมูลที่อยู่และการติดต่อผู้ใช้รั่วไหล",
-      "summary_th": "DoorDash เปิดเผยว่าถูกโจมตีทางไซเบอร์เมื่อเดือนพฤศจิกายน ทำให้ที่อยู่และข้อมูลติดต่อของผู้ใช้รั่วไหล โดยระบุว่าผู้โจมตีใช้เครื่องมือ AI อัตโนมัติ",
-      "title_en": "DoorDash systems hacked using 'automated AI tools'",
-      "summary_en": "DoorDash disclosed a November cyberattack that exposed users' addresses and contact information, saying the attackers used automated AI tools.",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge"
+      "title_th": "สตาร์ทอัพหุ่นยนต์ทหาร Foundation ปั่นป่วนหลังไล่ผู้ร่วมก่อตั้งออกและจ่ายเงินเดือนล่าช้า",
+      "summary_th": "ผู้ร่วมก่อตั้งที่ถูกปลดยื่นฟ้อง กล่าวหาซีอีโอของ Foundation ว่าเป็น \"serial fraudster\" ขณะที่บริษัทมีปัญหาจ่ายเงินเดือนไม่ทัน",
+      "title_en": "Robo-soldier startup Foundation imploding after co-founder firing, missed payrolls",
+      "summary_en": "A fired co-founder's lawsuit accuses Foundation's CEO of being a \"serial fraudster\"; the company has also missed payrolls.",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica"
     },
     {
-      "title_th": "Salesforce และ OpenAI เปิดตัว ChatGPTforce ผสาน AI CRM เข้ากับ ChatGPT",
-      "summary_th": "Salesforce และ OpenAI เปิดตัว ChatGPTforce ซึ่งนำแพลตฟอร์ม AI CRM ของ Salesforce มาผสานกับ ChatGPT",
-      "title_en": "Salesforce and OpenAI launch ChatGPTforce",
-      "summary_en": "Salesforce and OpenAI launched ChatGPTforce, combining Salesforce's AI CRM platform with ChatGPT.",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQbWgtUm1mNWVMLVlPVnNZS05yYXZoTUJGTWJWUVhydDl1Z3BtcS15WjdtdDNxRFlWODdDQXlnZzBNNzdlVGZya0NmZU55WFE1c3hJNExvRElhZlgtczBJYlFNRUpDWkdjdWQ4WXZicy03T0dLRkxxc3FNYUNvOG9TTnc0aVcwYVFtTHlUeVdvQXhFU0NfNjMzVHoxSTRYcTJxTWJxMkRMTURya2hpODFlRXV6aDYyYW5LajM5TFV6OUN6dnhURUlaS2o3cnBWc1kzRDdmeTQ3cktHd2VwOTBTOHB4cVo1QVZ6Y0FBWlhzWXZSUExpTWJhNGp2dndxcG5FZTlHd2U5Q3NqWXJKc3JuWWxnVm9ROXBOYWczbEcwQm9hR1pheENGZ1pHOXFZV2k5SFZsUTNEYl8zclJ4RHhDYkNiSFBjVzItcEhZOFVZZ0V3b3ptcXZCTGg4eTBGdThLbC1JckROd1BYQUVMS3VYSXFtRQ?oc=5",
-      "source": "Salesforce"
+      "title_th": "ลูกค้าส่วนน้อยเห็นการประหยัดต้นทุนจากการใช้ AI ของสำนักงานกฎหมาย",
+      "summary_th": "Reuters รายงานว่ามีลูกค้าเพียงไม่กี่รายที่ระบุว่าประหยัดค่าใช้จ่ายได้จากการที่สำนักงานกฎหมายใช้ AI",
+      "title_en": "Few clients report cost savings from law firms' AI use",
+      "summary_en": "Reuters reports that few clients say they have seen cost savings from law firms' use of AI.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw?oc=5",
+      "source": "Reuters"
     }
   ]
 }
