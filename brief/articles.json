@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:42:33+07:00",
+ "generated": "2026-12-04T10:02:57+07:00",
  "articles": [
   {
    "title": "\"OpenAI\" ปลดล็อก “dot” ผู้ช่วย AI อัจฉริยะ ลงแพ็กเกจ ChatGPT Plus ทั่วโลก",
@@ -42,14 +42,6 @@
    "published": "2026-12-03T21:38:30+00:00"
   },
   {
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "source": "The Verge",
-   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "coverage": 2,
-   "published": "2026-12-03T20:22:46+00:00"
-  },
-  {
    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
    "source": "The Verge",
    "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing…",
@@ -66,28 +58,140 @@
    "published": "2026-12-03T09:21:00+00:00"
   },
   {
-   "title": "ASPS เตือนเงินเฟ้อพุ่ง-AI ป่วนตลาด แนะเก็บ ICHI-AOT-BEM หลบผันผวน | ข่าวหุ้นธุรกิจ",
+   "title": "“เจนเซน หวง” เชื่อชิป AI ถูกลักลอบส่งเข้าจีน วุฒิสภาสหรัฐซักหนัก 3 ชั่วโมง | การเงินธนาคาร",
    "source": "LINE TODAY",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVRBQ2dBdldwaWZoeEkzTWpvUU9PQ21XOHFfTXBFMlFQWWtHbjhORkJoUEMweFl2MWZQdU1RQWFnWEFITFNiS1FZU1gxR0pBRzUtSS1xY0t6MmhFQWl0ODU0c19TMElUNzVVN05fRTZEeU1Jb09LNW9JV29ZN2Y2OA?oc=5",
-   "coverage": 2,
-   "published": "2026-12-03T04:10:49+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZT3BCVVh0Nnl3N291cUphdWcwY3FJTXctNVBlSS1yaEtOZjA1UFlDN2QweWlFNVV0dnlVbUdaSEJLTEtRU3BxTFJkYm9CWmlHSlNaQ1dn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T02:45:14+00:00"
   },
   {
-   "title": "ASP เตือนหุ้นไทยรับแรงกดดันเงินเฟ้อสูง–หุ้น AI โลกผันผวน ชู ICHI–AOT–BEM",
-   "source": "Hoonsmart",
+   "title": "“ไชยชนก” พร้อมรับศึกซักฟอก ปม TH-AI Passport ยันเตรียมข้อมูลตามปกติ",
+   "source": "ททบ. 5",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5EUXdFVi1sUjJ6ejZZNDFHVV9vRTU5VmdYd0FIb01GaFAxRzlxVDh2S3Y2VFpRZmxFeU5ManJuaWxselQwWUVYbkdLRXU0Zw?oc=5",
-   "coverage": 2,
-   "published": "2026-12-03T02:48:34+00:00"
+   "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxQSDEwYWFZMkg1end3b1h0YmJSNno2QzA4RkNpTXJKQ3lpaHJiVHluM0t5Ui1BblZFMjZVZW43YW1oZXZMRW50UlIxcERrZDNJWk1UTFRhZ3l6NHRfSHJOcVBLV0tLTU4yVzhLZm1TalozZ2FnajRkNjRYV0hYZHpFdk15OTNyMjBGaXFGMkFfcWt1ZE5RTWp4OE1qM3VHcXU0YXBFWkRRUDFWOEJfREhUVXd0R3FaZFVWUWQ5aWVXeTNqY1U0aTBoZEJGMFYxZ3ZnSWlnZm1nUWxUVVhrYW9CbjU3cXctU1R0a0V4dVh1MUdPWHo3eF8wX2VFT3ZnanZwYm5tTEU3dXpUQktmaUoxcXB4d0s4M21SSG04ZEdqeEEtNHZUUFNpWEpUWkZ1UWd6WTJQQUpHbFV0SWNkZTRtWDBuanR4MDFXZGp0UkFjc3RYS3gwcHJwNDdKdWY0T1ZOWV8xaG1vS2k5b0lCdzVfU1UzX0p4bHRRbUN0YWowLXprNEhhdk5Oamx1VDNZM0JZc1dtNmprSWl0MnV4RG9JaFNoS2x1QkhEUXlrZkV4YXQ5WlpYZ0JBajB5WHdiS2ZaMU9ydTFzaVBsUU5pa2ZGMnB5eFlXbzhiWHhNZzNub0NlMGhRdW5pVE9oZzl2ZjNLZEtacVBsTUw5VDRrejJ5NXdzMUtoT3ZEZURNOU5XTWNZd2VSQ2JxUFBNU2R5bTJhanBQYk5Ja0xGYXFBeUQ3QUdZb3RwSzVWVkpTa2tBenlEVUtTdk54Wm1UN1VmZFZLTTlNYTB0QWJPbVhWWDNmTFVUemNKLW4tQUpxdTh3VlF2VFM2U0llUEU4c0c0a2kyNFFweXJ6a2VIeENGZy01VWtoUmdmVU04aWc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T02:33:00+00:00"
   },
   {
-   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "source": "Wired",
-   "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-   "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-   "coverage": 2,
-   "published": "2026-12-03T00:00:00+00:00"
+   "title": "Google Search Console เช็กยอดคลิกจาก AI Overviews ได้แล้ว",
+   "source": "Techhub",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT21nUWRVc3gzT2FwSE90VmN6MEhiU1FMNXFvcEtNaFdMZFlXZHBaSU5xaFlJbzNSeVdTcUFtdlYxVHRlc3dEMWUzSTVCNDVmQnlEbk95alZ5TDNQTUYxcDFSWWR5MDJGeE04TU1hS3EzM2g0MndGZy1DQ291VFVzMUM4cDZYNnJTbDA1VE1xaHd3QWZnYWVZeUhXcE82UlU?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T02:31:10+00:00"
+  },
+  {
+   "title": "Scoping review identifies governance gaps for generative AI in health professions education",
+   "source": "Bioengineer.org",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE1qd1pOYWNJSktjX1JHUFpYYjN3SU95UEYwMW94Z1pRWF9WS1JoWVAwR0dSYkhLZ1pvYW52WHBIdTFqYU1DZHA1SUtrZEZJSVNZamJLS3BYRmhhT0hBUlRjVHdXSld5U0lkajVERHpVLXdDY19vYWRIdE1RTUJpa1EwSzVESGRpUEtveDBDTFJpWW9QaGFKRmhSM1NiaFBtMW5nMjR4ZTdaUVlhbnNRQkl2SzlUZms?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T02:12:48+00:00"
+  },
+  {
+   "title": "“COMMART” เผยกระแส \"AI PC\" มาแรงดันโน้ตบุ๊กครองแชมป์ยอดขาย 59%",
+   "source": "เดลินิวส์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xbEhoY0lBNmhGc2FpTDJtUGNlYjFVN0NYRWhLYTNYOTRuYXdGb2xKMVdLQkNPRElqUDJhZlFmNEp1U2NjM3Q2VXhRWDAtN0hTNGMw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T02:09:21+00:00"
+  },
+  {
+   "title": "เมื่อ AI เร่งเวลาวิกฤต Quantum: แรงกระแทกสู่ตลาดคริปโตฯ และโจทย์ใหญ่ความปลอดภัยระบบการเงินไทย",
+   "source": "TheReporterAsia",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4NnVFQUpOcEdPckdmWXl2ZjEyVTJ5cFZKR0FRQllpd1RiRXBUQ2xvWklsMGFnOWpnOVYzYzVvNHJvWWN0eVdBZ3hZQzJIRzQ4Wi1WQUpRdTF0d2JXdk1VY3JpdUUyQkYtN0xSWWkyRFhydw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T02:03:00+00:00"
+  },
+  {
+   "title": "Bitcoin ดีดกลับ $53,000 หลังดิ่งกว่า 15% นักลงทุนคลายกังวลข่าว AI ไม่น่ากลัวอย่างที่คิด",
+   "source": "Siam Blockchain",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ05BRGdUU3RXbXFPRGQ3WnJfczlBellJTk1ZZll1dmNVaklwbTU1X1ZOUjdKLXhBNFlDTVNxVTR0Uy1aMGkySm1BbmJNbHNJUk1WOVYwY2RVRW1QR3lvMkZ4VERKSVA5VnZCMGhXNG1qOG5yNWhhVmE3SmwwNFA1emxNSk02ckF4TmlJVFppdkM0QmhneFNrdXdQVU9hQjdhZzVVdEJaVVRfRVhmcGxoOXMxcVM?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T02:00:09+00:00"
+  },
+  {
+   "title": "ไชยชนก พร้อมรับศึกซักฟอก ไม่หวั่นฝ่ายค้านขยี้ TH-AI Passport เร่งเตรียมข้อมูลแจง",
+   "source": "Matichon Online",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16VlR3b25JWGRDZ0FNU2xmWEZia1RReGRFSkVvb3BObjFjaTM2S1h5YjdzOXd6dU1KamloY0h4dmh4cDlpcTlKT0J6OXlrOFRRS3RkWGJ5TjJxX0NH?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T01:22:21+00:00"
+  },
+  {
+   "title": "Artificial intelligence has found a potential way to break encryption that had been considered reliable for years",
+   "source": "Українські Національні Новини (УНН)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbHdoX1Q4MGxnUVR6ZXhiaktPclYxQjY5WWpnX2hiSVlnVnpfLURYYzZvQTZzN0RsbTNUM1BjY2hQbUNBN1ZvaXVaaVZrQl9Pa2tyTXMtSUpZWkRKSUFVRkYwSklnVFpOS3ZmZ2xkLVB6WlJ3aXBlVXcyaE0xRlFfZGk5VG5MbVZvODduN2xfQm5zRXAzREp1Q0pyTG5HQ1A1c3JIOFJHNTdpNU5DX1diWENteGJUanhEaEYtMUpDdDlUUERfc1BUWHJiYzFfd0VyVVHSAdABQVVfeXFMUGhPc0lwajJUMjc4WnppOEFvVGNCVU9YUGRTU0ozYW9hRFBUUGpWUEF6ZzZ2aDZuSGdwSlMzal9CVmxtekhOMmFZMnAxbnJaOW5JbHRjcGdlWFhJcVFSNzVxSXZEUUtJSkpTNmJfM3VpUGx1MmJORzNMTGRrMjFPUHdtZGhacWlqSjN0TmZ0eUZIZWR0LWJ1V1FZbEFXbnFUejd5eWFQTU04NGc0aGhsUkVLaGpiRXEzYXd1QXUteDFpYkdINHpPOGhXMEFGNXYxag?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T01:15:30+00:00"
+  },
+  {
+   "title": "เกิดข้อถกเถียงขึ้นหลังเพลงของ AI ชนะการแข่งขันกับสองวงดนตรีชื่อดัง",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOU14XzllbWFyN043OXU1Rl9kWGpoZUZtVkhGSkdHOVhuV0s4ZU5VMHR3NkIzaktxa01LRVpCWUhOUUdIU3NOOUtWaHlIOGJwWjJOYUItT0s2S2VOcmllR2ZWNy15VEFCRVl3YTJILVR3cnBNcW9XNWs0UXNYNjN2Ykt3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T01:04:22+00:00"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "source": "TechCrunch",
+   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "coverage": 1,
+   "published": "2026-12-04T00:35:52+00:00"
+  },
+  {
+   "title": "เด็กวิศวะคอมฯ มทร.ล้านนา สร้างระบบ AI เช็กข้อความ SMS หลอกลวง",
+   "source": "Thai PBS",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1TTRiWkVlak9vbEl2b3NrOWExZmdKYzhmekNhcmdnSUhqcHZEQnE3Qnc1RlYzNTEyU2ZnSmhQaWNWdW83aDhKbDg1V1FjcWhzWExjaHRuRENaanMyVm01UC1UVTNFYzBsWndzSHBtWGk?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T00:33:56+00:00"
+  },
+  {
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "source": "TechCrunch",
+   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "coverage": 1,
+   "published": "2026-12-04T00:14:12+00:00"
+  },
+  {
+   "title": "เจาะกลยุทธ์จีนล่าชิป AI Nvidia ฝ่ากำแพงสหรัฐ ชิงความได้เปรียบด้าน AI",
+   "source": "Thansettakij",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHbmdGcWZqY2NWZGN5RHpkTGJXU0lGNHFuOHNZcTZnOHRmcmE1c1lGMGtoVjF5a1JEU1R4OEk4RjVuU0RiMUpXQzdHa2FhZGlXdU5iMnJacjRhWTM5emc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T00:14:00+00:00"
+  },
+  {
+   "title": "RATCH ขุมทรัพย์พลังงานยุค AI",
+   "source": "ข่าวหุ้นธุรกิจออนไลน์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MV0VCZExuWFg5ZEJjaFpWaGVod2V5ZmwwelBjUWxGZDBJNXo2MGJCVExOajdmVkxSalh2YVQ3VTM1elgtZFZMMU9zTEZSQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-03T23:40:49+00:00"
+  },
+  {
+   "title": "ARK Artificial Intelligence & Robotics UCITS ETF Class A USD Accumulation (AAKI.DE) Seasonal returns chart",
+   "source": "Yahoo Finance UK",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LUnpsenJabTUtY1U4ejQzbWNPekNlQW04ZWE0Y1JjVi1WU3ZpaEowSEtTU2lQZE5CTXlXcTZBQU9XVk1Da25IV2VtbVRGS21ubmczWVlLZzJVMF9CcTlkc0ZRdkZpZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-03T23:36:36+00:00"
+  },
+  {
+   "title": "เปิดคำให้การ \"เจนเซน หวง\" ถูก สว.สหรัฐฯ ไล่ต้อน 3 ชม. ยอมรับชิป AI หลุดเข้าจีน",
+   "source": "Thai PBS",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX09pZTNvemJ4ekN1RWpoLUNmWmE2cFgwRnFoMkhuQVhhQjJSMGFoMjhfS1p2SkV5Z3BqeURZc0lhVFFBOTk3M3hIMEx2MzJ3NXhCOEd5NDBtWl84TE1FRFVmQVZMN0N0SVU4cC1ES1V5UWh4SGUwTFFKaExOXzFlY0FfYmRudw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-03T23:28:32+00:00"
   },
   {
    "title": "Dec. 8: How AI is Impacting Education",
@@ -98,12 +202,28 @@
    "published": "2026-12-03T23:20:33+00:00"
   },
   {
+   "title": "Florida court seeks investigation into prison AI use over inmate's filings",
+   "source": "Reuters",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVBXRURPVDNRS0Z2TF9GTmVBeWxNM0V5YkU3dl9CdVFQWnFCY1VDLXJYa2RvbzU1VHE3cnpUUnJDdVpGb0U0SWx3VnBIVHlrVVVzTWozazBlaldCWFJ4XzJOeWVFUGdaY0NiV2h0MXhfek5PTnM1M01DVnNJSFpkbGhVNFRQVlJNYUtNeFpqX3JzbXBlQl9iSVRSY2p2ZjBnbWMtTXFYQWpUR3kwcURpUWR4eDFBMjg5cnl3TTNvYWJyMGRR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-03T23:17:51+00:00"
+  },
+  {
    "title": "Silicon Valley, is this your king?",
    "source": "The Verge",
    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I…",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
    "coverage": 1,
    "published": "2026-12-03T23:15:00+00:00"
+  },
+  {
+   "title": "Artificial Intelligence influences educational policies and perspectives throughout the years",
+   "source": "thhsclassic.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTTVPVWI2OVZlZ1oxVzNPV29MX3dJTEJCRGlMWHdMR0JZbTUzc2Z0UUtVMVZkT0lsV1ZndEwxT1BTbXZhT2VCVVZSN0xvc3Z4cTd6ejBNcDVXd25GNzNJZ3U3T0xPOE11WDllT01BTHotNWtjQ3FGVkl2Z2hwanNvZUNJai1Yd1ZnM21INW1xUnVKeHpiakRFMVl6VWFPV2I2YmxreVJZUVEwMGtmZmMyY3pyWjlRNFBWMWx1c0RNSUdQMnFGOVZ0Ng?oc=5",
+   "coverage": 1,
+   "published": "2026-12-03T23:03:29+00:00"
   },
   {
    "title": "สงครามอัลกอริทึม: จาก NAZA ถึงธุรกิจ AI และคำถามเรื่องความรับผิดชอบ ตอนที่ 2 | ธุรกิจ AI สงคราม และ “ความธรรมดาสามัญของความชั่วร้าย”",
@@ -194,132 +314,12 @@
    "published": "2026-12-03T22:13:08+00:00"
   },
   {
-   "title": "Dow Jones Industrial Average snaps win streak on AI encryption scare",
-   "source": "tmgm.com",
+   "title": "Researchers explore the use of artificial intelligence to assess diabetes risk in Ecuador",
+   "source": "EurekAlert!",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZ6dlI4eXBMZWNmMzh4TkRfUkJFVDFBUzliMUVSUUd6bEdYVkZ1d0s5b3lUZVJnSUY1RHh5STdxZXNvVTZGcnBNTnU4UXdrUGw4ZERvdjlYdEEtVXh6Y3B2Uy02QnF0RkJBdV9idmRETTFxZWd5UG1OYk5HNE5JbzIxQ3ZJcjJMOHh2LXhxMmFqWkhrcl9MaWQzby1mUkcwTGRFTVlqQ2d0N3BjUi0zNUJxZVUzLTlYeGpjRl8zV0FJV0lXcWk5YzJKc2szUGs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qZFcxcFFJMkNCbEI5Z2FZa3VsWUd1VUtQYTdDS3Znd0JKUXk5cUJLOWNMWkl3RXAzR0ZveFcwMmh3SDdHOE5zY3JKemNVam8yYUVMQXB0RUx0MlBk?oc=5",
    "coverage": 1,
-   "published": "2026-12-03T22:04:51+00:00"
-  },
-  {
-   "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence",
-   "source": "Cincinnati Enquirer",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1lWS3Ezc0kwWmhyaENuN2l3djA5WmdjeDNTczN2R0JoWkRyVmp2WmdjS0pRT3pEaVJWZG1QRHpwWDZDM05meS1fLWZ2dlE3blhScHpjdjNyaDVkdDkxWVVIUXE1d093ZWpEd3FtTXliSndabEkwVE1NcFVrXzZlS21wTWUyeDVlZmswRVlIbFZJdXoxM0tmakVkTUtvbWhRWldHRDM0Q1JqYUo1MUpQYnNqQTljZ1VwcTFJRGZXeFlVdGJWV1VNag?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T21:30:42+00:00"
-  },
-  {
-   "title": "กรุงเทพธุรกิจ. . 'อินเดีย' ผงาด 'เมืองหลวงแรงงาน AI' โลกหวังพึ่งลดต้นทุน | Highlights กรุงเทพธุรกิจ INSIGHT . อุตสาหกรรมไอทีอินเดียกำลังสร้างปรากฏการณ์ พลิกขึ้นมาเป็นกำลังหลักที่องค์กรธุรกิจทั่วโลกขาดไม่ได้ คาดการณ์ว่าความได้เปรียบด้านต้นทุนแรงงานและทักษะเทคโนโลยีจะผลัก",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAZBVV95cUxNeThCZDI2VXFzWmNGQnZWU3RXY2hzbWNNSWltckRUZ0N0aVRfTnplcUpFS2RBeTgxakdUTmQtdEZhQ0xZTkI1eXl2QkcyZFBBR1EzcVlIMzFlcmZBOWJxTkxRTlFOaGNoZnRrR0Z3MWE4Z3BScDAwalpqUDllRGVHU0g5UGZQalVZV29HRnRySWJ6aUNXMG1KeEIxcWJISmt2b3ljeTA1WURXdjNzOW1MLVM1dnhhaVM3MlJtWGVnNmNxNWNTbG9ZUC1iMW9IUF9YUTBMSzJZYURuNjQxWDZVMjNRRGVlbGJENC1fNHoxTnZwNVk2NUVHSXBpVmZqck13SHFzY2hvd292Z3FRbGRlMzRic3pBUUtGYkVvbTRsZjVkdHJmem5kTG5KVVY2Z3FrY2tPZDl5OTljdF9NNlRhdGRuMWhIeTkxWFRiUWdtZHBNdVE3WG02UVg1cEtnU2FTYU5wcU02N2VqX1ktcmRMLVJ4dGd0OThpTWkwRXlfSEswTU5PMElsOUllczBPRXYwRURUZERoUjRGRUxDWXA4OTRrSVYzWndOLTdBdmIxVzBwQ2xZeERfd1JhVE92aFVWLThDRkhlajRKWHZIZmdZVUQyRmZ3M3Q2SFlnbkRFZ2ppTXdVM043a2pKbzVORlhWTjhBYWtiR0JVSW1OWXJGX0YwMWtZWm5hTDUxbWNNc28zSWltZjdQM190cE1TbWgycDBxUnRnUWttRU5MN3kxNXVjOUNQaG5yNGNyMHRhbzRsS3NhQnhoLW1SQzBJNUVFYTRTbkZPbWY3NVlFcjRlcGpFbFNoWDN1SmF5UGtjRWtvVlZ1QmVESlc3c1N0RkRjaTBPVEQyMmY2QTVoWGJKQ2dCMnZZc25STi0xeW1lcS0zV3p1aExPSmxCNHVTTHVUa1N4Zm9qMmtOelhpYjBqTV9NOHlxU0NLaWlGLWl4Z1FnazJSclh5LVBGdnVpczBPLV9FdDlPdlQ4YkhXX3Z3ODlnYTF1NjZSenNOXzBwMUc1Qzh4QW5UeGRZcXpueVhxODdqUzNhelpuUXViNHB2SllBcURYYXFUUldHYjBYd0FEMEJETW5NbVZ6WWF3MmR4blVkdFJDZHU?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T21:00:44+00:00"
-  },
-  {
-   "title": "The Energy Department is betting that artificial intelligence can help build better batteries",
-   "source": "Federal News Network",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeEk4SzVCa0FtUnMtWDdNOFRlTnpVTUx0dE16eGcxQzNQVW1zLUZ6VzhrNDFhbVZrTVBJUEtzS0FUd2JfVnlwYjE1OTZuLTRUSXRqMnVSclF0Ni1TNmh0cmhfLXpVM1dlRGJjRTdQRHpWMnJrelJvcngwUS1PdWp5ejRxSDZXZFdNR212a1ZDcjRGcFJUaDFfNGRJVXVHa0kxX3FGN1J2eV9tRkpMWTNrZ3kwSm1TblR0N3p1ekhtVTRJWnhBaFA2YlJvcFZGVnotRVVtUFptZURKbVZtRk9hNkJmSQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T20:18:03+00:00"
-  },
-  {
-   "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-   "source": "Reuters",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T20:13:43+00:00"
-  },
-  {
-   "title": "กรุงเทพธุรกิจ. . 'บิทคอยน์' ระส่ำหนัก 'บิ๊กเทค' เตือนเสี่ยงสุด AI เจาะ | Highlights กรุงเทพธุรกิจ INSIGHT . ตลาดสกุลเงินคริปโทเคอร์เรนซีเผชิญแรงเทขายอย่างรุนแรง ภายหลังหน่วยข่าวกรองสหรัฐฯ และ 8 บริษัทยักษ์ใหญ่ด้านเทคโนโลยีออกโรงเตือนให้ทั่วโลกเร่งอัปเกรดการเข้ารหัสเป็นควอน",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAZBVV95cUxQaE5fU213NEFMWmhZM1QwMElKMDNoNTVpZzlrWFpmY2pmaU96ekJqU2VrVnpsbGV2cC16ejBrRXhKbU1FWWdCN1VTeWFCamVkSkplemgwc2ctNHBoRjRKUjUwNHJJa1VLZWxUNkhtTTFNWFV3d2FGTENYdDRHdWZhb29WR3huMzAzT0xJaW1aVDZZTlVnM1k0a1RwWmhmeGswcWNnNURzQkpLZE91VnZ4NV8tUXEzM2FzanV5OGFCWXJGZHJkYzluZjREN1FsdUN3WEkwVWxZVXJCX3Zvb203ZnJjU1RKeHB1ZVE0SHZXRFVCYTk3VnNyYTJLdkJZanVBejMtdW1CRmwyRVJEcmVOclFvRVVGd0V4Z193NEMzSVU4SHdBbTMtbzFLUFVsRG5DYUxZMTJELUJiYUQ0VnZXMnFNd3VFSXBfeGpOV1MtcVdRTjRITVpBZlh2blIwTU1HUGpkWDJhaktlUWkySk9BMUM0ckw3Q3lXY0hiRVQyRnFtVXk2YlZ5LUFJMVY3bnVoeXJ5TFNlczdvZ1FnbXFIOTAybmFLWDF6bzR0QzkxbnRUNkZCNGc2NUw0aUFUdTB6Z3ZHQzRha2l6b2tYQWRZWVNiSEhzZzB3ZXFkOU5Ca2V1a0dyVGNJT0lTRVhFUHpJYnowQkY2RWFlOThPUy1OV0djVE5uWjhldXJ6Q21PS3FpRHpWOHhYVWV6ZVVtbktaTVJBN0RreWx1QWNCNzk3amRua1BhdzdtUWFzcE5aRmI0OGJQc1F3N05WU1BpNXN0MDRKQ0I2ZHlYT2tIYXN2MkJEbVBCZWFVZk9teVdMeml4dTlBY29XbUY2aDAyeGp1UUlkSlphb28tamVVM1QtYjl4ZVZiMDV0VmpGVG5kY3FuQWd2aENGTzV3OFNEWGVPaUhWRXMySVljR3lkdEtiWklUYjd0WnZlb3lZdVJkZmkxVmJ4YkgxTnc5S0staG44eDFkNHpNcTRxSjN3dklpN2NWZExzMDU1ZTdZUzhIZDRUNGVReVd5ajVWLVVzSXpVVTU3VEQtUGI4dmNEUEZQcUtFNl9zZXhm?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T20:00:39+00:00"
-  },
-  {
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "source": "TechCrunch",
-   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "coverage": 1,
-   "published": "2026-12-03T19:59:55+00:00"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "source": "TechCrunch",
-   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "coverage": 1,
-   "published": "2026-12-03T19:52:11+00:00"
-  },
-  {
-   "title": "Generative AI for SAP: A US Manufacturers Rollout Plan | 2iSolutions",
-   "source": "Howl.Link",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2VEM0b21wbm5xR2xWZ0xqQUc4SHBxZDUycnB0X0R0X2pQWXRVYWtuSVU4b1RRX2NTU3Y0?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T19:46:46+00:00"
-  },
-  {
-   "title": "Focal – สตูดิโอวิดีโอ AI สร้างวิดีโอจากบทและแก้ไขผ่านแชต",
-   "source": "quasa.io",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW1Rb0hna1cwdV84MTlvdWk2cUxHRVlKNWVPUjFfV1lxNUtoMTN3REVHVWJ3VC1FTXpBRG51dXA2bnE5VXBYX0VMM0pQQnRvOXdoSTlURjdzQ3dQMmVjMmF1UXlESmFibXRkbDFSMHl0Q1NtVjNDMldnclJCRWRpQlZwRXJnVVJLSF9EVDFUNG13SkVKalE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T19:40:13+00:00"
-  },
-  {
-   "title": "echowin – แพลตฟอร์มพนักงานต้อนรับ AI การจองนัดหมายและการกำหนดเส้นทางสายโทรเข้า",
-   "source": "quasa.io",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0F4N1dWRzF3VTVBbW9OVFJKNjdsTkJmU2ktQUtrelBJSTZ4RE43eWdTa3YwaTR1dlBMNC1RSjYycEpFRllyUTFVaTB5NWhsdk5ZdE1XY0JGSVRXMHpKLTJaOGlSZUxucm8tTGNWNTI4N2dIaDR0Y0x4NC1ZdHk0ZzlmMzRtLTNydF9jMXZqc1d1RllOb3lMNXJCZ0dJMERCY0NfSWxqRDRfYVhKUmJVYjBIWkJ4dw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T19:18:36+00:00"
-  },
-  {
-   "title": "Are universities ready for the age of artificial intelligence?",
-   "source": "UNESCO",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXk2Z0tTdmVqYkplSEN2emVsS2xiWEJheWhiWGNvV19yMHJWa0JsQ256bnpJcU84alZOdjVQWExDYjdXYXZQQWctcHpJcThkSnFKZm9RcjBlM1J6TjQ3S0hQWUN4Q2swaFZIRTFOTzJ3bVdKTHBOWncwdlptZjhBNVhFZndERThFZHhwU2J4RUJKa3lJMVJCU0RvSXRSLUVYYlFsRjNsNGtsVkxYZ2VFbUhLeTd5R2d5QThFYzh0RVZxN3hJaDFObmhoaG1qLUU?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T19:12:45+00:00"
-  },
-  {
-   "title": "Has AI cracked encryption? - The Latest",
-   "source": "The Guardian",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnZDZTc1clNkM3BOSXdLT2RPeEJJYmZYRHloLUQxMmNWOGhMM1h1bFh1ek1kSkdyaTFkVmVqRVlzanBzczBoVXllUkZzUlNJSFpVS1VCZVlDUmZQZDNiMFpBNUJwZTJFVGxYSnQ0UGpfcGotYXk3MHBJQXNyRzM5WW1TRlAteUsxcm9lWXBNek0?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T19:12:00+00:00"
-  },
-  {
-   "title": "การพัฒนาทรัพยากรบุคคลด้าน AI ไม่ใช่เพียงภารกิจของภาคการศึกษาเท่านั้น",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzJWdjdJdDRKcGhMeWRNT1dxLXI1ZWNudGpDaDZCTEVwb0JXRnZtMnR5R2g5dzNKeGx2TzQ4MWhmVVl1Y3VSckxrMDEzSzljVmlkZmVqT084YzFtUUVOZkI2d0xpTFJzdHMtY21tcml6R0ZjNzdtNE9pRTFTdHFtNzJ0Wjg0bjJYUkRLVDBsNnhFZmM?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T18:49:32+00:00"
-  },
-  {
-   "title": "Vanguard completes purchase of artificial intelligence platform",
-   "source": "Pennsylvania Business Report -",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXJVdkE4cXQ5dFpZMWJLeTUzUmVCTUY2NVlHVDRKN1pza2hLOG5yMUI0Z0hucGEtU0dwTkNodVJwbXFNTFdPQm1TcWZVV203VFlZcnhaSlNLTW1zaDVhaE45Qzc5b1Y3X0dKOXJEOWVZZ0xJUWx1M2tQUnJnNlhmYVY4Vkhjd1l0UlZjVVNqOVFCWmdtaVpFbTJuMExEZEhjZ2pZ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-03T18:41:49+00:00"
-  },
-  {
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "source": "Ars Technica",
-   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-   "coverage": 1,
-   "published": "2026-12-03T18:39:06+00:00"
+   "published": "2026-12-03T22:09:45+00:00"
   }
  ],
  "brief_urls": [
