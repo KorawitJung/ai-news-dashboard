@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:08:00+07:00",
+ "generated": "2026-12-04T21:08:43+07:00",
  "articles": [
   {
    "title": "Google, Apple, Microsoft, OpenAI และบริษัทเทคขนาดใหญ่ ร่วมเตือนภัย AI อาจทำลายระบบเข้ารหัสข้อมูลที่ยากที่สุด พร้อมเร่งยกระดับความปลอดภัยทั่วโลก",
@@ -58,6 +58,14 @@
    "published": "2026-12-04T13:57:34+00:00"
   },
   {
+   "title": "Hyperlink InfoSystem Drives the Adoption of Generative AI in Next-Generation Mobile Applications",
+   "source": "PR Newswire",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMFQ4TDFzcnBZX2tnVlhpeVM0TW5lV2hUdm5Wb1RXOWkzc0stdUk3eGRWazlydDZKbjcxYnh2b2ptbFlidGw3OXJiY2owNkdveDF1QmZnUzZ5ZzlYaGlBYzhJZlptX0xpcXQyTUhVelQ5bEFOUEY0c0pwV1N3WjNqelNRQWVFeDJjLXItbHBTWElybHZ5ay01RFMyT1BmMGIwcFotMkRlWWZKRFBXYW1UY25sOVNTZUFvTHl5T3BIYTdhSVR6RlA5ajZ2QTk3T2RoRDVOZEtnejJTVllOMVhXNFZoRFNZMTg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T13:30:00+00:00"
+  },
+  {
    "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
    "source": "Investor's Business Daily",
    "summary": "",
@@ -114,6 +122,14 @@
    "published": "2026-12-04T12:12:09+00:00"
   },
   {
+   "title": "AI ในทางปฏิบัติ 2026: การประยุกต์ใช้ AI เพื่อบอกเล่าเรื่องราวของมรดกทางวัฒนธรรมที่จับต้องไม่ได้",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa01mWGRhcVBsLTZpVnFlaEFoZkpySGtSdU5oR0dVTi1lVWQ1YThIVWczSTh6d3VaeWI5a0JaRENSMkVpTzJwMGFKVmZQOHVqQXVfOERBZ2pSWWZ6Q1ZDVDg5enNyNWpUVVp0ekhpOUMwNHdNaUt2NS0waldleEIyazRoZTMzWE95alJ3LU9TX29TaUFRM0s4bXpXdXJ0QQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T12:05:57+00:00"
+  },
+  {
    "title": "ใช้ AI แล้วพลาด ใครรับผิดชอบ? บอร์ดประธาน OpenAI ชี้ธนาคารโยนความผิดให้ AI ไม่ได้",
    "source": "Techsauce",
    "summary": "",
@@ -144,6 +160,14 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JV3l5TG1wUXJaVy1BcXlJTWZSejlDNFNkcEU5QVJNc216YzlGNFJMZXZKazU5UlpuZGVlcG1lYVNsalVsdUNXel93NXBfRGUzNV93?oc=5",
    "coverage": 1,
    "published": "2026-12-04T11:24:04+00:00"
+  },
+  {
+   "title": "SPU เดินหน้าขับเคลื่อน AI Transformation ผสานพลังปัญญาประดิษฐ์กับศักยภาพผู้นำ สร้างมิติใหม่แห่งการบริหารอุดมศึกษา",
+   "source": "มหาวิทยาลัยศรีปทุม",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWEhTdHgwSjJDTmpQZFUzQmY2M21hRk1CSkxobzlYV1NfNmFnaXlFbm1ia0lXM1NYaUVkRERSUS1EQ0JZZnhOaExnbW96MjBZVFppU1AwcWdHd0lGY2JDWE1XeS1DR3cxOWlabVVZVy10UnUwVmU2dF9kZlF4S1ROQXVRU1k1Wmp0V3dTcm4taVdFenNtTWhVb2tkVXhGbVFmNl9jazRNREo1RzctRjZ1WHBON1JDc3RGTnM5bjBXZ2tyTU9qb0F0a2M2RGlNbTBzVThHOE9EaThsUnVyblJnNGdyVE0tRThCbjJ2WXRneG9GODNUU1dzYWNtd1h6R25TM2lTVE1QbGdtYVNNY3NOLUplaWlTYXlKV0I2V3M0RktTQS1lZXZhQ3dEWVJyN0hldjN6UkNIZXZNNi0tYjF2elRLSC14Tm81dFp2Xw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-04T11:05:24+00:00"
   },
   {
    "title": "Learning Focus: จับตาการศึกษา เจาะลึกการเรียนรู้ - AI ในห้องเรียนไทย พร้อมแค่ไหน? EP.1 วัดพลัง AI ไทยอยู่ตรงไหนในอาเซียน",
@@ -296,37 +320,13 @@
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOemowM2l6STVXYVljdTJPYmRacC1Lc0hSZGZCdjAyVmIxQjlpVEY3SUswZ3ZoZ1VXNWlrUEpGRldHSEgteFZKVXlyMUpxOFV3Z3lLN3ZDbE5obWQyY0p5RWpyNEQyV1VZMF9jWlZVT293b3FuOGVKZVNCMXUzNHJQeDJ2ZTVFNk1XRENNdW5ueXlqMEZWUjRGQUtQOVl0OE1GMGE1bjlXSUFzcEhzUl8zb01EdUg1M0ozMS1CdzFmVkJBOU1pamtHSmtwZ1BlSnRnaDNUa1ZxT25sV1hndFFxRjh2bWNxYndKa0ZkN2dyVlYyckhJ?oc=5",
    "coverage": 1,
    "published": "2026-12-04T09:32:09+00:00"
-  },
-  {
-   "title": "WEF คาดตลาดงานไทยเปลี่ยน 27% ในปี 2575 สาย AI โต งานธุรการหด",
-   "source": "Thansettakij",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKTnZhMTdHUXlZNjRIdzEtdHNHLXJjcWxiMldnWERpWmZEaWhrQmxNbzlya3lVR0czdWFEYXd3eFVqeEZtWGJ2ZV9NVlZXaHFYYThLYUtR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-04T09:22:00+00:00"
-  },
-  {
-   "title": "The invasion of Ukraine opens Pandora's box of Artificial Intelligence",
-   "source": "El Mundo America",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMXJtbEJiSUtYOTdMVUFSUFZ2dU5qWlJVY3l4cnp1cjFJczNFeHUwUmYxYVVoUkhFSmc2VElHRm9SaF9lZUh6YU0wOEYzZjNPN2RmaDZmNUwwM0h4d0pqTEtjMTdGMm1KcXF5dU5DVGktVzczdEMxVVJFZV9LdlE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-04T09:14:59+00:00"
-  },
-  {
-   "title": "Who called it artificial intelligence? How is it different from super intelligence?",
-   "source": "The Federal",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3BtS0I5TXZaOHBxQ0txZllUTjBIVUZQbFhwZmZycnoxaExEWnJJNFF0UHFjWjRoM3pIbU5US045NkNfdmRLc0FPN1d4WVZyY1hzaU01aUM5MWxwTElubUZ5Sy1wN0VHNF93LWliNFgyZnFFUDRZM1BDYmtYVWJoQ1U1Ti00V0JjemtCV0xmanQ2QU83R2s0cXlHRkZDbkZFTFRhcGZlZFdxQ2d6RTdoalJPTGlfd3lKZUo5TFpOYmdtUGx0UDl3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-04T09:09:08+00:00"
   }
  ],
  "brief_urls": [
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhZ1B0OWxFcl9ndkJsY00wTy1SVUhjZEpBOEd1THViQXRHRUVjanF4cE9fbjc5aTJqMkNjWDduWERmdVNEM09DZko1OFVrYkJibnBKSTZCbFZ5MS1IbF80eklEYw?oc=5",
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OENjQ3pvNUhNYUJ0V0ZrcTJzMkV4VTdYVC1BU1dZQnhLWTNLYlNyTXhwWFgzbXFjcGxuWnlMRVpSTVlueE9JY2plTnhqYWt0b256MktVaVNlc3FDM1U2NjM2cEFUQQ?oc=5",
   "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-  "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
-  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQbWgtUm1mNWVMLVlPVnNZS05yYXZoTUJGTWJWUVhydDl1Z3BtcS15WjdtdDNxRFlWODdDQXlnZzBNNzdlVGZya0NmZU55WFE1c3hJNExvRElhZlgtczBJYlFNRUpDWkdjdWQ4WXZicy03T0dLRkxxc3FNYUNvOG9TTnc0aVcwYVFtTHlUeVdvQXhFU0NfNjMzVHoxSTRYcTJxTWJxMkRMTURya2hpODFlRXV6aDYyYW5LajM5TFV6OUN6dnhURUlaS2o3cnBWc1kzRDdmeTQ3cktHd2VwOTBTOHB4cVo1QVZ6Y0FBWlhzWXZSUExpTWJhNGp2dndxcG5FZTlHd2U5Q3NqWXJKc3JuWWxnVm9ROXBOYWczbEcwQm9hR1pheENGZ1pHOXFZV2k5SFZsUTNEYl8zclJ4RHhDYkNiSFBjVzItcEhZOFVZZ0V3b3ptcXZCTGg4eTBGdThLbC1JckROd1BYQUVMS3VYSXFtRQ?oc=5"
  ]
 }
