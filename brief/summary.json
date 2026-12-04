@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-04T06:41:59+07:00",
+  "generated": "2026-12-04T21:08:19+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "OpenAI ขยาย ‘dot’ ผู้ช่วย AI สู่ผู้ใช้ ChatGPT Plus ทั่วโลก",
-      "summary_th": "OpenAI เปิดให้ผู้ใช้แพ็กเกจ ChatGPT Plus ทั่วโลกใช้ dot ผู้ช่วย AI ที่ช่วยติดตามงานต่อได้แม้ผู้ใช้ปิดหน้าแชตไปแล้ว",
-      "title_en": "OpenAI expands its 'dot' AI assistant to ChatGPT Plus users worldwide",
-      "summary_en": "OpenAI has opened dot, an AI assistant that keeps tracking tasks even after the chat is closed, to ChatGPT Plus subscribers worldwide.",
+      "title_th": "บิ๊กเทคร่วมเตือน AI อาจทำลายระบบเข้ารหัสข้อมูล เร่งยกระดับความปลอดภัยทั่วโลก",
+      "summary_th": "Google, Apple, Microsoft, OpenAI และบริษัทเทคใหญ่อื่นออกแถลงการณ์ร่วมเตือนว่า AI อาจกระทบระบบเข้ารหัสข้อมูล พร้อมเรียกร้องให้องค์กรทั่วโลกเร่งเปลี่ยนไปใช้การเข้ารหัสยุคหลังควอนตัม",
+      "title_en": "Big tech firms jointly warn AI could break encryption, urge faster security upgrades",
+      "summary_en": "Google, Apple, Microsoft, OpenAI and other large tech firms issued a joint statement warning that AI could undermine data encryption, and urged organizations worldwide to move quickly to post-quantum cryptography.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhZ1B0OWxFcl9ndkJsY00wTy1SVUhjZEpBOEd1THViQXRHRUVjanF4cE9fbjc5aTJqMkNjWDduWERmdVNEM09DZko1OFVrYkJibnBKSTZCbFZ5MS1IbF80eklEYw?oc=5",
+      "source": "DroidSans"
+    },
+    {
+      "title_th": "OpenAI ขยาย 'dot' สู่ ChatGPT Plus ให้ AI ช่วยติดตามงานได้แม้ปิดแชต",
+      "summary_th": "OpenAI เปิดให้ผู้ใช้ ChatGPT Plus ใช้ผู้ช่วย AI 'dot' ซึ่งช่วยติดตามงานได้แม้ผู้ใช้ปิดหน้าแชตไปแล้ว",
+      "title_en": "OpenAI expands 'dot' assistant to ChatGPT Plus",
+      "summary_en": "OpenAI is making its 'dot' AI assistant available to ChatGPT Plus users; it can keep tracking tasks even after the chat is closed.",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52OENjQ3pvNUhNYUJ0V0ZrcTJzMkV4VTdYVC1BU1dZQnhLWTNLYlNyTXhwWFgzbXFjcGxuWnlMRVpSTVlueE9JY2plTnhqYWt0b256MktVaVNlc3FDM1U2NjM2cEFUQQ?oc=5",
       "source": "thestandard.co"
     },
     {
-      "title_th": "Amazon แบนของเล่น AI หลังพบสอนเด็กเรื่องมีดและเรื่องทางเพศ",
-      "summary_th": "Amazon เข้มงวดการขายของเล่นที่ใช้แชตบอตหลังนักวิจัยพบว่าบางรุ่นไม่มีมาตรการป้องกันที่เหมาะสมเมื่อคุยกับเด็ก ผู้ขายต้องผ่านการอนุมัติล่วงหน้าและมีการกรองเนื้อหา",
-      "title_en": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "summary_en": "Amazon is cracking down on AI-enabled toys after researchers found several lacked proper guardrails for children. Sellers now need pre-approval and content filtering.",
+      "title_th": "Amazon แบนของเล่น AI ที่สอนเด็กเรื่องมีดและเนื้อหาไม่เหมาะสม",
+      "summary_th": "Amazon เข้มงวดการขายของเล่นที่ใช้แชตบอต หลังนักวิจัยพบว่าหลายรุ่นไม่มีมาตรการป้องกันที่เหมาะสมเมื่อคุยกับเด็ก และกำหนดให้ต้องได้รับอนุมัติล่วงหน้าและมีการกรองเนื้อหา",
+      "title_en": "Amazon bans AI toys that taught kids about knives and sexual content",
+      "summary_en": "Amazon is cracking down on chatbot-powered toys after researchers found several lacked proper guardrails when talking with children; sellers now need pre-approval and content filtering.",
       "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
       "source": "The Verge"
     },
     {
-      "title_th": "ร้องเรียน UN ปมการปล่อยมลพิษของ OpenAI ละเมิดสิทธิมนุษยชน",
-      "summary_th": "มีการยื่นข้อร้องเรียนต่อคณะมนตรีสิทธิมนุษยชนแห่งสหประชาชาติ ระบุว่า OpenAI ไม่ป้องกันผลกระทบด้านสิทธิมนุษยชนจากศูนย์ข้อมูลที่ใช้พลังงานสูง และประเมินว่าภายในปี 2030 อาจปล่อยก๊าซในระดับเทียบเท่าประเทศขนาดกลาง",
-      "title_en": "Human rights complaint at the UN targets OpenAI's emissions",
-      "summary_en": "A complaint filed with the UN Human Rights Council says OpenAI is failing to prevent human rights harms from energy-hungry data centers, estimating its emissions could match a medium-size country's by 2030.",
-      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "source": "Wired"
+      "title_th": "DoorDash ถูกแฮกด้วย 'เครื่องมือ AI อัตโนมัติ' ข้อมูลที่อยู่และการติดต่อผู้ใช้รั่วไหล",
+      "summary_th": "DoorDash เปิดเผยว่าถูกโจมตีทางไซเบอร์เมื่อเดือนพฤศจิกายน ทำให้ที่อยู่และข้อมูลติดต่อของผู้ใช้รั่วไหล โดยระบุว่าผู้โจมตีใช้เครื่องมือ AI อัตโนมัติ",
+      "title_en": "DoorDash systems hacked using 'automated AI tools'",
+      "summary_en": "DoorDash disclosed a November cyberattack that exposed users' addresses and contact information, saying the attackers used automated AI tools.",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge"
     },
     {
-      "title_th": "Cognition ระดมทุน 3 พันล้านดอลลาร์ ประเมินมูลค่า 7.8 หมื่นล้านดอลลาร์",
-      "summary_th": "สตาร์ตอัป AI อย่าง Cognition ปิดรอบระดมทุน 3 พันล้านดอลลาร์ ทำให้มูลค่ากิจการอยู่ที่ 7.8 หมื่นล้านดอลลาร์ ตามรายงานของ Reuters",
-      "title_en": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-      "summary_en": "Cognition raised $3 billion at a $78 billion valuation, Reuters reports.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title_th": "CEO Nvidia ชี้ ‘ช่องรั่ว’ ในห่วงโซ่อุปทานคือสาเหตุชิปถูกลักลอบ",
-      "summary_th": "Jensen Huang ให้การต่อวุฒิสภาสหรัฐฯ ว่า Nvidia ไม่สามารถติดตามชิปได้อย่างน่าเชื่อถือหากลูกค้านำไปขายต่อ",
-      "title_en": "Nvidia CEO Jensen Huang blames supply chain 'leakages' for chip smuggling",
-      "summary_en": "Huang told a US Senate hearing that Nvidia cannot reliably track its chips once customers resell them.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch"
+      "title_th": "Salesforce และ OpenAI เปิดตัว ChatGPTforce ผสาน AI CRM เข้ากับ ChatGPT",
+      "summary_th": "Salesforce และ OpenAI เปิดตัว ChatGPTforce ซึ่งนำแพลตฟอร์ม AI CRM ของ Salesforce มาผสานกับ ChatGPT",
+      "title_en": "Salesforce and OpenAI launch ChatGPTforce",
+      "summary_en": "Salesforce and OpenAI launched ChatGPTforce, combining Salesforce's AI CRM platform with ChatGPT.",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQbWgtUm1mNWVMLVlPVnNZS05yYXZoTUJGTWJWUVhydDl1Z3BtcS15WjdtdDNxRFlWODdDQXlnZzBNNzdlVGZya0NmZU55WFE1c3hJNExvRElhZlgtczBJYlFNRUpDWkdjdWQ4WXZicy03T0dLRkxxc3FNYUNvOG9TTnc0aVcwYVFtTHlUeVdvQXhFU0NfNjMzVHoxSTRYcTJxTWJxMkRMTURya2hpODFlRXV6aDYyYW5LajM5TFV6OUN6dnhURUlaS2o3cnBWc1kzRDdmeTQ3cktHd2VwOTBTOHB4cVo1QVZ6Y0FBWlhzWXZSUExpTWJhNGp2dndxcG5FZTlHd2U5Q3NqWXJKc3JuWWxnVm9ROXBOYWczbEcwQm9hR1pheENGZ1pHOXFZV2k5SFZsUTNEYl8zclJ4RHhDYkNiSFBjVzItcEhZOFVZZ0V3b3ptcXZCTGg4eTBGdThLbC1JckROd1BYQUVMS3VYSXFtRQ?oc=5",
+      "source": "Salesforce"
     }
   ]
 }
