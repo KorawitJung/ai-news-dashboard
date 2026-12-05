@@ -63,7 +63,7 @@ The news and the brief are normally live by about 06:50. The routine can start a
 |---|---|---|
 | 09:30 | Claude routine | Stops if this week's article is already published. Otherwise pushes `brief/weekly-request.json` with the week's Sunday. |
 | 09:31 | GitHub workflow | Reads that week and the week before from the archive and commits `brief/weekly/<week>.input.json`. |
-| 09:32 | Claude routine | Reads the week with `python weekly.py digest <week>`. Picks 5 to 8 themes with keywords, writes an intro and items under *Interesting*, *Concerning* and *Watch out*, each citing headlines by number. Checks the file with `python weekly.py check <week>`, then pushes `brief/weekly/<week>.json`. |
+| 09:32 | Claude routine | Reads the week with `python weekly.py digest <week> /tmp/digest`, which writes the headlines in parts of about 20,000 tokens each so one Read call takes a whole part. Repeated stories are one line with the other outlets noted, and a list of words that rose against the week before comes first. Picks 5 to 8 themes with keywords, writes an intro and items under *Interesting*, *Concerning* and *Watch out*, each citing headlines by number. Checks the file with `python weekly.py check <week>`, then pushes `brief/weekly/<week>.json`. |
 | 09:40 | GitHub workflow | Publishes the site with the article. |
 
 The section sits at the bottom of the main page, with a link to it under the greeting. A week picker shows earlier weeks. The site draws three graphs: each theme's headlines per day, this week against last week, and every headline per day by topic. The routine only supplies the keywords: the site counts which headline titles contain them, so the AI can't make the numbers up.
@@ -130,7 +130,7 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 | `news.py` | Feed list, fetching, topic tagging, SQLite storage (`data/news.db`, keeps 30 days) |
 | `app.py` | Flask server, JSON API, morning scheduler, top-story ranking |
 | `update_news.py` | Fetches once and exits (used by Task Scheduler) |
-| `weekly.py` | Weekly trends: reads a week from the news archive (`export`), prints it for the routine (`digest`), checks the routine's article (`check`), and builds the section's data and counts for the site |
+| `weekly.py` | Weekly trends: reads a week from the news archive (`export`), writes it for the routine in Read-sized parts (`digest`), checks the routine's article (`check`), and builds the section's data and counts for the site |
 | `export_brief_input.py` | Writes the day's top 40 stories to `brief/articles.json` for the Claude Code routine |
 | `brief/weekly/` | Per week: `<week>.input.json` (the week's headlines from the archive, written by the workflow) and `<week>.json` (the article the weekly routine writes) |
 | `brief/` | `request.json` (the routine's request for fresh news), `articles.json` (the routine's input) and `summary.json` (the Thai + English brief the routine writes, shown above Top stories) |
