@@ -15,6 +15,7 @@ from datetime import datetime, timedelta
 from flask import Flask, abort, jsonify, render_template, request
 
 import news
+import weekly
 
 REFRESH_HOUR = int(os.getenv("NEWS_REFRESH_HOUR", "7"))
 REFRESH_MINUTE = int(os.getenv("NEWS_REFRESH_MINUTE", "0"))
@@ -185,6 +186,11 @@ def index():
 def api_news():
     days = max(1, min(int(request.args.get("days", 1)), news.KEEP_DAYS))
     return jsonify(build_payload(days))
+
+
+@app.get("/api/weekly")
+def api_weekly():
+    return jsonify(weekly.load_weekly())
 
 
 @app.post("/api/refresh")

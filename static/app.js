@@ -30,6 +30,8 @@ const state = {
   data: null,
   saved: store.get("saved", {}),      // url -> {title, url, source, published}
   read: new Set(store.get("read", [])),
+  weekly: null,   // published weeks, newest first
+  week: null,     // week_start picked in the weekly section
 };
 
 const $ = (sel) => document.querySelector(sel);
@@ -285,6 +287,177 @@ function renderAll() {
   renderSidebar();
 }
 
+// ---------------------------------------------------------------- weekly trends
+const WEEKLY_SECTIONS = [
+  ["interesting", "น่าสนใจ", "Interesting"],
+  ["concerning", "น่ากังวล", "Concerning"],
+  ["watch", "ควรระวัง", "Watch out"],
+];
+const dayDate = (d) => new Date(`${d}T12:00:00`);
+const shortDay = (d) => dayDate(d).toLocaleDateString(undefined, { weekday: "short", day: "numeric" });
+const longDay = (d) => dayDate(d).toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "short" });
+const weekRange = (w) => `${dayDate(w.week_start).toLocaleDateString(undefined, { day: "numeric", month: "short" })} – ${dayDate(w.week_end).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" })}`;
+const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+function numbersTable(head, rows) {
+  return `<details class="viz-table"><summary>Show the numbers</summary><div class="table-wrap"><table>
+    <thead><tr>${head.map((h) => `<th scope="col">${escapeHtml(h)}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map((r) => `<tr>${r.map((c, i) => i ? `<td>${c ?? "–"}</td>` : `<th scope="row">${escapeHtml(c)}</th>`).join("")}</tr>`).join("")}</tbody>
+  </table></div></details>`;
+}
+
+// One small line per theme, all on the same scale so the panels compare honestly.
+function themeTrendHtml(w) {
+  const max = Math.max(1, ...w.themes.flatMap((t) => t.daily.filter((n) => n !== null)));
+  const W = 168, H = 56, padX = 6, padTop = 6, padBottom = 4;
+  const x = (i) => padX + (i * (W - padX * 2)) / 6;
+  const y = (n) => padTop + (1 - n / max) * (H - padTop - padBottom);
+  const panels = w.themes.map((t) => {
+    let path = "", pen = false;
+    t.daily.forEach((n, i) => {
+      if (n === null) { pen = false; return; }
+      path += `${pen ? "L" : "M"}${x(i).toFixed(1)},${y(n).toFixed(1)}`;
+      pen = true;
+    });
+    const dots = t.daily.map((n, i) => n === null ? "" : `
+      <circle class="spark-dot" cx="${x(i)}" cy="${y(n)}" r="3"></circle>
+      <rect class="hit" x="${x(i) - 12}" y="0" width="24" height="${H}" data-tip="${escapeHtml(`${t.name_en}, ${longDay(w.days[i])}: ${plural(n, "headline")}`)}"></rect>`).join("");
+    return `
+      <div class="spark">
+        <div class="spark-head"><span><span lang="th">${escapeHtml(t.name_th)}</span><small>${escapeHtml(t.name_en)}</small></span><b>${t.total}</b></div>
+        <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeHtml(`${t.name_en}: ${t.daily.map((n) => n ?? "no data").join(", ")} headlines per day`)}">
+          <line class="baseline" x1="${padX}" x2="${W - padX}" y1="${H - padBottom}" y2="${H - padBottom}"></line>
+          <path class="spark-line" d="${path}"></path>${dots}
+        </svg>
+        <div class="spark-axis"><span>${escapeHtml(shortDay(w.days[0]))}</span><span>${escapeHtml(shortDay(w.days[6]))}</span></div>
+      </div>`;
+  }).join("");
+  return `
+    <figure class="viz">
+      <figcaption><strong>Themes day by day</strong><span>Headlines per day whose title contains the theme's keywords. Same scale in every panel, top = ${max}.</span></figcaption>
+      <div class="sparks">${panels}</div>
+      ${numbersTable(["Theme", ...w.days.map(shortDay), "Total"], w.themes.map((t) => [t.name_en, ...t.daily, t.total]))}
+    </figure>`;
+}
+
+function weekChangeHtml(w) {
+  const max = Math.max(0.1, ...w.themes.flatMap((t) => [t.avg || 0, t.prev_avg || 0]));
+  const partial = w.prev_saved_days < 7
+    ? ` The archive has only ${w.prev_saved_days} of last week's 7 days.` : "";
+  const rows = w.themes.map((t) => `
+    <li>
+      <div class="pair-label"><span lang="th">${escapeHtml(t.name_th)}</span><small>${escapeHtml(t.name_en)}</small></div>
+      <div class="pair-bars">
+        <div class="pair-row" data-tip="${escapeHtml(`${t.name_en}, last week: ${t.prev_avg ?? "no data"} a day`)}"><i class="prev" style="width:${((t.prev_avg || 0) / max) * 100}%"></i><span>${t.prev_avg ?? "–"}</span></div>
+        <div class="pair-row" data-tip="${escapeHtml(`${t.name_en}, this week: ${t.avg} a day`)}"><i class="now" style="width:${((t.avg || 0) / max) * 100}%"></i><span>${t.avg ?? "–"}</span></div>
+      </div>
+    </li>`).join("");
+  return `
+    <figure class="viz">
+      <figcaption><strong>This week vs last week</strong><span>Average matching headlines per saved day.${escapeHtml(partial)}</span></figcaption>
+      <div class="legend"><span><i class="prev"></i>Last week</span><span><i class="now"></i>This week</span></div>
+      <ul class="pairs">${rows}</ul>
+      ${numbersTable(["Theme", "Last week / day", "This week / day"], w.themes.map((t) => [t.name_en, t.prev_avg, t.avg]))}
+    </figure>`;
+}
+
+function topicsByDayHtml(w) {
+  const totals = w.days.map((_, i) => w.topics.reduce((s, t) => s + (t.daily[i] || 0), 0));
+  const max = Math.max(1, ...totals);
+  const W = 420, H = 200, left = 30, bottom = 22, top = 8, slot = (W - left) / 7, barW = Math.min(34, slot * 0.62);
+  const y = (n) => top + (1 - n / max) * (H - top - bottom);
+  const ticks = [0, Math.round(max / 2), max];
+  let bars = "";
+  w.days.forEach((d, i) => {
+    const bx = left + slot * i + (slot - barW) / 2;
+    if (w.topics.every((t) => t.daily[i] === null)) {
+      bars += `<text class="axis-label" x="${bx + barW / 2}" y="${H - bottom - 6}" text-anchor="middle">not saved</text>`;
+    }
+    let acc = 0;
+    w.topics.forEach((t) => {
+      const n = t.daily[i] || 0;
+      if (!n) return;
+      const y1 = y(acc + n), h = y(acc) - y1;
+      bars += `<rect class="seg" x="${bx}" y="${y1}" width="${barW}" height="${h}" style="fill:${colorOf(t.category)}"
+        data-tip="${escapeHtml(`${longDay(d)}, ${t.category}: ${plural(n, "headline")}`)}"></rect>`;
+      acc += n;
+    });
+    bars += `<text class="axis-label" x="${bx + barW / 2}" y="${H - 6}" text-anchor="middle">${escapeHtml(shortDay(d))}</text>`;
+  });
+  const grid = ticks.map((t) => `<line class="grid" x1="${left}" x2="${W}" y1="${y(t)}" y2="${y(t)}"></line>
+    <text class="axis-label" x="${left - 6}" y="${y(t) + 4}" text-anchor="end">${t}</text>`).join("");
+  return `
+    <figure class="viz">
+      <figcaption><strong>Topics by day</strong><span>Every headline saved that day, by dashboard topic.</span></figcaption>
+      <div class="legend">${w.topics.map((t) => `<span><i style="background:${colorOf(t.category)}"></i>${escapeHtml(t.category)}</span>`).join("")}</div>
+      <svg class="stack" viewBox="0 0 ${W} ${H}" role="img" aria-label="Headlines per day by topic; the table below has the numbers">${grid}${bars}</svg>
+      ${numbersTable(["Topic", ...w.days.map(shortDay)], w.topics.map((t) => [t.category, ...t.daily]))}
+    </figure>`;
+}
+
+function weeklyItemHtml(it, themes) {
+  const theme = themes.find((t) => t.id === it.theme);
+  return `
+    <li>
+      ${theme ? `<span class="weekly-theme">${escapeHtml(theme.name_en)}</span>` : ""}
+      <h4 lang="th">${escapeHtml(it.title_th)}</h4>
+      <p lang="th">${escapeHtml(it.body_th)}</p>
+      <div class="weekly-en" lang="en"><strong>${escapeHtml(it.title_en)}</strong><p>${escapeHtml(it.body_en)}</p></div>
+      <ul class="weekly-links">${it.links.map((l) => `
+        <li><a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.title)}</a> <small>${escapeHtml(l.source)}</small></li>`).join("")}
+      </ul>
+    </li>`;
+}
+
+function renderWeekly() {
+  const weeks = state.weekly;
+  const has = Array.isArray(weeks) && weeks.length > 0;
+  $("#weekly").hidden = $("#weekly-jump").hidden = !has;
+  if (!has) return;
+  const w = weeks.find((x) => x.week_start === state.week) || weeks[0];
+  $("#weekly-week").innerHTML = weeks.map((x) =>
+    `<option value="${escapeHtml(x.week_start)}" ${x === w ? "selected" : ""}>${escapeHtml(weekRange(x))}</option>`).join("");
+  $("#weekly-body").innerHTML = `
+    <div class="weekly-intro">
+      <p class="weekly-range">${escapeHtml(weekRange(w))} · ${plural(w.headline_count, "headline")} from ${plural(w.saved_days.length, "saved day")}</p>
+      <h3 lang="th">${escapeHtml(w.title_th)}</h3>
+      <p class="weekly-en-title" lang="en">${escapeHtml(w.title_en)}</p>
+      <p lang="th">${escapeHtml(w.intro_th)}</p>
+      <p class="weekly-en" lang="en">${escapeHtml(w.intro_en)}</p>
+    </div>
+    <div class="viz-grid">${themeTrendHtml(w)}${weekChangeHtml(w)}${topicsByDayHtml(w)}</div>
+    <div class="weekly-sections">${WEEKLY_SECTIONS.map(([key, th, en]) => w.sections[key]?.length ? `
+      <section class="weekly-section is-${key}">
+        <h3><span lang="th">${th}</span> · ${en}</h3>
+        <ol>${w.sections[key].map((it) => weeklyItemHtml(it, w.themes)).join("")}</ol>
+      </section>` : "").join("")}
+    </div>
+    <p class="brief-meta">Written by ${escapeHtml(w.model)} · ${escapeHtml(timeAgo(w.generated))}. The numbers are counted by the site from the
+      <a href="https://korawitjung.github.io/ai-news-archive-site/" target="_blank" rel="noopener">news archive</a>, not by the AI.</p>`;
+}
+
+async function loadWeekly() {
+  try {
+    const res = await fetch(IS_STATIC ? "data/weekly.json" : "api/weekly", { cache: "no-cache" });
+    if (!res.ok) throw new Error(res.status);
+    state.weekly = await res.json();
+  } catch {
+    state.weekly = null;
+  }
+  renderWeekly();
+}
+
+function showTip(e) {
+  const tip = $("#viz-tip");
+  const t = e.target.closest?.("[data-tip]");
+  if (!t) { tip.hidden = true; return; }
+  tip.textContent = t.dataset.tip;
+  tip.hidden = false;
+  const r = tip.getBoundingClientRect();
+  tip.style.left = `${Math.min(window.innerWidth - r.width - 8, Math.max(8, e.clientX - r.width / 2))}px`;
+  tip.style.top = `${Math.max(8, e.clientY - r.height - 14)}px`;
+}
+
 function renderLoading() {
   $("#featured").innerHTML = `<div class="skeleton" style="grid-row:span 2"></div><div class="skeleton"></div><div class="skeleton"></div>`;
   $("#feed").innerHTML = Array.from({ length: 5 }, () => `<div class="skeleton skeleton-card"></div>`).join("");
@@ -416,6 +589,9 @@ document.addEventListener("keydown", (e) => {
   }
 });
 $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; renderFeed(); });
+$("#weekly-week").addEventListener("change", (e) => { state.week = e.target.value; renderWeekly(); });
+document.addEventListener("pointermove", showTip);
+document.addEventListener("scroll", () => ($("#viz-tip").hidden = true), { passive: true });
 $("#more-btn").addEventListener("click", () => { state.limit += PAGE_SIZE; renderFeed(); });
 const refreshBtn = $("#refresh-btn");
 if (!IS_STATIC) refreshBtn.addEventListener("click", refreshNow);
@@ -440,3 +616,4 @@ setInterval(() => { renderHeader(); load({ quiet: true }); }, 15 * 60 * 1000);
 document.querySelectorAll(".segmented button").forEach((b) => b.setAttribute("aria-pressed", Number(b.dataset.days) === state.days));
 renderHeader();
 load();
+loadWeekly();

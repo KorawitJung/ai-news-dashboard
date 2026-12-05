@@ -9,6 +9,7 @@ import shutil
 from pathlib import Path
 
 import app
+import weekly
 
 BASE_DIR = Path(__file__).resolve().parent
 SITE_DIR = BASE_DIR / "site"
@@ -22,6 +23,9 @@ def main() -> None:
     for days in DAY_RANGES:
         payload = json.dumps(app.build_payload(days), default=str, ensure_ascii=False)
         (SITE_DIR / "data" / f"news-{days}.json").write_text(payload, encoding="utf-8")
+
+    weeks = json.dumps(weekly.load_weekly(), ensure_ascii=False)
+    (SITE_DIR / "data" / "weekly.json").write_text(weeks, encoding="utf-8")
 
     shutil.copytree(BASE_DIR / "static", SITE_DIR / "static")
 

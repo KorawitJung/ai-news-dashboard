@@ -66,6 +66,7 @@
       <div>
         <h1 id="greeting">Good morning</h1>
         <p class="hero-sub">Here's what's happening in artificial intelligence.</p>
+        <a class="weekly-jump" id="weekly-jump" href="#weekly" hidden><span lang="th">แนวโน้มประจำสัปดาห์</span> · Weekly trends ↓</a>
       </div>
       <p class="status" id="status">
         <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
@@ -128,6 +129,14 @@
         </div>
       </aside>
     </div>
+
+    <section class="weekly" id="weekly" aria-labelledby="weekly-title" hidden>
+      <div class="weekly-head">
+        <h2 class="section-title" id="weekly-title"><span lang="th">แนวโน้มประจำสัปดาห์</span> · Weekly trends</h2>
+        <label class="weekly-pick">Week <select id="weekly-week"></select></label>
+      </div>
+      <div id="weekly-body"></div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -137,6 +146,7 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="viz-tip" id="viz-tip" role="tooltip" hidden></div>
   <script src="static/app.js"></script>
 </body>
 </html>
