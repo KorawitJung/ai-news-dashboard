@@ -226,19 +226,115 @@ def read_week(week: str) -> tuple[dict, dict | None]:
     return data, article
 
 
-def digest(week: str) -> None:
-    """Print the week compactly for the routine: one numbered line per headline, then the daily briefs."""
-    data, _ = read_week(week)
-    print(f"Week {data['week_start']} to {data['days'][-1]}. Saved days: {', '.join(data['saved_days'])}. "
-          f"Last week had {len(data['previous']['saved_days'])} saved days and {len(data['previous']['headlines'])} headlines.")
-    print("Headlines (#number date [topic] source: title), cite them by number in refs:")
-    for n, h in enumerate(data["headlines"], 1):
-        print(f"#{n} {h['date'][5:]} [{h['category']}] {h['source']}: {h['title']}")
-    print()
-    print("Morning briefs of the week (context only):")
-    for b in data["briefs"]:
-        for it in b["items"]:
-            print(f"{b['date'][5:]} {it.get('title_en')}")
+TOPIC_CODES = {"Business": "B", "Models & Research": "M", "Policy & Society": "P", "Products": "Pr",
+               "Health & Science": "H", "Chips & Hardware": "C", "Thailand": "T", "General": "G"}
+# Thai costs about 1.8 tokens a character against about 0.28 for English (calibrated on the 2026-11-22
+# digest, measured at 59,125 tokens), so Thai titles get a shorter cap.
+TITLE_CAP_EN, TITLE_CAP_TH = 90, 60
+DIGEST_SOURCE = 14
+PART_TOKENS = 20000  # each digest part must fit one Read call, which stops at 25,000 tokens
+THAI_RE = re.compile(r"[฀-๿]")
+SAME_STORY = 0.6  # trigram overlap; 0.5 merged different stocks in "X vs. Y" headlines on 2026-11-22
+RISING_WORDS = 15
+WORD_RE = re.compile(r"[a-z][a-z0-9+-]{3,}")
+STOPWORDS = {"artificial", "intelligence", "with", "from", "that", "this", "will", "about", "what", "your", "their",
+             "have", "after", "into", "more", "says", "said", "over", "than", "could", "would", "just", "year", "they",
+             "here", "were", "been", "when", "where", "which", "while", "make", "makes", "using", "uses", "amid",
+             "news", "first", "best", "today", "week", "it's", "does", "help", "helps", "most", "other", "some"}
+
+
+def trim_title(title: str) -> str:
+    """Drop a short trailing section tag (" | Thairath Money", " - news-update") and cap the length."""
+    title = " ".join(title.split())
+    head, sep, tail = max(title.rpartition(" | "), title.rpartition(" - "), key=lambda p: len(p[0]))
+    if sep and len(tail) <= 25 and len(head) >= 20:
+        title = head
+    cap = TITLE_CAP_TH if THAI_RE.search(title) else TITLE_CAP_EN
+    return title if len(title) <= cap else title[:cap - 1] + "…"
+
+
+def group_stories(headlines: list[dict]) -> list[list[int]]:
+    """Indexes of headlines grouped by story; a group's first index is the line the digest shows."""
+    def grams(t: str) -> set[str]:
+        s = re.sub(r"[\W_]+", "", t.lower())
+        return {s[i:i + 3] for i in range(len(s) - 2)}
+
+    groups: list[tuple[set[str], list[int]]] = []
+    for i, h in enumerate(headlines):
+        g = grams(h["title"])
+        for first, members in groups:
+            if g and first and len(g & first) / len(g | first) >= SAME_STORY:
+                members.append(i)
+                break
+        else:
+            groups.append((g, [i]))
+    return [members for _, members in groups]
+
+
+def rising_words(data: dict) -> list[tuple[str, float, float]]:
+    """English words in titles whose count per saved day grew most against last week."""
+    def per_day(headlines: list[dict], days: int) -> dict[str, float]:
+        counts: dict[str, int] = {}
+        for h in headlines:
+            for w in set(WORD_RE.findall(h["title"].lower())) - STOPWORDS:
+                counts[w] = counts.get(w, 0) + 1
+        return {w: n / days for w, n in counts.items() if n >= 5} if days else {}
+
+    now = per_day(data["headlines"], len(data["saved_days"]))
+    before = per_day(data["previous"]["headlines"], len(data["previous"]["saved_days"]))
+    ranked = sorted(now, key=lambda w: now[w] - before.get(w, 0), reverse=True)
+    return [(w, now[w], before.get(w, 0.0)) for w in ranked[:RISING_WORDS]]
+
+
+def estimate_tokens(text: str) -> float:
+    thai = len(THAI_RE.findall(text))
+    return (len(text) - thai) / 3.6 + thai / 0.56
+
+
+def digest_lines(data: dict) -> list[str]:
+    """The week compactly: rising words, one line per story grouped by day, then the briefs."""
+    heads, prev = data["headlines"], data["previous"]
+    lines = [
+        f"Week {data['week_start']} to {data['days'][-1]}: {len(heads)} headlines from {len(data['saved_days'])} saved days. "
+        f"Last week: {len(prev['headlines'])} headlines from {len(prev['saved_days'])} saved days.",
+        "Rising words (headlines per saved day, this week then last week; English words only):",
+        ", ".join(f"{w} {a:.1f} ({b:.1f})" for w, a, b in rising_words(data)),
+        "Topics: " + " ".join(f"{code}={name}" for name, code in TOPIC_CODES.items()),
+        "Stories by day, one line each: number topic source: title. \"+2: X, Y\" means outlets X and Y ran the same "
+        "story. Long titles are cut with …. Cite stories by number in refs.",
+    ]
+    day = None
+    for members in group_stories(heads):
+        h = heads[members[0]]
+        if h["date"] != day:
+            day = h["date"]
+            lines.append(f"== {date.fromisoformat(day).strftime('%a %m-%d')} ==")
+        also = f" +{len(members) - 1}: {', '.join(heads[i]['source'][:DIGEST_SOURCE] for i in members[1:4])}" if len(members) > 1 else ""
+        lines.append(f"{members[0] + 1} {TOPIC_CODES.get(h['category'], 'G')} {h['source'][:DIGEST_SOURCE]}: {trim_title(h['title'])}{also}")
+    lines.append("Morning briefs of the week (context only):")
+    lines += [f"{b['date'][5:]}: " + " / ".join(str(it.get("title_en")) for it in b["items"]) for b in data["briefs"]]
+    return lines
+
+
+def digest(week: str, prefix: str | None = None) -> None:
+    """Print the digest, or with a prefix write it as <prefix>-1.txt, -2.txt, ... that each fit one Read call."""
+    lines = digest_lines(read_week(week)[0])
+    if not prefix:
+        print(chr(10).join(lines))
+        return
+    parts, part, size = [], [], 0.0
+    for line in lines:
+        cost = estimate_tokens(line) + 1
+        if part and size + cost > PART_TOKENS:
+            parts.append(part)
+            part, size = [], 0.0
+        part.append(line)
+        size += cost
+    parts.append(part)
+    for n, part in enumerate(parts, 1):
+        path = Path(f"{prefix}-{n}.txt")
+        path.write_text(chr(10).join(part) + chr(10), encoding="utf-8")
+        print(f"{path} ({len(part)} lines, about {estimate_tokens(chr(10).join(part)):,.0f} tokens)")
 
 
 def check(week: str) -> int:
@@ -275,9 +371,9 @@ if __name__ == "__main__":
     command = sys.argv[1] if len(sys.argv) > 1 else ""
     if command == "export":
         export()
-    elif command == "digest" and len(sys.argv) == 3:
-        digest(sys.argv[2])
+    elif command == "digest" and len(sys.argv) in (3, 4):
+        digest(sys.argv[2], sys.argv[3] if len(sys.argv) == 4 else None)
     elif command == "check" and len(sys.argv) == 3:
         sys.exit(check(sys.argv[2]))
     else:
-        sys.exit("Usage: python weekly.py export | digest <week_start> | check <week_start>")
+        sys.exit("Usage: python weekly.py export | digest <week_start> [out_prefix] | check <week_start>")
