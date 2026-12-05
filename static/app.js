@@ -403,13 +403,15 @@ function paragraphs(text) {
 function weeklyItemHtml(it, themes) {
   const theme = themes.find((t) => t.id === it.theme);
   return `
-    <li class="weekly-item">
-      ${theme ? `<span class="weekly-theme">${escapeHtml(theme.name_en)}</span>` : ""}
-      <div class="weekly-th" lang="th"><h4>${escapeHtml(it.title_th)}</h4>${paragraphs(it.body_th)}</div>
-      <div class="weekly-en" lang="en"><strong>${escapeHtml(it.title_en)}</strong>${paragraphs(it.body_en)}</div>
-      <ul class="weekly-links">${it.links.map((l) => `
-        <li><a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.title)}</a> <small>${escapeHtml(l.source)}</small></li>`).join("")}
-      </ul>
+    <li>
+      <div class="brief-th" lang="th"><h4>${escapeHtml(it.title_th)}</h4>${paragraphs(it.body_th)}</div>
+      <div class="brief-en" lang="en"><strong>${escapeHtml(it.title_en)}</strong>${paragraphs(it.body_en)}</div>
+      <div class="weekly-sources">
+        ${theme ? `<span class="brief-source">${escapeHtml(theme.name_en)}</span>` : ""}
+        <ul class="weekly-links">${it.links.map((l) => `
+          <li><a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.title)}</a> <small>${escapeHtml(l.source)}</small></li>`).join("")}
+        </ul>
+      </div>
     </li>`;
 }
 
@@ -431,9 +433,9 @@ function renderWeekly() {
     </div>
     <div class="viz-grid">${themeTrendHtml(w)}${weekChangeHtml(w)}${topicsByDayHtml(w)}</div>
     <div class="weekly-sections">${WEEKLY_SECTIONS.map(([key, th, en]) => w.sections[key]?.length ? `
-      <section class="weekly-section is-${key}">
-        <h3><span lang="th">${th}</span> · ${en}</h3>
-        <ol>${w.sections[key].map((it) => weeklyItemHtml(it, w.themes)).join("")}</ol>
+      <section class="brief weekly-section is-${key}">
+        <div class="brief-head"><h3><span lang="th">${th}</span> · ${en}</h3></div>
+        <ol class="brief-list">${w.sections[key].map((it) => weeklyItemHtml(it, w.themes)).join("")}</ol>
       </section>` : "").join("")}
     </div>
     <p class="brief-meta">Written by ${escapeHtml(w.model)} · ${escapeHtml(timeAgo(w.generated))}. The numbers are counted by the site from the

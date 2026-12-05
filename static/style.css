@@ -470,22 +470,22 @@ button { cursor: pointer; }
 .viz-table th, .viz-table td { padding: 4px 8px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
 .viz-table th[scope="row"], .viz-table thead th:first-child { text-align: left; }
 
-.weekly-sections { display: grid; gap: 14px; }
-.weekly-section { padding: 18px 20px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--accent); }
-.weekly-section.is-concerning { border-top-color: var(--c-policy); }
-.weekly-section.is-watch { border-top-color: var(--c-chips); }
-.weekly-section h3 { margin: 0 0 12px; font-size: 17px; }
-.weekly-section > ol { list-style: none; margin: 0; padding: 0; }
-.weekly-item { padding: 18px 0; border-top: 1px solid var(--border); max-width: 78ch; }
-.weekly-item:first-child { padding-top: 0; border-top: 0; }
-.weekly-item:last-child { padding-bottom: 0; }
-.weekly-section h4 { margin: 4px 0 6px; font-size: 17px; line-height: 1.45; }
-.weekly-th p { margin: 0 0 10px; font-size: 15px; line-height: 1.8; color: var(--text-2); }
-.weekly-item .weekly-en { margin-top: 12px; padding-left: 12px; border-left: 2px solid var(--border); }
-.weekly-en p + p { margin-top: 8px; }
+/* Each weekly section reuses the brief box: numbered stories, Thai then English, sources last. */
+.weekly-sections { display: grid; gap: 16px; }
+.weekly-section.brief { margin-bottom: 0; }
+.weekly-section .brief-head h3 { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.4; }
+.weekly-section .brief-th h4 { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.6; }
+.weekly-section .brief-th p + p, .weekly-section .brief-en p + p { margin-top: 8px; }
+.weekly-section.is-concerning { border-left-color: var(--c-policy); background: linear-gradient(135deg, color-mix(in srgb, var(--c-policy) 12%, var(--surface)) 0%, var(--surface) 55%); }
+.weekly-section.is-watch { border-left-color: var(--c-chips); background: linear-gradient(135deg, color-mix(in srgb, var(--c-chips) 12%, var(--surface)) 0%, var(--surface) 55%); }
+.weekly-section.is-concerning .brief-list li::before { background: var(--c-policy); }
+.weekly-section.is-watch .brief-list li::before { background: var(--c-chips); }
+.weekly-sources { display: grid; gap: 2px; }
+.weekly-section .weekly-links li { display: block; counter-increment: none; line-height: 1.4; }
+.weekly-section .weekly-links li::before { content: none; }
 .weekly-intro-th { margin-bottom: 12px; }
-.weekly-theme { font-size: 11px; font-weight: 600; letter-spacing: .3px; text-transform: uppercase; color: var(--muted); }
-.weekly-links { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; font-size: 12.5px; line-height: 1.4; }
+.weekly-en p + p { margin-top: 8px; }
+.weekly-links { list-style: none; margin: 2px 0 0; padding: 0; display: grid; gap: 4px; font-size: 12.5px; line-height: 1.4; }
 .weekly-links a { color: var(--text-2); text-decoration: underline; text-decoration-color: var(--border); }
 .weekly-links a:hover { color: var(--accent); }
 .weekly-links small { color: var(--muted); }
