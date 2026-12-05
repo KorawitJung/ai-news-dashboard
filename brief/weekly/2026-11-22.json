@@ -1,0 +1,253 @@
+{
+ "week_start": "2026-11-22",
+ "generated": "2026-12-05T23:49:44+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "title_th": "หุ้น AI ถูกเทขาย Nvidia พักส่งชิปให้ไทย และกลโกงด้วย AI ใกล้ตัวขึ้น",
+ "title_en": "AI stocks sell off, Nvidia pauses chip shipments to Thailand, and AI-driven scams get closer",
+ "intro_th": "สัปดาห์นี้ตลาดหุ้น AI ผันผวนแรงแม้ Anthropic เปิดซื้อขายวันแรกคึกคัก เรื่องที่ถูกพูดถึงมากที่สุดคือการกลับมาเป็น CEO ของ Jensen Huang ที่ Nvidia และการที่ Nvidia ระงับส่งเซิร์ฟเวอร์ AI ให้ 4 ประเทศเอเชียรวมไทย ในด้านความเสี่ยง มีทั้งการโจมตีไซเบอร์ที่ใช้ AI กลโกงช่วงเทศกาลช้อปปิ้ง และคดีที่รัฐสหรัฐฯ ฟ้อง SpaceX เรื่อง Grok",
+ "intro_en": "AI stocks swung hard this week even though Anthropic had a lively first trading day. The most covered story was Jensen Huang's return as Nvidia CEO and Nvidia's suspension of AI server shipments to four Asian countries including Thailand. On the risk side were AI-assisted cyberattacks, holiday shopping scams, and US states suing SpaceX over Grok.",
+ "themes": [
+  {
+   "id": "nvidia-chips",
+   "name_th": "เอ็นวิเดียและชิป",
+   "name_en": "Nvidia and chips",
+   "keywords": [
+    "nvidia",
+    "เอ็นวิเดีย",
+    "jensen",
+    "เจนเซน",
+    "huang",
+    "ชิป",
+    "chip",
+    "megaspeed",
+    "data center",
+    "ดาต้าเซ็นเตอร์",
+    "ศูนย์ข้อมูล"
+   ]
+  },
+  {
+   "id": "ai-stocks",
+   "name_th": "หุ้น AI และฟองสบู่",
+   "name_en": "AI stocks and bubble fears",
+   "keywords": [
+    "หุ้น ai",
+    "ai stock",
+    "bubble",
+    "ฟองสบู่",
+    "anthropic ipo",
+    "ipo",
+    "sell-off",
+    "เทขาย",
+    "หุ้นเทค",
+    "semiconductor stocks",
+    "ai trade"
+   ]
+  },
+  {
+   "id": "anthropic-claude",
+   "name_th": "Anthropic และ Claude",
+   "name_en": "Anthropic and Claude",
+   "keywords": [
+    "anthropic",
+    "claude",
+    "openai",
+    "gpt-6",
+    "chatgpt",
+    "codex"
+   ]
+  },
+  {
+   "id": "cyber-scam",
+   "name_th": "ภัยไซเบอร์และสแกม",
+   "name_en": "Cyber threats and scams",
+   "keywords": [
+    "แฮกเกอร์",
+    "hacker",
+    "ไซเบอร์",
+    "cyber",
+    "scam",
+    "สแกม",
+    "deepfake",
+    "ดีปเฟก",
+    "หลอก",
+    "บัญชีม้า",
+    "zero-day",
+    "0-day",
+    "ปลอมเสียง",
+    "identity theft"
+   ]
+  },
+  {
+   "id": "regulation",
+   "name_th": "กฎหมายและการกำกับ AI",
+   "name_en": "AI regulation and lawsuits",
+   "keywords": [
+    "กฎหมาย",
+    "regulat",
+    "lawsuit",
+    "sue ",
+    "sues",
+    "ban ",
+    "ห้าม",
+    "กฎ",
+    "grok",
+    "disclosure rule",
+    "ai law",
+    "killer robots",
+    "ฟ้อง"
+   ]
+  },
+  {
+   "id": "education-work",
+   "name_th": "การศึกษาและแรงงาน",
+   "name_en": "Education and work",
+   "keywords": [
+    "โกงสอบ",
+    "exam",
+    "cheating",
+    "นักเรียน",
+    "มหาวิทยาลัย",
+    "แรงงาน",
+    "ตลาดงาน",
+    "job",
+    "ตำแหน่ง",
+    "ทักษะ",
+    "programmers",
+    "สมัครงาน"
+   ]
+  },
+  {
+   "id": "agents-products",
+   "name_th": "เอเจนต์และผลิตภัณฑ์ AI",
+   "name_en": "AI agents and products",
+   "keywords": [
+    "agent",
+    "เอเจนต์",
+    "claude ship",
+    "ai mode",
+    "vibe-coding",
+    "coding agent",
+    "agentic",
+    "pull request"
+   ]
+  }
+ ],
+ "sections": {
+  "interesting": [
+   {
+    "theme": "anthropic-claude",
+    "title_th": "Anthropic เข้าตลาดหุ้น และเปิดตัว Claude Ship",
+    "body_th": "Anthropic เปิดซื้อขายวันแรกด้วยราคาพุ่งกว่า 34% หลังระดมทุนในการเสนอขายหุ้นครั้งแรกที่มีรายงานว่าสูงสุดเป็นประวัติการณ์ ต่อมาราคาหุ้นลงมาต่ำกว่าราคาไอพีโอ ขณะเดียวกันบริษัทเปิดตัว Claude Ship ให้เอเจนต์ AI ตรวจ แก้ และอนุมัติการเปลี่ยนแปลงโค้ดได้เอง ผู้อ่านไทยที่ลงทุนหรือใช้เครื่องมือเขียนโค้ดควรติดตามทั้งความผันผวนของราคาและความสามารถที่ขยายเข้าสู่ขั้นอนุมัติงาน",
+    "title_en": "Anthropic lists, and launches Claude Ship",
+    "body_en": "Anthropic's first trading day rose more than 34% after what was reported as a record IPO raise, and the shares later fell below the IPO price. The company also launched Claude Ship, which lets AI agents review, fix and approve code changes. Thai readers who invest or use coding tools should watch both the price swings and the move of agents into approval work.",
+    "refs": [
+     48,
+     148,
+     321
+    ]
+   },
+   {
+    "theme": "agents-products",
+    "title_th": "Google Search ดึงข้อมูลส่วนตัวจาก Drive และ Wallet",
+    "body_th": "AI Mode ของ Google Search เชื่อมกับ Drive และ Wallet เพื่อตอบแบบเฉพาะตัวมากขึ้น Google ระบุว่าเป็นการทำให้การค้นหาตรงกับผู้ใช้แต่ละคน ผู้ใช้ในไทยควรตรวจการตั้งค่าว่าอนุญาตให้ AI เข้าถึงข้อมูลใดบ้าง",
+    "title_en": "Google Search AI Mode taps Drive and Wallet",
+    "body_en": "Google Search's AI Mode now connects to Drive and Wallet for more personalized answers, and Google describes it as a search tailored to each user. Users in Thailand should check which data they allow the AI to access.",
+    "refs": [
+     171,
+     189,
+     412
+    ]
+   },
+   {
+    "theme": "education-work",
+    "title_th": "แนวโน้มตลาดแรงงาน: การ์ทเนอร์คาดงานใหม่ แต่ทักษะต้องเปลี่ยน",
+    "body_th": "การ์ทเนอร์คาดว่าอีก 4 ปี AI จะสร้างงาน 10 ล้านตำแหน่ง ขณะที่ Jobsdb ชี้ว่าทักษะแรงงานไทยจ่อเปลี่ยน 39% ตัวเลขทั้งสองมาจากพาดหัวข่าว ผู้ทำงานควรดูว่าทักษะของตนอยู่ฝั่งใด",
+    "title_en": "Labor market: Gartner expects new jobs, but skills must change",
+    "body_en": "Gartner expects AI to create 10 million jobs in four years, while Jobsdb says 39% of Thai workforce skills are set to change. Both figures come from the headlines. Workers should check which side of that change their own skills fall on.",
+    "refs": [
+     742,
+     804
+    ]
+   }
+  ],
+  "concerning": [
+   {
+    "theme": "nvidia-chips",
+    "title_th": "เอ็นวิเดียพักส่งเซิร์ฟเวอร์ AI ให้ 4 ชาติเอเชียรวมไทย",
+    "body_th": "Nvidia ระงับการส่งเซิร์ฟเวอร์ AI ให้ 4 ประเทศในเอเชียรวมไทย หลังสหรัฐฯ คุมเข้มการส่งออก กระทบแผนผลักดันไทยเป็นศูนย์กลางดาต้าเซ็นเตอร์ ที่ รมว.ต่างประเทศระบุว่าจะหารือกับสหรัฐฯ ผู้อ่านไทยที่ทำงานหรือลงทุนในโครงการศูนย์ข้อมูลอาจเจอความล่าช้า",
+    "title_en": "Nvidia pauses AI server shipments to four Asian countries including Thailand",
+    "body_en": "Nvidia suspended AI server shipments to four Asian countries, Thailand among them, after the US tightened export controls. This affects Thailand's plan to become a data center hub, and the foreign minister said he would talk to Washington. Those working or investing in data center projects in Thailand may face delays.",
+    "refs": [
+     623,
+     596,
+     116
+    ]
+   },
+   {
+    "theme": "nvidia-chips",
+    "title_th": "Jensen Huang กลับเป็น CEO ท่ามกลางคำถามด้านธรรมาภิบาล",
+    "body_th": "Nvidia คืนตำแหน่ง Jensen Huang หลังมีรายงานว่าทรัมป์เข้าร่วมประชุมบอร์ด ขณะที่ S&P พิจารณาลดเครดิตของ Nvidia จากความเสี่ยงด้านธรรมาภิบาลและการพึ่งพาตัวบุคคล และกรณี Megaspeed ยังไม่จบ เรื่องนี้ชี้ว่าบริษัทที่เป็นฐานของห่วงโซ่ AI โลกมีความเสี่ยงด้านการบริหาร",
+    "title_en": "Jensen Huang returns as CEO amid governance questions",
+    "body_en": "Nvidia reinstated Jensen Huang after Trump was reported to have joined a board meeting. S&P is considering a credit downgrade over governance and key-man risks, and the Megaspeed matter is unresolved. It shows that the company at the base of the global AI chain carries management risk.",
+    "refs": [
+     208,
+     191,
+     450,
+     157
+    ]
+   },
+   {
+    "theme": "regulation",
+    "title_th": "รัฐสหรัฐฯ ฟ้อง SpaceX เหตุ Grok สร้างภาพโป๊ปลอม",
+    "body_th": "รัฐต่าง ๆ ในสหรัฐฯ ฟ้อง SpaceX เพื่อหยุดไม่ให้ Grok สร้างภาพล่วงละเมิดทางเพศเด็กและภาพโป๊แก้แค้น ซึ่งแสดงว่าความเสียหายจากภาพปลอมเกิดขึ้นจริงแล้ว ไม่ใช่ความเสี่ยงล่วงหน้า",
+    "title_en": "US states sue SpaceX over Grok sexual deepfakes",
+    "body_en": "US states sued SpaceX to stop Grok from generating child sex images and revenge porn. This shows harm from fake imagery is already happening, not a future risk.",
+    "refs": [
+     154,
+     176,
+     241
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "theme": "cyber-scam",
+    "title_th": "แฮกเกอร์ใช้ AI เจาะระบบ และกลโกงดีปเฟกในไทยพุ่ง",
+    "body_th": "ThaiCERT และ Google เตือนว่าแฮกเกอร์ใช้ AI โจมตีเร็วขึ้นและกลโกงแนบเนียนขึ้น ขณะที่มีรายงานดีปเฟกในไทยพุ่ง 44% และ Amazon ระบุว่าเอเจนต์ AI ของแฮกเกอร์พบและใช้ช่องโหว่ 0-day ได้โดยมนุษย์ช่วยน้อย องค์กรควรอัปเดตระบบและทบทวนขั้นตอนยืนยันตัวตน",
+    "title_en": "Hackers use AI; deepfake fraud rises in Thailand",
+    "body_en": "ThaiCERT and Google warn that hackers use AI to attack faster and run more convincing scams. A report puts deepfakes in Thailand up 44%, and Amazon says hackers' AI agents found and exploited a 0-day with little human input. Organizations should patch systems and review identity checks.",
+    "refs": [
+     709,
+     336,
+     414,
+     380
+    ]
+   },
+   {
+    "theme": "cyber-scam",
+    "title_th": "เทศกาลช้อปปิ้ง: ระวังโปรปลอม เสียงปลอม และ HR ปลอม",
+    "body_th": "ช่วง Black Friday มีรายงานว่ากลโกงใช้ดีลปลอมและเสียงโคลน ตำรวจไทยจับแก๊งบัญชีม้าที่ใช้ AI ปลอมเสียงคนสนิทขอยืมเงิน และ Thai PBS เตือน HR ปลอมที่ใช้ AI สร้างตัวตนหลอกเข้ากลุ่มแชต ควรโทรยืนยันกับเจ้าตัวก่อนโอนเงิน",
+    "title_en": "Holiday shopping: fake deals, cloned voices, fake recruiters",
+    "body_en": "Reports say holiday scams use fake deals and cloned voices. Thai police caught a mule-account gang that used AI to fake a friend's voice and ask for money, and Thai PBS warned of fake HR staff using AI-made identities to lure people into chat groups. Call the person to confirm before transferring money.",
+    "refs": [
+     141,
+     160,
+     123
+    ]
+   },
+   {
+    "theme": "ai-stocks",
+    "title_th": "หุ้น AI ผันผวนหนัก: อย่าลงทุนตามกระแส",
+    "body_th": "หุ้น AI ถูกเทขายจนตลาดสหรัฐฯ และเอเชียร่วง บิตคอยน์ลงต่ำสุดในรอบ 2 ปี และ IMF เตือนว่ากระแส AI ดันเงินเฟ้อโลก นักลงทุนไทยควรดูความเสี่ยงของกองทุนหรือหุ้นที่พึ่งธีม AI และเลี่ยงการซื้อเพราะกลัวตกขบวน",
+    "title_en": "AI stocks swing hard: don't chase the trend",
+    "body_en": "AI stocks were sold off, dragging US and Asian markets lower, Bitcoin hit a two-year low, and the IMF warned that the AI boom is lifting global inflation. Thai investors should check the risk in funds and stocks built on the AI theme and avoid buying out of fear of missing out.",
+    "refs": [
+     54,
+     66,
+     283,
+     287
+    ]
+   }
+  ]
+ }
+}
