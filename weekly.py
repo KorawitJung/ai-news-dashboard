@@ -35,6 +35,7 @@ MAX_ITEMS_PER_SECTION = 4
 MAX_LINKS_PER_ITEM = 3
 ARTICLE_LIMITS = {"title_th": 200, "title_en": 200, "intro_th": 4000, "intro_en": 4000}
 ITEM_LIMITS = {"title_th": 200, "body_th": 3000, "title_en": 200, "body_en": 3000}
+MAX_ARTICLE_BYTES = 65536  # the size limit the workflow's guard puts on a pushed article
 THEME_ID_RE = re.compile(r"[a-z0-9-]{1,30}")
 WEEK_FILE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
@@ -367,6 +368,9 @@ def check(week: str) -> int:
                 problems.append(f"sections.{key}[{i}] cites {len(it['refs'])} headlines; the site shows only {MAX_LINKS_PER_ITEM}.")
     problems += [f"{k} is over {n} characters and would be cut."
                  for k, n in ARTICLE_LIMITS.items() if isinstance(article.get(k), str) and len(article[k].strip()) > n]
+    size = (WEEKLY_DIR / f"{week}.json").stat().st_size
+    if size > MAX_ARTICLE_BYTES:
+        problems.append(f"The file is {size:,} bytes; the workflow refuses more than {MAX_ARTICLE_BYTES:,}. Shorten the text.")
     for t in built["themes"]:
         print(f"{t['id']}: daily {t['daily']} total {t['total']} avg {t['avg']} last week avg {t['prev_avg']}")
         if t["total"] < 3:
