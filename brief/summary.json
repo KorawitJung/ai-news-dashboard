@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-05T21:08:41+07:00",
+  "generated": "2026-12-06T06:42:06+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "รายงานชี้ แฮกเกอร์เชื่อมโยงจีนใช้เครื่องมือ AI เจาะระบบหน่วยงานรัฐบาลสหรัฐฯ",
-      "summary_th": "สื่อรายงานว่าแฮกเกอร์ที่เชื่อมโยงกับจีนน่าจะใช้เครื่องมือ AI เจาะระบบหลายหน่วยงานของสหรัฐฯ โดยมีสื่อไทยอ้างรายงานของ New York Times ว่ารวมถึง CIA และ FBI เป็นประเด็นความมั่นคงไซเบอร์ที่ AI ถูกใช้โจมตี",
-      "title_en": "China-linked hackers reportedly breached US agencies using an AI tool",
-      "summary_en": "Reports say China-linked hackers likely breached several US agencies using an AI tool; Thai outlets citing the New York Times say CIA and FBI were among them. It highlights AI being used in cyberattacks.",
+      "title_th": "YouTube ตัดแทร็กเพลง AI ล้วนออกจากการจ่ายรายได้ของแพ็กเกจสมาชิก",
+      "summary_th": "YouTube จะไม่นับเพลงที่สร้างด้วย AI ทั้งหมดในการแบ่งรายได้จากการสมัครสมาชิก แต่ยังไม่ลบเพลงเหล่านี้ออกจากแพลตฟอร์ม และไม่ตัดการหารายได้ทั้งหมด",
+      "title_en": "YouTube cuts 'fully AI' tracks from subscription payouts",
+      "summary_en": "YouTube will stop counting fully AI-generated tracks in subscription payouts, but has not removed them from the platform or fully demonetized them.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch"
+    },
+    {
+      "title_th": "แฮกเกอร์เชื่อมโยงจีนต้องสงสัยบุกหน่วยงานสหรัฐฯ ด้วยเครื่องมือ AI",
+      "summary_th": "รายงานระบุว่าแฮกเกอร์ที่เชื่อมโยงกับจีนน่าจะเจาะระบบหน่วยงานของสหรัฐฯ หลายแห่งโดยใช้เครื่องมือ AI ซึ่งสะท้อนความเสี่ยงด้านความมั่นคงไซเบอร์จาก AI",
+      "title_en": "China-linked hackers suspected of breaching US agencies with an AI tool",
+      "summary_en": "A report says China-linked hackers likely breached several US agencies using an AI tool, highlighting AI-related cybersecurity risk.",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
       "source": "Anadolu Ajansı"
     },
     {
-      "title_th": "บริษัทเทคโนโลยีเตือน ความก้าวหน้าของ AI อาจคุกคามระบบเข้ารหัส",
-      "summary_th": "บริษัทเทคโนโลยีเตือนว่าพัฒนาการของ AI อาจทำให้ระบบเข้ารหัสเสี่ยงมากขึ้น ขณะที่รายงานระบุว่า Google และ Mozilla เร่งปรับระบบเข้ารหัส P-256 เพื่อรับมือภัยคุกคามดังกล่าว",
-      "title_en": "Tech companies warn AI advances could put encryption at risk",
-      "summary_en": "Tech companies warn AI advances could put encryption at risk, and a report says Google and Mozilla are speeding up changes to the P-256 encryption system in response.",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREFrX3d1LVNUYUpXRXUyYU9zQzdqNW9BM2thUVFJM0tVMEtRRkZlaDVZVzlDWEk3NGdGYUs1ZDlKSXo5WGYyRnUzTkJNbG8zLTJfd2VkVjRwTk5zdmZLOFN3bkRTQkd3MVZybm9iRmFGd3paTDNvNXltajBaMlQxOEltTXdDUndOLWNEa1JHSE1nN2hXYVJoaUpzNExFODIwUHYzMm02bm45a0llQlpueTBLZGQzSWlxYjdPalNheGdwdkljVTZfSkJTV0daYW1r?oc=5",
-      "source": "cbs8.com"
+      "title_th": "OpenAI และ Anthropic ชี้ช่องโหว่การเข้ารหัสที่เพิ่งพบ \"ยังไม่เป็นภัยเร่งด่วน\"",
+      "summary_th": "สองบริษัทออกแถลงการณ์ร่วมหลังงานวิจัยล่าสุดทำให้หน่วยงานความมั่นคงของรัฐบาลกลางสหรัฐฯ เกิดความกังวล โดยระบุว่าช่องโหว่ด้านการเข้ารหัสยังไม่ใช่ภัยคุกคามทันที",
+      "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+      "summary_en": "The two companies issued a joint statement after recent research raised alarms at federal security agencies, saying the cryptography vulnerabilities are not an immediate threat.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "บิล เกตส์ เตือนโลกอาจเผชิญภัยไซเบอร์ครั้งใหญ่จาก AI",
-      "summary_th": "บิล เกตส์ เตือนว่าโลกอาจเผชิญภัยไซเบอร์ครั้งใหญ่จาก AI และชี้ว่าสหรัฐฯ กับจีนควรวางมาตรฐานด้านความปลอดภัยร่วมกัน",
-      "title_en": "Bill Gates warns of major AI-driven cyber threats",
-      "summary_en": "Bill Gates warns the world may face a major cyber threat from AI and points to the US and China setting safety standards.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mOV9QRzNtY1N6bGNpYWVobkNrTkNLbUxJbmdOOGJCMUUxX1M5eWFDT2s5eHVKSFN6bXQ0aENBRENQWklaQU5QVGd0YzNXcW9NalZUeG0ySDNjTGFlZkRzeHZXbmdqdm1F?oc=5",
-      "source": "thestandard.co"
+      "title_th": "\"Gods Don't Give Gifts\" ภาพยนตร์ที่ทำด้วย AI เจนเนอเรทีฟเรื่องแรกเข้าฉายในโรง",
+      "summary_th": "รายงานระบุว่า \"Gods Don't Give Gifts\" เป็นภาพยนตร์เรื่องแรกที่สร้างด้วย generative AI และเข้าฉายในโรงภาพยนตร์",
+      "title_en": "\"Gods Don't Give Gifts\" is the first AI film to hit theaters",
+      "summary_en": "Reports say \"Gods Don't Give Gifts\" is the first feature made with generative AI to reach theaters.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRi1HTkJTbUVFUXFnY0xGY3h3VWwyaFd6Q0E5Y3ZySFdJTGx3NFVmQkoyS2VFcUhMbXFrcVZBenZSWmhrTDFxamdkNDFkWEViWjViX0RoUTZOanVRdXNvV2NCc09jZTJSSzFNZzhISkhlYll1M0E2STJHOW1GdzJCMjJLSGhUQ2wxY0ZPX0pDODZ0dWtBVlByMU1iMVhtcm1ROFRKbXYxajFvenhlQUhPWtIBpAFBVV95cUxQMU55UFNRb1pXUUtlbmpSektSRnE2b3l0dk13eGFNQU16MlRtUml2Y2h4T2M1ODVUc1dYWkQxMHFfaU5DMENDYmdJSTl5OVlSb1JMalpndjBJZTU3T19HU1RheDRHWlRtRlVNWGlCTXk4aFRGOFVUbDczNEd1RFNvSVRNQjB6aDRzcEVrdm9WSkpDMnNLN0N1eEVabzJveFhpQTlNTg?oc=5",
+      "source": "vijesti.me"
     },
     {
-      "title_th": "Goldman Sachs: ข้อมูลการจ้างงานเริ่มสะท้อนว่า AI แย่งงานมนุษย์",
-      "summary_th": "Goldman Sachs ระบุว่าข้อมูลการจ้างงานเริ่มมีสัญญาณว่า AI กำลังเข้ามาแทนที่งานของมนุษย์",
-      "title_en": "Goldman Sachs: employment data shows signs of AI taking human jobs",
-      "summary_en": "Goldman Sachs says employment data is starting to show signs of AI taking human jobs.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0RZamFLSzhrYjRoeEhLY184Q3RNUEFMdC0zWWlpcWVJU1NoYkxOOGhNZEtXR09ySFJQV2RXRTdOWENxOVpDWVhtbDhRWGVDYXhKa3dXQ0Noc2p4Q1k0YllwbEg3aHhnYWxBVW11OEQ4THlodUM4QlJFdnhZRjczV2xxQkdjbmtYTGZRLW5haw?oc=5",
-      "source": "Futurism"
-    },
-    {
-      "title_th": "Google DeepMind เปิดซอร์ส 'Science Skills' เชื่อมฐานข้อมูลชีววิทยากว่า 30 แหล่ง",
-      "summary_th": "Google DeepMind เปิดซอร์ส Science Skills ที่เชื่อมฐานข้อมูลชีววิทยากว่า 30 แหล่ง เช่น AlphaFold, UniProt และ PubChem",
-      "title_en": "Google DeepMind open-sources 'Science Skills' linking 30+ biology databases",
-      "summary_en": "Google DeepMind has open-sourced Science Skills, which connects more than 30 biology databases including AlphaFold, UniProt and PubChem.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWEJXbFdQa1NxV0JUcHhka1hqRU1Xd1NKcV9oTTZFM3doek94eE1mWklfelhqRENmNzZHZTQ4MjgxbU82bWxSdjZoTmZsY3lzQUNzb2xtWDZhaVBjZVFuc0V3eThLN0F4amVyTWtHdGZjZEd4Z2c0T014bVNhTDZXVnZKZC0wMVpYcFE?oc=5",
-      "source": "Techsauce"
+      "title_th": "เจนเซน หวง ซีอีโอ Nvidia ตอบ \"จำไม่ได้\" 138 ครั้งในการให้ปากคำปิดลับต่อสภาคองเกรส",
+      "summary_th": "ซีอีโอ Nvidia พูดว่า \"I do not recall\" 138 ครั้ง และ \"I don't know\" 122 ครั้ง ระหว่างให้ปากคำแบบปิดลับต่อสภาคองเกรสสหรัฐฯ",
+      "title_en": "Jensen Huang does not recall",
+      "summary_en": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during closed-door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch"
     }
   ]
 }
