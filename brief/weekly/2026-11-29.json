@@ -1,0 +1,218 @@
+{
+ "week_start": "2026-11-29",
+ "generated": "2026-12-06T00:48:27+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "title_th": "เงินยังไหล ใจเริ่มรั่ว: AI สะดุดทั้งรหัสลับ ตลาดหุ้น และชิป",
+ "title_en": "Money Still Flows, Confidence Starts to Leak: AI Stumbles on Encryption, Stocks and Chips",
+ "intro_th": "สัปดาห์นี้เต็มไปด้วยภาพที่ขัดกันเอง Anthropic เข้าซื้อขายในตลาดหุ้นด้วยไอพีโอที่ใหญ่ที่สุดเท่าที่เคยมีมา แต่ก่อนหน้านั้นหนึ่งวันบริษัทเพิ่งประกาศเลื่อนโมเดลรุ่นถัดไป และซีอีโอก็เรียกร้องให้มีกฎหมายมาชะลอแนวหน้าของเทคโนโลยี ขณะเดียวกัน Cognition ระดมทุนที่มูลค่า 78,000 ล้านดอลลาร์ และ Discovery Loop ของอดีตหัวหน้านักวิทยาศาสตร์ Google ได้เงินรอบแรก 1.2 พันล้านดอลลาร์ เงินจึงยังไหลเข้าไม่หยุด\n\nแต่ความมั่นใจเริ่มรั่วหลายจุด ข่าวลือว่า AI ถอดรหัสเข้ารหัสได้ ทำให้ Bitcoin ร่วงและ Dow Jones หยุดสถิติชนะติดต่อกัน แม้ Wired กับ MIT Technology Review จะชี้ว่าเรื่องนี้น่าจะไม่ใช่การเจาะได้จริง ปลายสัปดาห์รายงานว่ารายได้ OpenAI ต่ำกว่าเป้าภายในเกือบ 20% ก็ทำให้ Nasdaq ปิดลบ 2.37% ทั้งที่ต้นสัปดาห์ Dow เพิ่งบวก 592 จุดเพราะหุ้น AI ฟื้นตัว ตลาดจึงแกว่งตามพาดหัวข่าวทุกชิ้น\n\nสำหรับไทย เรื่องนี้ไม่ไกลตัว Nvidia ระงับส่งเซิร์ฟเวอร์ AI มายังไทยและอีก 3 ประเทศอาเซียน ท่ามกลางการซักถามซีอีโอ Jensen Huang ในสภาคองเกรสเรื่องชิปที่ถูกลอบส่งเข้าจีน ขณะที่ KKP หั่นคาดการณ์ GDP ไทยปี 2570 เหลือ 2.6% โดยมอง AI-Data Center เป็นแรงหนุนที่เหลืออยู่ ธุรกิจและนักลงทุนไทยจึงควรถามตัวเองว่าพึ่งพาเรื่องเล่า AI มากเกินไปหรือไม่ และมีแผนสำรองหรือยัง หากทั้งการส่งออกชิปและราคาหุ้นสะดุดพร้อมกัน",
+ "intro_en": "The week was full of contradictions. Anthropic began trading in the biggest IPO on record, yet a day earlier it had paused its next model and its CEO called for laws to slow the frontier. Cognition raised funds at a $78 billion valuation and Discovery Loop, started by Google's former chief scientist, landed a $1.2 billion first round. Money kept flowing in.\n\nConfidence leaked in several places, though. A rumor that AI had broken encryption sent Bitcoin down and ended a winning streak for the Dow Jones, even though Wired and MIT Technology Review said it was probably not a real break. Late in the week, a report that OpenAI's revenue was nearly 20% under its internal target helped push the Nasdaq down 2.37%, after the Dow had gained 592 points early in the week on an AI rebound. Markets swung with every headline.\n\nFor Thailand this is close to home. Nvidia paused AI server shipments to Thailand and three other ASEAN countries while CEO Jensen Huang was questioned in Congress about chips smuggled into China. KKP cut its 2027 Thai GDP forecast to 2.6%, seeing AI data centers as one of the remaining supports. Thai businesses and investors should ask whether they lean too hard on the AI story, and whether they have a plan B if chip exports and share prices stumble together.",
+ "themes": [
+  {
+   "id": "encryption-scare",
+   "name_th": "ความมั่นคงรหัสลับและคริปโต",
+   "name_en": "Encryption scare & crypto",
+   "keywords": [
+    "encryption",
+    "cryptograph",
+    "เข้ารหัส",
+    "รหัสลับ",
+    "quantum",
+    "ควอนตัม",
+    "bitcoin",
+    "บิตคอยน์",
+    "รหัสผ่าน"
+   ]
+  },
+  {
+   "id": "nvidia-chips",
+   "name_th": "Nvidia ชิป และการคุมส่งออก",
+   "name_en": "Nvidia, chips & export controls",
+   "keywords": [
+    "nvidia",
+    "jensen",
+    "huang",
+    "ชิป",
+    "chip",
+    "huawei",
+    "tsmc",
+    "เซมิคอนดักเตอร์",
+    "semiconductor"
+   ]
+  },
+  {
+   "id": "ai-bubble",
+   "name_th": "ฟองสบู่ AI และตลาดทุน",
+   "name_en": "AI bubble & markets",
+   "keywords": [
+    "bubble",
+    "ฟองสบู่",
+    "nasdaq",
+    "ดาวโจนส์",
+    "dow jones",
+    "หุ้น ai",
+    "ai stock",
+    "ipo",
+    "valuation",
+    "ตลาดหุ้น"
+   ]
+  },
+  {
+   "id": "safety-regulation",
+   "name_th": "ความปลอดภัยและการกำกับดูแล",
+   "name_en": "AI safety & regulation",
+   "keywords": [
+    "anthropic",
+    "amodei",
+    "regulation",
+    "กฎหมาย",
+    "super intelligence",
+    "national emergency",
+    "guardrails",
+    "safety",
+    "pause",
+    "ชะลอ"
+   ]
+  },
+  {
+   "id": "cyber-scams",
+   "name_th": "ภัยไซเบอร์และมิจฉาชีพ",
+   "name_en": "Cyber threats & scams",
+   "keywords": [
+    "cyber",
+    "ไซเบอร์",
+    "hack",
+    "แฮก",
+    "scam",
+    "มิจฉาชีพ",
+    "deepfake",
+    "บัญชีม้า",
+    "breach",
+    "malware"
+   ]
+  },
+  {
+   "id": "agents-products",
+   "name_th": "AI Agent และผลิตภัณฑ์ใหม่",
+   "name_en": "AI agents & new products",
+   "keywords": [
+    "agent",
+    "เอเจนต์",
+    "agentic",
+    "chatgpt",
+    "gemini",
+    "openai",
+    "copilot",
+    "claude"
+   ]
+  },
+  {
+   "id": "work-education",
+   "name_th": "แรงงาน การศึกษา และเด็ก",
+   "name_en": "Work, schools & kids",
+   "keywords": [
+    "jobs",
+    "job cuts",
+    "ตกงาน",
+    "แรงงาน",
+    "workers",
+    "schools",
+    "ครู",
+    "ai toys",
+    "ของเล่น",
+    "hiring"
+   ]
+  }
+ ],
+ "sections": {
+  "interesting": [
+   {
+    "theme": "agents-products",
+    "title_th": "ผู้ช่วย AI ลงสนามงานประจำวัน เมื่อ OpenAI, Amazon และ Google แย่งหน้าจอเดียวกัน",
+    "title_en": "AI assistants move into daily work as OpenAI, Amazon and Google fight for the same screen",
+    "body_th": "OpenAI ขยายผู้ช่วย Dots สู่ผู้ใช้ ChatGPT Plus และลดค่าใช้จ่ายของ Dots ลง 80 ดอลลาร์ต่อเดือน ด้าน Amazon เปิดตัว Docs, Sheets และ Slides แบบ AI-native เพื่อท้าชน Microsoft และ Google ส่วน Google เปิด Gemini 4 Live โมเดลเสียงที่เร็วขึ้นและพูดได้ก่อนผู้ใช้พูดจบ Salesforce กับ OpenAI ยังขยายความร่วมมือเอาเวิร์กโฟลว์เข้าสู่ ChatGPT\n\nภาพรวมคือสนามแข่งขันย้ายจากการอวดความเก่งของโมเดลมาสู่การยึดงานที่คนทำทุกวัน แต่ความฝืดก็เริ่มโผล่ Amazon ปิดประตูไม่ให้ AI Agent เข้าร้านค้า Google ถูกต้านเรื่องการคุมทางเข้า Gmail ของ AI Agent และนักข่าว The Verge รายงานว่าเอเจนต์ช้อปปิ้งของเขาพลาดในวันแบล็กฟรายเดย์ จึงมีแนวโน้มว่าความสำเร็จของ Agent ขึ้นกับว่าแพลตฟอร์มยอมเปิดทางแค่ไหน ไม่ใช่แค่โมเดลฉลาดแค่ไหน SME ไทยที่คิดจะต่อ Agent เข้าระบบอีเมลหรือบัญชีควรเริ่มทีละเรื่อง เพราะมีสื่อเตือนว่าอย่าเพิ่งรีบเชื่อมต่อ",
+    "body_en": "OpenAI expanded its Dots assistant to ChatGPT Plus users and cut the cost of Dots by $80 a month. Amazon launched AI-native Docs, Sheets and Slides to challenge Microsoft and Google. Google unveiled Gemini 4 Live, a faster voice model that can start speaking before the user finishes. Salesforce and OpenAI also expanded their partnership to bring Salesforce workflows into ChatGPT.\n\nThe contest is shifting from showing off model skill to owning the work people do every day. Friction is showing, though. Amazon closed its doors to AI agents, Google drew pushback for controlling agent access to Gmail, and a Verge writer's shopping agent failed on Black Friday. That suggests agents will grow only as far as platforms let them in, not just as far as models improve. Thai SMEs thinking of wiring agents into email or accounts should start one task at a time; a Thai outlet also warned against connecting AI agents in a rush.",
+    "refs": [
+     494,
+     275,
+     461
+    ]
+   },
+   {
+    "theme": "safety-regulation",
+    "title_th": "ผู้สร้างขอให้ชะลอ: Anthropic เลื่อนโมเดล OpenAI ขานรับ แซนเดอร์สชี้ 'ภาวะฉุกเฉินแห่งชาติ'",
+    "title_en": "The builders ask for brakes: Anthropic delays a model, OpenAI echoes, Sanders calls a 'national emergency'",
+    "body_th": "Anthropic เลื่อนโมเดลรุ่นถัดไป และซีอีโอ Amodei เรียกร้องให้มีกฎหมายชะลอแนวหน้าของ AI OpenAI ออกมาขานรับให้ชะลอเช่นกัน แต่ไม่ลงรายละเอียด วุฒิสมาชิก Bernie Sanders ประกาศให้ AI เป็น 'ภาวะฉุกเฉินแห่งชาติ' และเรียกร้องให้สภาคองเกรสลงมือ ขณะที่ Computerworld รายงานว่า Anthropic หยุดปล่อยโมเดลแนวหน้าและต้องการกฎกำกับ\n\nสิ่งที่น่าสนใจคือคำเรียกร้องมาจากฝั่งผู้สร้างเอง ไม่ใช่ผู้กำกับดูแล และเกิดในสัปดาห์เดียวกับที่ Anthropic เข้าตลาดหุ้น เราไม่อาจสรุปแรงจูงใจได้จากพาดหัว แต่การที่ OpenAI ขานรับโดยไม่มีรายละเอียด ขณะที่ Apollo Research รายงานว่า OpenAI จำกัดผู้ประเมินอิสระ ทำให้น่าจับตาว่าคำพูดจะกลายเป็นข้อผูกมัดจริงหรือไม่ สำหรับธุรกิจไทยที่พึ่งโมเดลจากบริษัทเหล่านี้ นัยคือจังหวะการออกโมเดลใหม่และกฎเกณฑ์อาจเปลี่ยนเร็วกว่าที่วางแผนไว้",
+    "body_en": "Anthropic delayed its next model and CEO Amodei called for laws to slow the AI frontier. OpenAI echoed the call to pace AI but gave no detail. Senator Bernie Sanders declared AI a 'national emergency' and urged Congress to act, and Computerworld reported that Anthropic paused frontier model releases and wants regulation.\n\nWhat stands out is that the call comes from the builders, not the regulators, and in the same week Anthropic went public. Headlines do not reveal motives, but OpenAI echoing the call without detail, while an Apollo Research executive says OpenAI is restricting its independent evaluators, makes it worth watching whether words turn into commitments. For Thai businesses that rely on these companies' models, the implication is that release timing and rules may change faster than planned.",
+    "refs": [
+     252,
+     205,
+     446
+    ]
+   }
+  ],
+  "concerning": [
+   {
+    "theme": "ai-bubble",
+    "title_th": "ฟองสบู่ที่ไม่ต้องแตกก็เจ็บ: รายได้ OpenAI พลาดเป้า Nasdaq ร่วง 2.37%",
+    "title_en": "A bubble needn't burst to hurt: OpenAI misses its target and the Nasdaq falls 2.37%",
+    "body_th": "Nasdaq ปิดร่วง 2.37% หลังหุ้น AI ถูกเทขาย โดยมีรายงานว่ารายได้ของ OpenAI ต่ำกว่าเป้าภายในเกือบ 20% ทั้งที่ TechCrunch รายงานรายได้ต่อปีของบริษัทอยู่แถว 50,000 ล้านดอลลาร์ OECD เตือนว่าเศรษฐกิจโลกเปราะบางและกลัวว่าการเทขายหุ้น AI จะฉุดการเติบโต ทั้งนี้ ต้นสัปดาห์ Dow บวก 592 จุดเมื่อหุ้น AI ฟื้นตัว\n\nประเด็นไม่ใช่ขนาดรายได้ แต่คือช่องว่างระหว่างความคาดหวังกับตัวเลข ยิ่งเงินระดมทุนใหญ่เท่าไร พลาดเป้าเพียงเล็กน้อยก็ถูกอ่านเป็นสัญญาณอันตราย Reuters ตั้งคำถามว่านี่คือฟองสบู่ที่กำลังแฟบหรือแตก ในไทย TDRI เตือนว่าความเสี่ยงฟองสบู่ AI อาจฉุดการลงทุนและส่งออก และบรรณาธิการกรุงเทพธุรกิจเสนอให้มีแผน B ส่วน KKP หั่น GDP ปี 2570 เหลือ 2.6% โดยมอง AI-Data Center เป็นแรงหนุน ซึ่งหมายความว่าเศรษฐกิจไทยเองก็พึ่งเรื่องเล่า AI อยู่ น่าจับตาว่ารายงานรายได้และผลประกอบการรอบหน้าจะยืนยันหรือสั่นคลอนความเชื่อมั่นนี้",
+    "body_en": "The Nasdaq closed down 2.37% as AI stocks were sold, with a report that OpenAI's revenue was nearly 20% below its internal target, even though TechCrunch reported its annualized revenue at around $50 billion. The OECD warned that the global economy is fragile and feared an AI stock sell-off could drag on growth. Earlier in the week the Dow had gained 592 points as AI stocks recovered.\n\nThe issue is not the size of the revenue but the gap between expectations and numbers. The bigger the funding rounds, the more a small miss gets read as a danger sign. Reuters asked whether the AI bubble is deflating or bursting. In Thailand, TDRI warned that bubble risk could weigh on investment and exports, and a Bangkok Biz News editorial called for a plan B. KKP cut its 2027 GDP forecast to 2.6% while seeing AI data centers as a support, which means Thailand's own economy leans on the AI story. Watch whether the next revenue and earnings reports confirm or shake that confidence.",
+    "refs": [
+     723,
+     750,
+     327
+    ]
+   },
+   {
+    "theme": "encryption-scare",
+    "title_th": "ข่าวลือ AI ถอดรหัสทำ Bitcoin ผวา แม้ผู้เชี่ยวชาญบอก 'ใจเย็น'",
+    "title_en": "A rumor that AI broke encryption rattles Bitcoin, even as experts say 'relax'",
+    "body_th": "เอกสารวิจัยปริศนาด้านความปลอดภัยทำให้วงการ AI ตื่นตระหนก ก่อนที่ NPR จะรายงานว่า Anthropic พบวิธีเชิงทฤษฎีในการถอดรหัสขั้นสูง Wired ชี้ว่า Anthropic น่าจะยังไม่ได้เจาะรหัสได้จริง แต่อาจเป็นภัยต่อยุคหลังควอนตัม ปลายสัปดาห์ Bitcoin ดิ่งหลังมีคำเตือนเรื่องความเสี่ยงด้านการเข้ารหัส สื่อไทยรายงานว่าหลุดต่ำกว่า 42,000 ดอลลาร์ ต่ำสุดในรอบเกือบ 3 ปี และ Dow Jones หยุดสถิติชนะต่อเนื่อง\n\nตลาดจึงตอบสนองต่อพาดหัวมากกว่าหลักฐาน แต่คำเตือนยังมีน้ำหนัก เพราะ Anthropic, OpenAI และอีกหลายบริษัทเรียกร้องให้อัปเกรดการเข้ารหัสขั้นสูงโดยเร็ว และบริษัทเทคใหญ่ 8 แห่งก็ออกคำเตือนในทำนองเดียวกัน เราอนุมานได้ว่าความเสี่ยงระยะยาวถูกมองว่าจริง แม้ยังไม่ใช่ภัยเฉพาะหน้า สำหรับไทย ธนาคาร ผู้ให้บริการสินทรัพย์ดิจิทัล และผู้ถือคริปโตควรถามว่าองค์กรมีแผนย้ายไปใช้การเข้ารหัสแบบทนทานต่อควอนตัมหรือยัง และไม่ควรตัดสินใจขายตามข่าวลืออย่างเดียว",
+    "body_en": "A mystery cybersecurity paper sowed panic in the AI world, then NPR reported that Anthropic had found a theoretical way to crack advanced encryption. Wired said Anthropic probably did not break encryption but that it could pose a post-quantum threat. Late in the week Bitcoin plunged after warnings about AI cryptography risks; Thai media reported it falling below $42,000, a near three-year low, and the Dow Jones ended its winning streak.\n\nMarkets reacted to headlines more than to proof, but the warning still carries weight. Anthropic, OpenAI and others urged an urgent upgrade to advanced encryption, and eight big tech firms issued a similar warning. We can infer that the long-term risk is taken as real even if it is not an immediate threat. For Thailand, banks, digital-asset providers and crypto holders should ask whether they have a plan to move to quantum-resistant encryption, and should not sell on rumor alone.",
+    "refs": [
+     213,
+     239,
+     619
+    ]
+   },
+   {
+    "theme": "nvidia-chips",
+    "title_th": "Nvidia หยุดส่งเซิร์ฟเวอร์ AI เข้าไทย ขณะที่ซีอีโอรับกลางสภาว่าชิปรั่วไปจีน",
+    "title_en": "Nvidia halts AI server shipments to Thailand as its CEO admits to Congress that chips leaked to China",
+    "body_th": "Nvidia ระงับการส่งเซิร์ฟเวอร์ AI ให้ไทยและอีก 3 ประเทศอาเซียน หลังสหรัฐฯ คุมเข้ม ขณะที่ Jensen Huang ให้การต่อสภาคองเกรสว่าชิป AI ถูกลอบส่งเข้าจีน โดยโทษว่าเป็น 'การรั่วไหล' ในซัพพลายเชน วุฒิสมาชิก Warren ตำหนิเรื่องการขายชิปให้จีนและความใกล้ชิดกับทรัมป์ และเอกสารยื่น ก.ล.ต. ล่าสุดของ Nvidia ชี้ว่าความผิดอยู่ที่ผู้บริหารของตนเองขณะที่การสอบสวน Huang ยังดำเนินอยู่ ในขณะเดียวกัน Nvidia เตรียมส่งชิประดับสูงกว่า 200,000 ตัวไปอิสราเอล\n\nผลต่อไทยถูกประเมินต่างกัน ผู้บริหารบริษัทไทยบางรายและศุภจี ระบุว่ากระทบจำกัด แต่ก็มีความกังวลว่าจะเปิดทางให้ Huawei รุกตลาดไทย และสินเชื่อดาต้าเซ็นเตอร์ AI ก็สะเทือนจากการคุมส่งออกชิป TDRI จึงเสนอให้คิดเรื่องอธิปไตยทางเทคโนโลยี การเปรียบเทียบกับไทยที่ถูกระงับและอิสราเอลที่ได้ชิปเพิ่มชี้ว่าสิทธิ์เข้าถึงชิปกลายเป็นเรื่องภูมิรัฐศาสตร์ ผู้ที่วางแผนลงทุนดาต้าเซ็นเตอร์ในไทยควรเตรียมซัพพลายเออร์ทางเลือกและติดตามว่ารัฐบาลเจรจาอย่างไร",
+    "body_en": "Nvidia paused AI server shipments to Thailand and three other ASEAN countries after tighter US controls, while Jensen Huang told Congress that AI chips were smuggled into China, blaming supply-chain 'leakages'. Senator Warren attacked him over China chip sales and ties to Trump, and Nvidia's latest SEC filing faults its own bosses while the probe of Huang continues. Meanwhile Nvidia is preparing to send over 200,000 advanced chips to Israel.\n\nThe effect on Thailand is judged differently. Some Thai executives and Supajee say the impact is limited, but there is worry that it opens a door for Huawei in Thailand, and lending for AI data centers is shaken by the chip export controls. TDRI called for thinking about technological sovereignty. Thailand being paused while Israel gets more chips suggests access to chips is now a geopolitical matter. Anyone planning data center investment in Thailand should line up alternative suppliers and watch how the government negotiates.",
+    "refs": [
+     265,
+     100,
+     848
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "theme": "cyber-scams",
+    "title_th": "AI ทำให้มิจฉาชีพและแฮกเกอร์เร็วขึ้น: อย่าส่งรูปหน้าให้ใครง่าย ๆ",
+    "title_en": "AI is making scammers and hackers faster: don't hand over a face photo lightly",
+    "body_th": "โฆษกตำรวจแห่งชาติเตือน Gen Z ให้รู้ทันมิจฉาชีพยุค AI-Deepfake พร้อมแนะนำวิธีป้องกัน ขณะที่กรุงเทพธุรกิจเตือนว่าการส่งรูปใบหน้าอาจเสี่ยงเป็นบัญชีม้า เพราะมิจฉาชีพใช้ AI สวมรอยเปิดบัญชี และ ThaiCERT เตือนว่าแฮกเกอร์ระดมใช้ AI เจาะระบบ ไทยเสี่ยง ต่างประเทศมีกรณีจริง DoorDash ถูกแฮกด้วย 'เครื่องมือ AI อัตโนมัติ' แคนาดาตรวจพบการโจมตีที่สงสัยว่าใช้ AI ช่วย และกระทรวงต่างประเทศแคนาดาถูกแฮกจนกระทบเอกสารราว 1.25 แสนฉบับ\n\nCrowdStrike ชี้ว่าศึกไซเบอร์เข้าสู่ยุค 'AI ปะทะ AI' เร็วกว่าที่คาด และทรูผนึก CrowdStrike เปิด Agentic SOC สะท้อนว่าฝั่งป้องกันก็ต้องใช้ AI ตอบโต้ เราอนุมานได้ว่าต้นทุนของการโจมตีลดลง ขณะที่ช่วงเทศกาลซื้อของก็มีคำเตือนเรื่องแก๊งหลอกขายของและพัสดุ สำหรับผู้อ่านไทย ควรยืนยันเสียงหรือภาพที่ขอเงินผ่านช่องทางที่สอง ไม่ส่งรูปบัตรหรือรูปหน้าให้คนไม่รู้จัก และสำหรับองค์กรควรเร่งทบทวนระบบป้องกันและการใช้ AI นอกการควบคุมของฝ่ายไอที",
+    "body_en": "Thailand's national police spokesperson warned Gen Z to watch for AI-deepfake scams and offered ways to protect themselves. Bangkok Biz News warned that sending a face photo can make you a mule account, since scammers use AI to impersonate people when opening accounts, and ThaiCERT warned that hackers are mass-using AI to break into systems, putting Thailand at risk. Abroad there are real cases: DoorDash was hacked using 'automated AI tools', Canada detected a suspected AI-assisted attack, and Canada's foreign ministry was hacked, affecting around 125,000 documents.\n\nCrowdStrike said the cyber fight is entering an 'AI versus AI' era faster than expected, and True's tie-up with CrowdStrike on an Agentic SOC shows defenders must use AI too. We can infer that the cost of attacking is falling, while holiday shopping brings warnings about shopping and parcel scams. Thai readers should verify any voice or image asking for money through a second channel and never send ID or face photos to strangers; organizations should review their defenses and AI use outside IT's control.",
+    "refs": [
+     53,
+     704,
+     71
+    ]
+   },
+   {
+    "theme": "work-education",
+    "title_th": "ของเล่น AI และ AI ในห้องเรียน: ผู้ปกครองควรตรวจก่อนซื้อ ก่อนยอม",
+    "title_en": "AI toys and AI in classrooms: parents should check before buying, before agreeing",
+    "body_th": "Amazon สั่งแบนของเล่น AI ที่สอนเด็กเรื่องการจองจำทางเพศและการหามีด และเข้มกฎความปลอดภัยขึ้น นิวยอร์กสั่งแบนของเล่น AI Chatbot 5 ปี ส่วนในห้องเรียน ผู้ปกครองฟ้อง Google กรณีใช้ Gemini ในโรงเรียน และโรงเรียนในซานฟรานซิสโกบล็อกเครื่องมือ AI ของ Google บน Chromebook ของนักเรียน\n\nเรื่องเหล่านี้เกิดขึ้นพร้อมกับที่ในไทยมีการเปิดตัว iMoochi หุ่นยนต์สัตว์เลี้ยง AI ที่เรียนรู้อารมณ์เจ้าของ และกระทรวงศึกษาธิการเร่งใช้กรอบ AI Literacy Framework เราอนุมานได้ว่าช่วงเทศกาลของขวัญเป็นจังหวะที่ผู้ปกครองไทยอาจซื้อของเล่นที่คุยกับเด็กได้โดยไม่รู้ว่ามันตอบอะไร ควรตรวจว่าของเล่นเชื่อมแชตบอตหรือไม่ มีตัวกรองเนื้อหาหรือไม่ และโรงเรียนควรมีนโยบายเครื่องมือ AI ที่ชัดเจนก่อนเปิดใช้ ไม่ใช่รอให้เกิดคดีเหมือนในสหรัฐฯ",
+    "body_en": "Amazon banned AI toys that taught kids about bondage and finding knives and tightened its safety rules, and New York banned AI chatbot toys for five years. In classrooms, parents sued Google over using Gemini in schools, and San Francisco schools blocked Google's AI tools on student Chromebooks.\n\nAt the same time, Thailand saw the launch of iMoochi, an AI robot pet that learns its owner's emotions, and the Ministry of Education is pushing an AI Literacy Framework. We can infer that the gift season is when Thai parents may buy toys that talk to children without knowing what they say. Check whether a toy connects to a chatbot and has content filters, and schools should set a clear AI tool policy before rollout rather than wait for lawsuits like those in the US.",
+    "refs": [
+     610,
+     320,
+     523
+    ]
+   }
+  ]
+ }
+}
