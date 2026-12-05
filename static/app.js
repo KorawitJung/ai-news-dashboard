@@ -395,16 +395,18 @@ function topicsByDayHtml(w) {
     </figure>`;
 }
 
+// The routine separates paragraphs with a blank line.
+function paragraphs(text) {
+  return text.split(/\n\s*\n/).map((p) => `<p>${escapeHtml(p.trim())}</p>`).join("");
+}
+
 function weeklyItemHtml(it, themes) {
   const theme = themes.find((t) => t.id === it.theme);
   return `
     <li class="weekly-item">
       ${theme ? `<span class="weekly-theme">${escapeHtml(theme.name_en)}</span>` : ""}
-      <div class="weekly-th">
-        <h4 lang="th">${escapeHtml(it.title_th)}</h4>
-        <p lang="th">${escapeHtml(it.body_th)}</p>
-      </div>
-      <div class="weekly-en" lang="en"><strong>${escapeHtml(it.title_en)}</strong><p>${escapeHtml(it.body_en)}</p></div>
+      <div class="weekly-th" lang="th"><h4>${escapeHtml(it.title_th)}</h4>${paragraphs(it.body_th)}</div>
+      <div class="weekly-en" lang="en"><strong>${escapeHtml(it.title_en)}</strong>${paragraphs(it.body_en)}</div>
       <ul class="weekly-links">${it.links.map((l) => `
         <li><a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.title)}</a> <small>${escapeHtml(l.source)}</small></li>`).join("")}
       </ul>
@@ -424,8 +426,8 @@ function renderWeekly() {
       <p class="weekly-range">${escapeHtml(weekRange(w))} · ${plural(w.headline_count, "headline")} from ${plural(w.saved_days.length, "saved day")}</p>
       <h3 lang="th">${escapeHtml(w.title_th)}</h3>
       <p class="weekly-en-title" lang="en">${escapeHtml(w.title_en)}</p>
-      <p lang="th">${escapeHtml(w.intro_th)}</p>
-      <p class="weekly-en" lang="en">${escapeHtml(w.intro_en)}</p>
+      <div class="weekly-intro-th" lang="th">${paragraphs(w.intro_th)}</div>
+      <div class="weekly-en" lang="en">${paragraphs(w.intro_en)}</div>
     </div>
     <div class="viz-grid">${themeTrendHtml(w)}${weekChangeHtml(w)}${topicsByDayHtml(w)}</div>
     <div class="weekly-sections">${WEEKLY_SECTIONS.map(([key, th, en]) => w.sections[key]?.length ? `
