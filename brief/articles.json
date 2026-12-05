@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:15:18+07:00",
+ "generated": "2026-12-05T21:08:06+07:00",
  "articles": [
   {
    "title": "China-linked hackers suspected of breaching US agencies with AI tool",
@@ -10,12 +10,36 @@
    "published": "2026-12-05T09:11:58+00:00"
   },
   {
+   "title": "Neural Network และ Deep Learning คืออะไร ฉบับนักการตลาด เมื่อ AI เก่งขึ้น แต่ลูกค้าต้องไว้ใจได้ด้วย",
+   "source": "การตลาดวันละตอน",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMl9vbENBeDdOYXJ4ZnFqUFlINEoxUG9Mdk9FUEtpRGt6aE9TRjlvVmVOSThmdFFfWmgtcFZLNWZFS3IxY3pTYnNFQjF5T1hnSXpXa2VQbkhWMkpOcFBmZ3JPRzd6YmRSaGxJWlpmLTh5YTlQRkU0NFhWSi1VOUYtVjJWX1lDZTRQTUtkcg?oc=5",
+   "coverage": 2,
+   "published": "2026-12-05T05:57:35+00:00"
+  },
+  {
    "title": "China-linked hackers likely breached several US agencies using artificial intelligence tool: Report",
    "source": "Anadolu Ajansı",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
    "coverage": 2,
    "published": "2026-12-04T23:58:03+00:00"
+  },
+  {
+   "title": "Why Deep Learning Alone Is Not Enough for Artificial Intelligence",
+   "source": "Rebellion Research",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQWlaTmVMX2xiT0JrLTcwWXFjYnV5ZlNZTU5EX2IzdTB4Y05Ud244V0I0a3E1alZ6R0hHSFpKZjBDaXJZZ2pXNlBvME1DZWdtbG5KdHMzUFFCSThOMnJPaTVyU3JQYl9zSGZUSXQtUlVNVldxeXRFeWg2VGpTYndFZEoxYjcxRWFyLXU3N2F1Q3A4YTdUc0dnSnlqeDU4aEtF?oc=5",
+   "coverage": 2,
+   "published": "2026-12-04T18:55:46+00:00"
+  },
+  {
+   "title": "Google DeepMind เปิดซอร์ส ‘Science Skills’ เชื่อมฐานข้อมูลชีววิทยากว่า 30 แหล่ง AlphaFold, UniProt, PubChem ครบ",
+   "source": "Techsauce",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWEJXbFdQa1NxV0JUcHhka1hqRU1Xd1NKcV9oTTZFM3doek94eE1mWklfelhqRENmNzZHZTQ4MjgxbU82bWxSdjZoTmZsY3lzQUNzb2xtWDZhaVBjZVFuc0V3eThLN0F4amVyTWtHdGZjZEd4Z2c0T014bVNhTDZXVnZKZC0wMVpYcFE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T13:31:35+00:00"
   },
   {
    "title": "CPF คว้ารางวัลเวที UN Women ชูความเท่าเทียม ยกระดับโอกาสเรียนรู้และเติบโตในยุค AI | ข่าวหุ้นธุรกิจ",
@@ -58,6 +82,14 @@
    "published": "2026-12-05T12:36:55+00:00"
   },
   {
+   "title": "ยกย่องครูผู้มีผลงานการประยุกต์ใช้ AI อย่างสร้างสรรค์ในด้านการศึกษา",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaHU1MGdiYWExNkFOOGIxM0xicVFVM3ZpNGgyTFM0Q0hkbWdQN3hoTWpzemdGUGdtYUFwUVZLTDdRWE5WTHJtTl94RGhMMmtCSGdkWW1YcFI0M05IMWl5R2FVNFk2RGdKSXJ6UThEZzE0bU5NLXVWd0JuYlo5UmZjM2RILTdUNi03UGhkTURhVFV5bHM?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T12:22:58+00:00"
+  },
+  {
    "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
    "source": "The Motley Fool",
    "summary": "",
@@ -82,6 +114,14 @@
    "published": "2026-12-05T11:34:06+00:00"
   },
   {
+   "title": "AI FOR ALL คัด 5 ทีมสุดท้าย แม้ผู้สมัคร 72% เพิ่งเริ่มใช้ AI",
+   "source": "quasa.io",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlY3Mkdnc1htM3pVbUpCTDB2Zmx0amVhc1JhVEVONTdESF9hTzgxa0xpR3R0T2NpT2k2aUc3Y3U2dnhKdExWOHhHQ0dRb2pHek4ybUZZLVBTbUNXYWI4a2p6OVlFM2JZUGJwYlg2Zl8zWUJ5RVIxYXYwWGFkbGRpZTdVY0M4MjhrNnp2Y1h5MjNROHJfLUJn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T11:23:26+00:00"
+  },
+  {
    "title": "Outages show why artificial intelligence needs discernment | Opinion",
    "source": "Milwaukee Journal Sentinel",
    "summary": "",
@@ -98,12 +138,36 @@
    "published": "2026-12-05T11:00:32+00:00"
   },
   {
+   "title": "Employment Data Now Showing Signs of AI Taking Human Jobs, Goldman Sachs Says",
+   "source": "Futurism",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0RZamFLSzhrYjRoeEhLY184Q3RNUEFMdC0zWWlpcWVJU1NoYkxOOGhNZEtXR09ySFJQV2RXRTdOWENxOVpDWVhtbDhRWGVDYXhKa3dXQ0Noc2p4Q1k0YllwbEg3aHhnYWxBVW11OEQ4THlodUM4QlJFdnhZRjczV2xxQkdjbmtYTGZRLW5haw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T10:51:00+00:00"
+  },
+  {
+   "title": "eBay banned the sale of children's toys with AI chatbots",
+   "source": "Українські Національні Новини (УНН)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZm1YbWNLclloZTJ6S3o4UURsRU55RkdVZkw2U0tqNlh0ZFB3ODBMd3FESjBBa1FUc081OHdmY205R3JLcFpqWjJKbG5BRnNtNzZZa1JZdWExZlVzaVFsOEF2OEwyTHcwdGlGYUhtdkxHR21GS0k1b2lOYUQ3bFVCeDZhR3Noa19aMHc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T10:49:13+00:00"
+  },
+  {
    "title": "ซีพี ออลล์ เปิดเวที “Leader for Teachers” ปลุกพลังครู สร้างอนาคตเด็กไทย",
    "source": "ThaiPublica",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52TmY4WTNCd2lrWjMzQ1diNVFUTnlYaGdTTDY4WWgwYTg0ZldNY2tGMlgtdFVoQlRtRnJJY1RKbUt2VlNGV0VvRWRVbGdudzRaRUVBb3JDYzRFUm9QY2NvaWpsQm9KOUJjVXpSbWtDNUFoa292Vm9OaVZB?oc=5",
    "coverage": 1,
    "published": "2026-12-05T10:32:07+00:00"
+  },
+  {
+   "title": "Who Is Choosing Your Purchases Now? What Black Friday 2026 Revealed About the Power of AI",
+   "source": "entARABI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd3I4TnBualUxM05UR0NtUnV1ZkwtSVp1eWJFd2V2SUxvYjI1eTE0QS1YOVZUZkJrUWtxX2ZBeHJOR2I1Z0U3VnZneTJobG9LdWZ6WXYzQlRWX1VkbUYwakxVWXprLXowTzFzUHQtS2pBQXFUNGFoQVJveDJNWEtHbWJ3ZWU4N2RPR3kwNU1VRXc2VEx0Zm13cUtZVmYxcEF1ZlJPZkdGcUw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T10:15:03+00:00"
   },
   {
    "title": "SET ปิดลบ 10 จุด แรงขาย DELTA-อิเล็กฯถ่วง กังวล AI ชะลอตัว จับตาประชุมเฟด | ข่าวหุ้นธุรกิจ",
@@ -256,70 +320,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qeGNnTjZGTWJHRV9JQkJsOWMtcThZNVJHODRpMS0wYTF0YWY1REhRR0hMbkJfdWtkbzV0eWgwb0lwWTJnWUR6SFhPNEN6TXNRaHc4ZUJheEpxVG5TREljZWlYcFBwaV9uWEM4?oc=5",
    "coverage": 1,
    "published": "2026-12-05T03:13:00+00:00"
-  },
-  {
-   "title": "‘Solidarity AI’ เอไอที่รวมเอาทุกคนเข้าด้วยกัน",
-   "source": "มติชนออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HM0hKMXRpN3dHWmZzck4tVXFyVVVqd1RIY29EMzVZUHhMem12YUJSSGlaUExsems4MzRpb1RPZzFDTEpKSEpDQW5zcEhTb0VVc2NFRF9DQXFxWEJ5NEU5VGRqVVg0UQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T02:40:00+00:00"
-  },
-  {
-   "title": "Bitcoin ดิ่งหลุด $42,000 ต่ำสุดรอบเกือบ 3 ปี! ตลาดผวา AI-ควอนตัมคุกคามความปลอดภัยคริปโทฯ",
-   "source": "efin.finance",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUy1kanJjNVFQRndxUVNFZVhLVTFlWGJ6elhMNEdWRC1TYVNWUEEtWWVjQlFZTHYtYUViV1lLY0pZTWVDS1Q2QThzX2dJVUFXTk5WbzFXcmlWT1l3LVZTNDFUVDBnem8tbnZhTTVzS2Rfem5nc1I4RHVpR2N6TDBIelczY241UzZCb25iUmdRRXFSM3BJZ3laUnNxUlpTV28?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T02:27:34+00:00"
-  },
-  {
-   "title": "ตลาดหุ้นสหรัฐฯ ปิดร่วง! Nasdaq ดิ่ง 2.37% หลังหุ้น AI ถูกเทขาย กังวล Nvidia-OpenAI",
-   "source": "วารสารการเงินธนาคาร",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBLU10eHVELU5kTkVHV211YUhKczVocFhwbUM3Q1V1aW5ESml2RzBna0xMM3N4bnZ2Y1VSY1AzVDJwemxvN2pLdDBxNzJEVkNpYzBRaQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T02:15:51+00:00"
-  },
-  {
-   "title": "ดาวโจนส์ปิดลบ 396 จุด Nvidia นำหุ้น AI ร่วง จ้างงานต่ำกว่าคาด",
-   "source": "Hoonsmart",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YZEplYnV3TXBnMEN0MEF3ZmNFaHpoUnZSVFNaVjlqdDA3QmtKbTN2UXp3dnhNa1U3T2Y2WEJnX0FjcEpNaXRCdFVjVlRmUQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T01:44:43+00:00"
-  },
-  {
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "source": "TechCrunch",
-   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "coverage": 1,
-   "published": "2026-12-05T01:29:08+00:00"
-  },
-  {
-   "title": "OECD เตือนเศรษฐกิจโลกเปราะบาง หวั่นเทขายหุ้น AI ฉุดการเติบโต",
-   "source": "Thansettakij",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81aWJaUU9tMmp6SXpNdlk4cVBKY1JkUEZDem5nTFNCcE84bzRMOUxXZ29heko0ckZzR3I5LTJVWkREeWs4Q0l3NjZpRkU2MGJQeFBhSXNFX2pob1RU?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T01:28:00+00:00"
-  },
-  {
-   "title": "เจาะแผนธุรกิจ KTC ปี 70 ชู AI ขับเคลื่อน ดันยอดใช้บัตรเครดิต-พอร์ตสินเชื่อโต",
-   "source": "posttoday",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52SDU0ZHdxX2FPaFMzTmlnaEF6ZGg4b0F3SWk2bGJVV19DUU9LNGV5eHcxaF9EejdjbXotbUd2ajE0cDZoT0RPT3ludndIa2Z1Q2duMWRnNEx4dDUyeUlUNUNEYw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T01:14:00+00:00"
-  },
-  {
-   "title": "มหาเศรษฐี บิล เกตส์: ปัญญาประดิษฐ์ (AI) เป็นเทคโนโลยีแรกที่สามารถคิดได้เหมือนมนุษย์",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmQxam1Ic0JYcDNnc19SMHB0YmRRQm1BZ2hKRnVoZkZXQnJVUW43eDRrLV95U19ES0dpS3NHTVBBeTJJSVdTcE5CQzduMlZha1N0MEdVdkduQ1BoWkpkS01hR2c5V2ZRTlR6VXNMRHU3QXZwaElHUk15aEIxQXBhSVBnaEN4Yk10NjJIZE1HazY5S2JvekNsRlJFWUhrb2s?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T00:54:59+00:00"
   }
  ],
  "brief_urls": [
