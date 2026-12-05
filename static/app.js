@@ -398,10 +398,12 @@ function topicsByDayHtml(w) {
 function weeklyItemHtml(it, themes) {
   const theme = themes.find((t) => t.id === it.theme);
   return `
-    <li>
+    <li class="weekly-item">
       ${theme ? `<span class="weekly-theme">${escapeHtml(theme.name_en)}</span>` : ""}
-      <h4 lang="th">${escapeHtml(it.title_th)}</h4>
-      <p lang="th">${escapeHtml(it.body_th)}</p>
+      <div class="weekly-th">
+        <h4 lang="th">${escapeHtml(it.title_th)}</h4>
+        <p lang="th">${escapeHtml(it.body_th)}</p>
+      </div>
       <div class="weekly-en" lang="en"><strong>${escapeHtml(it.title_en)}</strong><p>${escapeHtml(it.body_en)}</p></div>
       <ul class="weekly-links">${it.links.map((l) => `
         <li><a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.title)}</a> <small>${escapeHtml(l.source)}</small></li>`).join("")}
