@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-06T06:41:27+07:00",
+ "generated": "2026-12-06T06:42:29+07:00",
  "articles": [
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "source": "The Verge",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "coverage": 2,
+   "published": "2026-12-05T19:49:32+00:00"
+  },
   {
    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
    "source": "TechCrunch",
@@ -42,6 +50,14 @@
    "published": "2026-12-05T09:11:58+00:00"
   },
   {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "source": "OpenAI",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "coverage": 2,
+   "published": "2026-12-05T09:00:00+00:00"
+  },
+  {
    "title": "China-linked hackers likely breached several US agencies using artificial intelligence tool: Report",
    "source": "Anadolu Ajansı",
    "summary": "",
@@ -64,6 +80,14 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VOGJEaXJmd2dOZk9wOVVhYU9jeWo2MHBnOFNWUHBHd3JoWWFFR2lKcVd2Y2dZMGNtZVlVaTFWT1h5OEphSmpTN3BKM09BUS1mMXJUTE1aeHRjcUlXQThjNnVFQ24?oc=5",
    "coverage": 1,
    "published": "2026-12-05T23:08:21+00:00"
+  },
+  {
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "source": "The Verge",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "coverage": 1,
+   "published": "2026-12-05T22:46:47+00:00"
   },
   {
    "title": "AI euphoria is over, but there’s money to be made in the next phase",
@@ -296,37 +320,13 @@
    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
    "coverage": 1,
    "published": "2026-12-05T15:00:00+00:00"
-  },
-  {
-   "title": "อิตาลีแนะเอกชน-ภาครัฐเร่งสำรวจระบบเข้ารหัส รับมือภัยคุกคามจาก AI",
-   "source": "ผู้จัดการออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvdjFYQ3BDcVk0V1lsalV1V2VmeUxYWXZ6aDF1cV9NdVhudkpfNWZfLXhsYzRHQnd0NjI4VFFlaXZEaV9vMld0YTFCVjRiNTBlX3Ztb1BuSE00ODdjSlE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T14:56:00+00:00"
-  },
-  {
-   "title": "New York Times: China-linked hackers used artificial intelligence to break into CIA and FBI",
-   "source": "vijesti.me",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTThIb3B5eVVVNzFZckY3NDVKR2Z4ay1tbXl2R1FySXZ5U19IWlFvS09oelZRejZuVGIybjREdDcxQXpsYmRYWXNUSU8xTDZPUnlEUnloZUhHdTZfNDV5VVdJaU5VekMxQ0trRE8yUmt3aUhMLU93UkdvX05VemNFSWZnM0ZMODhoUXNERVpWVThpTGFEWWVuTlJ2Zjl5aFVLMGt6OGdiMlZRR0RzTDBqUGdLVmR1VjhEczJySXRNU2RwaW00Z2pXRmEwUGR2X1psczlHTtIBxgFBVV95cUxQYm9xLUYyR0M1eXZYdWxMdDZHUzA5SEVsejNKcEVNbWotVGV3bDJDNjlIaGhPWEtNemZLcm9tTFFjRFBlN0xkc3V0SmU1TzhCX0d4QXdBMlR2NzhSWTJQX2VTUHRWWG1GVVpNdHp2SnZMUDd6V3VIQ25jLXF3T2c3eGxWWnA5akZqYUdRY0lHQW1NTGkyYkplMVlQMGJhZ1BFdXAxOTRRUHV6alJyaWdyRTNGRGtRb2xDYmM4Z2NZM1pFNlAySUE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T14:55:03+00:00"
-  },
-  {
-   "title": "ไม่ต้องเลิกใช้ AI เขียนโค้ด แค่ต้องหยุดทำโรงงานปั่น Slop 12 หลักออกแบบ Software Factory วางแผนพอดี ให้ Agent ตรวจงานเอง",
-   "source": "Techsauce",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaWFyZlNwVWdsU3gzaDFaOFd0QlBtNlpHVXhrMjlLcEt4dnBnRVJDZ3A5a2JWcEkwSE5ZMUE5OUxrQmdNc3NRemtEdWZXNGVubS11Y0hfY2c5b0RtSU1TaU9ZeHdzUlhJdVBOeEMtbkU5N24wN3p2R3E5cElEMlYwSExneFFNWXZE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T14:31:23+00:00"
   }
  ],
  "brief_urls": [
+  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
-  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREFrX3d1LVNUYUpXRXUyYU9zQzdqNW9BM2thUVFJM0tVMEtRRkZlaDVZVzlDWEk3NGdGYUs1ZDlKSXo5WGYyRnUzTkJNbG8zLTJfd2VkVjRwTk5zdmZLOFN3bkRTQkd3MVZybm9iRmFGd3paTDNvNXltajBaMlQxOEltTXdDUndOLWNEa1JHSE1nN2hXYVJoaUpzNExFODIwUHYzMm02bm45a0llQlpueTBLZGQzSWlxYjdPalNheGdwdkljVTZfSkJTV0daYW1r?oc=5",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mOV9QRzNtY1N6bGNpYWVobkNrTkNLbUxJbmdOOGJCMUUxX1M5eWFDT2s5eHVKSFN6bXQ0aENBRENQWklaQU5QVGd0YzNXcW9NalZUeG0ySDNjTGFlZkRzeHZXbmdqdm1F?oc=5",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0RZamFLSzhrYjRoeEhLY184Q3RNUEFMdC0zWWlpcWVJU1NoYkxOOGhNZEtXR09ySFJQV2RXRTdOWENxOVpDWVhtbDhRWGVDYXhKa3dXQ0Noc2p4Q1k0YllwbEg3aHhnYWxBVW11OEQ4THlodUM4QlJFdnhZRjczV2xxQkdjbmtYTGZRLW5haw?oc=5",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWEJXbFdQa1NxV0JUcHhka1hqRU1Xd1NKcV9oTTZFM3doek94eE1mWklfelhqRENmNzZHZTQ4MjgxbU82bWxSdjZoTmZsY3lzQUNzb2xtWDZhaVBjZVFuc0V3eThLN0F4amVyTWtHdGZjZEd4Z2c0T014bVNhTDZXVnZKZC0wMVpYcFE?oc=5"
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRi1HTkJTbUVFUXFnY0xGY3h3VWwyaFd6Q0E5Y3ZySFdJTGx3NFVmQkoyS2VFcUhMbXFrcVZBenZSWmhrTDFxamdkNDFkWEViWjViX0RoUTZOanVRdXNvV2NCc09jZTJSSzFNZzhISkhlYll1M0E2STJHOW1GdzJCMjJLSGhUQ2wxY0ZPX0pDODZ0dWtBVlByMU1iMVhtcm1ROFRKbXYxajFvenhlQUhPWtIBpAFBVV95cUxQMU55UFNRb1pXUUtlbmpSektSRnE2b3l0dk13eGFNQU16MlRtUml2Y2h4T2M1ODVUc1dYWkQxMHFfaU5DMENDYmdJSTl5OVlSb1JMalpndjBJZTU3T19HU1RheDRHWlRtRlVNWGlCTXk4aFRGOFVUbDczNEd1RFNvSVRNQjB6aDRzcEVrdm9WSkpDMnNLN0N1eEVabzJveFhpQTlNTg?oc=5",
+  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
  ]
 }
