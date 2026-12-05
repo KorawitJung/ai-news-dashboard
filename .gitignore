@@ -2,4 +2,5 @@
 data/
 site/
 __pycache__/
-.claude/
+.claude/*
+!.claude/settings.json
