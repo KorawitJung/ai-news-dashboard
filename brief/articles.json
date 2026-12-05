@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:19:15+07:00",
+ "generated": "2026-12-05T23:48:36+07:00",
  "articles": [
   {
    "title": "China-linked hackers suspected of breaching US agencies with AI tool",
@@ -34,12 +34,36 @@
    "published": "2026-12-04T18:55:46+00:00"
   },
   {
+   "title": "Jensen Huang does not recall",
+   "source": "TechCrunch",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "coverage": 1,
+   "published": "2026-12-05T16:45:11+00:00"
+  },
+  {
+   "title": "YouTube ends subscription payouts for AI-generated music",
+   "source": "UkrMedia News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NjMV9ZdVloTkE2RlZoLS15Z2licEFxM0NjZWFSbFJhNHZla3dnUUc5RWpZZ3JWa0p2MzVXcG1YMTRQOWxZbm9ZcmRDeFl0alJSMl8zejVQVXJjZHZqaUYyWWEta2d0NEVmcGZ3MkMxaEFYeXFJaFpob1JmZjlVUV9jcVJRMl91NTNHVUowUW1KdE1vRlozZ0MtT2Y?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T16:22:57+00:00"
+  },
+  {
    "title": "Jordan participates in Arab Media and Artificial Intelligence Forum",
    "source": "وكالة الانباء الاردنية",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTDJEQWxPQjR0QkZUOWp1Qk1VWjVmX1B4aG5CakJHWUdyTnhEX3l4cWdGNGtfSDNZallRS3hsbHBrSlZCYW1Gbi1Zc3R6SUhvUVdTQWNQNExzNGI4Z2JZRGkwNmx3d1Z3bVZ1ZEVBUlVZTW9CV1NXaXlUQmNCV3hQMEc0TzduRm5ybjZwUmtNV3BhSzZXVFAyd1Awb0c?oc=5",
    "coverage": 1,
    "published": "2026-12-05T16:03:06+00:00"
+  },
+  {
+   "title": "Artificial intelligence fears cannot be ignored",
+   "source": "Taipei Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nWi1mX25tcFQwMjkwbFI3U0t5Qlh1OTlyWHloZkZOSHRfRURPb2dvdmI3TmxOdEhYVE9GQnNkSkZhb2YwcFlrSktYRmdyZ0dub19hOURLRlRqRUEzLXg1VzlBVGpEdm0zSFFsSkRicWZLNnJveVM4dXByM1ZKQkk?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T16:00:00+00:00"
   },
   {
    "title": "Researchers Develop Physics-Informed AI for Landslide Prediction",
@@ -56,6 +80,14 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTdCemRlRUFQWk1PTkRuc2dZTkM0UzNvUXZ3ZUFVemY5NDVURlVOM0tVWXpxRlpBcElCODVwbXlOQXY0czNRQ1JyeWVzeGl5NDFDU3Ffejg5RlZCSVRqUlhiQzRvOFJMNGIzeENHcGpoZjhWM2cyRElQSTdlY3E3YWQxQVQ?oc=5",
    "coverage": 1,
    "published": "2026-12-05T15:47:17+00:00"
+  },
+  {
+   "title": "ตรวจจับช่องโหว่และควบคุมการเข้าถึง AI อย่างเชิงรุก",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSk5MbVVlZnZ4NlVjQU41cWFXcTBMUzJ3Y0UwcW5DUm02QXBYbGIwemhvcWpfNjkta2RiS0JNWGU3REptbDNXQ3hTMWQ5Q0hqMnZhNV9NYW1ZTjhob1VOUDBwXy1PNVZvVXV4TWNQNnhtMVBpUVpORHhkUjNpVUJMbWNRdF8xamo3eUROdjNGTHE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-05T15:35:37+00:00"
   },
   {
    "title": "\"Gods Don't Give Gifts\" is the first AI film to hit theaters",
@@ -288,38 +320,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd3I4TnBualUxM05UR0NtUnV1ZkwtSVp1eWJFd2V2SUxvYjI1eTE0QS1YOVZUZkJrUWtxX2ZBeHJOR2I1Z0U3VnZneTJobG9LdWZ6WXYzQlRWX1VkbUYwakxVWXprLXowTzFzUHQtS2pBQXFUNGFoQVJveDJNWEtHbWJ3ZWU4N2RPR3kwNU1VRXc2VEx0Zm13cUtZVmYxcEF1ZlJPZkdGcUw?oc=5",
    "coverage": 1,
    "published": "2026-12-05T10:15:03+00:00"
-  },
-  {
-   "title": "SET ปิดลบ 10 จุด แรงขาย DELTA-อิเล็กฯถ่วง กังวล AI ชะลอตัว จับตาประชุมเฟด | ข่าวหุ้นธุรกิจ",
-   "source": "LINE TODAY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpaEkteTBhVTNneU9hYlMyR0xZSDVlT21NYXJMT29leWxSWmxRcTVGVGJrcjRSN19HOV9jd2pMZ3c3OHBya3EtUlFuNW1NLU53THQwTVRB?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T09:54:51+00:00"
-  },
-  {
-   "title": "ภาพไวรัล “บ่อขยะ” พบสร้างจาก AI",
-   "source": "Thai PBS",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JalBVSWhYTzlsVE5ReXNlaXlUbWZsUUd0bEdySTNHaXExWmJWaTNRNldRV1JMVVk2YVA0Vk1BLUJETkc0Q3dZRUFlb3B2TDhzbFVDaUdxa2pyUQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T09:46:01+00:00"
-  },
-  {
-   "title": "Italy urges firms to map encryption systems as AI, quantum threats grow",
-   "source": "The Jerusalem Post",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kVDVXemFyekx0NU43X3ZvR1N5cE5TRzU2WjZKWl83S2N1NnlWY3JnbXk5VGFZQ3dvZFBFSEFYRFJnaE9taTByY0EyNGZaMXdIWmFjMmJ2V2lzaGhUM3BsM0ZaTTNqUlBnbFpfeg?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T09:39:38+00:00"
-  },
-  {
-   "title": "วารสารศาสตร์ในยุค AI: 3 ความท้าทายเพื่อความอยู่รอดสำหรับห้องข่าว",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcm1nVHZfOWlHYW5LVVE0TloyZmNsRkR1bE9PNE0ycVhtTWx5Z0ZFamRwbnpGc3BXT3YwMnBTb0RNYWhPaTEwS3hVNm5rc09EOU5TaDVaZFQzSGVqdTV6NEpvUTNpZnQ0RlZmSmpBdmV4MUVyeElZY3k3NXdPUzV1OGJ2Q3VETTN0cnMtRWNR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-05T09:36:10+00:00"
   }
  ],
  "brief_urls": [
