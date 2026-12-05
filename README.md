@@ -57,6 +57,17 @@ The news and the brief are normally live by about 06:50. The routine can start a
 
 **Evening update.** A second routine, **AI Daily evening brief (TH/EN)**, does the same at 21:00 and is normally live by about 21:10. It only stops early if a brief was already written after 20:55 that day, so the morning brief never blocks it. It prefers stories that weren't in the morning brief. The site heading says *Morning brief* or *Evening brief* depending on when the brief was written.
 
+**Weekly trends.** A third routine, **AI Daily weekly trends (TH/EN)**, runs every Sunday at 09:30 and covers the week from the Sunday before through Saturday. It reads the week from the [news archive](https://korawitjung.github.io/ai-news-archive-site/), which saves every headline of the dashboard each day with that morning's brief. The archive's daily capture lands anywhere from 05:00 to 18:30, so Sunday itself waits for the next week.
+
+| Time | Who | What happens |
+|---|---|---|
+| 09:30 | Claude routine | Stops if this week's article is already published. Otherwise pushes `brief/weekly-request.json` with the week's Sunday. |
+| 09:31 | GitHub workflow | Reads that week and the week before from the archive and commits `brief/weekly/<week>.input.json`. |
+| 09:32 | Claude routine | Reads the week with `python weekly.py digest <week>`. Picks 5 to 8 themes with keywords, writes an intro and items under *Interesting*, *Concerning* and *Watch out*, each citing headlines by number. Checks the file with `python weekly.py check <week>`, then pushes `brief/weekly/<week>.json`. |
+| 09:40 | GitHub workflow | Publishes the site with the article. |
+
+The section sits at the bottom of the main page, with a link to it under the greeting. A week picker shows earlier weeks. The site draws three graphs: each theme's headlines per day, this week against last week, and every headline per day by topic. The routine only supplies the keywords: the site counts which headline titles contain them, so the AI can't make the numbers up.
+
 **Midday refresh.** The workflow also has a GitHub schedule at 11:13. GitHub often starts it later. It only adds newer stories, and the brief stays on the site.
 
 **The brief stays until the next one.** Every run writes a new `brief/articles.json`. It keeps the links of the brief on the site in `brief_urls`, so a later run never hides the brief.
@@ -65,6 +76,7 @@ The news and the brief are normally live by about 06:50. The routine can start a
 
 - *News only:* open the **Actions** tab, pick **Daily AI news**, and click **Run workflow**. On the published site, the refresh button links to this page.
 - *News and brief:* open <https://claude.ai>, go to **Code**, then **Routines**, open **AI Daily morning brief (TH/EN)** or **AI Daily evening brief (TH/EN)**, and click **Run now**. If that brief is already published, the routine does nothing.
+- *Weekly trends:* do the same with **AI Daily weekly trends (TH/EN)**. It writes the most recent full Sunday-to-Saturday week, or does nothing if that week is already published.
 
 **Set it up from scratch.**
 
@@ -83,6 +95,7 @@ Check the site first, then follow the row that matches.
 | The brief is from yesterday, the news is old | The routine didn't run, or its push of `brief/request.json` failed. | Open the routine's latest run under **Code > Routines**. Its last message says what went wrong. Click **Run now** to try again. |
 | The brief is from yesterday, the news is new | The news fetch worked but the routine stopped before writing the brief. The routine waits 15 minutes for news, then gives up. | Read the routine's last message. Then click **Run now**. |
 | Nothing changed at all | The workflow failed, or GitHub Pages didn't publish. | Open the **Actions** tab. A red run shows which step failed. Click **Re-run jobs**. |
+| No new weekly article on Sunday | The weekly routine didn't run, the archive was unreachable, or the routine stopped. | Open the weekly routine's latest run. If the Actions run failed at `python weekly.py export`, the archive site was down: click **Run now** later. |
 | A red run with "A push may change only…" | A push changed a file the routine may not touch, so the workflow refused to build. | Look at that commit. If you made it yourself, that's expected: start a run with **Run workflow**. If you didn't, check who made it. |
 
 The routine also sends a notification to your phone when it gives up, if notifications are on for your Claude account.
@@ -93,7 +106,8 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 
 - **The site escapes news text.** Titles, summaries and sources are shown as plain text, never run as HTML.
 - **The brief is checked before it is shown.** The routine reads news text, so a news item could try to trick it. `app.py` keeps only brief items whose link is one of the day's articles in `brief/articles.json`. It drops items with missing fields, cuts long text, and shows at most five.
-- **The workflow only builds pushes from the routine's two files.** If a push changes any file other than `brief/request.json` and `brief/summary.json`, or either file is over its size limit (1 KB and 64 KB), the run stops before anything is built or published.
+- **The weekly article is checked too.** `weekly.py` keeps only well-formed fields, items that cite a headline number from that week's input, and at most 8 themes and 4 items per heading. It counts the graph numbers itself.
+- **The workflow only builds pushes from the routines' files.** If a push changes any file other than `brief/request.json`, `brief/summary.json`, `brief/weekly-request.json` and `brief/weekly/<date>.json`, or a request file is over 1 KB or another file over 64 KB, the run stops before anything is built or published. The routines can't write the `.input.json` files the workflow makes.
 - **That check has a limit.** A push that edits the workflow file itself runs its own edited workflow, so the check can't stop it. GitHub permissions are the real limit. Install the Claude GitHub App on this repository only. Protect `main` with a ruleset. Turn on two-factor authentication for your GitHub account.
 - **Versions are pinned.** `requirements.txt` lists exact versions of every Python package. Each GitHub Action is pinned to a fixed commit.
 - **The local app only answers on 127.0.0.1.** It rejects requests that use any other host name, and the refresh button needs a JSON request. Another website open in your browser can't use it.
@@ -116,7 +130,9 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 | `news.py` | Feed list, fetching, topic tagging, SQLite storage (`data/news.db`, keeps 30 days) |
 | `app.py` | Flask server, JSON API, morning scheduler, top-story ranking |
 | `update_news.py` | Fetches once and exits (used by Task Scheduler) |
+| `weekly.py` | Weekly trends: reads a week from the news archive (`export`), prints it for the routine (`digest`), checks the routine's article (`check`), and builds the section's data and counts for the site |
 | `export_brief_input.py` | Writes the day's top 40 stories to `brief/articles.json` for the Claude Code routine |
+| `brief/weekly/` | Per week: `<week>.input.json` (the week's headlines from the archive, written by the workflow) and `<week>.json` (the article the weekly routine writes) |
 | `brief/` | `request.json` (the routine's request for fresh news), `articles.json` (the routine's input) and `summary.json` (the Thai + English brief the routine writes, shown above Top stories) |
 | `build_static.py` | Builds the static GitHub Pages copy of the dashboard in `site/` |
 | `.github/workflows/daily.yml` | GitHub Actions run: fetch, export brief input, build, publish. Starts when the routine pushes `brief/request.json` or `brief/summary.json`, and at midday |
