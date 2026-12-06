@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-06T21:08:38+07:00",
+  "generated": "2026-12-07T06:41:37+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "OpenAI และ Anthropic แถลงร่วม พบจุดอ่อนในการเข้ารหัสที่ใช้ปกป้องอินเทอร์เน็ต แต่ไม่ใช่ภัยคุกคามเฉียบพลัน",
-      "summary_th": "ทั้งสองบริษัทระบุว่าแต่ละฝ่ายค้นพบจุดอ่อนในระบบเข้ารหัสที่เป็นฐานความปลอดภัยของอินเทอร์เน็ตแยกกัน แต่ชี้ว่ายังไม่ใช่ภัยคุกคามในทันที",
-      "title_en": "OpenAI and Anthropic say they found 'weaknesses' in internet cryptography, not an immediate threat",
-      "summary_en": "The two companies said they separately identified weaknesses in the cryptography underlying internet security, but that these are not an immediate threat.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title_th": "อย. ขึ้นทะเบียน RAMAAI CXR Solution เครื่องมือแพทย์ AI ที่คนไทยพัฒนา",
+      "summary_th": "อย. ขึ้นทะเบียน RAMAAI CXR Solution เป็นเครื่องมือแพทย์ที่ใช้ AI พัฒนาโดยคนไทย ถือเป็นการนำงานวิจัยด้าน AI ทางการแพทย์สู่ผลิตภัณฑ์จริง",
+      "title_en": "Thai FDA registers Thai-developed AI medical device RAMAAI CXR Solution",
+      "summary_en": "Thailand's FDA has registered RAMAAI CXR Solution, an AI-based medical device developed in Thailand, moving medical AI research into a real product.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DRXBDUlJFYWRrZEwybm5oS25QRUNjREhvbVJXZGY0SHVkRlZ2Ym9NT0FmOXlpTDIyUXJCMVBManB6VndwRWdpT0tnY2EyeWJXbVRVa3k0QjE0dw?oc=5",
+      "source": "สำนัก สารนิเทศ"
+    },
+    {
+      "title_th": "FBI เตือนผู้โจมตีใช้ generative AI ทำการโจมตีไซเบอร์อัตโนมัติ แนะองค์กรใช้ระบบป้องกันอัตโนมัติ",
+      "summary_th": "FBI ระบุว่ามีการใช้ generative AI เพื่อทำให้การโจมตีทางไซเบอร์ต่อเป้าหมายในสหรัฐฯ เป็นระบบอัตโนมัติ และเรียกร้องให้องค์กรใช้การป้องกันแบบอัตโนมัติรับมือ",
+      "title_en": "FBI urges automated defenses against AI-powered cyberattacks",
+      "summary_en": "The FBI warns that generative AI is being used to automate cyberattacks on US targets and urges organizations to adopt automated defenses.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXRSV1EwbkRZTWFXRUpGLUc3SWxqSUJYNEVsQ1NuY0NrWlRoUEljRkp1N25pWEk0OEhpZDhFX0lYM3NySlpnRzdOa0huV28wWExZSmliSWI0U05wdGRYdERnMElsb1k4OUdweHpMXzdUTXc3RkF5RjNHR0NMamVVRVkzU3lhV1hicDJMazBnTGQwazlOVTBpb2U3SmhhRGJsSU5veTBRcWU5dUlU?oc=5",
+      "source": "BleepingComputer"
+    },
+    {
+      "title_th": "Apple อาจเปิด App Store สำหรับ AI agent",
+      "summary_th": "Apple กำลังเร่งพัฒนา Siri ให้เป็นแชตบอต AI เชิง agent เต็มรูปแบบ และเชื่อมกับบริการของบริษัทอื่น โดยมีการคาดการณ์ว่าส่วนขยายจากบุคคลที่สามอาจมีช่องทางเผยแพร่ของตนเอง",
+      "title_en": "Apple could build an App Store for AI agents",
+      "summary_en": "Apple is racing to turn Siri into a fully agentic AI chatbot integrated with third-party services, and speculation is that those extensions could get their own store.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "source": "The Verge"
     },
     {
-      "title_th": "อย.ขึ้นทะเบียน RAMAAI CXR Solution เอไอเครื่องมือแพทย์ฝีมือคนไทย",
-      "summary_th": "สำนักงานคณะกรรมการอาหารและยาขึ้นทะเบียนเครื่องมือแพทย์ AI ที่พัฒนาในไทยตัวนี้สำเร็จ โดยเป็นการนำงานวิจัยไปสู่ผลิตภัณฑ์จริง",
-      "title_en": "Thai FDA registers Thai-made medical AI RAMAAI CXR Solution",
-      "summary_en": "Thailand's FDA has registered the Thai-developed medical AI tool, taking it from research to an actual product.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkU09xaGZWU3g1S2tBd3BwMUZ6UVZGbWlTdzZsYktPeHFINnBTTzZYZTk1bW1BcnJSVXdVeUFwOWJVYVByblZWdjI2YklHTEt0aVF1WE45cHB0U2F0WnFFVXV4RFFFQ0EwUDFN?oc=5",
-      "source": "bangkokbiznews"
+      "title_th": "YouTube ยกเลิกการสร้างรายได้จากเพลงที่สร้างด้วย AI",
+      "summary_th": "YouTube ประกาศไม่ให้สร้างรายได้จากเพลงที่สร้างด้วย AI บนทุกแพลตฟอร์ม หลังจากบริการสตรีมมิงอย่าง Tidal และ Deezer ลบเพลงที่ AI สร้างทั้งหมดเป็นส่วนใหญ่ออกไปแล้ว",
+      "title_en": "YouTube is demonetizing AI music",
+      "summary_en": "YouTube is demonetizing AI-generated music across its platforms, after Tidal and Deezer took steps to remove most fully AI-generated music.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge"
     },
     {
-      "title_th": "Tidal จะลบเพลงที่สร้างด้วย AI 29 ล้านเพลง และห้ามอัปโหลดเพิ่ม",
-      "summary_th": "Tidal เตรียมลบเพลงที่สร้างด้วย AI ราว 29 ล้านเพลงออกจากแพลตฟอร์มและห้ามอัปโหลดในอนาคต เพื่อเอาใจศิลปินและผู้ฟัง",
-      "title_en": "Tidal to scrub 29 million AI-generated songs and ban future uploads",
-      "summary_en": "Tidal will remove about 29 million AI-generated songs and ban future uploads, in an effort to appease artists and listeners.",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "source": "Wired"
-    },
-    {
-      "title_th": "ชาวลอนดอนหลายร้อยคนเดินขบวนเรียกร้องให้รัฐบาลกำกับดูแล AI",
-      "summary_th": "ผู้ชุมนุมหลายร้อยคนในลอนดอนเดินขบวนเรียกร้องให้รัฐบาลออกกฎควบคุมปัญญาประดิษฐ์",
-      "title_en": "Hundreds march in London demanding AI regulation",
-      "summary_en": "Hundreds of people marched in London demanding that the government regulate artificial intelligence.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGQ5U0xjdTNGZ2dId3FUYTJYNWV4bmh1bmxoT0JabkdnYm1yVVdBdDhCWFozZ1IybFJ4MFhmRTZxdEdIY2ZheGdobnV0d3VXMjYwTzhSZEpqUXNITGx3N1RmV1NVRTJyTlBVOHlTMDVpTjVpM25tUFVIVjkzQXZ1eV9UNDVtRlNFWjV4bXptdF9iVWM3SFFCSC1lOWVhZW1XS092UjR6Q3pOR2UtT3Nyek9YbkdkTmhvWncxNEN3YU00ams?oc=5",
-      "source": "A News"
-    },
-    {
-      "title_th": "ผอ. MI6 เตือน AI อาจร้ายแรงถึงขั้นหายนะ หวั่นความขัดแย้งรุนแรงขึ้นในปี 2027",
-      "summary_th": "เบลซ เมเทรเวลี ผู้อำนวยการ MI6 ของอังกฤษ กล่าวที่เวที Doha Forum เมื่อ 5 ธ.ค. เตือนถึงความเสี่ยงจากความก้าวหน้าของ AI และความขัดแย้งที่อาจรุนแรงขึ้นในปี 2027",
-      "title_en": "MI6 chief warns AI could be catastrophic, fears more severe conflict by 2027",
-      "summary_en": "MI6 director Blaise Metreweli, speaking at the Doha Forum on 5 December, warned about the risks of rapid AI progress and of more severe conflict in 2027.",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SYnVMc0xTTXlqWmhNR0ZpWUlaSTRDNGZKM1Rxd3QtRHU4S2FOeXpMVDNUVjFQVWhyMU1uT295OHNUdWl3UVpVSnFQUjJhakd6YWtaRHNrNjZGNE5yeHlXUVgwRk1JSU5jOFV2RjB3?oc=5",
-      "source": "thestandard.co"
+      "title_th": "Anything สตาร์ทอัป vibe coding ปิดบริการสร้างแอปด้วย AI หลังมูลค่าแตะ 100 ล้านดอลลาร์เมื่อปีก่อน",
+      "summary_th": "Anything ปิดเครื่องมือสร้างแอปด้วย AI หลังผ่านมาราว 1 ปีนับจากที่มีมูลค่า 100 ล้านดอลลาร์ และแนะนำให้ลูกค้าย้ายไปใช้ Replit",
+      "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after $100M valuation",
+      "summary_en": "Anything is shutting down its AI app builder a year after reaching a $100M valuation and is recommending customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch"
     }
   ]
 }
