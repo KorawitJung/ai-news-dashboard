@@ -1,22 +1,6 @@
 {
- "generated": "2026-12-06T21:09:16+07:00",
+ "generated": "2026-12-07T06:41:01+07:00",
  "articles": [
-  {
-   "title": "Anthropic, OpenAI find cryptography 'weaknesses' but rule out immediate threat",
-   "source": "Daily Sun",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamJFai13VnVEY09xQ2N5ekthWlNtWWtxcjdIaE92anNHVGxtUUtEUkwwaG43YzFBcDVybDJJQ1dCNGZlQ2o5eEo0azRkMDV3RFlkV1B4UmRIbFA3dVRoMWpneHJiLXJRcWhManA3cmpUV3huTXEwNzlNQlI1SjYzQzdOOUt1NGpIdnVhUUxLVFg4R3l3VXZlWFRsRlJlai1YdDRoajVoREwyS0d3eVZJaEl0TFk?oc=5",
-   "coverage": 3,
-   "published": "2026-12-06T02:49:39+00:00"
-  },
-  {
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "source": "The Verge",
-   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "coverage": 3,
-   "published": "2026-12-05T19:49:32+00:00"
-  },
   {
    "title": "อย.ขึ้นทะเบียน 'AI เครื่องมือแพทย์ไทยทำ' RAMAAI CXR Solution",
    "source": "bangkokbiznews",
@@ -34,52 +18,284 @@
    "published": "2026-12-06T00:35:58+00:00"
   },
   {
-   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-   "source": "Bozeman Daily Chronicle",
+   "title": "ไทยเร่งชิง ‘ขุมทรัพย์อวกาศ‘ ปักหมุด ‘สเปซ อีโคโนมี’ วางเกมดาวเทียม- ท่าอวกาศยาน",
+   "source": "bangkokbiznews",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU0o0R0pTRHBzRzZORWJ6dHE3UDVWNWdKaEgtbFlLS1JsLWxPd1Bsc3Y1dzZWSDdSQ0N6ZHBkckNOV1NxQm1KYnhSbjlyQUZ4WkpTZHJBWm9FTGRBZmIxbTNZYzZ6by1pdW56Y3dOS0VYUzZqUkxGVHpMejg0R2txd2pPTWFNWUd1OWhkd213bUZfVWltUkcweks5TDQwOGVzV3lraFUyV21WZndfRndsejdtYUt6ZkNmNEsxSXItSXNPZzAxNS1JYUtUOHVyYXFqWlo5QUdfcVRlUnlaNndOQzdSTVA4Uy11VjJWUm05eGR5aEVYRFpVanR3Z01YaFpjNGRxZFAwNFlaREZaWUFv?oc=5",
-   "coverage": 2,
-   "published": "2026-12-05T21:25:25+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XU0xGWk9CQ1JQTVN6NWJ1c3FVcVF2Mjd6cGJjMlRyaFlXLTh5Y2VueV9TNWx2dk81QWxTdS1lY2NoaEt1b3czWG9jTEt1WTlFMWUzQUIxcHVxdw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T23:06:00+00:00"
   },
   {
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "title": "Inside Yiwu: How Artificial Intelligence is Transforming the World's Supermarket",
+   "source": "Alwihda Info",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeDFTekl4QnFpdm90MWRIWDhVTGV2WXVmd09Mal9OZE1IZWNIS1hzSkZsZ1Q5R05YU0dDNE81WVVtb2tWMmNyVUw4c0o4dy1qck9FRFBONEJCSzlpVDdKVXcxd25EcmhPM3JIQXp0eEtzZDFOQy1TbFotRzY1MVpNNjR6REluaU05VllwVGFHanlyMktKWElMdHh4WVo5MGxmblBOT1JIUWFrclk?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T22:40:56+00:00"
+  },
+  {
+   "title": "The Interior Ministry is moving forward with plans for an artificial intelligence training program for all civil servants",
+   "source": "Hellasjournal.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYTM3cVBGZUpvUEItb01vb0haMFBSLVdUS056OG5ucXdrcGotazZLTUl2VnV0eFZKdjJkLWFGQkZHU0UzU3M3Mkd0SjcwakFERTZBc2FrUHNnaXpQMzdsQTh5Y0ZoVklBVUd1b2N3SEhsS0xialN4OHlNVUwyU05BZEljdjZVcHdtYWUyWDdySEx3QWxKTW03U1ZRdG5wWnJ5WFVRaER5aUhwUWthbDZpWlJsT20zNDk0YlRYd2NUdUxjYmNrRnZqWm1yZ3JpYmR3WjhPdktHb3c0bE41ck5JNkZCZlVtMVllNFJULQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T22:22:43+00:00"
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
    "source": "TechCrunch",
-   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "coverage": 2,
-   "published": "2026-12-05T20:22:40+00:00"
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "coverage": 1,
+   "published": "2026-12-06T21:42:49+00:00"
   },
   {
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
    "source": "TechCrunch",
-   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "coverage": 2,
-   "published": "2026-12-05T18:51:03+00:00"
+   "summary": "This was probably inevitable.",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "coverage": 1,
+   "published": "2026-12-06T21:03:40+00:00"
   },
   {
-   "title": "YouTube ends subscription payouts for AI-generated music",
+   "title": "NSA พิจารณากำหนดให้ผู้ทำงานด้านการเข้ารหัสลับด้วย AI ที่มีความอ่อนไหวต้องได้รับอนุมัติให้เข้าถึงข้อมูลลับ",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZm1saC1PUVI1ckVIdExFZE1aRlpka2ZNang2RW5yeGd6STNuc0JnVkc3dXN4SWM3TFYwY21kY1dPR0Z5MUhDenl6SG40clZSRVZoZ1V4WnUwQ1BNcG5LN1pQeFBoc1ZnZFQ1dnpZSS1QTHhJNWNxdkE0OEEyaUU0bE1aZ3UzQmFJSXpvOXNIeHM1ZGpFd0lZZA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T20:57:06+00:00"
+  },
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "source": "TechCrunch",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "coverage": 1,
+   "published": "2026-12-06T20:29:22+00:00"
+  },
+  {
+   "title": "Amazon expands generative AI capabilities at re:Invent conference",
+   "source": "SC Media",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEU2cWdObVRzY1JrYkk5QjYzeTJaQWswbVNhYTRiNlQzaGRpdTNFMHJ0by1Rcm9LN09JNGtnVHk2Mk9ZT3V5S2YwNHI1a1lmc3d1RFRfNlJoTE4zdy1VT0VkZW1mNWVWYTBsODdOZ2Q2QXdLRkVfMXlSaHVZZm40eHpUZG12R09IN1RCbjU4N0xfeGE2WEhIUzVB?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T19:32:59+00:00"
+  },
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "source": "The Verge",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "coverage": 1,
+   "published": "2026-12-06T19:11:59+00:00"
+  },
+  {
+   "title": "Artificial Intelligence Is Already Doing Entry-Level Jobs For Wyoming Businesses",
+   "source": "Cowboy State Daily",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUTNJelVLMlJhcFFDb1VHbjdreGFXelJpNmEteWxtbEc0Nm1GLW1yekZmaW5wMnJqTWdoT3h0c3JqcC1tV3FERTNkeUR3c0FSa3BrOTUwOGxJZExfbFhEOURGMXJGYWhFSG5BUWRiSlN6WlB3cXpjWU5Nal9DYm9oWHdXcENaakxzUk05dU9EN2ZzUFoxOW01NGVJSnNtQnJqZEFrcTY0cm5LNGRpSnhYZzlIYkdKai1KcUt6ZHBB?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T19:00:00+00:00"
+  },
+  {
+   "title": "Developer tax breaks | EDITORIAL CARTOON",
+   "source": "Baltimore Sun",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FbzNWdXpGeHpUMmtoS2ZJd0JyS3FPWnUta0FpVUtqUXlSUjF1X2s3eDYwcHNIZVZzTjhtaDlqR0Y0eTR4V2lfT09yTzVEelRqZi1zRlV2MWtyUWgzaXlSOVcxMXNVMC12MF9QTDhyLU03ZWRpLWh2Sg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T18:44:40+00:00"
+  },
+  {
+   "title": "“อรกัญญา” มอง GDP ไทยปี 70 โต 2.7% รับเม็ดเงินลงทุน AI–ดาต้าเซ็นเตอร์ | ข่าวหุ้นธุรกิจ",
+   "source": "LINE TODAY",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QWVN4MVhLZHdnbFVfbzNmWk5YQ0xIUndFcHN1WDBOSHFYV2laU0NOU2FJM05xNDdqNVlvZ283OVo1QldKclBrX0VPUXdLMWhUMGRobkF3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T18:22:23+00:00"
+  },
+  {
+   "title": "ปัญญาประดิษฐ์กำลังเปลี่ยนแปลงโครงสร้างพื้นฐานดิจิทัลของประเทศ",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yek5JaDQ3UFl3ekNsRFc3TGhoazNTbmNsMVFuMHRMZ3ZXZDFmS0pnQVVVV1BFTGJwTEdWcGdLS0xPa21wLU9zZ1JDREdCVGlndGdpZy00QUNxdDZNdUhxN1U0dG5vNnpQaWJMRjJ4bnJ3T1JT?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T18:17:38+00:00"
+  },
+  {
+   "title": "ความเสี่ยงจากปัญญาประดิษฐ์ (AI) กำลังผลักดันให้เกิดการเปลี่ยนแปลงครั้งใหญ่ในด้านความปลอดภัยทางอินเทอร์เน็ต",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGhGeVlzWTJlMm9lOU41dVdyQmN6NWgxWWN3QmlHSVFQTEw2cEEya2xmQ2VFX1J1dEFoSzZHd3J2ZDVrQTd3WmtwbFR0aXh0UzNnNldaV0F0LXBBM2hiVlJrSnZtM0dmR3JNRVdyT1dMOUl0dGRVSWRyTm0tQVpXVg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T18:17:37+00:00"
+  },
+  {
+   "title": "Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now?",
+   "source": "Nasdaq",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHc5SDhBWEZZcVhGTjFNQzBhd3ZFRThxaG1NcEc4NHFXYUVEMGNqa18za3hHMDM2TXhPVHNTajF2V0tpQWFBUUZvQllrdUhRVjRfTlI2UkllSHE4TG1UYWktcGZfVG5YQkZjQ1ZWam9JeTZyRjROS1JDOTVpRnRzNkVvcHJyekdLaU84YWNGeTFqYWNqV0xJYndrUVpsdDEzY1VEeFdFUQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T17:58:00+00:00"
+  },
+  {
+   "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11",
+   "source": "Security Affairs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlphZ3o2NGwtNXBrOVNoWEQ3VXd6QjZzbjU0bDJYSzhyUDZIMjdRRDgyMUFCLV9vUlVhaTdlek56VUlPaFpqbjNvTldXNFJxUkFfS0lNMU93cDdBcl9ackRHWE9NWXFYd1Y4amx6SHprNXFIZ3YxcHctT2JBR19jSzlOSVFaOUM5U0k4ekVIbE04RmRDTEdwMDNRdTXSAaIBQVVfeXFMT005VktKcHpiUHl1NE5uZEJGYVJ6VzJnV014US1ZZ1VLTG1TQjE4RGkxc0kwZmJhSXppblRYdzNOSS1HdlJ5TF9iSzdDTGl4NW1odzVOR3lNZzVlajdCc0RhMG1KbWxnbTRYRHJJcGtMSVZFam5TSnhnbmZUUEw4RWs3T3VXSWRVMHVuUHhZdVY5NEpfOGdhUmRIOXREeFR3ZkRn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T17:45:01+00:00"
+  },
+  {
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "source": "BleepingComputer",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXRSV1EwbkRZTWFXRUpGLUc3SWxqSUJYNEVsQ1NuY0NrWlRoUEljRkp1N25pWEk0OEhpZDhFX0lYM3NySlpnRzdOa0huV28wWExZSmliSWI0U05wdGRYdERnMElsb1k4OUdweHpMXzdUTXc3RkF5RjNHR0NMamVVRVkzU3lhV1hicDJMazBnTGQwazlOVTBpb2U3SmhhRGJsSU5veTBRcWU5dUlU?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T17:23:14+00:00"
+  },
+  {
+   "title": "Israel warns of threat posed by artificial intelligence to encryption systems",
+   "source": "Apa.az",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbURKZHJFb2d4TmRRcUwyUWtFel9qM0ZTc1IweDNsOFc0bWZ6TkpIRVJOcHlxeFpUM25FOHNLc0RTbGtuVDREX1B6bGNrSWhMUjU1S2Q1ZDBzR3N4UDJBMnVKMWItaXludWp6QkVJS1B5QmVmaHRmWnNDMFJYYUp3VTc1OVNVSDZsdWtCTk04b1RnOGxxLTAxWlpEaWhHbnhuRENaVWEtaHI4eUU?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T17:18:00+00:00"
+  },
+  {
+   "title": "การประยุกต์ใช้แพลตฟอร์มดิจิทัลและปัญญาประดิษฐ์ (AI) ในการตรวจสุขภาพชุมชนเป็นครั้งแรก",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbmdFM2gwa1hscGxuU2Y1cEtCanZSRVo1aEZtUUt6QUNqNUpvUHotTXBwX3VKb3Z3MTdSNnZxcmRfZjJ5U2xsTXVHb21xV3RGZFZ2SElwcW5YeTctY2loQWNQakpvTmMyYVEzWVktSTViNGxyM01xWURZdFhNblNmZmFkWWxHTm1xY1F1Z2VCZUVDZmRK?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T17:03:24+00:00"
+  },
+  {
+   "title": "Vatican Commission on Artificial Intelligence in Early Stages of AI Guidelines",
+   "source": "Rome Reports",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJqUktpbDBBM3hSSkVkcFV5ZExOR09HYUM5TEV6N1ZwMUl1UkdzNWVaa1VDb0VrOXhDMGE1dWl3RndoYVFpNWpnM3FWb2IyQ1laenZnamhXNFY0eEswdEdHN05MV3liNDIzLVNhckVISHVPZkYxOGdfMy1tT1pUSWtKY0s0QlM3ZEkycE9RWC1QVjNMSy0xSF9OVW5yTGV5RGxpNzF0YlduaC16Y1RiaHNoVkdGNnZWcm9nQkZn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T17:00:00+00:00"
+  },
+  {
+   "title": "Bill Gates predicts years of weekly major cyberattacks and shatters the illusion of an \"off switch\" for artif",
+   "source": "Наша Ніва",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPSFB5SUhyT2J5R2NsLURuMFVtUzhNNlAzUW5RaWlsUmpNTEdPNHhZUGhrX1VoaTJpdTZwVklsYVE5eno2U2VYVTVJa9IBS0FVX3lxTFBPSFB5SUhyT2J5R2NsLURuMFVtUzhNNlAzUW5RaWlsUmpNTEdPNHhZUGhrX1VoaTJpdTZwVklsYVE5eno2U2VYVTVJaw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T16:35:06+00:00"
+  },
+  {
+   "title": "British intelligence warns of catastrophic risks from artificial intelligence",
    "source": "UkrMedia News",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NjMV9ZdVloTkE2RlZoLS15Z2licEFxM0NjZWFSbFJhNHZla3dnUUc5RWpZZ3JWa0p2MzVXcG1YMTRQOWxZbm9ZcmRDeFl0alJSMl8zejVQVXJjZHZqaUYyWWEta2d0NEVmcGZ3MkMxaEFYeXFJaFpob1JmZjlVUV9jcVJRMl91NTNHVUowUW1KdE1vRlozZ0MtT2Y?oc=5",
-   "coverage": 2,
-   "published": "2026-12-05T16:22:57+00:00"
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlpLMEJKeTRta0NSTG0wRnExbURBUUVGenhWcHdYZU1sUXIycmFsYlFoTW93VUJuVDNkVG9wVDl2SjdjVlFvNk04LV9YOGVib2IxczItNUh6WFFKbFBVS0J6VUVKLW5JMlpEc2FMRHNvV1ZHWC1mWTkxTWZMRDdSOXdQRDFIQzNPSWdab285Tnc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T16:32:48+00:00"
   },
   {
-   "title": "\"Gods Don't Give Gifts\" is the first AI film to hit theaters",
-   "source": "vijesti.me",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRi1HTkJTbUVFUXFnY0xGY3h3VWwyaFd6Q0E5Y3ZySFdJTGx3NFVmQkoyS2VFcUhMbXFrcVZBenZSWmhrTDFxamdkNDFkWEViWjViX0RoUTZOanVRdXNvV2NCc09jZTJSSzFNZzhISkhlYll1M0E2STJHOW1GdzJCMjJLSGhUQ2wxY0ZPX0pDODZ0dWtBVlByMU1iMVhtcm1ROFRKbXYxajFvenhlQUhPWtIBpAFBVV95cUxQMU55UFNRb1pXUUtlbmpSektSRnE2b3l0dk13eGFNQU16MlRtUml2Y2h4T2M1ODVUc1dYWkQxMHFfaU5DMENDYmdJSTl5OVlSb1JMalpndjBJZTU3T19HU1RheDRHWlRtRlVNWGlCTXk4aFRGOFVUbDczNEd1RFNvSVRNQjB6aDRzcEVrdm9WSkpDMnNLN0N1eEVabzJveFhpQTlNTg?oc=5",
-   "coverage": 2,
-   "published": "2026-12-05T15:09:44+00:00"
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "source": "TechCrunch",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "coverage": 1,
+   "published": "2026-12-06T16:32:36+00:00"
   },
   {
-   "title": "Gods Don't Give Gifts: a feature made with generative AI",
-   "source": "KarloBag.eu",
+   "title": "YouTube is demonetizing AI music",
+   "source": "The Verge",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "coverage": 1,
+   "published": "2026-12-06T16:21:15+00:00"
+  },
+  {
+   "title": "Storing data only for short term can cost companies: Seagate report",
+   "source": "Business Standard",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2lDdGhjR0xfREdDNC1OTjVSMUpneDNsemxEMjFsTVJ3VDVwVlliaVc4T1hmWWhFTXpiZmx2eDlwa1dZZVg1NGVWUFRsekFKWXc4QTc1THpuZmg5X2thUnNiZmFoRFlydlNkYm1zNGpYNkgzWm1ENTh6RE1lZlF3Ulhvcnc3MXd6aHhDYVZobndlb3A0WG80a3hDS183SnBoNmRHdFFYZEppb3VsalI3am92QnZoa0RJS2pkUzVLVFZhdw?oc=5",
-   "coverage": 2,
-   "published": "2026-12-05T14:27:18+00:00"
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSFlRM0daUWkxSmZkU242Vk5nY0p6Y25wS1FHcTJ6ZFJsT2JDZFZxT0JYd2t5akw3WnpCUzZFclBqdzF0UFpWbTRhYk81RXN4Y2k1djRTLWZiN2FaNU1aeGh6ckU5dnMySTZDdTd3TURqbjRyOURsZkxFcF9sUmtFMTh1ekhJRnUxNXE2dl9Ia0ltdktYZUhUSmlEY0tJSXVYcEZJSDlTT1I0bTlxYjM4ejFoQTByVFV3Y2ZHLWxiNnExY1hQOENhaHc5TWVhamtMWkFsOW1rcjlILWNObVFLcU5qRHRLUHJSTnNB0gHwAUFVX3lxTE5ZaVpDOURhcml0V0NYQWc1SUV3SWR4c19OaHRIR0kzT01JTnVoWmkzdWJOSXJEUThFczVlSlU0Q1hSQjdrZU5aQU9mdmNIc09CaTlnQWlCemdMMWZZMDZrS202UHBNeHJtUmZFT2ZjT3V0ZVphdVUzZzNnQVlpSFppLUFMQi16WWdsdjFyMUdobkV3a2ZkV1ZNd2xLZThHbzB3ZXVRU1VLeGpPSVVsdUIzQVhxcjNVTmlNUXlFaGlERjFSZmRsRkpCV0NpVEZyUGNlS0xmU2dYVUx6WTRhbWZEb1NKSUFOWmpJVklwRjk5Xw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T16:00:24+00:00"
+  },
+  {
+   "title": "Indian agentic AI firms gain users, chase sustainable revenue models",
+   "source": "Business Standard",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ0w0V0YzNGcwRlliLVZHbS1ZODlLdTQ4QjB0UmpWWVVKS3JEb3VJak5xMkF2QU15ay1TRGpLdFFJdmtqSUtMNHVuakVjNmVUdWJad2JFN0Q1aDVtUVFsaFNSdm14M2tSbW1pY0tvSFMwV0FlRTNOWERMYXpIaHRDTVFaekdRWE1LdWRXTHFlaFJPSTlUd3BrNlltUHJ2UDA2VkhQM1BsdUgwRmRMdE04cklTY0ZsbkxJSkhGbk55SDZMNXdvOTFUU1hfRWQ0djJPaVFWR2loeU1idDRXamxPM1hNcDh6S3lTU2hwetIB8gFBVV95cUxPbGo2NlpzNDl1UU1GamVTWjFtVTFWZXZRWUJKYkt3QjFaWXF2S2RsZmRtOVNudUhFbmROWEE1dkRUM2hycG13WnZjQWtkNndWVWlNMmNzVTRlNm90cnJ5Y3hjYWp0cjlQRHhMdFRfSkNjRUJXSS1kUkFJMXJEM3ZoeWtFbFUza2hseGd4VFNTcXctMDVlSDlKVVYyWjBYbjNCUDZGSVR0b0F2QzQ4QVk1Q0pHRVZPTXJGdzdmdVNQbWVrUE9udnlRRDF3REFWUXlfQXBHYTFneEVQVGRkZTBuZUpleks1Qm9xYTg5dnU3MDByQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T16:00:05+00:00"
+  },
+  {
+   "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+   "source": "Polygon.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzNHpvR1dfcnJHSWgwNG1sRjdCbU5jaElpNlRjS0tDeF9wR0puejkxSUtWeXlOSHpzREwwTmVtblZPTXd2ajEwRGVoYW4zOGxOQS1BRUFkNlF0VlJhdmZsR2xQSmlFSjA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T15:44:42+00:00"
+  },
+  {
+   "title": "Artificial Intelligence at Trade Shows: Reading Interest Before It Becomes a Lead",
+   "source": "Sònia Graupera",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZFRkOUpSR0J4VmJJb2VibkdDeVRGQ2J6aFpQQnYzQzMzZTRpTGhkMnZFV29fNENiaVFrZDltMFU5QzRvalhLS2g2dXBmWEVNWGh3OVF3Ni1NWl83eWF6VHh3TS1FTTcwWVpadGw1R0tyXzF3OXNuRTFadlVDak5BdmpRTWNhalRTckhhb2Q5blpESy1zWk1fczRzSDBTd295ZkhRQXhuTUtyOXhqTVd4b1lNV19hMVo1MXc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T15:42:28+00:00"
+  },
+  {
+   "title": "ถอดรหัส Prompt AI Marketing Attitude Change 10 Prompt เปลี่ยนภาพจำแบรนด์",
+   "source": "การตลาดวันละตอน",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odHdxaDNYZHc2VEZyMnN3T1AtZ3pjNlpmYWFqVk1VX3R5ZnVsMFN4NDc0RmIyN0stWXVkVHVhdTNaV2VXeFZwWTRzZ2NCNHFORWpxQ2pyN09LRjVTRGIzQnBPVllhOWFIYThQY2szNFNnd1ZOQTR6VTZZeXNVdw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T15:23:50+00:00"
+  },
+  {
+   "title": "FBI warns that generative AI is being used to automate cyber‑attacks on US targets",
+   "source": "Digital Watch Observatory",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ibVNYd0w1VTRueWpvUnhJaFc5bzM3RXpUdUZfZ3ZrSjZ2UTBWSklUWjNTa01ORm9NN0twZThPQ1VKM3VscnBObEFtb2VYS3lKYVltY3ozWUxyamZqV0xJZzYyUmVMVXB6QW1XWVZCSlpMWlEwTzhFMVpDODBLSzQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T15:06:14+00:00"
+  },
+  {
+   "title": "Industrial AI as a chance for Europe's technological independence",
+   "source": "Defence24.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWDNURVNRcGt4TThFWnNUa2FwYTBKdHI1c19YOExfZUFjbVQyUnAwLWdQdXM2QXRWUjRoejZVczdzSS1taDN3akJncVlicGtvSTRiaklwaXNQTVlmaVNydUtIYzI5VDUtUFJMSGd6b2UtLXpNZjJENHhScDF0MU9EUm9RaEJlaUloTWVueDZscml2czhXOVd2WEVZMA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T15:00:00+00:00"
+  },
+  {
+   "title": "'ภูมิรัฐศาสตร์-AI' ชี้ชะตาภัยไซเบอร์ปี 70 ไทยเสี่ยงถูกเจาะซัพพลายเชน",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41WC1PSXM2Nmx5cGs4V2RzR3ZZTjFNRjNWZWp5Z2dVLUZ2N2FHZFZhM2RoSXE2RGNyWVRTZ1NPdURpSlp0THFoVEk4Z0hpQUpPYmpNZ2JZSGVKUQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T14:50:00+00:00"
+  },
+  {
+   "title": "Academic Study Examines the Role of Artificial Intelligence in Journalism",
+   "source": "ShiaWaves",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWUdhRkIwWlN5YmNTUTRfRGFIRzQ4dXYyM21sSEZpblcxTFVPN0xWdzlUQXpfc21UTmtpbVRwX2tPbzhGQmk3bFFnZ3d4bmprcTR2d0ljWTNaUi1oOTF5ZlVtdVRSZGNjdnA2dWFvU1lUUG5xeFhuOGFobHU3QXA5dWc4YjdTNEs4eHZrdTBSS2diNXpycnZWN2FMTWJCVTR6R0NkbnQxMkVld0FaQTBzcmVtWHJXeVhHMmx5bFFiblNhenc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T14:45:42+00:00"
+  },
+  {
+   "title": "Gods Don't Give Gifts หนังเรื่องแรกที่สร้างโดย AI ทั้งเรื่อง เริ่มฉายในโรงแล้ว",
+   "source": "Blognone",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WdGkwTDFJQU0xUFJLNjZnakxiOFZZRmNGUVpFaXQ2R0o3WDViVU84ZzNTM1I0Y1RiM19FcXdNMDUyNzQ2RWdvSlBZZnk?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T14:32:27+00:00"
+  },
+  {
+   "title": "Chinese police find AI training data problems at over 60% of firms inspected",
+   "source": "Global Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YUVRORThaVU9TTlE3QnJuSnprckpZdU1fejh5WDJaVnlvaHlieDk4Qno2RUZwbkV3VUN3WWxqRXVDdnI1cF9sZDNvYXFjcDRIRVBTZDUzOVRCMG5WRlpBRzVn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-06T14:03:00+00:00"
   },
   {
    "title": "บริษัท AI ของจีนกำลังเผชิญกับความท้าทายด้านการขาดแคลนชิป",
@@ -98,228 +314,12 @@
    "published": "2026-12-06T13:45:14+00:00"
   },
   {
-   "title": "ตร.ไซเบอร์ รวบหนุ่มใหญ่ภูเก็ตปั่นคลิป AI “กำนันมะโน” ไวรัลกว่า 4.4 แสนวิว เจอหมายเรียกรีบลบทิ้ง รับหวังรายได้ครีเอเตอร์ | สวพ.FM91",
-   "source": "LINE TODAY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2V2RnclplWVByNExfa0w3U0dpdjNUTVE4RXNiUWdBLV9VQ1h5M3ZjUFA1dVJCSnVUZHgyN05WUDZZSFYxMEhpMmZ2a1NFTERsSlVRdFd3?oc=5",
+   "title": "LLM UI smells and how to avoid them",
+   "source": "Hacker News",
+   "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 617 # Comments: 269",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "coverage": 1,
-   "published": "2026-12-06T12:49:33+00:00"
-  },
-  {
-   "title": "Hundreds march in London demanding government regulation of artificial intelligence",
-   "source": "A News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGQ5U0xjdTNGZ2dId3FUYTJYNWV4bmh1bmxoT0JabkdnYm1yVVdBdDhCWFozZ1IybFJ4MFhmRTZxdEdIY2ZheGdobnV0d3VXMjYwTzhSZEpqUXNITGx3N1RmV1NVRTJyTlBVOHlTMDVpTjVpM25tUFVIVjkzQXZ1eV9UNDVtRlNFWjV4bXptdF9iVWM3SFFCSC1lOWVhZW1XS092UjR6Q3pOR2UtT3Nyek9YbkdkTmhvWncxNEN3YU00ams?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T12:44:39+00:00"
-  },
-  {
-   "title": "สาขาวิศวกรรมกำลังเสื่อมความนิยมลงเพราะปัญญาประดิษฐ์หรือไม่?",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00cWhmZzhBVHlMZTFSU0ZaVnJqSWlDa0MtTWVXSWMxRjNRM3g4U3RaaXY2bnVKejR3U2dzT2JKSkdpczBqUWVjSzBKOEdJZ3FvaEFYUGZYcUZScGF0UHJVYXZsdzlPYmtnakRTd1Zhams?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T12:36:07+00:00"
-  },
-  {
-   "title": "US Federal Reserve starts to pursue a 'soft landing' of artificial intelligence",
-   "source": "Global Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13RkZyQm9Cc1FxRWkxd1VvMEdxMTJrNjhZZWFyYldhVGdVbklldWxaWXZVTnZxckNJMkJocjRyS2NaeDVJOEtLall5OGUtWGtCVXlOSE84ZjN0S0hDd0J4bEJR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T12:33:00+00:00"
-  },
-  {
-   "title": "ญี่ปุ่นนำแพลตฟอร์ม AI ที่ใช้ร่วมกันมาใช้กับข้าราชการประมาณ 180,000 คน",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR00tQXNRa2kyZGpVQkhseGFaRm5wRWNONzEyaE1kakhORlJIbnNzTGV4RTFUd2dxQkU4NERtd2tvcElLN3l1R0tWSWNOY3d0NGZIZzk0elEzZ3hZR1RId3A3ZFg3M25oeS1YZV8tcXZVWmZ2YUtqbTdHQVJpN2FEeE1ySG5kX0dpZ1kxVDBDbDRING9Ua3A0alVrQmIyZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T12:20:02+00:00"
-  },
-  {
-   "title": "Russian regiment commander reportedly fired for using AI to fake battlefield gains",
-   "source": "The New Voice of Ukraine",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeVhwb2FSS3p4cFNSem9jMkJzbFM2MkFGT21hbk5xa1dKSVdVUEhfZzRLSThrZmE3bjBVd1ZTZHZIVjc5QXM0VjIzS2NCMlhwenprQVZic0x2ZUhOQWhqaFVrSEJOTWc3YzBtQ0tXb1NYSHBXN1Q3ams4WDNzMDk4MWZhVUxHbGZ1dlI3U3RYaE5jM2xkc0xCVHFSbkFUaE02TE05SUNuM2E3anFtb1R1YjVXdS1neTFPV0HSAa8BQVVfeXFMUGYzWGZHYmxfbko0eXlkWENJdG1OVUdNVjhPTkZoaUFmTHEtV0tQV2lfUWFkNkpDa0Iyc1k2RlV1Sy1aZVVrNmY4dXh3X0xZb2FhQTVHZm9WbzhYajZFQnZQa1JzZ1RzNGxsbm5lR3pYendwRmFZVlFSRzJOTnVBajF2Vzc4a2ZkUXl0NlQyUWluSHNYRTB4UG5yd2FrbHFHQlJGLTZxc19pTFVmOThFWQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T12:19:00+00:00"
-  },
-  {
-   "title": "มหารับประทานงบประมาณ? สนธิชำแหละรัฐบาลสีน้ำเงิน ดับเบิลแป้ก จาก AI Passport ถึงโซลาร์ประชาชน! คุณสนธิ ลิ้มทองกุล เปิดประเด็นผ่านรายการ “คุยทุกเรื่องกับสนธิ” ชำแหละสองโครงการขนาดใหญ่ของรัฐบาลสีน้ำเงิน ตั้งแต่โครงการ TH-AI Passport ของกระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม มาจนถึงโครงการโซลาร์ภาคประชาชน…",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi_wZBVV95cUxNZG1FUjBxOUFodW56SGttYlVUN1V0Nk0zbVlkRzF1cEY2elM0WWRRNkp4OXZLME9ESVM1N0xhOHZSN1ZyUWdzMjZQTW5KRmlxaEE4ZFNldEI3aGV5VzVPUFpJR1VTOUxkdjh5TXMwN1FNUkFFU1QxRnQxaHo3M2h3NDNlMi1Xd01aRVRTbzVramhHM29WV093WWFwUml5cVFzUXEyV3VLeUxsUHRqVWdLdE91d3p0S2dEb2xwY2p4OWVRd29jaGVUSGJSelQwQVlEYkRUVW9JTFdsWUIzLWg0SUtzaVN6Z1NST3JOQnFpcENJVVRueGZOd2hpSnpMak9JLW1hZXFPa3BDMW0zZkpXQjZ4allNNm5weUdWS19hZTdYV2N6czl5bzk2RHR3ZVNsWk1DVzN2SC1vZ1pJRVlzaHFEcTd1YU1EaXgtSWFaRGYtMjJ2TXZEenBLbmZhYURVWkN0QzBUdnROUnZTdzJ1MWp0SHpHXy1ZS3JjODNNQlFjNElxOXF1Z1QyRi0tT21hZm8xa3kwZnpDdmEyTnc5dXExN29ra3V5cFlyRGRoT1dwMWNDVW41d3ZoV0pHbEQ2R1VQbUNaYzdXaFVIcTFEX2c1N2YtTmx6T2prTEhCNDl4V1BWM1J3Rm53b2N4eVFkR3VwQ3V2NFhWeU5sMXlZNnNxOG5jZTFGSFVfZXNBVFZrLUhqeE5wNjNtR3JiNnQyNTRkcEsyZlhkU01IUVFST214OVM4Zm9vYlBNYjNqaDgxNEg4Qk9tTXVSckxRWWFqN0MwaDRsTWREM0VnQ1AtVTlNMVhpZWsxQ2FqcTdWYmxHSThxdG5wZkhvSmVFZXNpY3prMlJpc1puRGJJQ1FpNTdfbEcxSDM5MHZ0TFJfdjFORHpBdElOWUJkU3Q2bXVqOVJYTXZkNlh2THlKeWk3MUJITXU2SVMxWWxpZDVsdjEwSDdZazJfZ2RZcjY4STE1ak1qX3JTelp2RVhoUFV4emVBUzhUMUhaVlBkdFhqeVlpdjEtV0RZZ2JYUkQtUFBSSHR3bVBtOGloM041eGJsQkFBRW9GZXR6REZQNHlOV1JuZmhZRC1qUlFSdTlhMGRQdnhUZTZ4bjJGWFhHR0FwcTFOWW4xamFuSml2SlY1TVdJOVdOc3NhTnU3TlhOYThDS0hHdUhqblE3NFFGLXRz?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T12:00:02+00:00"
-  },
-  {
-   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-   "source": "Wired",
-   "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-   "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-   "coverage": 1,
-   "published": "2026-12-06T12:00:00+00:00"
-  },
-  {
-   "title": "Who Pays for the Journalism Powering Artificial Intelligence?",
-   "source": "POLITIS - To the point",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOW5TVUVHc3pFUlQwR3BsWlAtVmNyQllsV2JSd1ZEeWd2TkFhNEpCVWk1NFZqeWFmZklTaHZMVlpiS3AxZUlDaG1oaGFKMzVHLWVzY1NTcXl1OVJJLTdleVN5ZVQ0UFNQNE5tX1dscXFjcm5ZYTV4eW9DeG5BaWoybExoU0VqdXU4ODV0eE9zODFXTmtrbHMxWTJfWThsNTVXQWFTRU5md0E?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T11:47:05+00:00"
-  },
-  {
-   "title": "ความเสี่ยงจากเครื่องมือจดบันทึกที่ขับเคลื่อนด้วย AI",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zdlNYYzhSN2NHSzZuM0E4aGNJRi1rRUdQaTkzRjZiWXFLWWt5OVlwRC0zWDhaM2tuVUFyYmNXcVplVVlTZFBmaFI5SkdWWVlZaS1LLUkzZ2dubXJBUXVfcm5uSmkwVmZQVkpmOEpVaWQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T11:29:52+00:00"
-  },
-  {
-   "title": "FBI เตือน แฮกเกอร์ใช้ AI ขั้นสูง โจมตีรัฐ-เอกชนทั่วโลก แนะองค์กรเร่งอุดรูรั่วด่วน!",
-   "source": "bangkokbiznews",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qRE9YbThXSDZ3bTMyR2pVdHhoVTJGb18xeFdXUUpRTF9Mc091a1lMQnVMcnpjWVRsVE9pZVlHMlYxcldXbGd3VldzX3kwaVNyekFpN2RwUkFPNU9HRlZyTS1aS1dKSEE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T11:00:00+00:00"
-  },
-  {
-   "title": "Legal Aid turns to AI to help clients after NC lawmakers slash budget",
-   "source": "WRAL",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOURZUDQ2NHotc2xIbFlGaFdyc1ZMbjh4Q2NWVjZZRzlqUEpCQ2tnbjdWZmIwU1UtMXBiU2hBQ2hjeENUT0oyODhJVlpDT1hBYzhReWJ0Y05ac1ctb3J0WHJhMWg2Sk1fUmRpWkRVOXZTbGRZeVk5OUFRQUkyX3Z1MVVXcHJiQkF6VzQ3WDhvbnhXVmpqQ3Y2R3A2dE1aZ1Y2ZEh6Ulp4M1paMmFlSzJ5MzdpcUdEdGRDYkRSYUYyWnItX3Vf?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T10:35:26+00:00"
-  },
-  {
-   "title": "ตร.ไซเบอร์รวบหนุ่มใหญ่ภูเก็ต ใช้ AI ปั่นคลิป กำนันมะโน ยอดวิวทะลุ 4.4 แสน",
-   "source": "LINE TODAY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85THcxa0tZaU1MZ1d2a1Y1ZWRPSllxeEVUOWptMENLNHhGUmt2YjVpMkxRSnRORnJkeE9RZzRFMjFZQzQxQWxfbUxuSG9PTVdnV0sxbjVMeWtKYnQ3ZHdJNGdaWm8xSVFCNUdYQkNKZzNZQmVYX1dBaTQzRnJvZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T10:03:37+00:00"
-  },
-  {
-   "title": "YouTube จ่อตัดรายได้เพลง AI 100% สกัดเพลงขยะ ปกป้องลิขสิทธิ์",
-   "source": "posttoday",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vLU1DUkFNbTkzN3g5X1VnNmg3R3FiT01NbzhtamFmQWRIN1dNUGJvZmRXVVd5a29Ya3VJX0c1amxObDBPM3J2YzVUZGlWOEtHOVlz?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T09:40:00+00:00"
-  },
-  {
-   "title": "BenQ AK900ST และ AK800ST โปรเจกเตอร์ AI Golf รุ่นแรกของโลก",
-   "source": "IAUMReview",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoSURocXJ0SC1kdGxMWm10LWt4OFoxMlRnSHR4Y3BpXzhySXBSd3MwN3EwYWhuY2p5amZsWi1RWGlRWDFGZFV3MFZtQnpUbkRlaGV3VV9kR0pTZ3ZQWjJCT1pTTXBFMWRrMmhqQ3VFMTZnTnhE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T09:15:48+00:00"
-  },
-  {
-   "title": "AI firms reveal what prompted NSA warning about cybersecurity upgrades",
-   "source": "WWNY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONnkxUnY5ZG1ZM2JXUi16SDJnSm10MkM4SE85SmJQQWJBenVtVVZmbUhCbzNGX2NRN09nSVY5RmJoSXhmRGFvRHNuR3FjREFWSk5OMWdra3ZqWnBDaWFHamV3RXJYTHNvbjlpa0pTVExkbHloTk96NDhGc2RKdTFZVnN6UzdRR01lT0IzcHh2MzhHNTBnXy1ON05Od2JySGhCcjNtWWRURHd6U2drZGVreUQxaHN1ZkFHRW1OQ9IBvAFBVV95cUxONnkxUnY5ZG1ZM2JXUi16SDJnSm10MkM4SE85SmJQQWJBenVtVVZmbUhCbzNGX2NRN09nSVY5RmJoSXhmRGFvRHNuR3FjREFWSk5OMWdra3ZqWnBDaWFHamV3RXJYTHNvbjlpa0pTVExkbHloTk96NDhGc2RKdTFZVnN6UzdRR01lT0IzcHh2MzhHNTBnXy1ON05Od2JySGhCcjNtWWRURHd6U2drZGVreUQxaHN1ZkFHRW1OQw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T09:05:00+00:00"
-  },
-  {
-   "title": "Artificial Intelligence: Augmenting humanity, unleashing innovation",
-   "source": "Vanguard News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0lSX1NRLWJTRmZhUTdlUlhnM0JKS185RkRGZDdBVTFtdUtnQkJxczNXU09mUEY3b25wZXlLSFVhN2luRnNPWE1CbzFKTnZWZXczdEFKWWNnMVNHaEZFbW1ndm1LRVd1eEFiWG9mTVVoN1BRMThpdDFCZXNPcXBsREFhMF9OLUFNbmFlR2dEMGF3WkdQWllnZXZCM0phSGxpbTNnT9IBqgFBVV95cUxNSWJYb3NEdDlGOHpwSUQ4ZW45b1pXQ1NFVzVLUEtBekxKc1Y2ZnNSZVJOWC1QWWNEWFVjMU9Bb2xHa1c3d3k2b29tM2J0c0ZmU2ZBekw5bWRtWkNfdHdYVmF6eE8wWkp2Y3FMMVNGVmVEaktiaTRQbGVZb3JGUnlOeURtMkFnYzBJem05ZVdlS2MyTlFtLWhXWTFZdnY2aFVBRmdzblBlZlEyZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T08:50:08+00:00"
-  },
-  {
-   "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
-   "source": "Nasdaq",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0pkcDEzUU9hd1JiUmlSQktSQVViZTBnNmczSWE4Zm5MUWRDOUZRZlFNMUFlRXJkSkxDN3BoOHczU3VPaU5KajRGQlpxd0VuZ2tLTjdrX2hLTHhSTmYwRU5kZVc5MFU3S1ZMU0pxZTZXUVFPcWRXTXpabVhmRU5OYUtRSl95eHdhdGVydGpaVV8tdlgyWHVPQU9xcVY?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T08:50:00+00:00"
-  },
-  {
-   "title": "South Korea to offer uni students free access to paid generative AI tools",
-   "source": "Free Malaysia Today",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWVjSlRLN3h2UWF1Tno0S0V5Ml9mTjlNV1FESkRxRVFMSE5XUnFBR0RvNXBfOFhiT0FlOXZfUjRMQXJEakY2bUhZWm12cjNVLTM1enF3UU80M3NKOGFOcUZDSi1BdDRZUXlmRHVYQ1A1aG14RTZNbzlOSEx1M3QzMnR5dmRjYkRpdGNjYk50NzV2YTY4X3ZHX1c2RERYSHI1NDk1N2xXTGx4T0hHci1YdTA1Ykl6TGNobEpBME1XWGhhekJfM3RLRHNsbEt1dw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T08:14:40+00:00"
-  },
-  {
-   "title": "วันที่ 1 พฤษภาคม 2028 คือวันชี้ชะตาว่าหุ้น AI จะถึงจุดพีคและหมดแรงลงหลังจากนั้นหรือไม่?",
-   "source": "THE BETTER",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UNTZsc1JBYlBOWG1XSE9XQzlfcGl3OTVWMzhMLUloU1FNSlpYaF9UY2VmTmNKV3hhdE1kemdIcHdLWXlkQzJoZi1YcEkyRlR1ODhYY3ZJRQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T08:10:10+00:00"
-  },
-  {
-   "title": "Survey Links Generative AI Uncertainty to Employee AI Anxiety in China",
-   "source": "Bioengineer.org",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmZJVTQySDlPMVNVbm1RTVM2UGltMGZDRTZBTkFUR01kNWliMGdvUjFIQ3loYkE1NmRldnhMMWd0WE5iRDZtbzl6Wnc2OG1OM1RSWTJoMGZlUFhIMzZJbnpfUGNSNm1LckY2M29kSU1qMjhzRlVkNmpEVFhLcWRpbEZOWGdzWGc3Q3lkUHEzNVl4bVgwbGxhbzBINA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T07:58:15+00:00"
-  },
-  {
-   "title": "‘Proportionality,’ or how reality became obsolete",
-   "source": "The Times of Israel",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc2VoaEFVRGFlYkYwVVFqY0g2QjdSOG9SV2JzLWNjem5QRzlyckZreWEwTTAwY1BsNHgxRUJ0OTRFWnFJeF9iSVpuSE9BWG12ZVRESEVSTjZ6ZGh4cTJGemFmbjJ0a1JiRmN3NGpPQTl3NWpWMmRXbkpzZDFTR215azBVYXltZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T07:58:00+00:00"
-  },
-  {
-   "title": "ปัญญาประดิษฐ์กำลังเปลี่ยนแปลงตลาดแรงงาน การฝึกอบรมแรงงานควรปรับตัวอย่างไร?",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR20tcmRfWlhadzNvRjVtdUpDWXNIN3NDM1FMUl8zbVJHRUUtY1l2cFJGMnB1VDR6a2JhaEpTTjR1cXJoYVRaRnlTaVlWUlhlclJLUVd2MXIwU3BZZXAtSzh0V1hzbUhvcC1Wa3NiVDB3ZE1QM1NObVlKRUhkVXpIZGU4Rl9kZjI1NFAtdWVOWUFLczNITVhXWndyY2daNUZH?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T07:25:06+00:00"
-  },
-  {
-   "title": "AI and Automation Are Reshaping Work on Oil Fields",
-   "source": "KarloBag.eu",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFA1cU0zYl9WaFFXTTNueXlnS3phOEtMVklreko1aVpuN0duV3dhX0QzZUNBRzIzTV90cUJ6UTlPd0JLT3drbGZ4OWR4MG5XRHlWb1JvSXppajNTUmpzdXlldTNnOVZpaVBJNmlpeUNCc1h1dUxlWDEwbWlyS09TUXhwcW94ZWFFZG1JeFd0OGVtVVpDalBvS1ZFWDNTeG5LaFc0cWxFaXZIaXBieWZNal9qTFFOMXFvcmg5eA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T06:29:19+00:00"
-  },
-  {
-   "title": "Anthropic - OpenAI ออกแถลงการณ์ร่วม AI รุ่นใหม่เจอจุดอ่อนการเข้ารหัสอินเทอร์เน็ต",
-   "source": "Thai PBS",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfY0V6YTRlMjRkcnNBaUd2Y0d4NUFwX3loNW5yUTNaN0ZlVXhlSWZqZEZlWWh5N2xnUDFDWE9Ba3luTDIzcUVBVElmeFB3M1hMREJTdEwtNndhZmZBRHBQbW9qNWhzNDZZQVRDdjFUZnN6NUtPSHFRTA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T06:17:28+00:00"
-  },
-  {
-   "title": "Is Artificial Intelligence Behind the Latest Cryptocurrency Market Crash?",
-   "source": "South Florida Reporter",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlBJM0locFhHTmdwa0JYRVBEeWRuREZTUnBYNEx6a2pnSFVNRWRwWnJ6S3RPWUc3YjFnNlBZcFBRRHduTVNRbWJfNXBjMGp5NGtpQXJqYm5RYlBnNlc0ZkprWGNvRXJNV1VpbXY0cUkwQXJSQnV3SnY2ZFlncWhfZDE5b1YxWkNZS1JnWXY0V0NENUNoNmxCN0JXRm50b3hDbndncTQ1OWg4dw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T06:09:26+00:00"
-  },
-  {
-   "title": "UPDATE: ผอ. MI6 เตือนภัย AI อาจร้ายแรงถึงขั้นหายนะ หวั่นโลกเผชิญความขัดแย้งรุนแรงขึ้นในปี 2027 เบลซ เมเทรเวลี (Blaise Metreweli) ผู้อำนวยการหน่วยข่าวกรองต่างประเทศของสหราชอาณาจักร (MI6) กล่าวสุนทรพจน์บนเวที Doha Forum ณ ประเทศกาตาร์ ในวันที่5 ธันวาคม โดยเตือนว่า ความก้าวหน้าของ AI อย่างรวดเร็ว AI…",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-wZBVV95cUxOemxNQjVxbGFHSV9vN2l2TThFa1ktTG9pUUFDbGtTVUtnQXY4SElZY2lvQkdDSnJVVjNNR1Y2NExILTk0OHlwS0pxOGZkUTNNOG81OUV5eFNUeENXd29TVUNpWFBFUHZWUXMyaTJsMEJYUERCQ2Mwc2hrYzBpZ0dIWjl6NE40ajNsYnpodWVQbW1iT2diUzRTZFB1V3pud0NWWHhZUUh2ZWo2Q2d1WmtadF9hWkFtNmo0ODhmeFM2NWN4VEp3Q3h1UkJ5ZlhzV1ZWZE9hcVk4QjRQUGpuN3V1LVJ0cERhUS16cVRiTzVTeFFhZ0JFaDBwcjBSaENCVk82UFYyUTRLLXI0RlVNcHBXWlh6dWpBeW1rU290ZDRmQTJiVEhMdEpGZm1vdVVnSWxrYkZ0aEhxNzNOcWlGLXdFSHcxS3RNTVZpeWhpYU5sMExxNVFRNDlNTGxER19YdlptZlg2SnkwUF9XclpVcUU3eWRMcGdzS0k0S19XblVsdE42Tkc5eVZ2VnJSWWViNndKamxVTmRnV3gzaFhoM0hYLWxCUldOT3RKemFLc3FSeEEtSXNPcXJvcko2YmFERC1COXY3Y1hHRTA5LWVpQ0cxa3BpOW10b1NSdVRJZXhsRURBRG5semFseWdBMmxRMUlueEl1YkFJWnd6NWRuVmJ1VmRFLVhDTzFsV2dWXzhYUUk5V25Uek9ycWgxRzJqaVNoMlc3MGZUa2RJZzZGZm5KX3hhTlpZWnZ5RkFFWkVYYUZhdG16eVN2OEZpLXJST2F3STBLamVyZ0ZZa1VPNTV6TU9MdzdGWm42SlB5Rzk3S1h0RXlKTFNkU1lKdjhTS3UzZVR4V3l5RzVRWHRBcWRHSk9YT1d3Y21mR0FiajlCc2VjaC1CTXhIbW5WeDVwMV9uVjl3cFVibTdRZ0hRMmh5bVVzMzJnd2phMWhUemc4WU9fRjQ4bmgyLXlmWjh1d1hRbzczd0FmRE5xejlSSUpydnVjT0ZnOGNxbU1tTE80bU1BOUJzY2Z3eUplSW1aeUxHQm9URHZZU2p0Y2RzbmRmdm9kUjZMaGxJZ1NPQXFRMFdDOUlEczRCS0M2MnZFTW1BQ3BLSlJyYjJmeFAtTkdrZW1oVGdCZk5PZ1hDT0V5RTVzajhwSm1qWEpydHY3OXVaNmtDYm5wTnZQV1E?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T05:42:23+00:00"
-  },
-  {
-   "title": "ผอ. MI6 เตือนภัย AI อาจร้ายแรงถึงขั้นหายนะ หวั่นโลกเผชิญความขัดแย้งรุนแรงขึ้นในปี 2027",
-   "source": "thestandard.co",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SYnVMc0xTTXlqWmhNR0ZpWUlaSTRDNGZKM1Rxd3QtRHU4S2FOeXpMVDNUVjFQVWhyMU1uT295OHNUdWl3UVpVSnFQUjJhakd6YWtaRHNrNjZGNE5yeHlXUVgwRk1JSU5jOFV2RjB3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-06T05:36:44+00:00"
+   "published": "2026-12-06T13:36:11+00:00"
   }
  ],
  "brief_urls": [
