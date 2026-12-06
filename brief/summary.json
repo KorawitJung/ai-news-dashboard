@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-06T06:42:06+07:00",
+  "generated": "2026-12-06T21:08:38+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "YouTube ตัดแทร็กเพลง AI ล้วนออกจากการจ่ายรายได้ของแพ็กเกจสมาชิก",
-      "summary_th": "YouTube จะไม่นับเพลงที่สร้างด้วย AI ทั้งหมดในการแบ่งรายได้จากการสมัครสมาชิก แต่ยังไม่ลบเพลงเหล่านี้ออกจากแพลตฟอร์ม และไม่ตัดการหารายได้ทั้งหมด",
-      "title_en": "YouTube cuts 'fully AI' tracks from subscription payouts",
-      "summary_en": "YouTube will stop counting fully AI-generated tracks in subscription payouts, but has not removed them from the platform or fully demonetized them.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch"
+      "title_th": "OpenAI และ Anthropic แถลงร่วม พบจุดอ่อนในการเข้ารหัสที่ใช้ปกป้องอินเทอร์เน็ต แต่ไม่ใช่ภัยคุกคามเฉียบพลัน",
+      "summary_th": "ทั้งสองบริษัทระบุว่าแต่ละฝ่ายค้นพบจุดอ่อนในระบบเข้ารหัสที่เป็นฐานความปลอดภัยของอินเทอร์เน็ตแยกกัน แต่ชี้ว่ายังไม่ใช่ภัยคุกคามในทันที",
+      "title_en": "OpenAI and Anthropic say they found 'weaknesses' in internet cryptography, not an immediate threat",
+      "summary_en": "The two companies said they separately identified weaknesses in the cryptography underlying internet security, but that these are not an immediate threat.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge"
     },
     {
-      "title_th": "แฮกเกอร์เชื่อมโยงจีนต้องสงสัยบุกหน่วยงานสหรัฐฯ ด้วยเครื่องมือ AI",
-      "summary_th": "รายงานระบุว่าแฮกเกอร์ที่เชื่อมโยงกับจีนน่าจะเจาะระบบหน่วยงานของสหรัฐฯ หลายแห่งโดยใช้เครื่องมือ AI ซึ่งสะท้อนความเสี่ยงด้านความมั่นคงไซเบอร์จาก AI",
-      "title_en": "China-linked hackers suspected of breaching US agencies with an AI tool",
-      "summary_en": "A report says China-linked hackers likely breached several US agencies using an AI tool, highlighting AI-related cybersecurity risk.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
-      "source": "Anadolu Ajansı"
+      "title_th": "อย.ขึ้นทะเบียน RAMAAI CXR Solution เอไอเครื่องมือแพทย์ฝีมือคนไทย",
+      "summary_th": "สำนักงานคณะกรรมการอาหารและยาขึ้นทะเบียนเครื่องมือแพทย์ AI ที่พัฒนาในไทยตัวนี้สำเร็จ โดยเป็นการนำงานวิจัยไปสู่ผลิตภัณฑ์จริง",
+      "title_en": "Thai FDA registers Thai-made medical AI RAMAAI CXR Solution",
+      "summary_en": "Thailand's FDA has registered the Thai-developed medical AI tool, taking it from research to an actual product.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkU09xaGZWU3g1S2tBd3BwMUZ6UVZGbWlTdzZsYktPeHFINnBTTzZYZTk1bW1BcnJSVXdVeUFwOWJVYVByblZWdjI2YklHTEt0aVF1WE45cHB0U2F0WnFFVXV4RFFFQ0EwUDFN?oc=5",
+      "source": "bangkokbiznews"
     },
     {
-      "title_th": "OpenAI และ Anthropic ชี้ช่องโหว่การเข้ารหัสที่เพิ่งพบ \"ยังไม่เป็นภัยเร่งด่วน\"",
-      "summary_th": "สองบริษัทออกแถลงการณ์ร่วมหลังงานวิจัยล่าสุดทำให้หน่วยงานความมั่นคงของรัฐบาลกลางสหรัฐฯ เกิดความกังวล โดยระบุว่าช่องโหว่ด้านการเข้ารหัสยังไม่ใช่ภัยคุกคามทันที",
-      "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
-      "summary_en": "The two companies issued a joint statement after recent research raised alarms at federal security agencies, saying the cryptography vulnerabilities are not an immediate threat.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch"
+      "title_th": "Tidal จะลบเพลงที่สร้างด้วย AI 29 ล้านเพลง และห้ามอัปโหลดเพิ่ม",
+      "summary_th": "Tidal เตรียมลบเพลงที่สร้างด้วย AI ราว 29 ล้านเพลงออกจากแพลตฟอร์มและห้ามอัปโหลดในอนาคต เพื่อเอาใจศิลปินและผู้ฟัง",
+      "title_en": "Tidal to scrub 29 million AI-generated songs and ban future uploads",
+      "summary_en": "Tidal will remove about 29 million AI-generated songs and ban future uploads, in an effort to appease artists and listeners.",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired"
     },
     {
-      "title_th": "\"Gods Don't Give Gifts\" ภาพยนตร์ที่ทำด้วย AI เจนเนอเรทีฟเรื่องแรกเข้าฉายในโรง",
-      "summary_th": "รายงานระบุว่า \"Gods Don't Give Gifts\" เป็นภาพยนตร์เรื่องแรกที่สร้างด้วย generative AI และเข้าฉายในโรงภาพยนตร์",
-      "title_en": "\"Gods Don't Give Gifts\" is the first AI film to hit theaters",
-      "summary_en": "Reports say \"Gods Don't Give Gifts\" is the first feature made with generative AI to reach theaters.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRi1HTkJTbUVFUXFnY0xGY3h3VWwyaFd6Q0E5Y3ZySFdJTGx3NFVmQkoyS2VFcUhMbXFrcVZBenZSWmhrTDFxamdkNDFkWEViWjViX0RoUTZOanVRdXNvV2NCc09jZTJSSzFNZzhISkhlYll1M0E2STJHOW1GdzJCMjJLSGhUQ2wxY0ZPX0pDODZ0dWtBVlByMU1iMVhtcm1ROFRKbXYxajFvenhlQUhPWtIBpAFBVV95cUxQMU55UFNRb1pXUUtlbmpSektSRnE2b3l0dk13eGFNQU16MlRtUml2Y2h4T2M1ODVUc1dYWkQxMHFfaU5DMENDYmdJSTl5OVlSb1JMalpndjBJZTU3T19HU1RheDRHWlRtRlVNWGlCTXk4aFRGOFVUbDczNEd1RFNvSVRNQjB6aDRzcEVrdm9WSkpDMnNLN0N1eEVabzJveFhpQTlNTg?oc=5",
-      "source": "vijesti.me"
+      "title_th": "ชาวลอนดอนหลายร้อยคนเดินขบวนเรียกร้องให้รัฐบาลกำกับดูแล AI",
+      "summary_th": "ผู้ชุมนุมหลายร้อยคนในลอนดอนเดินขบวนเรียกร้องให้รัฐบาลออกกฎควบคุมปัญญาประดิษฐ์",
+      "title_en": "Hundreds march in London demanding AI regulation",
+      "summary_en": "Hundreds of people marched in London demanding that the government regulate artificial intelligence.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGQ5U0xjdTNGZ2dId3FUYTJYNWV4bmh1bmxoT0JabkdnYm1yVVdBdDhCWFozZ1IybFJ4MFhmRTZxdEdIY2ZheGdobnV0d3VXMjYwTzhSZEpqUXNITGx3N1RmV1NVRTJyTlBVOHlTMDVpTjVpM25tUFVIVjkzQXZ1eV9UNDVtRlNFWjV4bXptdF9iVWM3SFFCSC1lOWVhZW1XS092UjR6Q3pOR2UtT3Nyek9YbkdkTmhvWncxNEN3YU00ams?oc=5",
+      "source": "A News"
     },
     {
-      "title_th": "เจนเซน หวง ซีอีโอ Nvidia ตอบ \"จำไม่ได้\" 138 ครั้งในการให้ปากคำปิดลับต่อสภาคองเกรส",
-      "summary_th": "ซีอีโอ Nvidia พูดว่า \"I do not recall\" 138 ครั้ง และ \"I don't know\" 122 ครั้ง ระหว่างให้ปากคำแบบปิดลับต่อสภาคองเกรสสหรัฐฯ",
-      "title_en": "Jensen Huang does not recall",
-      "summary_en": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during closed-door congressional testimony.",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch"
+      "title_th": "ผอ. MI6 เตือน AI อาจร้ายแรงถึงขั้นหายนะ หวั่นความขัดแย้งรุนแรงขึ้นในปี 2027",
+      "summary_th": "เบลซ เมเทรเวลี ผู้อำนวยการ MI6 ของอังกฤษ กล่าวที่เวที Doha Forum เมื่อ 5 ธ.ค. เตือนถึงความเสี่ยงจากความก้าวหน้าของ AI และความขัดแย้งที่อาจรุนแรงขึ้นในปี 2027",
+      "title_en": "MI6 chief warns AI could be catastrophic, fears more severe conflict by 2027",
+      "summary_en": "MI6 director Blaise Metreweli, speaking at the Doha Forum on 5 December, warned about the risks of rapid AI progress and of more severe conflict in 2027.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SYnVMc0xTTXlqWmhNR0ZpWUlaSTRDNGZKM1Rxd3QtRHU4S2FOeXpMVDNUVjFQVWhyMU1uT295OHNUdWl3UVpVSnFQUjJhakd6YWtaRHNrNjZGNE5yeHlXUVgwRk1JSU5jOFV2RjB3?oc=5",
+      "source": "thestandard.co"
     }
   ]
 }
