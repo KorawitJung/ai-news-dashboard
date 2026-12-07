@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-07T21:08:38+07:00",
+  "generated": "2026-12-08T06:41:39+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "OpenAI ชี้ต้อง “กำหนดจุดหยุด” การพัฒนา AI",
-      "summary_th": "Jakub Pachocki หัวหน้านักวิทยาศาสตร์ของ OpenAI บอกกับ MIT Technology Review ว่าเขากังวลกับอนาคตมากขึ้น และเห็นว่าควรมีการกำหนดจุดหยุดสำหรับการพัฒนา AI",
-      "title_en": "OpenAI chief scientist: “We must establish a stopping point”",
-      "summary_en": "OpenAI’s chief scientist Jakub Pachocki told MIT Technology Review he is increasingly worried about the future and argues a stopping point should be set for AI development.",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Tech Review"
+      "title_th": "Nvidia, Microsoft, OpenAI และ Notion หนุนมาตรฐานเชื่อมต่อ AI เอเจนต์ข้ามแพลตฟอร์ม",
+      "summary_th": "บริษัททั้งสี่ประกาศว่าจะนำมาตรฐาน \"Interoperable Context\" ทั้งที่มีอยู่และที่จะออกใหม่มาใช้ เพื่อให้ AI เอเจนต์จากต่างแพลตฟอร์มเชื่อมต่อกันได้",
+      "title_en": "Nvidia, Microsoft, OpenAI and Notion back standards to connect AI agents across platforms",
+      "summary_en": "The companies said they will adopt new and existing \"Interoperable Context\" standards so AI agents on different platforms can connect.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge"
     },
     {
-      "title_th": "MI6 เตือนความเสี่ยงด้านความมั่นคงจาก AI",
-      "summary_th": "หน่วยข่าวกรองอังกฤษ MI6 เตือนถึงความเสี่ยงด้านความมั่นคงจากปัญญาประดิษฐ์ โดยสื่อบางแห่งรายงานว่าเป็นความเสี่ยงระดับหายนะ",
-      "title_en": "MI6 warns of AI security risks",
-      "summary_en": "British intelligence agency MI6 warned of security risks from artificial intelligence; some outlets described them as catastrophic.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVdUUXl6R3NFZnl0eVBMUjhzR1FfNF9QTlM1Yk50T1I5Y2R1TVpPbE9jM0I5Y01MYnRuQkxOVmoySUFEa25hTHVONndsUkNLNDFWQk9rR0JXN2hKd1RXUTROYTlUcVhjQ2M2amtXdlJHb3YzZ3RiUWFQNG92QVkyLUVGY0c2dnQ2bXU4U2tzdEtpS3l6OVJ0elM1YVNIZzUzT1dqRkRreTRfTXM0ZWdXR3c5QzI2U2tCcmN5cA?oc=5",
-      "source": "KarloBag.eu"
+      "title_th": "ข้อตกลงลับระหว่าง Nvidia กับทางการจีนช่วยให้ห้องแล็บ AI จีนตามทัน",
+      "summary_th": "DeepSeek ระบุว่าใช้เทคโนโลยีที่อยู่ภายใต้ข้อตกลงลับระหว่าง Nvidia กับรัฐบาลจีน เพื่อฝึกโมเดลภาษาขั้นแนวหน้าในปี 2024",
+      "title_en": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary_en": "DeepSeek said it used technology covered by a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "TH-AI Passport มียอดลงทะเบียนทะลุ 2.28 ล้านคน จับมือ NVIDIA แจก API Key ฟรี",
-      "summary_th": "กระทรวงดิจิทัลฯ เผยยอดลงทะเบียน TH-AI Passport ทะลุ 2.28 ล้านคน และร่วมกับ NVIDIA แจกสิทธิ์ API Key ฟรี 5 หมื่นสิทธิ์ ขณะที่โครงการถูกอภิปรายเรื่องการจัดซื้อจัดจ้างในสภา",
-      "title_en": "TH-AI Passport registrations pass 2.28 million; NVIDIA partnership offers free API keys",
-      "summary_en": "Thailand’s digital ministry says TH-AI Passport registrations passed 2.28 million and, with NVIDIA, it is giving away 50,000 free API keys. The programme’s procurement has also been questioned in parliament.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNdmxMckVZamMzYXZENkVyWDFsZ3I5bGVCQWpDQmg3Yl9CUWVEY2tDa0RZMFczTlJFWUJzREctZDU3TTdTLVQ2bjRoSXdtTzZBVk1FaEU0eS1MdTg?oc=5",
-      "source": "มติชนออนไลน์"
+      "title_th": "ส.ส. เขตเบย์แอเรียเสนอร่างกฎหมายชะลอการพัฒนา AI ที่พัฒนาตัวเองได้",
+      "summary_th": "ผู้ร่างกฎหมายในเบย์แอเรียประกาศร่างกฎหมายหลายฉบับเพื่อชะลอการพัฒนา AI ที่ปรับปรุงตัวเองได้",
+      "title_en": "Bay Area lawmakers announce bills to slow development of self-improving AI",
+      "summary_en": "Bay Area lawmakers announced bills aimed at slowing the development of self-improving AI.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRE1oY1hVOUtERmkzdHcyMjhNNkRwX1dNalo0S0hmSVd4RWstUDk3QzB5V2piWkJ1X0xZTjZMaVFhejNqeEk4TFAyQVk5clkzdXZNMkFubDlwUXVzWXJpX3hXajZaY25uZFJWVWR1WlRYbEF5WUxKRW9GT1RtMmRDMDFwNnY3X0xadVdZRlRDZE1Fck3SAZsBQVVfeXFMT2h1Wkx2N2xDVk9aMkFuekZhVldSWXlrZG1aVGJEdkVXd2s2MlpRM21xb2hCTFZYaFcycXVYZF9WTVlIVVZBMWdnMkpDTFpHaFdRa2hNQ19rVFdjSEFxZWdJRWZBeDdvYmdqeldSYlAtdkpGWXc2SWxsdmJjTk1hYjNkWHF5SkZ0LXVHLW1BX0ExVERwcVJzMXMtM0E?oc=5",
+      "source": "NBC Bay Area"
     },
     {
-      "title_th": "BIS ชี้การเทขายหุ้น AI เป็นพัฒนาการที่ “ดีต่อสุขภาพ”",
-      "summary_th": "ธนาคารกลางของธนาคารกลางทั่วโลก (BIS) ระบุว่าการเทขายหุ้นกลุ่ม AI ในตลาดเป็นพัฒนาการที่ดี ขณะที่หุ้นเอเชียและยุโรปปิดอ่อนตัวจากความกังวลการลงทุน AI",
-      "title_en": "AI market selloff a “healthy development”, BIS says",
-      "summary_en": "The Bank for International Settlements called the AI market selloff a healthy development, while Asian and European shares closed lower on worries over AI investment.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkhlZlpFbHVteHNZT19rUkY1c3prencxa2x0QnNPa3lzSlVWd2g3M0xMREdzelp0MnhZTE5zZnkycnd2YmdfbEdGdzZuaUJtUVZ6cEFSLWx1V00yX2JLdkJraHB2QVdBdFNmMFhwT09yTHBWNEFZaHJBSmZDeTVlNWMxODhadG9UMnVZ?oc=5",
-      "source": "Reuters"
+      "title_th": "Instinct จับมือ DoorDash ทำระบบส่งอาหารที่ให้ AI เอเจนต์เป็นผู้สั่ง",
+      "summary_th": "ความร่วมมือนี้จะนำระบบอัตโนมัติระดับใหม่มาใช้กับบริการส่งอาหาร เช่น ให้ AI สั่งอาหารแทนผู้ใช้",
+      "title_en": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary_en": "The partnership brings a new level of automation to food delivery, such as AI ordering food for users.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "ไต้หวันร่วมมือสหรัฐฯ สอบปมส่งต่อเซิร์ฟเวอร์ AI ไปจีน",
-      "summary_th": "ไต้หวันร่วมกับสหรัฐฯ ตรวจสอบกรณีลักลอบส่งต่อเซิร์ฟเวอร์ AI ไปยังจีนผ่านประเทศที่สาม",
-      "title_en": "Taiwan and US investigate AI servers diverted to China via third countries",
-      "summary_en": "Taiwan is working with the US to investigate the alleged smuggling of AI servers to China through third countries.",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbGhlQmpXZjF6elhNR1BRNUFwQ2QtTDZCV3lEWDNzWExSa2RRZE9McFVjOGN5QXV3VVBDcU8zVF9PcVJPTndvdVJR?oc=5",
-      "source": "RYT9"
+      "title_th": "Suno เสนอป้ายกำกับใหม่ที่นิยามว่าอะไรนับเป็นเพลงที่สร้างด้วย AI",
+      "summary_th": "ป้ายกำกับใหม่นี้ไม่ได้บ่งว่าการสร้างเพลงไม่ใช้ AI เลยหรือใช้น้อยมาก",
+      "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary_en": "The new label does not indicate that AI was not used, or was used minimally, in creating the music.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch"
     }
   ]
 }
