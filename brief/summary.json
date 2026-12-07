@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-07T06:41:37+07:00",
+  "generated": "2026-12-07T21:08:38+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "อย. ขึ้นทะเบียน RAMAAI CXR Solution เครื่องมือแพทย์ AI ที่คนไทยพัฒนา",
-      "summary_th": "อย. ขึ้นทะเบียน RAMAAI CXR Solution เป็นเครื่องมือแพทย์ที่ใช้ AI พัฒนาโดยคนไทย ถือเป็นการนำงานวิจัยด้าน AI ทางการแพทย์สู่ผลิตภัณฑ์จริง",
-      "title_en": "Thai FDA registers Thai-developed AI medical device RAMAAI CXR Solution",
-      "summary_en": "Thailand's FDA has registered RAMAAI CXR Solution, an AI-based medical device developed in Thailand, moving medical AI research into a real product.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DRXBDUlJFYWRrZEwybm5oS25QRUNjREhvbVJXZGY0SHVkRlZ2Ym9NT0FmOXlpTDIyUXJCMVBManB6VndwRWdpT0tnY2EyeWJXbVRVa3k0QjE0dw?oc=5",
-      "source": "สำนัก สารนิเทศ"
+      "title_th": "OpenAI ชี้ต้อง “กำหนดจุดหยุด” การพัฒนา AI",
+      "summary_th": "Jakub Pachocki หัวหน้านักวิทยาศาสตร์ของ OpenAI บอกกับ MIT Technology Review ว่าเขากังวลกับอนาคตมากขึ้น และเห็นว่าควรมีการกำหนดจุดหยุดสำหรับการพัฒนา AI",
+      "title_en": "OpenAI chief scientist: “We must establish a stopping point”",
+      "summary_en": "OpenAI’s chief scientist Jakub Pachocki told MIT Technology Review he is increasingly worried about the future and argues a stopping point should be set for AI development.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review"
     },
     {
-      "title_th": "FBI เตือนผู้โจมตีใช้ generative AI ทำการโจมตีไซเบอร์อัตโนมัติ แนะองค์กรใช้ระบบป้องกันอัตโนมัติ",
-      "summary_th": "FBI ระบุว่ามีการใช้ generative AI เพื่อทำให้การโจมตีทางไซเบอร์ต่อเป้าหมายในสหรัฐฯ เป็นระบบอัตโนมัติ และเรียกร้องให้องค์กรใช้การป้องกันแบบอัตโนมัติรับมือ",
-      "title_en": "FBI urges automated defenses against AI-powered cyberattacks",
-      "summary_en": "The FBI warns that generative AI is being used to automate cyberattacks on US targets and urges organizations to adopt automated defenses.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXRSV1EwbkRZTWFXRUpGLUc3SWxqSUJYNEVsQ1NuY0NrWlRoUEljRkp1N25pWEk0OEhpZDhFX0lYM3NySlpnRzdOa0huV28wWExZSmliSWI0U05wdGRYdERnMElsb1k4OUdweHpMXzdUTXc3RkF5RjNHR0NMamVVRVkzU3lhV1hicDJMazBnTGQwazlOVTBpb2U3SmhhRGJsSU5veTBRcWU5dUlU?oc=5",
-      "source": "BleepingComputer"
+      "title_th": "MI6 เตือนความเสี่ยงด้านความมั่นคงจาก AI",
+      "summary_th": "หน่วยข่าวกรองอังกฤษ MI6 เตือนถึงความเสี่ยงด้านความมั่นคงจากปัญญาประดิษฐ์ โดยสื่อบางแห่งรายงานว่าเป็นความเสี่ยงระดับหายนะ",
+      "title_en": "MI6 warns of AI security risks",
+      "summary_en": "British intelligence agency MI6 warned of security risks from artificial intelligence; some outlets described them as catastrophic.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVdUUXl6R3NFZnl0eVBMUjhzR1FfNF9QTlM1Yk50T1I5Y2R1TVpPbE9jM0I5Y01MYnRuQkxOVmoySUFEa25hTHVONndsUkNLNDFWQk9rR0JXN2hKd1RXUTROYTlUcVhjQ2M2amtXdlJHb3YzZ3RiUWFQNG92QVkyLUVGY0c2dnQ2bXU4U2tzdEtpS3l6OVJ0elM1YVNIZzUzT1dqRkRreTRfTXM0ZWdXR3c5QzI2U2tCcmN5cA?oc=5",
+      "source": "KarloBag.eu"
     },
     {
-      "title_th": "Apple อาจเปิด App Store สำหรับ AI agent",
-      "summary_th": "Apple กำลังเร่งพัฒนา Siri ให้เป็นแชตบอต AI เชิง agent เต็มรูปแบบ และเชื่อมกับบริการของบริษัทอื่น โดยมีการคาดการณ์ว่าส่วนขยายจากบุคคลที่สามอาจมีช่องทางเผยแพร่ของตนเอง",
-      "title_en": "Apple could build an App Store for AI agents",
-      "summary_en": "Apple is racing to turn Siri into a fully agentic AI chatbot integrated with third-party services, and speculation is that those extensions could get their own store.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge"
+      "title_th": "TH-AI Passport มียอดลงทะเบียนทะลุ 2.28 ล้านคน จับมือ NVIDIA แจก API Key ฟรี",
+      "summary_th": "กระทรวงดิจิทัลฯ เผยยอดลงทะเบียน TH-AI Passport ทะลุ 2.28 ล้านคน และร่วมกับ NVIDIA แจกสิทธิ์ API Key ฟรี 5 หมื่นสิทธิ์ ขณะที่โครงการถูกอภิปรายเรื่องการจัดซื้อจัดจ้างในสภา",
+      "title_en": "TH-AI Passport registrations pass 2.28 million; NVIDIA partnership offers free API keys",
+      "summary_en": "Thailand’s digital ministry says TH-AI Passport registrations passed 2.28 million and, with NVIDIA, it is giving away 50,000 free API keys. The programme’s procurement has also been questioned in parliament.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNdmxMckVZamMzYXZENkVyWDFsZ3I5bGVCQWpDQmg3Yl9CUWVEY2tDa0RZMFczTlJFWUJzREctZDU3TTdTLVQ2bjRoSXdtTzZBVk1FaEU0eS1MdTg?oc=5",
+      "source": "มติชนออนไลน์"
     },
     {
-      "title_th": "YouTube ยกเลิกการสร้างรายได้จากเพลงที่สร้างด้วย AI",
-      "summary_th": "YouTube ประกาศไม่ให้สร้างรายได้จากเพลงที่สร้างด้วย AI บนทุกแพลตฟอร์ม หลังจากบริการสตรีมมิงอย่าง Tidal และ Deezer ลบเพลงที่ AI สร้างทั้งหมดเป็นส่วนใหญ่ออกไปแล้ว",
-      "title_en": "YouTube is demonetizing AI music",
-      "summary_en": "YouTube is demonetizing AI-generated music across its platforms, after Tidal and Deezer took steps to remove most fully AI-generated music.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge"
+      "title_th": "BIS ชี้การเทขายหุ้น AI เป็นพัฒนาการที่ “ดีต่อสุขภาพ”",
+      "summary_th": "ธนาคารกลางของธนาคารกลางทั่วโลก (BIS) ระบุว่าการเทขายหุ้นกลุ่ม AI ในตลาดเป็นพัฒนาการที่ดี ขณะที่หุ้นเอเชียและยุโรปปิดอ่อนตัวจากความกังวลการลงทุน AI",
+      "title_en": "AI market selloff a “healthy development”, BIS says",
+      "summary_en": "The Bank for International Settlements called the AI market selloff a healthy development, while Asian and European shares closed lower on worries over AI investment.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkhlZlpFbHVteHNZT19rUkY1c3prencxa2x0QnNPa3lzSlVWd2g3M0xMREdzelp0MnhZTE5zZnkycnd2YmdfbEdGdzZuaUJtUVZ6cEFSLWx1V00yX2JLdkJraHB2QVdBdFNmMFhwT09yTHBWNEFZaHJBSmZDeTVlNWMxODhadG9UMnVZ?oc=5",
+      "source": "Reuters"
     },
     {
-      "title_th": "Anything สตาร์ทอัป vibe coding ปิดบริการสร้างแอปด้วย AI หลังมูลค่าแตะ 100 ล้านดอลลาร์เมื่อปีก่อน",
-      "summary_th": "Anything ปิดเครื่องมือสร้างแอปด้วย AI หลังผ่านมาราว 1 ปีนับจากที่มีมูลค่า 100 ล้านดอลลาร์ และแนะนำให้ลูกค้าย้ายไปใช้ Replit",
-      "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after $100M valuation",
-      "summary_en": "Anything is shutting down its AI app builder a year after reaching a $100M valuation and is recommending customers migrate to rival Replit.",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch"
+      "title_th": "ไต้หวันร่วมมือสหรัฐฯ สอบปมส่งต่อเซิร์ฟเวอร์ AI ไปจีน",
+      "summary_th": "ไต้หวันร่วมกับสหรัฐฯ ตรวจสอบกรณีลักลอบส่งต่อเซิร์ฟเวอร์ AI ไปยังจีนผ่านประเทศที่สาม",
+      "title_en": "Taiwan and US investigate AI servers diverted to China via third countries",
+      "summary_en": "Taiwan is working with the US to investigate the alleged smuggling of AI servers to China through third countries.",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbGhlQmpXZjF6elhNR1BRNUFwQ2QtTDZCV3lEWDNzWExSa2RRZE9McFVjOGN5QXV3VVBDcU8zVF9PcVJPTndvdVJR?oc=5",
+      "source": "RYT9"
     }
   ]
 }
