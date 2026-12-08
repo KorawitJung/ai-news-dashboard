@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-08T06:41:39+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "Nvidia, Microsoft, OpenAI และ Notion หนุนมาตรฐานเชื่อมต่อ AI เอเจนต์ข้ามแพลตฟอร์ม",
-      "summary_th": "บริษัททั้งสี่ประกาศว่าจะนำมาตรฐาน \"Interoperable Context\" ทั้งที่มีอยู่และที่จะออกใหม่มาใช้ เพื่อให้ AI เอเจนต์จากต่างแพลตฟอร์มเชื่อมต่อกันได้",
-      "title_en": "Nvidia, Microsoft, OpenAI and Notion back standards to connect AI agents across platforms",
-      "summary_en": "The companies said they will adopt new and existing \"Interoperable Context\" standards so AI agents on different platforms can connect.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "ข้อตกลงลับระหว่าง Nvidia กับทางการจีนช่วยให้ห้องแล็บ AI จีนตามทัน",
-      "summary_th": "DeepSeek ระบุว่าใช้เทคโนโลยีที่อยู่ภายใต้ข้อตกลงลับระหว่าง Nvidia กับรัฐบาลจีน เพื่อฝึกโมเดลภาษาขั้นแนวหน้าในปี 2024",
-      "title_en": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary_en": "DeepSeek said it used technology covered by a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "ส.ส. เขตเบย์แอเรียเสนอร่างกฎหมายชะลอการพัฒนา AI ที่พัฒนาตัวเองได้",
-      "summary_th": "ผู้ร่างกฎหมายในเบย์แอเรียประกาศร่างกฎหมายหลายฉบับเพื่อชะลอการพัฒนา AI ที่ปรับปรุงตัวเองได้",
-      "title_en": "Bay Area lawmakers announce bills to slow development of self-improving AI",
-      "summary_en": "Bay Area lawmakers announced bills aimed at slowing the development of self-improving AI.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRE1oY1hVOUtERmkzdHcyMjhNNkRwX1dNalo0S0hmSVd4RWstUDk3QzB5V2piWkJ1X0xZTjZMaVFhejNqeEk4TFAyQVk5clkzdXZNMkFubDlwUXVzWXJpX3hXajZaY25uZFJWVWR1WlRYbEF5WUxKRW9GT1RtMmRDMDFwNnY3X0xadVdZRlRDZE1Fck3SAZsBQVVfeXFMT2h1Wkx2N2xDVk9aMkFuekZhVldSWXlrZG1aVGJEdkVXd2s2MlpRM21xb2hCTFZYaFcycXVYZF9WTVlIVVZBMWdnMkpDTFpHaFdRa2hNQ19rVFdjSEFxZWdJRWZBeDdvYmdqeldSYlAtdkpGWXc2SWxsdmJjTk1hYjNkWHF5SkZ0LXVHLW1BX0ExVERwcVJzMXMtM0E?oc=5",
-      "source": "NBC Bay Area"
-    },
-    {
-      "title_th": "Instinct จับมือ DoorDash ทำระบบส่งอาหารที่ให้ AI เอเจนต์เป็นผู้สั่ง",
-      "summary_th": "ความร่วมมือนี้จะนำระบบอัตโนมัติระดับใหม่มาใช้กับบริการส่งอาหาร เช่น ให้ AI สั่งอาหารแทนผู้ใช้",
-      "title_en": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary_en": "The partnership brings a new level of automation to food delivery, such as AI ordering food for users.",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "Suno เสนอป้ายกำกับใหม่ที่นิยามว่าอะไรนับเป็นเพลงที่สร้างด้วย AI",
-      "summary_th": "ป้ายกำกับใหม่นี้ไม่ได้บ่งว่าการสร้างเพลงไม่ใช้ AI เลยหรือใช้น้อยมาก",
-      "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
-      "summary_en": "The new label does not indicate that AI was not used, or was used minimally, in creating the music.",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch"
-    }
-  ]
+ "generated": "2026-12-08T21:08:38+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "EA ระบุหน้า Steam ของเกม Iron Man ว่า “อาจมีการใช้” generative AI",
+   "summary_th": "หน้าร้านเกม Marvel's Iron Man บน Steam ระบุว่า generative AI “อาจมีการใช้” ในการพัฒนา ซึ่งสำนักข่าวหลายแห่งรายงานเรื่องนี้ ขณะที่ OpenCritic รายงานว่า EA ชี้แจงว่าเนื้อหาที่ใช้ generative AI เป็นการดำเนินการโดยมนุษย์เป็นหลัก",
+   "title_en": "EA's Iron Man Steam page says generative AI \"may have been used\"",
+   "summary_en": "The Steam page for Marvel's Iron Man says generative AI \"may have been used\" in development, as reported by several outlets; OpenCritic reports EA says any such content is human-led.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkFnZW1IOHF6UkE1RllOQ19yUEU2SkdQQkhoVnZuQVRMY0lkdFctOXlrQ1YxS1piSkh3LUVEem1HRGpnbzZLN1d6bHh2aFdvcGlxX2pjNGt5VXdGd05tUDVCM2FGWHNWRjBQOTFDRTZGTUdyV1JZODhHd19neTNZWg?oc=5",
+   "source": "GameSpot"
+  },
+  {
+   "title_th": "New York Times ฟ้อง SpaceX ละเมิดลิขสิทธิ์จากการใช้ข่าวกับ Grok",
+   "summary_th": "New York Times ยื่นฟ้อง SpaceX ต่อศาลรัฐบาลกลางในซานฟรานซิสโก อ้างว่าบริษัทนำบทความข่าวไปฝึกและใช้งานแชตบอต Grok โดยไม่ได้รับอนุญาต และโปรโมต Grok ว่าเป็นแหล่งข่าว",
+   "title_en": "New York Times sues SpaceX over Grok copyright infringement",
+   "summary_en": "The New York Times sued SpaceX in a San Francisco federal court, claiming its articles were used without permission to train and run Grok, which SpaceX promotes as a news source.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "TH-AI Passport: ลงทะเบียน 2.3 ล้านคน แต่ใช้งานจริง 1.6 ล้านคนใน 100 วัน",
+   "summary_th": "The Momentum รายงานว่าโครงการ TH-AI Passport วงเงิน 1,600 ล้านบาท มีผู้ลงทะเบียน 2.3 ล้านคน ใช้งานจริง 1.6 ล้านคนใน 100 วัน เฉลี่ยราว 16 ครั้งต่อคน",
+   "title_en": "TH-AI Passport: 2.3 million registered, 1.6 million active in 100 days",
+   "summary_en": "The Momentum reports the 1.6 billion baht TH-AI Passport scheme has 2.3 million registrants and 1.6 million active users over 100 days, about 16 uses per person.",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Zkp4NWctMTl0cGFuNElwelJPX2JKX1dZeDlDenE1aWNFNU9pdlp0U0ZqRFZxc2JYTmxMSWdBUVpTOWNBNjd5RWF2VjlEVlNQRkloSTZCcklzMmFKMWc?oc=5",
+   "source": "The Momentum"
+  },
+  {
+   "title_th": "Anthropic และ OpenAI เตือนภัยไซเบอร์ เร่งเปลี่ยนระบบเป็น PQC ก่อน AI เจาะรหัส",
+   "summary_th": "Techsauce รายงานว่า Anthropic และ OpenAI ร่วมเตือนภัยไซเบอร์ และเรียกร้องให้เร่งเปลี่ยนระบบไปใช้การเข้ารหัสแบบ PQC ก่อนที่ AI จะสามารถเจาะรหัสได้",
+   "title_en": "Anthropic and OpenAI warn on cyber risk, urge faster move to PQC before AI can break encryption",
+   "summary_en": "Techsauce reports Anthropic and OpenAI jointly warn of cyber threats and urge a faster switch to post-quantum cryptography (PQC) before AI can break current encryption.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BUDZwUU5EZ1M2Y1VNYXBkQ2x6ZVZRZ3piV3ZLZy11dmNaZmJrTnVVZ2thbmR5OU1PYlQ0YlN5b3VEd3c5VDlobzZ1S1JoOVdaU2g2ODBmNXRHRnZQdlZYQk82cFJZS2dEdTVreHZrYnQwZC1Ba2RxWDRFN1N3bVU?oc=5",
+   "source": "Techsauce"
+  },
+  {
+   "title_th": "อดีตนักวิจัย Anthropic สร้างทางเลือกใหม่แทนการทดสอบความปลอดภัย AI",
+   "summary_th": "Wired รายงานว่า Denis Shilov อดีตนักวิจัย Anthropic มองว่าห้องแล็บ AI ชั้นนำทำเพียง “safety theater” ไม่ใช่การทดสอบความปลอดภัยจริงจัง เขาจึงสร้างเครื่องมือทางเลือกขึ้นมา",
+   "title_en": "Ex-Anthropic researcher wants to fix AI's broken safety testing",
+   "summary_en": "Wired reports that Denis Shilov, a former Anthropic researcher, thinks frontier labs do \"safety theater\" rather than real security testing, and has built an alternative.",
+   "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "source": "Wired"
+  }
+ ]
 }
