@@ -1,37 +1,109 @@
 {
- "generated": "2026-12-08T22:26:24+07:00",
+ "generated": "2026-12-09T06:41:18+07:00",
  "articles": [
   {
-   "title": "Marvel's Iron Man Steam Page Says Generative AI \"May Have Been Used\"",
-   "source": "TechPowerUp",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXFIV0dpbU1qOVVJU1lBM3hyUEZLREliWHNnY3FQU2laV2Y1VmE5VElVQjAwcUJKUUFzbWpES2h0MlBHbEs2ODVzNlpZUnluVnpDYlJYbG1SSkdPc3RURW5pdVVQLVlJNHhzdHh3VnJjSGxVSW40WmtMNjVaT3Y0NElGbS01YmJsM3cweGpqOC12ZTNoR0VxMDhxQ2ZwSWFFZHfSAacBQVVfeXFMTndkY1lsOUFHTmt2QUhlRkVvcEdvaGYtZ1NKUGV4QkNRQjZBVmU3WHJ3amVqaF9oajNnTWpLX3lqUnVyVEJaWFFndzRoT0d1QnZPT0ZIZEhmZFNYNmpEcVpTQURvU1lkYm1Uc0RnRXNiOFFMaV9kVXFUUXlyTXp1VHhQZ20yeWFxUjdTbllyVXVoZldqNVFBc1pkSlViTlN5MGhYOGluTEU?oc=5",
-   "coverage": 6,
-   "published": "2026-12-07T23:25:11+00:00"
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "source": "Ars Technica",
+   "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "coverage": 3,
+   "published": "2026-12-08T19:22:29+00:00"
   },
   {
-   "title": "EA’s Iron Man Steam page says generative AI “may have been used”",
-   "source": "Mezha.net",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjcUtoaXFKNjhVTTZQczkzMi1KTmpGQmozNS1vZ1pGdnRpbWhLck94UzBTbEtwVFBTeFlweW9Ia3BTOUJQRzhpcThkX28xeEhwZnpocnRjdU9ldUlzOXpMR0EyOVNYLWt4dTlINUQwQmk1T3cwNnZXTnNBTUo?oc=5",
-   "coverage": 4,
-   "published": "2026-12-08T11:31:16+00:00"
+   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "source": "Ars Technica",
+   "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "coverage": 3,
+   "published": "2026-12-08T17:14:00+00:00"
   },
   {
-   "title": "Does EA's Iron Man game use AI? Its Steam page says generative AI 'may have been used'",
-   "source": "Nacionale",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLURqSWpydHBhWmhMYk1hX0F5Q3ZyeWxlcWxNX1RPM3EtakNCWnVzdlRDTzIxVnpualdCVWx6U0dHTEo1TTAtTmRqcDN1UThiaTlyamVqUTR3bjN0R0lVRTZTRDktNURiRzRIVnF0U0tJYnU1MEc1TlBhb2tPUXZRN2J4dFJjellqb2VrZ3AyeWE1MWU1S3RjUkZFbko0YW5YWkZHSEZsVU9sQ0RrZlNaelBaYVQ1dndYNHZsbEt3THVUQQ?oc=5",
-   "coverage": 4,
-   "published": "2026-12-08T00:31:00+00:00"
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "source": "The Verge",
+   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful…",
+   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "coverage": 3,
+   "published": "2026-12-08T17:00:00+00:00"
   },
   {
-   "title": "EA’s Iron Man “May Have” Used Generative AI",
-   "source": "GameSpot",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "source": "TechCrunch",
+   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "coverage": 3,
+   "published": "2026-12-08T17:00:00+00:00"
+  },
+  {
+   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "source": "The Verge",
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "coverage": 3,
+   "published": "2026-12-08T11:35:34+00:00"
+  },
+  {
+   "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+   "source": "The New York Times",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkFnZW1IOHF6UkE1RllOQ19yUEU2SkdQQkhoVnZuQVRMY0lkdFctOXlrQ1YxS1piSkh3LUVEem1HRGpnbzZLN1d6bHh2aFdvcGlxX2pjNGt5VXdGd05tUDVCM2FGWHNWRjBQOTFDRTZGTUdyV1JZODhHd19neTNZWg?oc=5",
-   "coverage": 4,
-   "published": "2026-12-07T18:00:25+00:00"
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5",
+   "coverage": 3,
+   "published": "2026-12-08T06:32:19+00:00"
+  },
+  {
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "source": "The Verge",
+   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "coverage": 2,
+   "published": "2026-12-08T21:31:00+00:00"
+  },
+  {
+   "title": "European CFOs are increasingly interested in adopting artificial intelligence – Deloitte study",
+   "source": "Business Review",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQncxRktMa011dFBOQzhYM0djSGxWYWpSbHZ5d0lmUnM2dW0yMDg2TTNnSm1HbDNROEViQjNQSGVmelVheFFQWG0xU0dYUW8wOC1DalhyWWk1SDlYS1o1OEgwdmxyZUNkTTRPRk9PWFNWbXBwdTB4bTBfSWg3MzFid2cwS0F0SWx6TllvajVyY2xMZEdBZ0hVQXRsZDVpbWdJVUNaV25XQlVDbTFNeVJkdVBEZXpKVzNiSFRRTkNKRnhMcW5yUHZnYkEyOE9GQk0?oc=5",
+   "coverage": 2,
+   "published": "2026-12-08T20:09:02+00:00"
+  },
+  {
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "source": "TechCrunch",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "coverage": 2,
+   "published": "2026-12-08T19:45:07+00:00"
+  },
+  {
+   "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzkxVENON3JoZElLZ1RRQndFY1Qwa1JRMHU3VHdnUkg5LTNBazF2Y3Nja05FclM0b2lOVU4xdnhKSEVVNWthYXlPbUlfbzZKVHQwMzlSeEpjSm5Pd3U0OVV0WFc5OGI5N05QT3dROTNOR0VOanpoanFYVWdObWhlWjBaWmk3enVhTVBpeDNOellsTWRSZlBrR0JPbFc?oc=5",
+   "coverage": 2,
+   "published": "2026-12-08T19:06:01+00:00"
+  },
+  {
+   "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade",
+   "source": "Nasdaq",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXcwMXR6UGFZeXA3bDMwWkk4Z2xyeHNBWHE2aDRZdlR2REFCRnVsbmd1T2tvVkk2SVFvNWNteXJpcjJtR2lzODduS0dTNmtvNEl1NVB2X0RvVWdHRXZIb05KazcxSkxTSE1pdW41LTZFcUJZaWZkOHlIU3pGS2FXTVJibWduV0ZNYnprSDNIVnVpSU4yZUtOT3lIX0tLaXJtdXVFdFNvcHN0aFlTZkdnTG9DbHdUMGFJc3I2bg?oc=5",
+   "coverage": 2,
+   "published": "2026-12-08T18:35:00+00:00"
+  },
+  {
+   "title": "Canva launches Cora, its AI assistant ‘do-over’",
+   "source": "Computerworld",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTYzNWRBWTBwdHZkUFZwbGpIbzF5Y0ZoTG9PazltamdWbTZEMDlvUDJyUUtuazh3ZHF5Vl8zR0J3c2t6QnJWdTRuTkpOVGZZWXlMS1p3bXB2UHBqLVV0YmZ2U0J5NXVLdnZkczF3RXVuclRoM0dobmpReDFiYzJSNEo2MFMtQ1U0LVlOX1lkUmNsQ1V0TmcybkExdlJlVDcxOTBROGZtQUdOMGZYcC1qeTdqZk5Xa29WOTI3UVBsN3ZoejNkeVI0d3BR?oc=5",
+   "coverage": 2,
+   "published": "2026-12-08T18:21:31+00:00"
+  },
+  {
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "source": "TechCrunch",
+   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "coverage": 2,
+   "published": "2026-12-08T18:00:00+00:00"
   },
   {
    "title": "Cerence AI and Qualcomm Deploy On-Device Generative AI Technology in Production Vehicles",
@@ -58,20 +130,20 @@
    "published": "2026-12-08T13:41:15+00:00"
   },
   {
-   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-   "source": "The Verge",
-   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "title": "EA’s Iron Man Steam page says generative AI “may have been used”",
+   "source": "Mezha.net",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjcUtoaXFKNjhVTTZQczkzMi1KTmpGQmozNS1vZ1pGdnRpbWhLck94UzBTbEtwVFBTeFlweW9Ia3BTOUJQRzhpcThkX28xeEhwZnpocnRjdU9ldUlzOXpMR0EyOVNYLWt4dTlINUQwQmk1T3cwNnZXTnNBTUo?oc=5",
    "coverage": 2,
-   "published": "2026-12-08T11:35:34+00:00"
+   "published": "2026-12-08T11:31:16+00:00"
   },
   {
-   "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
-   "source": "Rock Paper Shotgun",
+   "title": "Deloitte study: European CFOs are increasingly interested in adopting artificial intelligence, although measuring return on investment remains a challenge",
+   "source": "Deloitte",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQS0ZOaG5lUVU2XzliV1ZqUF80S3Uxdmh2TGFNUnFuTktQeUo2b1JHcTB1NlZoNzZremRwUjNaZmNKWGtObnBqRnRTeEhtRGU4cTdtTVVHTjlOZkppTDA4NlVHalVtcnZ3Vzc5QkMtZ3ZhZExOMTI2UWJtYmk2OWJjYm41NTF5X2NKQjhMQi1DRG85U3lONl9vUk9rb2hlZmFNelhuR2JadlBFWEJDMGpHQVFONHRzSlhyU1Jocm9VMldaRVNWZ0pHMVdFR0x6bzBreHRFRHc4X1B1VDNsaU9HcVpFYkg2REJsVXJSOFp5Sll2TUVDaUNmaVFKY3BnR21kbkRyQk82NVRiVDhDM19BYks3VFJOdGZGOGhzcA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR000LVZfTUFtVkpWbV9fWWhxeFZuZmxfTEFsaGlRUUtxNEt0aFctUVB5cXNZcjJmc1Y1OGxIcHVRdmVkWHpKaEhUSTNjaFNHdmpCMHBVWW12dWpiWmx6N1N3WDJpTkQwMUxhRVlBQ0lTVzJiQWUzUkMyUUxWZkNPaE5HNDQwOHI4TXkxWEtWRlJJOTlaZVIxMHV6VENsa2lXRUFacW1FWFJvUWhZbUxKc2Z5OUlSYUR6eE9oZ2FlNk5BV0ZRbXVaTy1FSXBFYUtsQkt4cFNtbmFXSjVpWGZmR3o4TQ?oc=5",
    "coverage": 2,
-   "published": "2026-12-08T11:26:50+00:00"
+   "published": "2026-12-08T11:08:05+00:00"
   },
   {
    "title": "“ดีอี” ผนึก Google–NVIDIA ดัน TH-AI Passport เปิดคนไทยใช้ AI ฟรี ยอดสมัครทะลุ 2.28 ล้านคน",
@@ -82,244 +154,172 @@
    "published": "2026-12-08T10:32:42+00:00"
   },
   {
-   "title": "OpenAI and Anthropic unveil AI speedometers but no brakes",
-   "source": "Tech Xplore",
+   "title": "Does EA's Iron Man game use AI? Its Steam page says generative AI 'may have been used'",
+   "source": "Nacionale",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU9xMFl5OWtUNVcyS0VUWFNycm5iTXZnUExPUFYxMGtuWFRsV3BiZzlDT3RJWlRkM2tBRFF4WVloZm9SbXZadmxxdGtkLWF5ZE9qbFpQRXVGdTZLYUhqUHN3UHNheENReGdvYldHYkFSQ3ZNUVVNUVhWcFVvVzdqLVVxMjhYWnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLURqSWpydHBhWmhMYk1hX0F5Q3ZyeWxlcWxNX1RPM3EtakNCWnVzdlRDTzIxVnpualdCVWx6U0dHTEo1TTAtTmRqcDN1UThiaTlyamVqUTR3bjN0R0lVRTZTRDktNURiRzRIVnF0U0tJYnU1MEc1TlBhb2tPUXZRN2J4dFJjellqb2VrZ3AyeWE1MWU1S3RjUkZFbko0YW5YWkZHSEZsVU9sQ0RrZlNaelBaYVQ1dndYNHZsbEt3THVUQQ?oc=5",
    "coverage": 2,
-   "published": "2026-12-08T10:00:02+00:00"
+   "published": "2026-12-08T00:31:00+00:00"
   },
   {
-   "title": "Microsoft, NVIDIA & OpenAI: Interoperable AI Agents",
-   "source": "AI Magazine",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFVMNjdzQTdPUE0xYndoeG1FUWQ4b1pFaUZ3LVhjWEdRWVFjalRzX1dTWmxzQ0VGdWs1ZkdsMG1paWE4ekdBaU9Pb2tSY2UwcU9PWXhnZXplaFJSUnNwRlJ4QWlDTURLYmdpVndHZ3dJY0VnSFBCeU9aYnhLaTdOV285NDFLT0VUUXItOG44QlREMUtBdEZCX2JTRVplbk40Wm5OUDZiZHBDdw?oc=5",
-   "coverage": 2,
-   "published": "2026-12-08T09:58:24+00:00"
-  },
-  {
-   "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
-   "source": "The New York Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-08T06:32:19+00:00"
-  },
-  {
-   "title": "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI",
-   "source": "ABC7 Bay Area",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd2pmcnhZUjh5TWxfMnkyU1dFcS0weVhtSS1qSnNJUGszSE1xcC0xY2U4UzVYbWNST1NQc054TkZKT2lLYzNBcWxnTWkzdzVTcFVwOHVJS2RyeGtYaEJTNnRqSkRFY3B1MEVQeWJjYldqSkw0a3F3MVlIVkcwS09RNUdOVkd2c3pFNUdoX0I4YzBkVkp6c0FpM1NPeXJhOWROM2VIckhDQVhPSmFKQUpQQWFoU21rQ2pqRFZGb0Z1RTdRUFRzV0gzdGs3SWNXeXRGLWp1ejZNejTSAd4BQVVfeXFMTlBHZHZDN1JIalUxSnN1LWFRd3ZhNWY4VTNYSVNVcUtITnhUVHZ3RzY0VEdfYmljZDVLZWZIV1JwUnBQQlppc2NKc2l1czJuS0R4WTFjTHVSeXFwTWJSN1dPSldySjRUTl96aUR2ZnpRNThSQUFYbWtiVWk0NGQ0Z3pPVmowclBWYWRGMlJQQVZUWTVJYkU4US1hSFhvaGZiRkxoTGxIa3J5WFNuVUt5N08xM3VYUlkxUl9YdjhTcUtVdndHX3RLOTJWSm5lbkhDVklHM0dnR0lrZ210TUdn?oc=5",
-   "coverage": 2,
-   "published": "2026-12-08T06:18:00+00:00"
-  },
-  {
-   "title": "EA Says Any Generative AI Content in Marvel's Iron Man Is Human-Led",
-   "source": "OpenCritic",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmtYb2tGMHdIRHpST3VYVnVxZ1JKMGZFNDl6dUZCWkRNUUtmOFhHQUV3V0s1UlA4cThkTW0zeER3VHJsQjMxY2JVQnFZOFFNX2hNbkY0eFluR1VYMVhucV85YU52TkhSUHBQbUF5YzF2dUN2MXhySVRyRGJRLWFoU0hnR2dHVF9mWkZra3lsWFMzT1dyN004cWVSRTRIWFFXVFE?oc=5",
-   "coverage": 2,
-   "published": "2026-12-07T22:10:14+00:00"
-  },
-  {
-   "title": "Bay Area lawmakers announce bills to slow development of self-improving AI",
-   "source": "NBC Bay Area",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRE1oY1hVOUtERmkzdHcyMjhNNkRwX1dNalo0S0hmSVd4RWstUDk3QzB5V2piWkJ1X0xZTjZMaVFhejNqeEk4TFAyQVk5clkzdXZNMkFubDlwUXVzWXJpX3hXajZaY25uZFJWVWR1WlRYbEF5WUxKRW9GT1RtMmRDMDFwNnY3X0xadVdZRlRDZE1Fck3SAZsBQVVfeXFMT2h1Wkx2N2xDVk9aMkFuekZhVldSWXlrZG1aVGJEdkVXd2s2MlpRM21xb2hCTFZYaFcycXVYZF9WTVlIVVZBMWdnMkpDTFpHaFdRa2hNQ19rVFdjSEFxZWdJRWZBeDdvYmdqeldSYlAtdkpGWXc2SWxsdmJjTk1hYjNkWHF5SkZ0LXVHLW1BX0ExVERwcVJzMXMtM0E?oc=5",
-   "coverage": 2,
-   "published": "2026-12-07T21:38:34+00:00"
-  },
-  {
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "source": "The Verge",
-   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "coverage": 2,
-   "published": "2026-12-07T18:26:12+00:00"
-  },
-  {
-   "title": "Anthropic จับมือ OpenAI เตือนภัยไซเบอร์ เร่งเปลี่ยนระบบเป็น PQC ก่อน AI เจาะรหัส",
-   "source": "Techsauce",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BUDZwUU5EZ1M2Y1VNYXBkQ2x6ZVZRZ3piV3ZLZy11dmNaZmJrTnVVZ2thbmR5OU1PYlQ0YlN5b3VEd3c5VDlobzZ1S1JoOVdaU2g2ODBmNXRHRnZQdlZYQk82cFJZS2dEdTVreHZrYnQwZC1Ba2RxWDRFN1N3bVU?oc=5",
-   "coverage": 2,
-   "published": "2026-12-07T17:14:26+00:00"
-  },
-  {
-   "title": "ดาวโจนส์/S&P 500/Nasdaq พร้อมใจบวก หุ้น AI นำตลาด : อินโฟเควสท์",
-   "source": "สำนักข่าวอินโฟเควสท์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlcm5taEM0UlFKOXpJWGIwVVdRYzYtVU1rYXVIakhYSEpvVWZBWkhnVkE0S0E5enFrWWxUcE9YbDRSbVZic0pRekNvejFUanhn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-08T15:12:23+00:00"
-  },
-  {
-   "title": "UCO Responds to Workforce Needs with Three-Year Bachelor’s Degree in Artificial Intelligence",
-   "source": "news.uco.edu",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFFmeUFrRXhjMmpCLU1rbENDdmM4RE9yWXoxM2R5cXB2Z3l3RXdVMzg5V2F3NVJhVnJQUkp0QWFqbjVXMUpZMllCZ0Z5d09PVzlPMnZfVnNMdFVWN01VaTBieUlrclVpM0hRTnpYLWZHMjdGc2l6bFU5c2loTEdIWEtVUTRBR3FFTHQyeXpzdXAzZy05TVRhX2drV01VR2xaY29TaFJfZ3BKcGdmUkxDdG5B?oc=5",
-   "coverage": 1,
-   "published": "2026-12-08T15:03:27+00:00"
-  },
-  {
-   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
    "source": "TechCrunch",
-   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "coverage": 1,
-   "published": "2026-12-08T15:01:22+00:00"
+   "published": "2026-12-08T23:06:51+00:00"
   },
   {
-   "title": "Hundreds of Years Ago, a German Writer Predicted Our A.I. Dilemmas",
-   "source": "The New York Times",
+   "title": "Microsoft urges Congress to regulate artificial intelligence in 2027",
+   "source": "kcentv.com",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzR2Vk1tLTg1LWlldTNfY0JRWE1GVmdlcU1Ma0U1T2JlUDFjNTFpSE5kZmUxVS1hZ1hlOXRYLUszX01Zd1dmX083c3c1OFV0T1R6T1I5WFdNQkc4ck5sQ0l3V2xGdVphQXJfYm1kVFlSX0lTUEtkZ0w0RHVYd3JZM1NtTE41SC13RVdwR05leTRQN0Y3WnpIT3lLWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQlFvZGxpVk9lUHlnVk41QktUMC00VDVlWVBYUGF5Y1UzNkFWZ2xPTndzb05vME00WFQyOVdvYTlMNjd4QkF3VndJc3Y0U05yeTFXb3Z1NTJuU29OMUJhZjc2UHZPMlFvUVFDMEFQbGdEanBEVTEwNHBlLWM4NGVndnNFRzdRa1Q3elNyMDByd3VYdlBVT3kxRU1IS25UbzhfYXl2elZVYTRmdllmRDdnNTFGd3d1WTR3dko4TEZVYjFfUDBCR3RFLWtBNWhzeF92VGdRWWRNNWhab2xCNk9meFRPS1BwTU0?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T15:00:06+00:00"
+   "published": "2026-12-08T23:06:06+00:00"
   },
   {
-   "title": "Artificial Intelligence Could Make Land a Lot More Valuable",
-   "source": "Commercial Observer",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNm14Y2tRN3gxemxybUh2Ul8xMWY4bERlblY1elJxMUxxSUd5a3ZHOFV4OUNmdDMxbnRBTVZWZ3JQRjl3NThVMm5uSzJFaFUzWXFud0dzUW4yZUNldGh4Z00wM29welBxZEE5dWxSTXNMd1ZLMEhMcGhPbFZXZGs?oc=5",
-   "coverage": 1,
-   "published": "2026-12-08T14:59:22+00:00"
-  },
-  {
-   "title": "ไมโครซอฟท์ชี้ \"AI กำลังหลุดจากการควบคุม\" เรียกร้องสภาคองเกรสออกกฎหมายความปลอดภัยภายในครึ่งแรกปี 2570",
-   "source": "ผู้จัดการออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwbDJ3UTNrRVY3Smo5ZmJTNHZBRUtsSkh1elpZN19mU2g3d0tyNXBCOUpnQXlxbTZLUXp4b3poMVZ3WU9Va2FBRm0ydmpVdjRVeXoyOWNSSE1tbWhaU2F6bQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-08T14:33:00+00:00"
-  },
-  {
-   "title": "Capitalizing on Artificial Intelligence to Propel Entrepreneurship in Haiti",
-   "source": "HaitiLibre.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejltX2J5NEIwMmw3MTdiakVDTUZxX01JUVU0RGdJVFlTSlpZY19ZOE1XTDRBZ3BFQzN6QW8zMUxGWTNhVDdVYU1xZ2FuU0tRYzdzbk1jU1k5cjJrWS1MZDVRZXU0UVg2SDZsVnBtUWRBcW9DYl9EQi1TZEpURmwwa1c0N01IUDhTLVRBcHRmSC1iYjBBc1ExVUFHNVhjRmFzWjFqYnVzQS1KTmNFU3d1VVp2VDFOVnVMbVJYeTJn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-08T14:19:19+00:00"
-  },
-  {
-   "title": "AARP takes systems offline to bolster security against artificial intelligence threats",
-   "source": "SC Media",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGRXSVQxOVJBakdIUWtrOEJncjMtU0FTbHcxS2VrR0VzczNRZGhNQWZpZTBub1NiaS1oV2tRNWtUWjBzZzhvS1BfLU9hMlNpb0g3VS1hTTQ5TGNDVHM5VEVfZjV0dExxVXlQaDNiNWJEWFNCMjBieGE5MnZ5R2JxTHBNeHEyeVVsWWlISVhxQ1BoZEkxZVFobWsycnFtSDJJMTByeVlZRWdrSGJFVE1pSmtMQnlUdjQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-08T14:10:19+00:00"
-  },
-  {
-   "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
-   "source": "Nasdaq",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3cySVNCQVJWaF9ZdXF3S3h5Zm9ibGNES1plYXhmZjNwbjVfUjQzVGtnSDVDS3pHTTNYNTNIUm0zZ0NQcUlpMG5sMURid0QwZ05CSUpBVHZXSktXM1dMUE1KSnJhSjVBSkNZak5WY2JvSWRhVXJmS0Y1bVRFTmZkZlJ3bk52cE15Mmp3N25CQ280VG9vYWtxWnJNT05iUWFialpoSURUcmpZNy1nMkZ2bURTYmtaMzFl?oc=5",
-   "coverage": 1,
-   "published": "2026-12-08T14:02:00+00:00"
-  },
-  {
-   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-   "source": "TechCrunch",
-   "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-   "coverage": 1,
-   "published": "2026-12-08T14:00:00+00:00"
-  },
-  {
-   "title": "ขยับจากรักษา สู่ 'Longevity' ใช้AI จัดคิวพบหมอไม่รอนาน",
+   "title": "ภัยไซเบอร์เขย่าเศรษฐกิจไทย 'AI-ภูมิรัฐศาสตร์' โจทย์ใหญ่ความมั่นคง",
    "source": "bangkokbiznews",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wS2pyQ2NoSkVxVEw1Q3BNRk1Dc2p3RlJlZmNmUUxkZkhQa1V4UHkxVWE2ZkFQenZQNG9YLTJfZVdwb2pqeG5qeGZwTFlVSGJFQmMta1c4SU9zd3QzeXQ4cVdJZlNQaEk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14Q3JpMjFudWFQTlhTYjZ5OVZUdUNBLWRsUTBSQWczdzRyRGl4NTVhV2syU0ZNMTAzYTF6YXAwOV9GRDJ5UHl3ZmZ5Qk5DSmowbzBEM3g5UjBVUQ?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T13:51:00+00:00"
+   "published": "2026-12-08T23:00:00+00:00"
   },
   {
-   "title": "THE STANDARD WEALTH. . YouTube ประกาศไม่แบ่งเงินค่า Subscription ให้เพลง AI ล้วน หวังคืนรายได้สู่คนทำเพลงตัวจริง #thestandardwealth #ทำเพลง #เพลงai #เเต่งเพลง",
-   "source": "Facebook",
+   "title": "FOIA Advisory Committee Weighs AI's Role as New Term Begins",
+   "source": "ExecutiveGov",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwZBVV95cUxOOHN2RzdXZUFmeERRSnZkLXVyQmxwMW05RFd4UUZFYUVKNTNka2w4bDNxOXhwcWlNb2ZlZDFpYW51aWxycnBVamlhblBMSlVGQlVJQ1lYYkVwbXplb3YwYnBoYTdwcTVKZTJOWEZhWHBBWmotOERaWkhjbWVUV2wwTnJqdTNXLUV5OFo2cUxYZUZqcDlhNF9LVlNVQ2VqR1pRQWhvQ1FOdGdiUWxHTlV3U0JuSG1LUTV6SnlYNUktM1FWelAxZHZtNHZjdGJfSlZuRW54RmtKMmpaU0k2RG0tSEhod0Y2SmJaZTA1elFoRzhDWTA1SXNhdnVsT2RwUG1TZ3NJazJjS0pBT3dzeWs4b1dlSk5VWUVYcVd1dWpib2x1TWZfejloYWJtbDYzLWNRWENvN25DOW93VXJvUzl1eDVQeDJWeTlBUnFXZm5QQTE3SmE1WG1RRGdlR215d1I3TzVRTDRQb3NaeW1talVnX3lEY09DYUVKdF9PcmNDd0ZObFlxN0dMN0dHSkJwRGxQd1VUX3A2akFCVXRINWtLcFJTaVFWU21uOFpEdS14bEdSd0drYUwzNTY4cENHZEY0Y1BocWlJaThrVTQya0s2SVpBNHBfaDVQY1d2Q2pfS0ZyZWxKLTlqWS0ybnhYalluOHhyTmlEXy0zX2gybUVRUFlkQWl1VVNYOF9icDJTUGZoeU1WOTVlZXZ6WVNCRmJOYlQxaDVvOGczUlMxYWE4ajBaX1l0UUhaZjdaU1JUdDhiUXBlQUpEN2h3UUtYN2dVajk5amxxa2t5S3lFekRNTlFsOUVRWEZzWTc1MmNDYzV0OS1NUXhtSEIxMldDVk0zYnZsQmxEZHRYQUcxVTd2ZEpaa0dnY0xNd1F3dDZlOHBVT2h0N19VZEQ5LTVrSm5aM2piWkFoLXduc0lOTlEwcDVOME9pRlFaaEFWT3pXUG5LWWZXM2ZtbzhzSU55Rjk0V2t3VmhWZS12eExZZXVzVThleFdtTzV5X3dXYjlpNWJZMW1mNkh5NEtvS1Y4a2huY2hSMnlRNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRy1rRGM1OGxJZ25WZW41Y1VPZHNmZjc0YzJ4TEdlVy0yUFExSjVZQWN3cjBPTjVtRzg3N2lEN3JqbGtsT0NjcU5YVGdHVFJGeEpKUVNMWmh2RkFzZURLZ0FLbW9jdVVPUVFwLVQ1SC1vcXNzVk9UT1VNSTBualRZcmlVb0dxT2hUNDQ5YVdraGZQYTdOOEFyQTJzUnk?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T13:46:03+00:00"
+   "published": "2026-12-08T22:48:38+00:00"
   },
   {
-   "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
-   "source": "Robotics Tomorrow",
+   "title": "How does Citigroup project Latin America’s economy in 2027, and what will be the impacts of artificial intelligence?",
+   "source": "BNamericas",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbjRtOGR6WlMweXV5ZUdtMWFQMTFZZEo2SC1JRnk5VUNyYzVVQjIyRFJiNE5YYWZuNnlnckVHRDJpanRWaW1RY280ZTBzaTdILWU3dWN1Y3lEbVZfRk9nMTgxdVVnQ3psU0ZDT2JId256NlMwc1pLZGhkVWVYM3ZOckEtY0pHUHJUeUs4cHcwNDhocm5ncTdJSml5bFp3OURYSVNnUjdyMVpPV2NiUWhEMmFYUmJmTVFZbzJxNVNDTzJPT1k1ZTBMdlZLMkNTT0lQR252ZEhLNFlGY1RtVGhqWXpWZWEtd1U?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T13:37:47+00:00"
+   "published": "2026-12-08T22:36:18+00:00"
   },
   {
-   "title": "The Verge’s 2026 in review",
-   "source": "The Verge",
-   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI…",
-   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-   "coverage": 1,
-   "published": "2026-12-08T13:35:49+00:00"
-  },
-  {
-   "title": "คนไทยใช้ AI กันเก่งมาก ใช้เยอะจนติด Top 20 โลก ขนาดต้มไข่ยังถาม ChatGPT",
-   "source": "Brand Inside",
+   "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
+   "source": "The Motley Fool",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOclBPOTdacHYza0E2aXFhamtVdU4tMUJKaVpaQXpzOGpvYnRJcjhPbWk5dmhRczR0Q3VYZHVfaThKWHBIZllmakJNRl9LSUFiVWNKNHcwNm4wV1pYR3hNenYtZ3ByRDA2d0ZyTnhvY1diOENuN3g1N05zXzBQQjN4MExoc0Q3X010UGdwejQ5RVpmUVVFTUNhaFNR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaEVCY1lqLTFJTnFjYVNoOFVMdE1oU29YUjMwRkhGeXRHZmV6bmY5eFlPam1GRGg0UnNCNTl5d3hyaHU4S3R1OG5BZnpCNEUxMlZlczVyYXpJZWg2ZTJsd2hQLXdGaTRvTExpNjk5c1k3T2luVlgwbjJJWW1fcTB4eWRJMHQ5TWNnR1pZWmtSSy1wb01XOEszTXJ5WXlNQVY3UTY1N1ZLUDVlOERwM2doaU9YZW45cjBBVkdjRU53dWJzOC12MmtkMw?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T12:58:40+00:00"
+   "published": "2026-12-08T22:30:01+00:00"
   },
   {
-   "title": "EU Election Guidelines: Positive Steps, but Gaps Remain",
-   "source": "Civil Liberties Union for Europe",
+   "title": "Enigma’s lesson for artificial intelligence",
+   "source": "Washington Times",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTTlQYWlIYlkzekw4eldUeGxhRG9MOG9qLU0tdGYzRzBEYmJSS3VleHJBUUNmZ2VJZll4Qjg1VTlOR2dsRDU5VlJIWnZYYlQ2NFJHN2tDbkVYbVRHQzdsR2tGbDFFYmhIWHFUSFNial9MNkFRTTM0a3BQWUVRVThRUUhzUFBUTU44bWFJMmttaFROSzRobWcxaEJn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1ldGJzb2V1MnNiazFGcnlUYWNhUTZEUm5OSFY0S0o3SkJYcUxybUZEanF6MkNBai1mTElSWFZJZjNfZlhmNUE4R25nX3cyU2taZkFRd3B5YWtGMi1DdHc0UHVWakY3WnhoQnMtNVM4Y0Jzc1ZvYTI0b2xXcmVnNXJBSkR6ZXc1RFNYbzlGeEo?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T12:55:37+00:00"
+   "published": "2026-12-08T22:15:13+00:00"
   },
   {
-   "title": "GULF ชูพลังงาน-ดิจิทัล เครื่องยนต์ใหม่เศรษฐกิจไทย ดัน AI ลดต้นทุน SME",
-   "source": "Thansettakij",
+   "title": "FOX 8: HPU Uses Artificial Intelligence to Help Students Learn About Life Skills",
+   "source": "High Point University",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1OEc4RjdwblNUZjdNeDU2WVdKSS1BRWI0UlhtREpUNTkwUEU3Wnc5NTF5X0JUZTdYajh5TXh4bkw5VUFLN3liVmV4SlV5UUhPYkF2eHlnSGx5ZlZhbVQw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdlN5aTZwS2ItM1hqYWx5bXZ3bkRTLVdOZ21iNGEtRjdWczlWUXI1VjZVNkIzaVpfV05aR1JnSXRnU3Q2Q3poamdOanRSYlNpSUdRZGNueTJBLUlHQzVpaHhFMzlSdUtubEhCeFU4WDdCY0YxZ1plRzFzM192Smo2SDgwR3lsd29URTlHWXVQS2xmZE1XTlp2WjNJczNxTGxvUlF5X3lQWlVoQXZkUFBNR0sySGFRRC0wWVo0?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T12:50:00+00:00"
+   "published": "2026-12-08T21:28:59+00:00"
   },
   {
-   "title": "ผสานความคิดสร้างสรรค์กับพลัง AI ‘ปิยวัฒน์ เนื่องมัจฉา’ นักศึกษา IT SPU คว้าโอกาสเรียนรู้กับ ‘Google Singapore’ เปิดประสบการณ์กับองค์กรเทคโนโลยีระดับโลก - news-update",
-   "source": "มหาวิทยาลัยศรีปทุม",
+   "title": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines",
+   "source": "UC San Diego Today",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOY0VpVWlpRG1kT0FUWm1YZnBLSkxNTnAwVHpHbzNmdFlVUE5GUFZ4S0FFYUpIcVhIc2VEOFoyTTZzMy03cGd6VVRuQW83SXFRYUR4UmROZ2JscU9ZNzY0N3B6WTJMSzVKaDhHaWNoQ01yNlBaLWVnekd5b21JTWozYy0zT0kwZE9odlVETDhnamtrMTRlSGVucElaT2NhdUNrYzk2dzMwTzNvemhzMVI5Y0NwOWFUYTA0SC1BTDdFaWFrU1RrVGNGMzVVT2N1ODdwam5vSnF1MkEwbEstV1l4WFVtSHZJWVRDN1JwSk1SeGZnM3JUajBaXzNzX1NhUUFzQUZHdy11OG9zS1ZGU1IxVHliUzZZTTR4VV9ZaV9SRzBlOGxaNDhYMnZqbXBLcnl4bGMzeXBRTEgzRDdEdjVVT3Y2T3VlV1VhRV9HVFREVkVoQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTdKV01qQ2ZTS2t0NURMRXpJTHBadVdqZmdQM09zaDdpUklfS0JtT3JiOGhWUlhzdTlTaUl5Q19KZ1k2RmtVQWZNTHZRT0FxVlRIbEtXTlV1VU9XaWdaRFVnQkUtX2VMdWEyaWVCLUNDaFJ5bEc1VVlnSXhZMTFsalZoNVNCcGlrN2Y4dkRQUEVqR0t2SGpTeTZ5R1MzT1FWeVVfQm1JMzd4cHdkQ1VMd2xSNGtPUTZaNUxhX3VyczBlQQ?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T12:49:58+00:00"
+   "published": "2026-12-08T21:24:59+00:00"
   },
   {
-   "title": "Elice Group Upgrades AI-Powered Anti-Cheating System to Counter Smart Glasses and Generative AI",
-   "source": "Businesskorea",
+   "title": "What job seekers should do as employers prioritize critical thinking over AI skills",
+   "source": "KOKI FOX 23",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vSFduVFQxQlRqa1JaWHA5eXMtTmx0NmhJc1Z4UFc5OHlGRnMtdTgzMTZrRkhNb1Q5NE5iNlVQbHlJX2p6X0M3aGRWQ2xnWTJmaFpBd3dOMGVBVG42akcyaHA3ekhjN21tTmpQTmVRQ01ZcG9m?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOaEI5UjdUWl82cHdYTnhrQlJpVjA3MmJLUzduVTZPU09nZWlLRzVTZG81dHRIaDg3clVjSkhZaVAyZWNfSmo2aWY4ZkRycWR1ZllEbzczTUl4dW9STmtaQ0o2VXpMN2tiaG1NMTlocUlSVjQ1cURUUDN4UHlaWXBXVFpaY2p4UVU3a1lTVkkzS29GU2ZoZUJRdVUwVzk4SjFyU0phbWZyTy02QU1BZGlzRXdrdGRnckV5Z09Ib1RYMy1VQ1pvdi10aG5yTWJ0eUxVc3ozY0llYzNxWF9TQ1ItN0Nxc1JDYjdudFp1cGRpOERKUF9SaUNQUlh2QllCekhyLWpBRFI3M2JfUFp6T2FZZ0VQdXJmUzA5SVRsMU51LU1CV0FlUDE0bE5ibzJ0dzlZOG5xOTMtLWNoTnF4QVNHMk00NFR2emRPNEZEYnZTeXhQWWZwUUdKdklkWjlCRmdpckZ3MWxxU2ZMTS13cnpF?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T12:49:58+00:00"
+   "published": "2026-12-08T21:06:02+00:00"
   },
   {
-   "title": "BCG เผยพนักงานไทย 81% ใช้ AI เป็นประจำ แต่มีเพียง 18% ที่เข้าใจชัดว่าองค์กรจะใช้ AI อย่างไร",
-   "source": "Positioningmag",
+   "title": "UNESCO and the Apostolic Nunciature promote dialogue on artificial intelligence and human dignity in Costa Rica",
+   "source": "UNESCO",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sS1BQVFd4alI1aElDdU5hRDdUUFN3Wl96VEVrN3lheHBuWUNNWGhCRnBMOXl2NjIwaXNxdnd6dTJpSklhZWRaTnU5UXFNTVU5SFRN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY1dHczBjMG1kMHNPUnBCdVhmb1NDWlpQaFMyYS1pM0N5azJGYUZjX09DYWtROEx0dXYyWTA5Wlo2c2wyVUlFSEV3bFQ5bk5KZkhkNl9lSnNYYlpMSzE3Yng0ZW1VRlFma0FTQmRxbTNoNW40MTNqeEMzSUtUcENoSHJkd190ZjJzSDJ1NDczVGUzeU1sQXZteVQ5S2VWVmZmSFBwMDhMLWY1aExKcXlGOEliNXlwbGZRQWh0TlFreG95MnhONnRmY25Ocw?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T12:29:41+00:00"
+   "published": "2026-12-08T20:54:14+00:00"
   },
   {
-   "title": "Avoiding AI's intellectual debt trap by investing in skills",
-   "source": "World Economic Forum",
+   "title": "Rep. Darrin Madison Named Chair of Assembly Committee on Artificial Intelligence",
+   "source": "Urban Milwaukee",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUhVODZuQ29DTklGWDBQRzdtSWVaNnZDLU9vRmxkTzhUZDZfRzkxSF9XRWxNWTc1clBNNjczNFRWbHBhY2Z1T29DWVRrdjBLdS05U19xcHVEUWtTUkpDWnFNTjRZaTZ6UXQtMkIyYWJNVVZncklzNDlWNUwzdUtLUVowMC11OFl0dHQ0a3pIRTRTWGZxWW5iOUVPbFd0eEwwVjhhX1NyNGxBc051R2FF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1ZwM3d0T2lsOXFRcmcwbGYwbVhCSno0SXpvTWVWWElGOEIwZzFVa0NERDdPTmZ2eE1uaVlBdGZ6anY4QVhCQWNhbmRpNkMtamVMQ2lXZC1uSHhkXzluaktGNDlhdW9rTFMzYnZsUkxoMXUyRk5LZUpGV2JzOUdkc3JSblJfMnhtRmVBdzdoYkRmQ28tV2w0NW96eUUxVHNrMExOYTh1czNGOTdFWlVTXzViZm1sQkZHX1N4RA?oc=5",
    "coverage": 1,
-   "published": "2026-12-08T12:25:32+00:00"
+   "published": "2026-12-08T20:35:00+00:00"
   },
   {
-   "title": "TH-AI Passport โครงการ 1,600 ล้านบาท ลงทะเบียน 2.3 ล้าน ใช้งานจริงแค่ 1.6 ล้านคน ใน 100 วัน มีการใช้งานแค่ 16 ครั้งต่อคน",
-   "source": "The Momentum",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Zkp4NWctMTl0cGFuNElwelJPX2JKX1dZeDlDenE1aWNFNU9pdlp0U0ZqRFZxc2JYTmxMSWdBUVpTOWNBNjd5RWF2VjlEVlNQRkloSTZCcklzMmFKMWc?oc=5",
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "source": "TechCrunch",
+   "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "coverage": 1,
-   "published": "2026-12-08T12:19:30+00:00"
+   "published": "2026-12-08T20:32:13+00:00"
+  },
+  {
+   "title": "AI made a quality recommendation, but who owns the decision?",
+   "source": "Putman Media",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRXBCZ0xkS1VJNGlXX2ttLUlRWTJGaXdOU0piOVFhaDFMVDg1UHpHSjV2cjhKbVJTTzc0d1Z0ejd0SHF0N0FlbnV5RkxUNUp5YnptRi03c25mZ0oxcHEzLW0wS0pkZlVQOUpNTUsxYk1xN3VMeW9qdlAzdHp0N0lYUDBZSndWd1A1Nm9Oejc3ZndzQjNpWnVNTGIwVUdvWXlrdDFzLU5iR1FCMG81VWFNMHRsdUptZGJmRk1kSzRBU2JiYU5wS04tT2NGamZuVW5sdDR1UmNmOA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-08T20:21:54+00:00"
+  },
+  {
+   "title": "ไมโครซอฟท์เตือน โลกเหลือเวลาไม่มากในการวางกฎเกณฑ์ควบคุม AI",
+   "source": "thairath.co.th",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jQ0FoWS0za1RGUWlXRmlMZWFoM2JRQTZOT25fUjl0bXVleVJmcHllMW5sZDM1VTcwanpiN2R5djVMWDlyNnU0d3J0RjNHOEozUkYxZzdWV1k2Wmc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-08T20:12:57+00:00"
+  },
+  {
+   "title": "In the News: Manjeet Rege on AI as a Holiday Shopping Tool",
+   "source": "Newsroom | University of St. Thomas",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1gySUcwWVI2eTFwM0dGVDA5VTZkWHFBWXd0V1ZoaWZnTzV0LTd1U0h6MmVZT0kzMjZfOUlBejBrWWlCeDlaekl5bXpEUTEzbzE1czRSU3FOdTQ1aTVGbDdxampYR0ZPakt4LUVlR241YnMtOUlGektqYmpZbGxybXV2REtVNFh0ejhjRw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-08T20:10:49+00:00"
+  },
+  {
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "source": "TechCrunch",
+   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "coverage": 1,
+   "published": "2026-12-08T20:08:46+00:00"
+  },
+  {
+   "title": "Artificial Intelligence Use, Readiness, and Self-Reported Academic Performance Among Health Sciences Students in Lebanon: A Cross-Sectional Study",
+   "source": "Cureus",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQjYxR1ZYWm5ITzVma0p5UUhyS0hpanI3SFJVOUIwMkFEb0R1a0ozclBGTXNWck9WYzNsZFB4SkE0bFA3VUNFVjVqSWtMcjgzRWIyQkVtOXFxTnYyWHJ6VVpfNjVfQnNpY09Ca29SSkIyT1QyQ3M4bmdpUVdqOE1hTnhqLUp2dzJxUGVCRWxuWnhydHJCZFpZZ2NwQmRDRXhYWVZWYUpQR0hhZHhvdjROSlM2VXN2ay0yVW1lVXcySFB0eGJiRmRULVkwTDhUbE51RVBrVzlJMjhnVkFHeF9md0ZrWHhoQ1hJZFBxcnpINl9ZeURicGJYVmVSdDVHcXJleXN4LU1XVF9kd1ZCdnc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-08T20:06:41+00:00"
+  },
+  {
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "source": "Ars Technica",
+   "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+   "coverage": 1,
+   "published": "2026-12-08T19:53:50+00:00"
+  },
+  {
+   "title": "How CentralSquare builds and tests software with AI-driven development",
+   "source": "Amazon Web Services (AWS)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc0VfM0RDUWl1cmlRUDZNZkItNnlQN1NnWWJHWTluYjBVU0ZRMlh3bXBMZ1VoSENkSWZmNmZ4d001WkNYN2JFcFh1ZDZWNEFNNVhuTDlJQktFUVJtVTF4VnU3LW1nczhwbHZPWlpKcndzbkltTnItVVJ5WG9SUmZmMmpYSi16UEc4ZG5XVkJMVkpUQnJvN0VPZ0pzb25YcDBiTGp3b1lQSkx6T2FjdnBWR1B6V3RidUtQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-08T19:52:51+00:00"
   }
  ],
  "brief_urls": [
