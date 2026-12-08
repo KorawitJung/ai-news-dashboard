@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-08T21:08:38+07:00",
- "model": "claude-sonnet-5-5 (routine)",
- "items": [
-  {
-   "title_th": "EA ระบุหน้า Steam ของเกม Iron Man ว่า “อาจมีการใช้” generative AI",
-   "summary_th": "หน้าร้านเกม Marvel's Iron Man บน Steam ระบุว่า generative AI “อาจมีการใช้” ในการพัฒนา ซึ่งสำนักข่าวหลายแห่งรายงานเรื่องนี้ ขณะที่ OpenCritic รายงานว่า EA ชี้แจงว่าเนื้อหาที่ใช้ generative AI เป็นการดำเนินการโดยมนุษย์เป็นหลัก",
-   "title_en": "EA's Iron Man Steam page says generative AI \"may have been used\"",
-   "summary_en": "The Steam page for Marvel's Iron Man says generative AI \"may have been used\" in development, as reported by several outlets; OpenCritic reports EA says any such content is human-led.",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkFnZW1IOHF6UkE1RllOQ19yUEU2SkdQQkhoVnZuQVRMY0lkdFctOXlrQ1YxS1piSkh3LUVEem1HRGpnbzZLN1d6bHh2aFdvcGlxX2pjNGt5VXdGd05tUDVCM2FGWHNWRjBQOTFDRTZGTUdyV1JZODhHd19neTNZWg?oc=5",
-   "source": "GameSpot"
-  },
-  {
-   "title_th": "New York Times ฟ้อง SpaceX ละเมิดลิขสิทธิ์จากการใช้ข่าวกับ Grok",
-   "summary_th": "New York Times ยื่นฟ้อง SpaceX ต่อศาลรัฐบาลกลางในซานฟรานซิสโก อ้างว่าบริษัทนำบทความข่าวไปฝึกและใช้งานแชตบอต Grok โดยไม่ได้รับอนุญาต และโปรโมต Grok ว่าเป็นแหล่งข่าว",
-   "title_en": "New York Times sues SpaceX over Grok copyright infringement",
-   "summary_en": "The New York Times sued SpaceX in a San Francisco federal court, claiming its articles were used without permission to train and run Grok, which SpaceX promotes as a news source.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-   "source": "The Verge"
-  },
-  {
-   "title_th": "TH-AI Passport: ลงทะเบียน 2.3 ล้านคน แต่ใช้งานจริง 1.6 ล้านคนใน 100 วัน",
-   "summary_th": "The Momentum รายงานว่าโครงการ TH-AI Passport วงเงิน 1,600 ล้านบาท มีผู้ลงทะเบียน 2.3 ล้านคน ใช้งานจริง 1.6 ล้านคนใน 100 วัน เฉลี่ยราว 16 ครั้งต่อคน",
-   "title_en": "TH-AI Passport: 2.3 million registered, 1.6 million active in 100 days",
-   "summary_en": "The Momentum reports the 1.6 billion baht TH-AI Passport scheme has 2.3 million registrants and 1.6 million active users over 100 days, about 16 uses per person.",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Zkp4NWctMTl0cGFuNElwelJPX2JKX1dZeDlDenE1aWNFNU9pdlp0U0ZqRFZxc2JYTmxMSWdBUVpTOWNBNjd5RWF2VjlEVlNQRkloSTZCcklzMmFKMWc?oc=5",
-   "source": "The Momentum"
-  },
-  {
-   "title_th": "Anthropic และ OpenAI เตือนภัยไซเบอร์ เร่งเปลี่ยนระบบเป็น PQC ก่อน AI เจาะรหัส",
-   "summary_th": "Techsauce รายงานว่า Anthropic และ OpenAI ร่วมเตือนภัยไซเบอร์ และเรียกร้องให้เร่งเปลี่ยนระบบไปใช้การเข้ารหัสแบบ PQC ก่อนที่ AI จะสามารถเจาะรหัสได้",
-   "title_en": "Anthropic and OpenAI warn on cyber risk, urge faster move to PQC before AI can break encryption",
-   "summary_en": "Techsauce reports Anthropic and OpenAI jointly warn of cyber threats and urge a faster switch to post-quantum cryptography (PQC) before AI can break current encryption.",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BUDZwUU5EZ1M2Y1VNYXBkQ2x6ZVZRZ3piV3ZLZy11dmNaZmJrTnVVZ2thbmR5OU1PYlQ0YlN5b3VEd3c5VDlobzZ1S1JoOVdaU2g2ODBmNXRHRnZQdlZYQk82cFJZS2dEdTVreHZrYnQwZC1Ba2RxWDRFN1N3bVU?oc=5",
-   "source": "Techsauce"
-  },
-  {
-   "title_th": "อดีตนักวิจัย Anthropic สร้างทางเลือกใหม่แทนการทดสอบความปลอดภัย AI",
-   "summary_th": "Wired รายงานว่า Denis Shilov อดีตนักวิจัย Anthropic มองว่าห้องแล็บ AI ชั้นนำทำเพียง “safety theater” ไม่ใช่การทดสอบความปลอดภัยจริงจัง เขาจึงสร้างเครื่องมือทางเลือกขึ้นมา",
-   "title_en": "Ex-Anthropic researcher wants to fix AI's broken safety testing",
-   "summary_en": "Wired reports that Denis Shilov, a former Anthropic researcher, thinks frontier labs do \"safety theater\" rather than real security testing, and has built an alternative.",
-   "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-   "source": "Wired"
-  }
- ]
+  "generated": "2026-12-09T06:41:57+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "items": [
+    {
+      "title_th": "NYT ฟ้อง SpaceX ละเมิดลิขสิทธิ์ ปมใช้ข่าวฝึกและใช้งาน Grok",
+      "summary_th": "The New York Times ยื่นฟ้อง SpaceX ต่อศาลรัฐบาลกลางในซานฟรานซิสโก อ้างว่านำบทความข่าวไปฝึกและใช้งานแชตบอต Grok โดยไม่ได้รับอนุญาต และขอให้ทำลายโมเดล Grok ที่ฝึกด้วยบทความของตน",
+      "title_en": "New York Times sues SpaceX over Grok copyright infringement",
+      "summary_en": "The New York Times sued SpaceX in a San Francisco federal court, alleging its articles were used without permission to train and run the Grok chatbot, and asks that Grok models trained on its articles be destroyed.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge"
+    },
+    {
+      "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่รองรับเลเยอร์และพื้นหลังโปร่งใส",
+      "summary_th": "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุและแบ่งภาพเป็นเลเยอร์ได้ แก้ไขต่อเนื่องหลายรอบได้ และมีฟีเจอร์สไตล์กำหนดเองในแอป Gemini",
+      "title_en": "Google unveils Nano Banana 3 image model with layers and transparency",
+      "summary_en": "Google launched the Nano Banana 3 image model across Gemini. It can separate objects, break a picture into layers, handle multi-turn edits, and offers custom styles in the Gemini app.",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch"
+    },
+    {
+      "title_th": "Anthropic ห้ามใช้ Claude วิจัยหาช่องโหว่ของการเข้ารหัสที่ใช้กันแพร่หลาย",
+      "summary_th": "Anthropic เพิ่มมาตรการป้องกันไม่ให้ผู้ใช้ Claude ใช้ศึกษาวิธีเจาะอัลกอริทึมเข้ารหัสที่ใช้กันทั่วไป โดยปรับนโยบายการใช้งานให้สอดคล้อง",
+      "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary_en": "Anthropic introduced guardrails to stop Claude users from researching ways to break widely used encryption algorithms, alongside a usage policy update.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch"
+    },
+    {
+      "title_th": "ดีอีจับมือ Google–NVIDIA ดัน TH-AI Passport ให้คนไทยใช้ AI ฟรี สมัครแล้ว 2.28 ล้านคน",
+      "summary_th": "กระทรวงดิจิทัลฯ ร่วมกับ Google และ NVIDIA ผลักดันโครงการ TH-AI Passport เปิดให้คนไทยใช้ AI ฟรี โดยมียอดสมัครทะลุ 2.28 ล้านคน",
+      "title_en": "Thailand's DE teams with Google and NVIDIA on TH-AI Passport, free AI access with 2.28 million sign-ups",
+      "summary_en": "Thailand's digital ministry, with Google and NVIDIA, is pushing the TH-AI Passport program giving Thais free AI access; sign-ups have passed 2.28 million.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcjkxTHpYZEM5M0s3ZWcxbjBZTW1qU2syWkVqS0xYd2J0cnc1QnRwZnFWUU5GZVBOdUo3Q2toZTk3OVk4WlhYazBYcw?oc=5",
+      "source": "ข่าวหุ้นธุรกิจออนไลน์"
+    },
+    {
+      "title_th": "ไมโครซอฟท์เรียกร้องให้ออกกฎควบคุม AI ภายในปี 2027",
+      "summary_th": "Microsoft เตือนว่าเหลือเวลาไม่มากในการวางกฎควบคุม AI และเรียกร้องให้รัฐสภาสหรัฐฯ ออกกฎกำกับห้องทดลอง AI ที่พัฒนาโมเดลอันตราย",
+      "title_en": "Microsoft urges lawmakers to regulate AI, warning time is short",
+      "summary_en": "Microsoft warned there is little time left to set rules for AI and called for regulation of AI labs building dangerous models, urging Congress to act in 2027.",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch"
+    }
+  ]
 }
