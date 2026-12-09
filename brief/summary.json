@@ -1,45 +1,45 @@
 {
-  "generated": "2026-12-09T06:41:57+07:00",
+  "generated": "2026-12-09T21:08:35+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "NYT ฟ้อง SpaceX ละเมิดลิขสิทธิ์ ปมใช้ข่าวฝึกและใช้งาน Grok",
-      "summary_th": "The New York Times ยื่นฟ้อง SpaceX ต่อศาลรัฐบาลกลางในซานฟรานซิสโก อ้างว่านำบทความข่าวไปฝึกและใช้งานแชตบอต Grok โดยไม่ได้รับอนุญาต และขอให้ทำลายโมเดล Grok ที่ฝึกด้วยบทความของตน",
-      "title_en": "New York Times sues SpaceX over Grok copyright infringement",
-      "summary_en": "The New York Times sued SpaceX in a San Francisco federal court, alleging its articles were used without permission to train and run the Grok chatbot, and asks that Grok models trained on its articles be destroyed.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่รองรับเลเยอร์และพื้นหลังโปร่งใส",
-      "summary_th": "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุและแบ่งภาพเป็นเลเยอร์ได้ แก้ไขต่อเนื่องหลายรอบได้ และมีฟีเจอร์สไตล์กำหนดเองในแอป Gemini",
+      "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แยกเลเยอร์และรองรับความโปร่งใส",
+      "summary_th": "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้ รองรับการแก้ไขต่อเนื่องหลายรอบ และปรับให้เข้ากับสไตล์ของผู้ใช้ ทำให้เข้าใกล้งานแก้ภาพระดับมืออาชีพมากขึ้น",
       "title_en": "Google unveils Nano Banana 3 image model with layers and transparency",
-      "summary_en": "Google launched the Nano Banana 3 image model across Gemini. It can separate objects, break a picture into layers, handle multi-turn edits, and offers custom styles in the Gemini app.",
+      "summary_en": "Google launched Nano Banana 3 across Gemini. It can separate objects, split an image into layers, handle edits over many turns and match a user's custom style, moving closer to professional image editing.",
       "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
       "source": "TechCrunch"
     },
     {
-      "title_th": "Anthropic ห้ามใช้ Claude วิจัยหาช่องโหว่ของการเข้ารหัสที่ใช้กันแพร่หลาย",
-      "summary_th": "Anthropic เพิ่มมาตรการป้องกันไม่ให้ผู้ใช้ Claude ใช้ศึกษาวิธีเจาะอัลกอริทึมเข้ารหัสที่ใช้กันทั่วไป โดยปรับนโยบายการใช้งานให้สอดคล้อง",
-      "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary_en": "Anthropic introduced guardrails to stop Claude users from researching ways to break widely used encryption algorithms, alongside a usage policy update.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI ตัวใหม่ หลังปลดพนักงานและการเติบโตชะลอ",
+      "summary_th": "Canva เปิดตัว Cora ผู้ช่วย AI เพื่อดึงดูดผู้ใช้เพิ่ม ท่ามกลางการปลดพนักงานและการเติบโตที่ชะลอลง",
+      "title_en": "Canva launches Cora AI assistant after layoffs and slowing growth",
+      "summary_en": "Canva launched Cora, a new AI assistant, to attract more users after layoffs and a slowdown in growth.",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
       "source": "TechCrunch"
     },
     {
-      "title_th": "ดีอีจับมือ Google–NVIDIA ดัน TH-AI Passport ให้คนไทยใช้ AI ฟรี สมัครแล้ว 2.28 ล้านคน",
-      "summary_th": "กระทรวงดิจิทัลฯ ร่วมกับ Google และ NVIDIA ผลักดันโครงการ TH-AI Passport เปิดให้คนไทยใช้ AI ฟรี โดยมียอดสมัครทะลุ 2.28 ล้านคน",
-      "title_en": "Thailand's DE teams with Google and NVIDIA on TH-AI Passport, free AI access with 2.28 million sign-ups",
-      "summary_en": "Thailand's digital ministry, with Google and NVIDIA, is pushing the TH-AI Passport program giving Thais free AI access; sign-ups have passed 2.28 million.",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcjkxTHpYZEM5M0s3ZWcxbjBZTW1qU2syWkVqS0xYd2J0cnc1QnRwZnFWUU5GZVBOdUo3Q2toZTk3OVk4WlhYazBYcw?oc=5",
-      "source": "ข่าวหุ้นธุรกิจออนไลน์"
+      "title_th": "Nothing เปิดตัว Ear (note) หูฟังที่บันทึกประชุมได้",
+      "summary_th": "Nothing เปิดตัว Ear (note) หูฟังที่ทำหน้าที่เป็นเครื่องบันทึกการประชุมในตัว เข้าสู่ตลาดอุปกรณ์บันทึกเสียงด้วย AI ที่มีคู่แข่งอย่าง Plaud, Pocket และ Notta",
+      "title_en": "Nothing launches Ear (note), headphones that double as a meeting recorder",
+      "summary_en": "Nothing's Ear (note) is a pair of headphones that also works as a meeting recorder, entering a category of AI recorders that includes Plaud, Pocket and Notta.",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "source": "The Verge"
     },
     {
-      "title_th": "ไมโครซอฟท์เรียกร้องให้ออกกฎควบคุม AI ภายในปี 2027",
-      "summary_th": "Microsoft เตือนว่าเหลือเวลาไม่มากในการวางกฎควบคุม AI และเรียกร้องให้รัฐสภาสหรัฐฯ ออกกฎกำกับห้องทดลอง AI ที่พัฒนาโมเดลอันตราย",
-      "title_en": "Microsoft urges lawmakers to regulate AI, warning time is short",
-      "summary_en": "Microsoft warned there is little time left to set rules for AI and called for regulation of AI labs building dangerous models, urging Congress to act in 2027.",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title_th": "Dragos พบมัลแวร์ Turntag ที่อิหร่านใช้โจมตีระบบน้ำสหรัฐฯ คาดว่าใช้ AI เขียนโค้ด",
+      "summary_th": "บริษัทความปลอดภัย Dragos พบมัลแวร์ Turntag ที่ไม่ซับซ้อนแต่สร้างความขัดข้องได้มาก เป็นส่วนหนึ่งของแคมเปญแฮ็กของอิหร่านต่อระบบน้ำสหรัฐฯ และมีแนวโน้มว่าเขียนโดย AI",
+      "title_en": "Dragos finds Turntag malware used by Iran against US water utilities, likely AI-coded",
+      "summary_en": "Security firm Dragos found Turntag, unsophisticated malware that still caused significant disruption in Iran's hacking campaign against US water utilities, and was likely written with AI.",
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "source": "Wired"
+    },
+    {
+      "title_th": "อุปกรณ์ AI ฟังตลอดเวลา Bee Eclipse ของ Amazon จุดประเด็นความเป็นส่วนตัว",
+      "summary_th": "TechCrunch ทดสอบ Bee Eclipse อุปกรณ์ AI ที่ฟังตลอดเวลาของ Amazon เป็นเวลาสี่วัน และชี้ว่าเป็นอุปกรณ์อีกชิ้นที่คุกคามความเป็นส่วนตัว เพราะบันทึกเสียงสนทนาของคนรอบข้างด้วย",
+      "title_en": "Amazon's always-on Bee Eclipse AI device raises privacy concerns",
+      "summary_en": "TechCrunch tested Amazon's always-on Bee Eclipse AI device for four days and called it another gadget that threatens privacy, since it also listened to other people's conversations.",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
       "source": "TechCrunch"
     }
   ]
