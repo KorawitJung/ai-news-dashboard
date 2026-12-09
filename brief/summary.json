@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-09T21:08:35+07:00",
+  "generated": "2026-12-10T06:41:55+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แยกเลเยอร์และรองรับความโปร่งใส",
-      "summary_th": "Google เปิดตัวโมเดลสร้างภาพ Nano Banana 3 ในระบบ Gemini โดยแยกวัตถุในภาพและแบ่งภาพเป็นเลเยอร์ได้ รองรับการแก้ไขต่อเนื่องหลายรอบ และปรับให้เข้ากับสไตล์ของผู้ใช้ ทำให้เข้าใกล้งานแก้ภาพระดับมืออาชีพมากขึ้น",
-      "title_en": "Google unveils Nano Banana 3 image model with layers and transparency",
-      "summary_en": "Google launched Nano Banana 3 across Gemini. It can separate objects, split an image into layers, handle edits over many turns and match a user's custom style, moving closer to professional image editing.",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI ตัวใหม่ หลังปลดพนักงานและการเติบโตชะลอ",
-      "summary_th": "Canva เปิดตัว Cora ผู้ช่วย AI เพื่อดึงดูดผู้ใช้เพิ่ม ท่ามกลางการปลดพนักงานและการเติบโตที่ชะลอลง",
-      "title_en": "Canva launches Cora AI assistant after layoffs and slowing growth",
-      "summary_en": "Canva launched Cora, a new AI assistant, to attract more users after layoffs and a slowdown in growth.",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "Nothing เปิดตัว Ear (note) หูฟังที่บันทึกประชุมได้",
-      "summary_th": "Nothing เปิดตัว Ear (note) หูฟังที่ทำหน้าที่เป็นเครื่องบันทึกการประชุมในตัว เข้าสู่ตลาดอุปกรณ์บันทึกเสียงด้วย AI ที่มีคู่แข่งอย่าง Plaud, Pocket และ Notta",
-      "title_en": "Nothing launches Ear (note), headphones that double as a meeting recorder",
-      "summary_en": "Nothing's Ear (note) is a pair of headphones that also works as a meeting recorder, entering a category of AI recorders that includes Plaud, Pocket and Notta.",
-      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "title_th": "OpenAI เพิ่มมาตรการใน ChatGPT รับมือบทสนทนาที่เสี่ยงนำไปสู่ความรุนแรง",
+      "summary_th": "OpenAI ระบุว่าจะแจ้งเตือนในแชต ยุติการสนทนา และระงับการเข้าใช้บัญชีชั่วคราว หากผู้ใช้แสดงความสนใจเรื่องความรุนแรงอย่างต่อเนื่องและน่ากังวล",
+      "title_en": "OpenAI adds ChatGPT interventions for conversations with a risk of violence",
+      "summary_en": "OpenAI says ChatGPT will show in-chat warnings, end conversations and temporarily pause account access when users show persistent, concerning interest in violence.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
       "source": "The Verge"
     },
     {
-      "title_th": "Dragos พบมัลแวร์ Turntag ที่อิหร่านใช้โจมตีระบบน้ำสหรัฐฯ คาดว่าใช้ AI เขียนโค้ด",
-      "summary_th": "บริษัทความปลอดภัย Dragos พบมัลแวร์ Turntag ที่ไม่ซับซ้อนแต่สร้างความขัดข้องได้มาก เป็นส่วนหนึ่งของแคมเปญแฮ็กของอิหร่านต่อระบบน้ำสหรัฐฯ และมีแนวโน้มว่าเขียนโดย AI",
-      "title_en": "Dragos finds Turntag malware used by Iran against US water utilities, likely AI-coded",
-      "summary_en": "Security firm Dragos found Turntag, unsophisticated malware that still caused significant disruption in Iran's hacking campaign against US water utilities, and was likely written with AI.",
-      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "title_th": "Nvidia เตือนนักลงทุนถึงผลกระทบทางการเงินจากเรื่องอื้อฉาวของ Jensen Huang",
+      "summary_th": "Nvidia เปิดเผยรายละเอียดการสอบสวนของรัฐบาลและบทบาทของทำเนียบขาวในการคืนตำแหน่ง CEO ให้ Huang ในรายงานล่าช้า และลดเงินเดือน Huang เหลือ 1 ดอลลาร์ถึงสิ้นปีงบประมาณ",
+      "title_en": "Nvidia warns investors of financial fallout from the Jensen Huang scandal",
+      "summary_en": "In a delayed filing, Nvidia disclosed details on government investigations and the White House's role in reinstating Huang as CEO, and cut his salary to $1 through the end of the fiscal year.",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
       "source": "Wired"
     },
     {
-      "title_th": "อุปกรณ์ AI ฟังตลอดเวลา Bee Eclipse ของ Amazon จุดประเด็นความเป็นส่วนตัว",
-      "summary_th": "TechCrunch ทดสอบ Bee Eclipse อุปกรณ์ AI ที่ฟังตลอดเวลาของ Amazon เป็นเวลาสี่วัน และชี้ว่าเป็นอุปกรณ์อีกชิ้นที่คุกคามความเป็นส่วนตัว เพราะบันทึกเสียงสนทนาของคนรอบข้างด้วย",
-      "title_en": "Amazon's always-on Bee Eclipse AI device raises privacy concerns",
-      "summary_en": "TechCrunch tested Amazon's always-on Bee Eclipse AI device for four days and called it another gadget that threatens privacy, since it also listened to other people's conversations.",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "title_th": "วุฒิสมาชิก Hawley เสนอร่างกฎหมายระงับการสร้างดาต้าเซ็นเตอร์ ครั้งแรกจากพรรครีพับลิกัน",
+      "summary_th": "Hawley เสนอร่างกฎหมายพักการสร้างดาต้าเซ็นเตอร์ หลังการเลือกตั้งกลางเทอมสะท้อนว่าผู้มีสิทธิเลือกตั้งไม่เห็นด้วยกับโครงการเหล่านี้",
+      "title_en": "Sen. Hawley introduces data center moratorium bill, the first from a Republican",
+      "summary_en": "Hawley introduced a data center moratorium bill, as the midterms showed how unpopular data centers are with voters.",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
       "source": "TechCrunch"
+    },
+    {
+      "title_th": "ทรัมป์ประชุมที่ปรึกษาด้าน AI และผู้บริหาร หารือการโจมตีทางไซเบอร์ที่ใช้ AI",
+      "summary_th": "ทรัมป์พบที่ปรึกษาด้าน AI และผู้บริหารบริษัทเรื่องการแฮ็กด้วย AI ขณะที่ Warsh ระบุว่าเฟดเฝ้าระวังความเสี่ยงต่อระบบการเงิน",
+      "title_en": "Trump meets AI advisers and executives about AI-powered hacks",
+      "summary_en": "Trump met AI advisers and corporate executives about AI-powered hacks, while Warsh said the Fed is alert to AI-linked attack risks to the financial system.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
+      "source": "Reuters"
+    },
+    {
+      "title_th": "Reid Hoffman เสนอ ‘AI New Deal’ รับมือการเลิกจ้างจาก AI",
+      "summary_th": "Reid Hoffman เสนอแนวคิด ‘AI New Deal’ เนื่องจากกังวลว่า AI อาจทำให้เกิดการสูญเสียงานในวงกว้าง",
+      "title_en": "Reid Hoffman floats an ‘AI New Deal’ as AI threatens job displacement",
+      "summary_en": "Reid Hoffman floated an ‘AI New Deal’ amid concern that AI threatens widespread job displacement.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYm4zTzVXLU5qcTk4ZENKaEQ1ZjVQR0QtRE42WkxmMVRRcFpzZ1VzN2MwQVJwb0w1RFFWUFFTekYwTmZ1RmJRTnhNRGhqLW41OUJYdjdhX0tZcXhYNFgtTDJVQnZZbF9uR1dyTTdEdDdFQkh0Y1BURHpVVzZ2ZkRyN2VpQ3Y1c1NqV2xJYkxncUI1bUNFSTdsNmR3?oc=5",
+      "source": "Benzinga"
     }
   ]
 }
