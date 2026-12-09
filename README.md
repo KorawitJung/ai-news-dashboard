@@ -68,6 +68,8 @@ The news and the brief are normally live by about 06:50. The routine can start a
 
 The section sits at the bottom of the main page, with a link to it under the greeting. A week picker shows earlier weeks. The site draws three graphs: each theme's headlines per day, this week against last week, and every headline per day by topic. The routine only supplies the keywords: the site counts which headline titles contain them, so the AI can't make the numbers up.
 
+**Quantum computing page.** `quantum.html` has its own news, a weekly analysis and a learning path for business readers. Its feeds (Google News in English and Thai, The Quantum Insider, Quantum Computing Report, ScienceDaily, Hacker News) are fetched with the AI news but stored apart, in `data/quantum.db`, so the AI pages and the archive don't change. When the Sunday routine pushes `brief/weekly-request.json`, the workflow also runs `python quantum.py export`, which commits that week's quantum headlines as `brief/quantum/<week>.input.json`. After pushing the AI article, the same routine reads them with `python quantum.py digest`, writes `brief/quantum/<week>.json` (technology progress, business, risks to watch, and what to learn from the week's news, each linked to a learning stage), checks it with `python quantum.py check <week>`, and pushes it. Doing this in the same session saves the cost of a second routine. The learning path itself is fixed text in `static/quantum-path.json`; nothing regenerates it. Ticks for finished stages are kept in the browser.
+
 **Midday refresh.** The workflow also has a GitHub schedule at 11:13. GitHub often starts it later. It only adds newer stories, and the brief stays on the site.
 
 **The brief stays until the next one.** Every run writes a new `brief/articles.json`. It keeps the links of the brief on the site in `brief_urls`, so a later run never hides the brief.
@@ -107,7 +109,7 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 - **The site escapes news text.** Titles, summaries and sources are shown as plain text, never run as HTML.
 - **The brief is checked before it is shown.** The routine reads news text, so a news item could try to trick it. `app.py` keeps only brief items whose link is one of the day's articles in `brief/articles.json`. It drops items with missing fields, cuts long text, and shows at most five.
 - **The weekly article is checked too.** `weekly.py` keeps only well-formed fields, items that cite a headline number from that week's input, and at most 8 themes and 4 items per heading. It counts the graph numbers itself.
-- **The workflow only builds pushes from the routines' files.** If a push changes any file other than `brief/request.json`, `brief/summary.json`, `brief/weekly-request.json` and `brief/weekly/<date>.json`, or a request file is over 1 KB or another file over 64 KB, the run stops before anything is built or published. The routines can't write the `.input.json` files the workflow makes.
+- **The workflow only builds pushes from the routines' files.** If a push changes any file other than `brief/request.json`, `brief/summary.json`, `brief/weekly-request.json`, `brief/weekly/<date>.json` and `brief/quantum/<date>.json`, or a request file is over 1 KB or another file over 64 KB, the run stops before anything is built or published. The routines can't write the `.input.json` files the workflow makes.
 - **That check has a limit.** A push that edits the workflow file itself runs its own edited workflow, so the check can't stop it. GitHub permissions are the real limit. Install the Claude GitHub App on this repository only. Protect `main` with a ruleset. Turn on two-factor authentication for your GitHub account.
 - **Versions are pinned.** `requirements.txt` lists exact versions of every Python package. Each GitHub Action is pinned to a fixed commit.
 - **The local app only answers on 127.0.0.1.** It rejects requests that use any other host name, and the refresh button needs a JSON request. Another website open in your browser can't use it.
@@ -130,8 +132,11 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 | `news.py` | Feed list, fetching, topic tagging, SQLite storage (`data/news.db`, keeps 30 days) |
 | `app.py` | Flask server, JSON API, morning scheduler, top-story ranking |
 | `update_news.py` | Fetches once and exits (used by Task Scheduler) |
+| `quantum.py` | Quantum page: feeds and topic rules, `data/quantum.db`, the week's input for the routine (`export`), its digest (`digest`), the check of the routine's analysis (`check`), and the analysis data for the site |
+| `static/quantum-path.json` | The quantum learning path: 7 stages with terms, why they matter to a business, a self-test and links, plus a checklist for reading quantum news |
 | `weekly.py` | Weekly trends: reads a week from the news archive (`export`), writes it for the routine in Read-sized parts (`digest`), checks the routine's article (`check`), and builds the section's data and counts for the site |
 | `export_brief_input.py` | Writes the day's top 40 stories to `brief/articles.json` for the Claude Code routine |
+| `brief/quantum/` | Per week: `<week>.input.json` (the week's quantum headlines, written by the workflow) and `<week>.json` (the analysis the weekly routine writes) |
 | `brief/weekly/` | Per week: `<week>.input.json` (the week's headlines from the archive, written by the workflow) and `<week>.json` (the article the weekly routine writes) |
 | `brief/` | `request.json` (the routine's request for fresh news), `articles.json` (the routine's input) and `summary.json` (the Thai + English brief the routine writes, shown above Top stories) |
 | `build_static.py` | Builds the static GitHub Pages copy of the dashboard in `site/` |

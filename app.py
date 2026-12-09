@@ -15,6 +15,7 @@ from datetime import datetime, timedelta
 from flask import Flask, abort, jsonify, render_template, request
 
 import news
+import quantum
 import weekly
 
 REFRESH_HOUR = int(os.getenv("NEWS_REFRESH_HOUR", "7"))
@@ -59,6 +60,7 @@ def scheduler_loop() -> None:
             result = news.refresh()
             print(f"[{datetime.now():%H:%M}] done: {result.get('new', 0)} new, "
                   f"errors: {list(result.get('errors', {}))}", flush=True)
+            quantum.refresh()
         time.sleep(300)
 
 
@@ -168,6 +170,18 @@ def build_payload(days: int) -> dict:
     }
 
 
+def build_quantum_payload() -> dict:
+    articles = quantum.get_articles()
+    add_coverage(articles)
+    return {
+        "articles": articles,
+        "trending": news.trending_keywords(articles),
+        "last_updated": news.get_meta("last_updated", quantum.DB_PATH),
+        "days": quantum.PAGE_DAYS,
+        "analyses": quantum.load_analyses(),
+    }
+
+
 # --------------------------------------------------------------------------- routes
 
 @app.before_request
@@ -180,6 +194,16 @@ def reject_foreign_hosts():
 @app.get("/")
 def index():
     return render_template("index.html")
+
+
+@app.get("/quantum.html")
+def quantum_page():
+    return render_template("quantum.html")
+
+
+@app.get("/api/quantum")
+def api_quantum():
+    return jsonify(build_quantum_payload())
 
 
 @app.get("/api/news")
@@ -198,7 +222,9 @@ def api_refresh():
     # A JSON body forces a CORS preflight, which a cross-site form or fetch can't pass.
     if not request.is_json:
         abort(415)
-    return jsonify(news.refresh())
+    result = news.refresh()
+    quantum.refresh()
+    return jsonify(result)
 
 
 if __name__ == "__main__":

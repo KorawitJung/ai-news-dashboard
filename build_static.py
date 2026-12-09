@@ -14,6 +14,7 @@ import weekly
 BASE_DIR = Path(__file__).resolve().parent
 SITE_DIR = BASE_DIR / "site"
 DAY_RANGES = (1, 3, 7)  # the Today / 3 days / Week buttons in the UI
+PAGES = ("index.html", "quantum.html")
 
 
 def main() -> None:
@@ -26,15 +27,18 @@ def main() -> None:
 
     weeks = json.dumps(weekly.load_weekly(), ensure_ascii=False)
     (SITE_DIR / "data" / "weekly.json").write_text(weeks, encoding="utf-8")
+    q = json.dumps(app.build_quantum_payload(), default=str, ensure_ascii=False)
+    (SITE_DIR / "data" / "quantum.json").write_text(q, encoding="utf-8")
 
     shutil.copytree(BASE_DIR / "static", SITE_DIR / "static")
 
-    page = (BASE_DIR / "templates" / "index.html").read_text(encoding="utf-8")
-    if "<head>" not in page:
-        raise SystemExit("templates/index.html has no <head> tag to put the static-build marker in.")
     repo = html.escape(os.getenv("GITHUB_REPOSITORY", ""))
-    page = page.replace("<head>", f'<head>\n  <meta name="static-build" content="{repo}">', 1)
-    (SITE_DIR / "index.html").write_text(page, encoding="utf-8")
+    for name in PAGES:
+        page = (BASE_DIR / "templates" / name).read_text(encoding="utf-8")
+        if "<head>" not in page:
+            raise SystemExit(f"templates/{name} has no <head> tag to put the static-build marker in.")
+        page = page.replace("<head>", f'<head>\n  <meta name="static-build" content="{repo}">', 1)
+        (SITE_DIR / name).write_text(page, encoding="utf-8")
 
     (SITE_DIR / ".nojekyll").touch()
     print(f"Built {SITE_DIR}")

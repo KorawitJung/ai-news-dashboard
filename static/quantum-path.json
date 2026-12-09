@@ -1,0 +1,170 @@
+{
+  "intro_th": "เส้นทางนี้ออกแบบสำหรับคนที่อยากเข้าใจควอนตัมคอมพิวเตอร์ในเชิงธุรกิจ คือพออ่านข่าวออก แยกความคืบหน้าจริงออกจากกระแส และประเมินได้ว่าเรื่องไหนกระทบองค์กรหรือการลงทุน โดยแทบไม่ต้องใช้คณิตศาสตร์ เรียนตามลำดับ 7 ขั้น ขั้นละ 1–3 ชั่วโมง แต่ละขั้นมีคำศัพท์ที่ต้องรู้ เหตุผลที่ธุรกิจควรสนใจ คำถามทดสอบตัวเอง และแหล่งเรียนต่อ บทวิเคราะห์ประจำสัปดาห์ด้านบนจะชี้ว่าข่าวสัปดาห์นั้นควรกลับมาทบทวนขั้นไหน",
+  "intro_en": "A path for understanding quantum computing in business terms: reading the news, telling real progress from hype, and judging what affects a company or an investment, with almost no maths. Seven stages of one to three hours each, with the terms to know, why a business should care, questions to test yourself and where to go next. The weekly analysis above points to the stage each week's news relates to.",
+  "checklist_th": [
+    "เป็นจำนวน physical qubit หรือ logical qubit? ตัวเลขคิวบิตเยอะไม่ได้แปลว่าเครื่องเก่งกว่า ถ้าอัตราความผิดพลาดยังสูง",
+    "เทียบกับวิธีคลาสสิกที่ดีที่สุดแล้วหรือยัง? หลายครั้งนักวิจัยหาวิธีบนคอมพิวเตอร์ธรรมดาที่ไล่ทันได้ภายหลัง",
+    "ผลงานผ่าน peer review หรือเป็นข่าวประชาสัมพันธ์ของบริษัท?",
+    "ปัญหาที่ใช้ทดสอบมีประโยชน์ทางธุรกิจ หรือถูกออกแบบมาเพื่อโชว์ความเร็วโดยเฉพาะ?",
+    "ตัวเลขปีในข่าวเป็นสิ่งที่ทำได้แล้ว หรือเป้าหมายใน roadmap ของบริษัท?",
+    "ใครได้ประโยชน์จากข่าวนี้ เช่น บริษัทที่กำลังระดมทุนหรือราคาหุ้นที่ขึ้นตามข่าว?"
+  ],
+  "checklist_en": [
+    "Physical or logical qubits? More qubits doesn't mean a better machine if the error rate is still high.",
+    "Was it compared with the best classical method? Classical algorithms have often caught up later.",
+    "Peer-reviewed result or company press release?",
+    "Is the test problem useful to a business, or designed to show off speed?",
+    "Is the year in the story something achieved, or a target on a company roadmap?",
+    "Who gains from the story: a company raising money, or a stock that rises on the news?"
+  ],
+  "stages": [
+    {
+      "id": "basics",
+      "title_th": "ควอนตัมคอมพิวเตอร์คืออะไร และไม่ใช่อะไร",
+      "title_en": "What a quantum computer is, and isn't",
+      "time_th": "1–2 ชั่วโมง",
+      "summary_th": "คอมพิวเตอร์ธรรมดาเก็บข้อมูลเป็นบิตที่เป็น 0 หรือ 1 ส่วนคิวบิตอยู่ในสถานะผสมของ 0 และ 1 ได้ และพอวัดค่าจะได้ 0 หรือ 1 ตามความน่าจะเป็น อัลกอริทึมควอนตัมใช้การแทรกสอด (interference) จัดให้คำตอบผิดหักล้างกันเองและคำตอบถูกเด่นขึ้น จึงเร็วกว่าเฉพาะโจทย์บางประเภท ไม่ได้ลองทุกคำตอบพร้อมกันอย่างที่มักเข้าใจผิด และจะไม่มาแทนคอมพิวเตอร์ทั่วไป แต่เป็นตัวเร่งเฉพาะทางคล้าย GPU",
+      "summary_en": "A classical bit is 0 or 1. A qubit can be in a combination of both, and measuring it gives 0 or 1 with some probability. Quantum algorithms use interference so wrong answers cancel and right ones stand out, which helps only on certain problems. It does not try every answer at once, and it won't replace ordinary computers; think of a specialised accelerator, like a GPU.",
+      "concepts": [
+        {"term": "Qubit", "th": "หน่วยข้อมูลของควอนตัมคอมพิวเตอร์ อยู่ในสถานะผสมของ 0 และ 1 ได้"},
+        {"term": "Superposition", "th": "สถานะผสมของ 0 และ 1 ก่อนการวัด"},
+        {"term": "Entanglement", "th": "คิวบิตหลายตัวผูกกันจนผลการวัดสัมพันธ์กันแบบที่ระบบธรรมดาทำไม่ได้"},
+        {"term": "Measurement", "th": "การอ่านค่า ทำให้สถานะผสมกลายเป็น 0 หรือ 1 จึงต้องรันซ้ำหลายรอบเพื่อดูการกระจายของคำตอบ"}
+      ],
+      "business_th": "ความเข้าใจผิดพื้นฐานเป็นต้นเหตุของการลงทุนตามกระแส ถ้ารู้ว่าควอนตัมเร็วกว่าเฉพาะบางโจทย์ จะตั้งคำถามกับข้อเสนอขายหรือข่าวที่บอกว่ามันจะเร็วกว่าทุกอย่างได้ทันที",
+      "checkpoint_th": "อธิบายให้เพื่อนฟังได้ไหมว่าทำไมควอนตัมคอมพิวเตอร์จะไม่มาแทนโน้ตบุ๊ก และทำไมคำว่า ลองทุกคำตอบพร้อมกัน จึงไม่ถูกต้อง",
+      "resources": [
+        {"title": "What is quantum computing? (IBM)", "url": "https://www.ibm.com/think/topics/quantum-computing", "kind": "บทความ", "note_th": "ภาพรวมอ่านง่าย เริ่มที่นี่"},
+        {"title": "What is quantum computing? (Microsoft Azure)", "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-quantum-computing", "kind": "บทความ", "note_th": "อีกมุมมองหนึ่ง ช่วยให้เห็นภาพตรงกัน"},
+        {"title": "Quantum Computing For Everyone - An Introduction (Coursera)", "url": "https://www.coursera.org/learn/quantum-computing-for-everyone-an-introduction", "kind": "คอร์ส", "note_th": "คอร์สสั้นสำหรับคนไม่มีพื้นฐาน"},
+        {"title": "Quantum computing for the very curious", "url": "https://quantum.country/qcvc", "kind": "บทความเชิงลึก", "note_th": "ไม่บังคับ สำหรับคนอยากเห็นคณิตศาสตร์เบื้องหลังแบบค่อยเป็นค่อยไป"}
+      ]
+    },
+    {
+      "id": "hardware",
+      "title_th": "คิวบิตมีหลายแบบ: อ่านข่าวฮาร์ดแวร์ให้เป็น",
+      "title_en": "Many kinds of qubit: reading hardware news",
+      "time_th": "2 ชั่วโมง",
+      "summary_th": "ยังไม่มีผู้ชนะว่าจะสร้างคิวบิตด้วยวิธีไหน แต่ละค่ายเดิมพันต่างกัน วงจรตัวนำยิ่งยวด (superconducting) ที่ IBM และ Google ใช้ ทำงานเร็วแต่ต้องเย็นจัด ไอออนที่ถูกกักไว้ (trapped ion) ของ IonQ และ Quantinuum แม่นยำสูงแต่ช้ากว่า อะตอมเป็นกลาง (neutral atom) ขยายจำนวนได้ง่าย โฟตอน (photonic) อาศัยการผลิตแบบชิปทั่วไป ส่วน D-Wave ใช้ quantum annealing ซึ่งเป็นเครื่องเฉพาะโจทย์ optimization ไม่ใช่เครื่องอเนกประสงค์ วิธีวัดความเก่งจึงต้องดูหลายค่าพร้อมกัน ไม่ใช่จำนวนคิวบิตอย่างเดียว",
+      "summary_en": "No qubit technology has won. Superconducting circuits (IBM, Google) are fast but need extreme cold; trapped ions (IonQ, Quantinuum) are accurate but slower; neutral atoms scale easily; photonics reuses chip manufacturing. D-Wave's annealers solve optimisation problems only. Judge a machine on several numbers, not qubit count alone.",
+      "concepts": [
+        {"term": "Fidelity / error rate", "th": "ความแม่นยำของการคำนวณแต่ละขั้น ตัวเลขนี้สำคัญกว่าจำนวนคิวบิต"},
+        {"term": "Coherence time", "th": "ระยะเวลาที่คิวบิตรักษาสถานะไว้ได้ก่อนสัญญาณรบกวนทำให้ข้อมูลเสีย"},
+        {"term": "Gate-based vs annealing", "th": "เครื่องอเนกประสงค์ที่รันอัลกอริทึมได้หลากหลาย เทียบกับเครื่องเฉพาะโจทย์ optimization"},
+        {"term": "Modality", "th": "เทคโนโลยีที่ใช้สร้างคิวบิต เช่น superconducting, trapped ion, neutral atom, photonic, spin"}
+      ],
+      "business_th": "เทคโนโลยีที่ต่างกันหมายถึงต้นทุน ความเสี่ยง และไทม์ไลน์ที่ต่างกัน การรู้ว่าบริษัทเดิมพันกับแบบไหนช่วยประเมินว่าข่าวความสำเร็จของค่ายหนึ่งกระทบคู่แข่งอย่างไร",
+      "checkpoint_th": "ถ้าข่าวบอกว่าบริษัทหนึ่งเปิดตัวชิป 1,000 คิวบิต คุณจะถามคำถามอะไรต่อก่อนตัดสินว่าเป็นก้าวสำคัญ",
+      "resources": [
+        {"title": "Quantum Roadmap (IBM)", "url": "https://www.ibm.com/roadmaps/quantum/", "kind": "อ้างอิง", "note_th": "ดูว่าค่ายใหญ่วางแผนฮาร์ดแวร์อย่างไรในแต่ละปี"},
+        {"title": "Roadmap (Google Quantum AI)", "url": "https://quantumai.google/roadmap", "kind": "อ้างอิง", "note_th": "เป้าหมายเป็นขั้นๆ ของ Google จนถึงเครื่องที่ใช้งานได้จริง"},
+        {"title": "The Quantum Insider", "url": "https://thequantuminsider.com/", "kind": "ข่าว", "note_th": "ข่าวอุตสาหกรรมควอนตัมรายวัน"}
+      ]
+    },
+    {
+      "id": "error-correction",
+      "title_th": "ความผิดพลาดคือคอขวด: logical qubit และ fault tolerance",
+      "title_en": "Errors are the bottleneck: logical qubits and fault tolerance",
+      "time_th": "1–2 ชั่วโมง",
+      "summary_th": "คิวบิตเปราะบางมาก ความร้อน การสั่น หรือสัญญาณรบกวนเพียงเล็กน้อยก็ทำให้ผลคำนวณผิด เครื่องทุกวันนี้จึงยังเป็นยุค NISQ คือเครื่องที่มีสัญญาณรบกวน ทางออกคือ error correction ซึ่งใช้ physical qubit หลายตัวรวมกันเป็น logical qubit ที่เชื่อถือได้หนึ่งตัว อาจต้องใช้หลายสิบถึงหลักพันตัวต่อหนึ่ง logical qubit ตามคุณภาพของฮาร์ดแวร์ ในปี 2024 ชิป Willow ของ Google แสดงว่าความผิดพลาดลดลงเมื่อขยายรหัสให้ใหญ่ขึ้น ซึ่งเป็นเงื่อนไขสำคัญ ส่วน IBM ตั้งเป้าเครื่อง fault-tolerant ราวปี 2029 ตาม roadmap",
+      "summary_en": "Qubits are fragile; tiny disturbances cause errors, so today's machines are noisy (NISQ). Error correction combines many physical qubits, from dozens to thousands depending on hardware quality, into one reliable logical qubit. In 2024 Google's Willow chip showed errors falling as the code grew, a key milestone; IBM's roadmap targets a fault-tolerant machine around 2029.",
+      "concepts": [
+        {"term": "NISQ", "th": "Noisy Intermediate-Scale Quantum ยุคของเครื่องขนาดกลางที่ยังมีสัญญาณรบกวน"},
+        {"term": "Physical vs logical qubit", "th": "คิวบิตจริงบนชิป เทียบกับคิวบิตที่เชื่อถือได้ซึ่งสร้างจากคิวบิตจริงหลายตัว"},
+        {"term": "Below threshold", "th": "จุดที่การเพิ่มคิวบิตเพื่อแก้ความผิดพลาดช่วยลดความผิดพลาดได้จริง ไม่ใช่เพิ่มปัญหา"},
+        {"term": "Fault-tolerant", "th": "เครื่องที่คำนวณยาวๆ ได้ถูกต้องแม้ชิ้นส่วนจะผิดพลาดบ้าง เป็นเป้าหมายที่ทำให้ใช้งานธุรกิจได้จริง"}
+      ],
+      "business_th": "จำนวน logical qubit และอัตราความผิดพลาดคือตัวชี้วัดที่บอกว่าเรายังห่างจากการใช้งานจริงแค่ไหน ข่าวที่พูดถึงตัวเลขเหล่านี้มีน้ำหนักกว่าข่าวที่อวดจำนวนคิวบิตอย่างเดียว",
+      "checkpoint_th": "ทำไมเครื่อง 1,000 physical qubit อาจมี logical qubit ใช้งานได้เพียงไม่กี่ตัว และทำไมเรื่องนี้กระทบไทม์ไลน์การใช้งานจริง",
+      "resources": [
+        {"title": "Meet Willow, our state-of-the-art quantum chip (Google)", "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/", "kind": "บทความ", "note_th": "อธิบายผลการทดลอง below threshold ด้วยภาษาทั่วไป"},
+        {"title": "Roadmap (Google Quantum AI)", "url": "https://quantumai.google/roadmap", "kind": "อ้างอิง", "note_th": "ดูว่า logical qubit อยู่ตรงไหนของเส้นทาง"},
+        {"title": "Quantum Roadmap (IBM)", "url": "https://www.ibm.com/roadmaps/quantum/", "kind": "อ้างอิง", "note_th": "เป้าหมาย fault-tolerant ของ IBM"}
+      ]
+    },
+    {
+      "id": "applications",
+      "title_th": "ใช้ทำอะไรได้จริง และ quantum advantage แปลว่าอะไร",
+      "title_en": "Real uses, and what quantum advantage means",
+      "time_th": "2 ชั่วโมง",
+      "summary_th": "งานที่น่าจะได้ประโยชน์ก่อนคือการจำลองโมเลกุลและวัสดุ เช่น ยา ตัวเร่งปฏิกิริยา และแบตเตอรี่ เพราะธรรมชาติของปัญหาเป็นควอนตัมอยู่แล้ว ด้าน optimization การเงิน และ machine learning ยังมีหลักฐานน้อยกว่า และหลายงานได้ความเร็วเพิ่มเพียงบางส่วน quantum advantage คือการทำงานหนึ่งได้ดีกว่าวิธีคลาสสิกที่ดีที่สุด แต่หลายครั้งเป็นโจทย์ที่ออกแบบมาเพื่อทดสอบ และคอมพิวเตอร์ธรรมดาก็ไล่ทันได้ในภายหลัง เช่นกรณีที่ Google ประกาศ quantum supremacy ในปี 2019 แล้วมีนักวิจัยโต้แย้ง",
+      "summary_en": "Simulating molecules and materials (drugs, catalysts, batteries) is the likeliest early win, because those problems are quantum by nature. Evidence for optimisation, finance and machine learning is weaker, and many speedups are modest. Quantum advantage means beating the best classical method on a task, but many demonstrations use test problems, and classical methods have caught up, as with the debate after Google's 2019 supremacy claim.",
+      "concepts": [
+        {"term": "Quantum advantage", "th": "ทำงานหนึ่งได้ดีกว่าวิธีคลาสสิกที่ดีที่สุด ต้องดูว่างานนั้นมีประโยชน์จริงหรือไม่"},
+        {"term": "Quantum simulation", "th": "ใช้ควอนตัมคอมพิวเตอร์จำลองระบบควอนตัม เช่น โมเลกุล เป็นงานที่มีแนวโน้มดีที่สุด"},
+        {"term": "Hybrid quantum-classical", "th": "แบ่งงานให้คอมพิวเตอร์ธรรมดาและควอนตัมทำงานร่วมกัน เป็นรูปแบบหลักในช่วงนี้"},
+        {"term": "Quantum sensing", "th": "เซนเซอร์ที่ใช้ปรากฏการณ์ควอนตัมวัดค่าได้ละเอียดมาก ใช้งานได้เร็วกว่าการคำนวณ"}
+      ],
+      "business_th": "ช่วยตัดสินว่าอุตสาหกรรมของเราควรเริ่มทดลองเมื่อไร อุตสาหกรรมเคมี ยา และวัสดุควรติดตามใกล้ชิด ส่วนข้อเสนอที่บอกว่าควอนตัมจะแก้ปัญหาโลจิสติกส์ได้ทันทีควรขอหลักฐานเทียบกับวิธีเดิม",
+      "checkpoint_th": "ถ้ามีผู้ขายเสนอบริการ quantum optimization ให้บริษัท คุณจะขอดูหลักฐานอะไรก่อนจ่ายเงิน",
+      "resources": [
+        {"title": "Scott's Supreme Quantum Supremacy FAQ!", "url": "https://scottaaronson.blog/?p=4317", "kind": "บทความ", "note_th": "นักวิทยาศาสตร์คอมพิวเตอร์อธิบายว่า supremacy หมายถึงอะไร และไม่ได้หมายถึงอะไร"},
+        {"title": "Quantum Computing Report", "url": "https://quantumcomputingreport.com/", "kind": "ข่าว", "note_th": "ติดตามกรณีใช้งานจริงและความร่วมมือของบริษัท"},
+        {"title": "What is quantum computing? (IBM)", "url": "https://www.ibm.com/think/topics/quantum-computing", "kind": "บทความ", "note_th": "ส่วนที่ว่าด้วยการใช้งาน"}
+      ]
+    },
+    {
+      "id": "security",
+      "title_th": "ภัยต่อการเข้ารหัส และ Post-Quantum Cryptography",
+      "title_en": "The threat to encryption, and post-quantum cryptography",
+      "time_th": "2 ชั่วโมง",
+      "summary_th": "นี่คือเรื่องที่กระทบธุรกิจเร็วที่สุด อัลกอริทึมของ Shor บนเครื่อง fault-tolerant ขนาดใหญ่จะถอดรหัส RSA และ ECC ซึ่งใช้ใน HTTPS ธนาคาร และคริปโทเคอร์เรนซีได้ ผู้ไม่หวังดีจึงอาจเก็บข้อมูลที่เข้ารหัสไว้ก่อนแล้วรอถอดภายหลัง (harvest now, decrypt later) ในเดือนสิงหาคม 2024 NIST ประกาศมาตรฐาน post-quantum ชุดแรก 3 ฉบับ (FIPS 203, 204, 205) และหน่วยงานอย่าง NCSC ของสหราชอาณาจักรวางกรอบเวลาย้ายระบบถึงปี 2035 งานแรกขององค์กรคือทำบัญชีว่าใช้การเข้ารหัสที่ไหนบ้าง",
+      "summary_en": "This is where business is affected first. Shor's algorithm on a large fault-tolerant machine would break RSA and ECC, used in HTTPS, banking and cryptocurrencies, so attackers can harvest encrypted data now and decrypt it later. In August 2024 NIST published the first three post-quantum standards (FIPS 203, 204, 205), and agencies such as the UK's NCSC set migration timelines running to 2035. Step one for any organisation is an inventory of where it uses cryptography.",
+      "concepts": [
+        {"term": "Shor's algorithm", "th": "อัลกอริทึมที่แยกตัวประกอบจำนวนใหญ่และแก้โจทย์ discrete logarithm ได้เร็ว ทำให้ RSA และ ECC ไม่ปลอดภัยเมื่อมีเครื่องใหญ่พอ"},
+        {"term": "Harvest now, decrypt later", "th": "เก็บข้อมูลเข้ารหัสไว้วันนี้ รอถอดเมื่อมีควอนตัมคอมพิวเตอร์ ข้อมูลที่ต้องเป็นความลับนานจึงเสี่ยงแล้ววันนี้"},
+        {"term": "PQC", "th": "Post-Quantum Cryptography วิธีเข้ารหัสใหม่ที่ทนต่อควอนตัมคอมพิวเตอร์ และรันบนคอมพิวเตอร์ธรรมดาได้"},
+        {"term": "Crypto-agility", "th": "การออกแบบระบบให้เปลี่ยนวิธีเข้ารหัสได้ง่าย ลดต้นทุนการย้ายในอนาคต"}
+      ],
+      "business_th": "การย้ายระบบเข้ารหัสใช้เวลาหลายปีและกระทบทั้งซัพพลายเชน ธนาคาร ประกัน สาธารณสุข และหน่วยงานที่เก็บข้อมูลระยะยาวควรเริ่มวางแผนตั้งแต่ตอนนี้ ข่าวคริปโทเคอร์เรนซีกับภัยควอนตัมก็เป็นเรื่องเดียวกันนี้",
+      "checkpoint_th": "ข้อมูลประเภทไหนในองค์กรของคุณที่ยังต้องเป็นความลับอีก 10 ปี และข้อมูลนั้นเสี่ยงกับ harvest now, decrypt later อย่างไร",
+      "resources": [
+        {"title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards", "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards", "kind": "ประกาศ", "note_th": "ต้นทางของมาตรฐาน PQC ที่ทั่วโลกใช้อ้างอิง"},
+        {"title": "Timelines for migration to post-quantum cryptography (NCSC)", "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines", "kind": "แนวปฏิบัติ", "note_th": "ตัวอย่างแผนย้ายระบบเป็นขั้นๆ ถึงปี 2035"},
+        {"title": "Quantum-Readiness: Migration to Post-Quantum Cryptography (CISA)", "url": "https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography", "kind": "แนวปฏิบัติ", "note_th": "เช็กลิสต์สั้นสำหรับผู้บริหารว่าต้องเริ่มทำอะไร"}
+      ]
+    },
+    {
+      "id": "industry",
+      "title_th": "แผนที่อุตสาหกรรม การลงทุน และการอ่านประกาศของบริษัท",
+      "title_en": "The industry map, investment, and reading company announcements",
+      "time_th": "2–3 ชั่วโมง",
+      "summary_th": "ผู้เล่นแบ่งเป็นสามกลุ่ม กลุ่มบริษัทเทคใหญ่อย่าง IBM, Google, Microsoft, Amazon และ Nvidia ที่ลงทุนได้ยาว กลุ่มบริษัทควอนตัมโดยเฉพาะที่จดทะเบียนในตลาด เช่น IonQ, Rigetti และ D-Wave ซึ่งราคาหุ้นผันผวนตามข่าว และกลุ่มสตาร์ตอัปเอกชน เช่น Quantinuum, PsiQuantum และ QuEra นอกจากนี้รัฐบาลหลายประเทศยังมีงบยุทธศาสตร์ควอนตัมของตัวเอง ทักษะสำคัญคืออ่านประกาศของบริษัทด้วยเช็กลิสต์ด้านล่าง และแยกให้ออกว่าตัวเลขรายได้ สัญญา และเป้าหมายใน roadmap ต่างกันอย่างไร",
+      "summary_en": "Three groups: big tech (IBM, Google, Microsoft, Amazon, Nvidia) that can invest for the long term; listed pure-plays (IonQ, Rigetti, D-Wave) whose shares swing on news; and private start-ups (Quantinuum, PsiQuantum, QuEra). Many governments also fund national quantum strategies. The key skill is reading announcements with the checklist below and separating revenue, contracts and roadmap targets.",
+      "concepts": [
+        {"term": "Pure-play", "th": "บริษัทที่ทำธุรกิจควอนตัมอย่างเดียว ความเสี่ยงและความผันผวนสูงกว่าบริษัทเทคใหญ่"},
+        {"term": "QaaS", "th": "Quantum as a Service เช่าใช้เครื่องควอนตัมผ่านคลาวด์ แทนการซื้อเครื่อง"},
+        {"term": "Roadmap vs delivery", "th": "เป้าหมายที่บริษัทประกาศ เทียบกับสิ่งที่ส่งมอบได้จริงแล้ว"},
+        {"term": "National quantum strategy", "th": "แผนและงบประมาณระดับประเทศ เป็นตัวขับเคลื่อนสำคัญของอุตสาหกรรม"}
+      ],
+      "business_th": "ช่วยประเมินข่าวการลงทุน การระดมทุน และความร่วมมือได้อย่างมีเหตุผล ข้อมูลในหน้านี้เป็นความรู้ทั่วไป ไม่ใช่คำแนะนำการลงทุน",
+      "checkpoint_th": "เลือกข่าวบริษัทควอนตัมหนึ่งข่าวจากหน้านี้ แล้วตอบเช็กลิสต์อ่านข่าวทั้ง 6 ข้อ",
+      "resources": [
+        {"title": "Quantum Computing Report", "url": "https://quantumcomputingreport.com/", "kind": "ข่าว", "note_th": "ข่าวธุรกิจ การระดมทุน และรายชื่อบริษัท"},
+        {"title": "The Quantum Insider", "url": "https://thequantuminsider.com/", "kind": "ข่าว", "note_th": "ข่าวอุตสาหกรรมและการลงทุน"},
+        {"title": "Quantum Roadmap (IBM)", "url": "https://www.ibm.com/roadmaps/quantum/", "kind": "อ้างอิง", "note_th": "ตัวอย่าง roadmap ไว้เทียบกับสิ่งที่ส่งมอบจริงในแต่ละปี"}
+      ]
+    },
+    {
+      "id": "hands-on",
+      "title_th": "ลองต่อวงจรเองโดยไม่ต้องเขียนโค้ด",
+      "title_en": "Build a circuit yourself, no code needed",
+      "time_th": "1 ชั่วโมง",
+      "summary_th": "การลองเองช่วยให้แนวคิดในขั้นแรกชัดขึ้นมาก Quirk เป็นเครื่องจำลองในเบราว์เซอร์ที่ลากวางเกตได้ทันทีโดยไม่ต้องสมัคร ลองวางเกต H บนคิวบิตตัวเดียวเพื่อดู superposition แล้วเพิ่มเกต CNOT เพื่อสร้าง entanglement ส่วน IBM Quantum Composer ใช้วิธีลากวางเหมือนกันและส่งวงจรไปรันบนเครื่องจริงของ IBM ได้เมื่อสมัครบัญชีฟรี",
+      "summary_en": "Trying it makes stage one concrete. Quirk is a drag-and-drop simulator that runs in the browser without sign-up: put an H gate on one qubit to see superposition, then add a CNOT to make entanglement. IBM Quantum Composer works the same way and can run your circuit on IBM's real hardware with a free account.",
+      "concepts": [
+        {"term": "Quantum gate", "th": "คำสั่งพื้นฐานที่เปลี่ยนสถานะของคิวบิต คล้าย logic gate ในคอมพิวเตอร์ธรรมดา"},
+        {"term": "Hadamard (H) gate", "th": "เกตที่ทำให้คิวบิตเข้าสู่ superposition"},
+        {"term": "CNOT gate", "th": "เกตสองคิวบิตที่ใช้สร้าง entanglement"},
+        {"term": "Shots", "th": "จำนวนรอบที่รันวงจรซ้ำ เพื่อดูความน่าจะเป็นของผลลัพธ์"}
+      ],
+      "business_th": "ประสบการณ์ตรงเพียงชั่วโมงเดียวช่วยให้คุยกับทีมเทคนิคหรือผู้ขายได้มั่นใจขึ้น และเข้าใจว่าทำไมผลลัพธ์ควอนตัมจึงเป็นความน่าจะเป็น",
+      "checkpoint_th": "สร้างวงจรสองคิวบิตที่วัดได้ 00 หรือ 11 อย่างละครึ่ง แต่ไม่เคยได้ 01 หรือ 10 ได้ไหม",
+      "resources": [
+        {"title": "Quirk", "url": "https://algassert.com/quirk", "kind": "เครื่องมือ", "note_th": "ลากวางเกตในเบราว์เซอร์ ไม่ต้องสมัคร"},
+        {"title": "IBM Quantum Composer", "url": "https://quantum.cloud.ibm.com/composer", "kind": "เครื่องมือ", "note_th": "รันบนเครื่องจริงของ IBM ได้ ต้องสมัครบัญชี"},
+        {"title": "IBM Quantum Learning", "url": "https://quantum.cloud.ibm.com/learning/en", "kind": "คอร์ส", "note_th": "ไม่บังคับ ถ้าอยากเรียนต่อสายเทคนิค"}
+      ]
+    }
+  ]
+}

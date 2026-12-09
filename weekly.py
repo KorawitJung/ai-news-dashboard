@@ -318,8 +318,11 @@ def digest_lines(data: dict) -> list[str]:
 
 
 def digest(week: str, prefix: str | None = None) -> None:
-    """Print the digest, or with a prefix write it as <prefix>-1.txt, -2.txt, ... that each fit one Read call."""
-    lines = digest_lines(read_week(week)[0])
+    write_parts(digest_lines(read_week(week)[0]), prefix)
+
+
+def write_parts(lines: list[str], prefix: str | None) -> None:
+    """Print the lines, or with a prefix write them as <prefix>-1.txt, -2.txt, ... that each fit one Read call."""
     if not prefix:
         print(chr(10).join(lines))
         return

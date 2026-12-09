@@ -66,9 +66,9 @@ _refresh_lock = Lock()
 
 # --------------------------------------------------------------------------- storage
 
-def connect() -> sqlite3.Connection:
-    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH)
+def connect(path: Path = DB_PATH) -> sqlite3.Connection:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row
     conn.executescript(
         """
@@ -92,8 +92,8 @@ def connect() -> sqlite3.Connection:
     return conn
 
 
-def get_meta(key: str) -> str | None:
-    with connect() as conn:
+def get_meta(key: str, path: Path = DB_PATH) -> str | None:
+    with connect(path) as conn:
         row = conn.execute("SELECT value FROM meta WHERE key = ?", (key,)).fetchone()
     return row["value"] if row else None
 
@@ -143,8 +143,8 @@ def _image(entry) -> str | None:
     return None
 
 
-def categorize(text: str) -> str:
-    scores = {name: len(rx.findall(text)) for name, rx in _CATEGORY_RE.items()}
+def categorize(text: str, rules: dict[str, re.Pattern] = _CATEGORY_RE) -> str:
+    scores = {name: len(rx.findall(text)) for name, rx in rules.items()}
     best = max(scores, key=scores.get)
     return best if scores[best] else "General"
 
@@ -166,7 +166,7 @@ def _download(url: str, attempts: int = 2) -> bytes:
     raise RuntimeError("unreachable")
 
 
-def _parse_feed(feed: dict) -> list[dict]:
+def _parse_feed(feed: dict, rules: dict[str, re.Pattern]) -> list[dict]:
     parsed = feedparser.parse(_download(feed["url"]))
 
     items = []
@@ -195,7 +195,7 @@ def _parse_feed(feed: dict) -> list[dict]:
             "summary": summary,
             "source": source,
             "feed": feed["name"],
-            "category": feed.get("category") or categorize(f"{title} {summary}"),
+            "category": feed.get("category") or categorize(f"{title} {summary}", rules),
             "image": _image(entry),
             "published": _published(entry).isoformat(),
         })
@@ -204,7 +204,7 @@ def _parse_feed(feed: dict) -> list[dict]:
 
 # --------------------------------------------------------------------------- refresh
 
-def refresh() -> dict:
+def refresh(feeds: list[dict] = FEEDS, path: Path = DB_PATH, rules: dict[str, re.Pattern] = _CATEGORY_RE) -> dict:
     """Pull every feed, store new articles, prune old ones. Safe to call from many threads."""
     if not _refresh_lock.acquire(blocking=False):
         return {"status": "busy"}
@@ -213,19 +213,19 @@ def refresh() -> dict:
 
         def fetch(feed):
             try:
-                return feed["name"], _parse_feed(feed), None
+                return feed["name"], _parse_feed(feed, rules), None
             except Exception as exc:  # one broken feed must not stop the others
                 return feed["name"], [], str(exc)
 
         with ThreadPoolExecutor(max_workers=8) as pool:
-            for name, items, error in pool.map(fetch, FEEDS):
+            for name, items, error in pool.map(fetch, feeds):
                 results.extend(items)
                 if error:
                     errors[name] = error
 
         now = datetime.now(timezone.utc)
         cutoff = (now - timedelta(days=KEEP_DAYS)).isoformat()
-        with connect() as conn:
+        with connect(path) as conn:
             before = conn.execute("SELECT COUNT(*) FROM articles").fetchone()[0]
             conn.executemany(
                 """INSERT OR IGNORE INTO articles
@@ -249,9 +249,9 @@ def is_refreshing() -> bool:
 
 # --------------------------------------------------------------------------- queries
 
-def get_articles(days: int = 1) -> list[dict]:
+def get_articles(days: int = 1, path: Path = DB_PATH) -> list[dict]:
     since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
-    with connect() as conn:
+    with connect(path) as conn:
         rows = conn.execute(
             "SELECT * FROM articles WHERE published >= ? ORDER BY published DESC LIMIT 600", (since,)
         ).fetchall()
