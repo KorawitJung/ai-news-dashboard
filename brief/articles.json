@@ -1,29 +1,21 @@
 {
- "generated": "2026-12-09T21:09:17+07:00",
+ "generated": "2026-12-10T00:52:32+07:00",
  "articles": [
   {
-   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "source": "Ars Technica",
-   "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-   "coverage": 3,
-   "published": "2026-12-08T17:14:00+00:00"
+   "title": "ข่าวด่วน: นักวิจัยจาก Google Quantum AI ประเมินว่าต้องใช้คอมพิวเตอร์ควอนตัม 13 เครื่อง (ซึ่งปัจจุบันยังไม่มีอยู่จริง) เพื่อถอดรหัสคีย์ Bitcoin เพียงคีย์เดียวในเวลาประมาณ 21 วินาที 👀",
+   "source": "Moomoo",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjVjNHdkb1BLZlBpbGRoSHZrWUxaWEg4bVl0ZjRnMjVVeHdtMWxpcDRIckstamlBUnJtcWJXTHpTVDI2SFVscl8zOER4dGNzcU1NSVNNN2g5X09HcGJnVG9PdUtXa2lKOUdIaVowWXo3aHpwdENXSWhjbGstUllJb3Y2b1VWUVMyV1BsYzZuUTJNYnF6Q0JzVldqWjg1NHpRaWF0VUNoX3JTcG93S1F5Nk1YSlJIczZ1?oc=5",
+   "coverage": 2,
+   "published": "2026-12-09T13:12:03+00:00"
   },
   {
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "source": "The Verge",
-   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful…",
-   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "coverage": 3,
-   "published": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-   "source": "TechCrunch",
-   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "coverage": 3,
-   "published": "2026-12-08T17:00:00+00:00"
+   "title": "Google Quantum AI ชี้เชื่อมเครื่องควอนตัม 13 เครื่องช่วยเจาะรหัส Bitcoin ได้ในราว 21 วินาที",
+   "source": "Siam Blockchain",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWZrb3prdVNoV2N5NHROMzNhaVZvNWN3dGQ0UE9WcEVuWmVnUUFxYnEzLVZmRzZOeEZpbTBydnBwblVSTTVIZV8wbE5JZ1lmQVpUU1VBZm5pbHV5WExjREZySXM0UkJDTGVBZW5IMjhmaFJ2UTdYc3BWOUk4OFR0UG5GNWlhM1k4UjFjU0JWYlFzT1RS?oc=5",
+   "coverage": 2,
+   "published": "2026-12-09T12:43:19+00:00"
   },
   {
    "title": "Reid Hoffman Floats ‘AI New Deal’ as Artificial Intelligence Threatens Widespread Job Displacement: ‘Help Me Find New Work’",
@@ -40,22 +32,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYm4zTzVXLU5qcTk4ZENKaEQ1ZjVQR0QtRE42WkxmMVRRcFpzZ1VzN2MwQVJwb0w1RFFWUFFTekYwTmZ1RmJRTnhNRGhqLW41OUJYdjdhX0tZcXhYNFgtTDJVQnZZbF9uR1dyTTdEdDdFQkh0Y1BURHpVVzZ2ZkRyN2VpQ3Y1c1NqV2xJYkxncUI1bUNFSTdsNmR3?oc=5",
    "coverage": 2,
    "published": "2026-12-09T10:29:54+00:00"
-  },
-  {
-   "title": "Cerence AI Advances Production-Grade Generative AI at the Edge with Qualcomm",
-   "source": "AiThority",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3RqZ0FGVERkbGpNS2RzR3N4eXJBV2dXelFPaXZVb2JfOThCM0dOV3g1STdJalVsV3NSRlliX2laeTgxaUkzbUROOEN6aDE0eW1DdmVYQmRZTlNuS1JORG5ONkRzQUUtR19GMVM3WkZ0VFppb3AtbUNGblhwZ0pDaWstWXBlbE5ZaEdqVFNGTTZpb1hBODQzWXJHVDN4V0EyZTZQZE1SWXVwYjV2MWVpRWN1TFFUT2ZlN0lZ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-09T10:11:21+00:00"
-  },
-  {
-   "title": "Nothing Ear (note) หูฟัง AI บันทึกเสียงพร้อมแปลงเป็นข้อความและสรุปงาน",
-   "source": "iMoD",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hMmRQZUJhbGo1d3ZZeE83clNFTWVLS0l6ZXdZWDZOQUdvUkxHb0NRb1F0NVp2aElYaXRVRTRjRUVERE1CTlVCdVVBX0Z3UUdfNHNpSXJRQk9jRlpKVkU3emh5NXk1WS0xYl90a2JzMW9QSjlHakZz?oc=5",
-   "coverage": 2,
-   "published": "2026-12-09T09:24:37+00:00"
   },
   {
    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
@@ -106,220 +82,244 @@
    "published": "2026-12-08T18:00:00+00:00"
   },
   {
-   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-   "source": "The Verge",
-   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the…",
-   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-   "coverage": 2,
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "title": "Cerence AI and Qualcomm Deploy On-Device Generative AI Technology in Production Vehicles",
-   "source": "Yahoo Autos",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWlvemNLcGFSaUlKajlOZHlFRy14ZV9XMWRMZ0NoUVEtTTN2clU4NXhmT3lvVDUyeU9ScVlyZkNPRk8yQ3JPaGxsbEJnS1JJaVNLUERQTGhnYThueGhwVnM5cDJ6MUJNckxkamtGYTQ4cUgzS3R5MGxYVkk0Wl9yUVNldHUwZEVvM3NfM0ZlaWRaYmRNU1pWYWJraW5zbDM0eWc?oc=5",
-   "coverage": 2,
-   "published": "2026-12-08T14:49:33+00:00"
-  },
-  {
-   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
    "source": "TechCrunch",
-   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
    "coverage": 1,
-   "published": "2026-12-09T14:00:00+00:00"
+   "published": "2026-12-09T17:50:19+00:00"
   },
   {
-   "title": "ViaConecta expands its digital ecosystem with new mobile applications and artificial intelligence",
-   "source": "Travel2Latam",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3VIcFdmMzh5U2FoOVI1elVVM3BRb3hSUVNhYU5ETHpPS0QtdVpZOWtpMWtQNXlLRk5RU19CLVQxMzBrdGR2LVhOZ1M4UkZQUWJCWnA1UlNyQ2hnREN4TWZ6QVA1OVNOcmotdjlKZzZ4dUtuVjRnd0lMUXpTWDdjSjJlVjdXZzV5YUxiWDRlbXd1OHRSOGRvZVhCMjZTbGtrbjZlSWNYdjduVmY3ODE0eXBBdGE1M3lTaUJnZ2RxZGhSQjNlVDBmNnNaODh0S2FfZnNTWmlpVWVpQQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T13:13:38+00:00"
-  },
-  {
-   "title": "ข่าวด่วน: นักวิจัยจาก Google Quantum AI ประเมินว่าต้องใช้คอมพิวเตอร์ควอนตัม 13 เครื่อง (ซึ่งปัจจุบันยังไม่มีอยู่จริง) เพื่อถอดรหัสคีย์ Bitcoin เพียงคีย์เดียวในเวลาประมาณ 21 วินาที 👀",
-   "source": "Moomoo",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjVjNHdkb1BLZlBpbGRoSHZrWUxaWEg4bVl0ZjRnMjVVeHdtMWxpcDRIckstamlBUnJtcWJXTHpTVDI2SFVscl8zOER4dGNzcU1NSVNNN2g5X09HcGJnVG9PdUtXa2lKOUdIaVowWXo3aHpwdENXSWhjbGstUllJb3Y2b1VWUVMyV1BsYzZuUTJNYnF6Q0JzVldqWjg1NHpRaWF0VUNoX3JTcG93S1F5Nk1YSlJIczZ1?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T13:12:03+00:00"
-  },
-  {
-   "title": "Generative AI Extracts Twist Angles In Bilayer Graphene Samples",
-   "source": "Quantum Zeitgeist",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDBjWjFfRndPX2h2ZU14bUUtRmdDSFJHRWNhZTVFeWVFclVHTkhLTUJBc0VaMW1tc1RocW9mZ1hHNzBtUVF5dmVaNG1la2JQQUR0cUdPV3hNQXdHN1lONkNneUEzbGY3SnliLUxDN3hfNWM5WVhUTThOM3pZbnlPN1JXYUFJdzAzOU9WTw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T13:11:54+00:00"
-  },
-  {
-   "title": "\"นายอาร์ม\" แจง TH-AI Passport ยันไม่โกง รัฐจ่ายตามจริง 25 บาท",
-   "source": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqRkVtR2tyVnV1UElOeVlVb1FwMmUzZnZFN2lWbnR0QlBUcDJpRUJhcDI0MTJlR0xLT2ZxZ3VpbHFQQUROc0FWTEk2aGVMSXY1SDJoSnF1eHppUWc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T13:11:00+00:00"
-  },
-  {
-   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-   "source": "Wired",
-   "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-   "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-   "coverage": 1,
-   "published": "2026-12-09T13:00:00+00:00"
-  },
-  {
-   "title": "Taipei, Seoul and Tokyo: three paths to the artificial intelligence boom",
-   "source": "AsiaNews",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmVSYkpfMTR1VV9ScXlzLWpnVWVHX3RpQlY5QlozZkxnSHNFRnlSUkFVVDlWUFg1ZzNHbGp6c01wcG1mN3dQNF9VZXZ4OXFHWDdLLUdqNlJ6R2dwLU1PVk5BRnZ4YTk4Y3Z6WnpzVUtFVUl3QmVJRDBlOE4tWWxMcWczTVdWalZ0bWs5V1JxTzB4OEdLVTFENGhXeS1FSFhtd2hIcHd1SDl4QmZZWHp2VDk2eVlOUXRINF9r?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T12:40:09+00:00"
-  },
-  {
-   "title": "S. Lea’s The Perfect Trilogy Explores Artificial Intelligence, Power, and the Cost of Perfection",
-   "source": "EIN Presswire",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNU52ZnFRNUZUTFdLaEJHN3lrT1E2OFo2RDZhMmUweV9TNEdjSXJFajlqSjlkblk2QkFtV2I5ckdpQURUSXhqcjVqeWVwTTYxajFzVng1aWxzMkhpUzRsYTMyNTU0SXRka1IyTDlNWW9UUVNrdVJZS1MzWEpIZERackYyRU5YdVZOeU9rQlJMYTAtcmtYYTJ4ZHIyZHhmelVEeW1ObVNHWFo0UG11YzFPWmJJTEpZb3dqd19XR1Rvb0FaT05ZVkYwY3RJRTFpQjFJcFFOVWZlUQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T12:39:00+00:00"
-  },
-  {
-   "title": "Artificial intelligence also needs a moral compass",
-   "source": "Israel National News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZSVM0RmJqTmVXV3p2ZGV2Y2Z5ajdjTktVbTZJa05qOWRRbjZIWXh3Y3NMbDJxWlYzZFRBZUdxcjJhYjdtV2hsa2VrWXV6d3oxLWpoc19HT3V4dw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T12:36:57+00:00"
-  },
-  {
-   "title": "AI ช่วยเปิดเผยกองเรือเงาของรัสเซียที่หลีกเลี่ยงมาตรการคว่ำบาตรตะวันตก",
-   "source": "IDNFinancials",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxQcWJidzdnQW96ZkxLVUxGUXU0cXV3WFhfcWZMZGQ2QXNUZTUtNFNRSTAxajBDZ3l2YzhoeFJwM3VkUVh6bFJ2bHh5LTc1RzR2QkFKMVN1MnBPNnpLcXFZTWxPWDNnWWdack5qc2RFeEJlSzdXRGZ1TG9NdGR3anl1cW05VVZKSGxPWWVTMGtJb3BROVI5M3JwRVdFeFJJekZvaWZKaUM4ZDVEZ0J5a0lIYXpfRFB4dWNOUE14QWxLNXZ0LTh3U0R1cExfNWRVUWNKc0gxUl8xU3RDV0pNMUhxWklYUm1mcHliT0lJa3BwUEFYX0tsTzI4NXY1UE02cGRwMEJrOGlGeVhUTGVmTE1sZU5fVTZLY2JTc2RzQlBnMDBqSm44MW8tVEJQblpvYTNXWVdicDdlNFVCVVNXTTZhTGhHckg0YVF6R2VSY3VWR1ZuSlBmblpVQTdUVlA3VWFhbkZJX1lHMlhKR19SSi0xX2FDTEduRnQ2TzhSOFRJMFJKOEYwYk9pUnpSTjhVMmVhaWkxZDZ0M1VIVkNkMWZseFdBNlRXeFZIUzd1MGFFbzFYeVRTNUFBRkJsNm5Rb3V3aDBYbU5xS2hCZF9rUTNvOXMwOTFreUgwSnZ0WVBDOVdhU2cwUXFuSWRzSk1GLWZNSFRUSG9tVWFVQ3RrMG1sU1FvR1h2MHlJY1ZwajFOMXk5MkY5WnpqZWdYX29pc1F3RzVxZEh5ckFKNjd6SUh2S1R3MkFXSEpuY3lkYnphLWxXUU95UzlGUUZrWWZrVHlnYVJWV0EzZmtMa2NYSGZIWEo5d2VhQ2d0SnZDUTQ3LU9SMEtIQTZIRlhSdVhiZ2xaQ0c0MDd1MDZ0LW9OX1VuX3QzbjdKWmpsZGo2OGxOc2NRazlORGpRa1RZVXBaMW45TTNzMm1OSlZrS1o0Ry12U00yV1VleHMxRnBQNEUxc0RHcXdqTlVBbDh2QVF3Q0pweE5jY3FOVlllNE9CNkN1LVZ1TkFFZTZBbVhmODZVdHJkMzVNYWY2NmR5ZkRTT0RBVnQ3V0FhbzQ0RzJTbTk2Zzk0TXVGOXR2U19kLU5yeV9MTDN2RGZwSlVnazZ2eV8zbDlBUXpOXzhKaElDdU9mTEgzNGpvTTlWWHBucWpDZzIzck80UWEwTF9tbEs5MGYycXdr?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T12:25:50+00:00"
-  },
-  {
-   "title": "48 ปี ‘ทุนซีพี’ ปั้น Next-Gen Talent รับยุค AI ‘ศุภชัย’ ชู ‘ความรัก ความฝัน ความมั่นคง’ สู่ผู้นำแห่งอนาคต",
-   "source": "spacebar.th",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Oc0EyYm5QZ3JEcEd2cEU1MmhkSldIUEFTVF9Yb0RBQy1TUWZRdDlndjVDNUR0emlxY1BDbzhEajY2TngwcnVOSlFnbmM3R01ELWN3R2JHTXd5OHhwTzVmTXloZU50eWZPekE2MUR3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T12:24:00+00:00"
-  },
-  {
-   "title": "Artificial Intelligence Makes Its Way into the Nativity Scene: Meet the Figurine of the Entrepreneur of the Future",
-   "source": "Finestre sull'Arte",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTXN0RmVCUGFiNXF2ZG9ieVo5YTF3WE9Md0tobjJaYTNmOVlHQjZabDFqZTB5OG51NGRnQkFYYUVWa3kxTHlxbTZTNGdwZi1IeWpqTk9sUnowNklJWl9JejV3Q3V1bHpXWlBSNlF5WXExUjUzNUphYlE3Q3dlWmVxWFozQUpUZ1VnNkVpdnhhSjRXMkFsLUl0OG9Za2M1b3lselZKNjZuLU8yZW94Vzk4aVpPLTdPLUhQdExROE4wZTVKalROMEhmX2NHOHBQWTVHZGs2YUszZ2FTQk1LakFQaGNESWJTN184WTBzWDR3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T12:01:13+00:00"
-  },
-  {
-   "title": "Artificial Reality วิกฤตของความจริงและความหมาย จาก AI Slop ถึง Slopaganda",
-   "source": "thepeople",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xVmJrVGstLUVUTTNMNHB4STBHRkp1aXdDV3JnY01wVFQzUHJRd0RMVlZvUmdERUhwV0s2aDdFQjhkRUtBNEM1ZkR2aGZXVG1qeEZaY0ZweEhxRWpBd01kb2FQc29iYVFybDk4?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T12:00:00+00:00"
-  },
-  {
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "source": "The Verge",
-   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-   "coverage": 1,
-   "published": "2026-12-09T12:00:00+00:00"
-  },
-  {
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
    "source": "TechCrunch",
-   "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise…",
-   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
    "coverage": 1,
-   "published": "2026-12-09T12:00:00+00:00"
+   "published": "2026-12-09T17:47:47+00:00"
   },
   {
-   "title": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning",
-   "source": "Modern War Institute -",
+   "title": "The transition to post-quantum cryptography is urgent but confusing",
+   "source": "The Verge",
+   "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+   "coverage": 1,
+   "published": "2026-12-09T17:34:17+00:00"
+  },
+  {
+   "title": "Nicola Jennings on artificial intelligence – cartoon",
+   "source": "The Guardian",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWMxYzJfMzhwRzZNQXBuR2I3bG9iS0RLTUZ4Qzl4THpYYVAzU3duUWZoaG1nWjFGN05CNF9GdlR5bkU0endiSzVHckVnTHVHUHdoM0daZFVQQzdFMzNtOTJUeGtfTUtLbnpRdjlJcXNTdTBfMkY3aVpOb2pSX0Y1ajI1UThNaV9WbmRKN2J1YWE4MXRqWHFnUEZ6dlpjREdVY05TQnp1VDM1UGJqVlJmMEJvcjBheHNabXB2ek41cGFlTE1t?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHhReUdGd09oV1FDM2E0dDUwS1l4WXhQZWgyQTVGVEJKY2UxUUl6Qmowa1o0MXJNcG1WZi05TTYxUk9aNTdfcGVqRGt2Q2tqMHhmTUg1LVhBZG80OWpEWVJITXpMM0pVRFREMHAzS0VEQzZSbjVRVkprYldJM1p1NVJLUTZOamd5RXpsclI1Nkp1dHZENXdjLVBZTGNLWG54NVd1TTZ6QVNqclBxcEE?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T11:51:36+00:00"
+   "published": "2026-12-09T17:34:00+00:00"
   },
   {
-   "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
-   "source": "Wired",
-   "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
-   "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-   "coverage": 1,
-   "published": "2026-12-09T11:45:00+00:00"
-  },
-  {
-   "title": "Can Artificial Intelligence Help Israelis and Palestinians Learn To Listen?",
-   "source": "The Media Line",
+   "title": "Dr. Google has a new sidekick. But should you trust AI with your health?",
+   "source": "Midland Reporter-Telegram",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2NBOExsZ0twQ1ZiVEQwckhBTVZoX1k3Z1ZGb0E1UWtOeS04YllzalFMX1JUUFo0R3ROZ29kNzZOYXNXRnpaSkhRaC12ZTM4X1EtYlpnb25GS0ppWXM2MGtwVVJEd3JMcW8yZVFGU1JSZGNCRG9IUUZfSi1UWk9IVmRDcHhYaWhaMDl3Szh5ZnhjUGh4V09EOER5TEdUd2YxcWcwRm52NU9vZ2cxVG8ySDBmdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEtwOWUwOUpva21sYUR1bmgyZVZOUnVKRWMzU3VzbC1HZWh2NG9KNVNlcnNwLXVtM0x6T1JqVUZjWmFEMXJXaU5XVWtHeWF1aEEwdjA3SWNhSUlUNzRmRXFpYTZLNkpkeGRMeDQ0dmpzZ21uNWw0VGhBTFdxUnpyd3c4b3lEdHg0NWpSalM3ZVVzek0wSFlFNlJxanBGd0MzNTZwWU1vZw?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T11:38:57+00:00"
+   "published": "2026-12-09T17:30:26+00:00"
   },
   {
-   "title": "Canva เปิดตัว Cora AI เจเนอเรชันใหม่ ผู้ช่วยครีเอทีฟ สร้างและแก้ไขงานดีไซน์ได้ครบจบในแชทเดียว",
-   "source": "thepeople",
+   "title": "Assistant Professor in Artificial Intelligence + Engineering",
+   "source": "The Journal of Blacks in Higher Education",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16dzlUM2VRX3BnMl9ERXVLa0hpdjlGV29sV2NMZXFGUEVnamVxWDJwcWFvbHhyUU16cEs1NWw5UUpNMjVLOFdiV1hNSzJ0Nzd6Qmw0RXBzQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hOXBpSFVUVUZzanc3c0R3R2ZzM2ZoUmI1Slk2QkZZVjNLNlgtSDJQbW0zcjB1OXhOREdodHZMd0xMbnBVbV9SYTZLb096TFYwVFJ5eUM1MTM1ZmFVZ0J3dGhadm12Mm9wYnBRVFN3?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T11:30:00+00:00"
+   "published": "2026-12-09T17:16:32+00:00"
   },
   {
-   "title": "Artificial Intelligence in the civil service: how the Astana civil service hub prepares public managers for a new digital reality",
-   "source": "United Nations Development Programme",
+   "title": "As AI Takes on Insurance Claims, Lemonade's Former Generative AI Lead Launches Claim-Bench to Address Accountability Risks",
+   "source": "TMCnet",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc2wtTTVsYm1FdHB3T2h2QVN3bXhRUlkyY1N4cTJqWjhVNzlvQ2UzalEwNWhmS0xhZGJ1RWd1NEpDV0gxamNYbTlhb2FxTmZuQXh5OVNybTltYUNkVEh0VkN3a29seDM4TmpyV3pFMW9EZ0k1MDZPZldiWkNEVkM5eUdDMGlGXzVWNkZ1bzFSRHlJWUVOVGdCQ3l2dTM5SUFDTk5HaXZyNF9TTXVzeF9iNmZoMkI0ZFVXamhHNE1UZHFGby1wMGVnZ1psLWNySFM5cjVocUFIR01rdUsyaUNVTjR3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GU1NwWDByMlVkZFdOcWJ0TVBSSm11XzhKT2x2ZkNIQlJiZVJ5cVVoaUgyaF94Y3R6OUlHQ291cE9mYWpHWE9TNTZxTEtoUFFJNGllOW9KcmkzQmo1cjBsRw?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T11:17:27+00:00"
+   "published": "2026-12-09T17:04:26+00:00"
   },
   {
-   "title": "At the 2026 UN Water Conference TRENDS holds a roundtable with Foreign Policy to discuss how to leverage artificial intelligence to strengthen water security.. TRENDS Global and Foreign Policy Sign Memorandum of Understanding",
-   "source": "trendsgroup.org",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQd01saUQyWEUtaFpsTFBfTlFlQkRIc3dnbklyQWliZkNnNjQzWkV2ZVlFWHA4d3lxM1BydWJnNVRIX3BqRE9yM0ZPLWRnajZobUtKd2JMVVc0VFN5cThmbEtNRzdqM3JFZ2NBR0JaLXZwS1dWbFhnRUI2TTM2aFdHWkxvTmFMeUVpS0t2Vk44TVlLTXdJM1ZZbWhjYW1Bb2pId3ZQbmZ6NlFicy1YckNUSjBWczhvRzJjd2dJY1hJRkdsOGotQ0hSR3VFVXBJYUMwc0NkRGFmVTlXNl9YVnBwUWVrNXpzakVuc1lqQ2lRVHozVFYxelYtd1hNZGVrLTZkUmQwbVV1amY3Sms5ZVpaY3BPQmg4ZHFfT3dJbEZsTXd3REppc1dDTEIyTlRvQUhXVEhsMnBodWd1OFdXM0QxX3lPRGMzMUgyNzhvcg?oc=5",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "source": "Google AI",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "coverage": 1,
-   "published": "2026-12-09T11:06:06+00:00"
+   "published": "2026-12-09T17:00:00+00:00"
   },
   {
-   "title": "Trading Away Our Humanity to Artificial Intelligence",
-   "source": "The Intercept",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXdVhDUWpaZjRMcmlzTUVmcnBiRVlwN21ZNGNsbzJWOXhoemJqN2RTbU9UejlTbmdsMWtZbWxZUXZpaWtsNlFIM2V6VlhuRXNPcUk5bDc2X2J5ZzMyUmhXdS16aEZZTGx3OGx5THJxVkdyR0FVZThiUA?oc=5",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "source": "TechCrunch",
+   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
    "coverage": 1,
-   "published": "2026-12-09T11:04:00+00:00"
+   "published": "2026-12-09T17:00:00+00:00"
   },
   {
-   "title": "Radiology experts call for AI credentialing and privileging",
-   "source": "Radiology Business",
+   "title": "Walter the Educator Launches WALTHETIC Entertainment, Combining Human Creativity and Artificial Intelligence",
+   "source": "Kitsap Sun",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHFmQ3ZCNFRQWHdVY1daTExzTmM4TEkzOTZkXzd6VXZwYk42M05NZnE2d2cwV19UTk5vbmc3VUdmTzZEUC1FVk1JWHZhdzVzRWo0Y2JIRVF5b2JSbWxfdzhSMGNKaXIyMDJid3pJZlRXRXdDWmdWdmo2dG1ZVXlRZXl0eVZJQkNfYmRMd2U2Sk1MalR5ejRxaXFyb2R1ZWZjNk9kN24zbktOdU5Jay1zeS12QkJQdXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcW9yOG1kVVRwRm5aN2VwX3lRSG44cnpxbDc4TUFJNzNsRGJ2M1E5ZlBNcTZqU0JwbUxITkFuaTc3enBwT1RudW1oNkRRMzRvN2RjYmRfNDduQWYwTGJKdHR6TFgwNTFFTUhFRWJDdDlBQ3VDb2tuZ0ZPMkpWUTVra1pfRTRVNDRCYXhvQmhnZzhOVTY1QkRwQURGWUt4YjR1TXpGVXo2LUZ5VUhTSTlGQjFEZ1VHMmdVZEo5TXY4eGVYSEtqUXlFdzJwa0IwTndrX0NfNUtkcTdKNWtXZmkyd3oxVTZ3WDB2XzJOVnJhRlJXc3c?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T11:02:10+00:00"
+   "published": "2026-12-09T16:32:01+00:00"
   },
   {
-   "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
-   "source": "Nasdaq",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThDM29HV3RpdjZrZEhvUE12eTZNczJBdlZJdDBZbVF1bmlmQURlUjQ1Y1lZQjk0YWJuVHB1MEM0eGR1Rk1jRmhhOUJFUjBmMXRkVHJudmJVNkx0elZFWWoyTFdwek5PYWJXeFVtNW1GQzVzMVdZbzB2Nzh0a1kzVU1INUFXS0VoWDhvSGpDWDh2dDdNbTNPajhIaDlnaXZ2cEJqaEtYZGlCNFozQ3l0bXpn?oc=5",
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "source": "TechCrunch",
+   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
    "coverage": 1,
-   "published": "2026-12-09T11:00:00+00:00"
+   "published": "2026-12-09T16:30:00+00:00"
   },
   {
-   "title": "ทำไม ‘Human’ ถึงเป็นคำแห่งปีในยุค AI? คุยกับ Werner Vogels CTO แห่ง Amazon.com ถึง 5 โจทย์ใหญ่ที่มนุษย์ต้องเตรียมรับมือ",
-   "source": "thestandard.co",
+   "title": "Artificial intelligence swarms attack company defences",
+   "source": "Yahoo Finance Australia",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95eURKUm5ISy1MdVhKM2JhX1BkOWsxVjVMVWFwWjJ2QlZDNGZLTUhCMENBV2FJbWctaHFTSDZfa1BjZ2JrcHZTRVM2WEstU01JazJOMlUyRU81VEtyakpLWEZKb292d3hj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWkxaTdYb0x5THRJYW1qemtvUFh5TmtILVc2VmJ0V0pqVnU5MzR2QVhLdjZOTGNISU53ck1jdERuVUZsQ2RCTkpreVIzd2JsTHhlS25VQ3BEdm9kQUJ6c1J1VTJHQUdUSjBrdU11X2dINTRteXFaOWNCaFM0TVdoS0E5RjRJaDJfc1NhbHVaS2Y2LWRWVk9ybmxR?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T10:36:21+00:00"
+   "published": "2026-12-09T16:30:00+00:00"
+  },
+  {
+   "title": "การวิเคราะห์ข้อมูลด้วย AI: ข้อได้เปรียบในการแข่งขันรูปแบบใหม่สำหรับอุตสาหกรรมค้าปลีก",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1pXX1lJbk9EUWJ2X0NSS19PNGs3SjhyTzZtaFdIdnE5alZ0UDhxWDVsdWNydFZoX2lUNV9FcGFwS3c0M3lsRDZWOXZJbHlCWjFRcG5SWFYzOFNtQTdybUE2SVBjWWEwYUhWdndxcUVGV2pNN3NvR1R3Mi1hSjZfYU93YW84SUZIbGsycnZ2NXBhRmUtVGc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T16:24:59+00:00"
+  },
+  {
+   "title": "Lawmakers Scrutinize Artificial Intelligence In Law Enforcement",
+   "source": "Patch",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcHByR2dvY3o5YktxZFpucnBNM24zRjJhXzRnMWpodDVBaS1Ic2VMNWNIRmRBQ1hGaHptQnZLTi1VQ3ZJRTJkRTliaXM4dFp6X0xoRTZIY2pFT1FzY1hnM0VfRXFBWUJBbnhtODVrM2x3RUFwWUlOVGxwdTl0ekFMNFgyb0ZnX3NhSXpYdFNvQ2o1ekVRNzJITVhodjJ2UdIBswFBVV95cUxPV0x2Qk43S0g2Q0N0RHA1QmpzaFNpWHJPQXQ2dFZ3aHY2cC02NzkyRVd6UVpRZWxjZjUyTU0zNlcwZ25lRnNOSm15djY1NjE5ekYtdGxsRlpfSDdrQ2hzZkNhcDJXXzVub3E0bDU0LUdXT3psSi16VlptYzREWEpITENzVzFmcTBYa2FKVFZyUDlJX3ExNFlsZmtuV0lzdjFmM29SOExyMmd0U0haWEVKbjBxTQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T16:07:56+00:00"
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "source": "OpenAI",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "coverage": 1,
+   "published": "2026-12-09T16:00:00+00:00"
+  },
+  {
+   "title": "Hex.pm: AI Agent ของนักวิจัยโจมตีระบบโปรดักชัน",
+   "source": "OrcaRouter",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWC15TW5SWUdTY3FDUVFPNFFTZGZUN3EtX2xVMXFnN0xxWXRlWUxKRWVIU0F4c2NURFkyMEk2X25TY3RnaWpuWjM4bTlHZWYySzRWOElBQnNsbF81QTlzeGNoMEVJVlRTV2FqVEJUUlFhRFktT2MzQ1JfcGdibUN0cDdSQlpkNE1rc1NCWWdjVjQwVU9JT0E?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T15:52:21+00:00"
+  },
+  {
+   "title": "What Areas of Generative AI Are Drawing Attention in North Korea?",
+   "source": "NK경제",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYeFp5R3RtellybjU2c3dFWUZ3c3FFTDB3WG9sOUxfV0l5VllrUUF4NWFHZjNnNkp5NHRMemZIT1VOS2lsQlRId1lDb0ROWFlIbEd2V2s4UWNxZFpWSHFjcEttX2F2UDBQS1M4MHpR0gFuQVVfeXFMUFh4WnlHdG16WXJuNTZzd0VZRndzcUVMMHdYb2w5TF9XSXlWWWtRQXg1YUdmM2c2Snk0dEx6ZkhPVU5LaWxCVEh3WUNvRE5YWUhsR3ZXazhRY3FkWlZIcWNwS21fYXZQMFBLUzgwelE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T15:46:52+00:00"
+  },
+  {
+   "title": "Generative AI decodes structural fingerprints in quantum materials",
+   "source": "Phys.org",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUIyMURNMWoyemNiWTJqbXFreXJNbVFBdk0xd002Xy13MmQ5V2ExVjJBMDBQSTY0ZVhyOERvTEVlZU8zcXQxcFdLeWx4OTIzTkZONVZxVUVBczFDd2QtblZMTHFUTDlkdHhfVlBjeTRtM0hVYmt5TzV1UEtaa2EtZWJESQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T15:40:12+00:00"
+  },
+  {
+   "title": "Revelation Biosciences Leverages Artificial Intelligence to Optimize and Improve the Potential Success for Its Phase 2a ATLAS Study in AKI Patients",
+   "source": "TMCnet",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLUlHVHgxSThyb2J0UWg2YVlreWZxc0lISnpCSWZ3MDF2cFk2TXNkTzY1c0hfTEw0eXF5Zkd5aXExM3BqQndjWmlhUGJNRFR0ZUhjdEs5UzRLWl9KUVA4dGh4QWNsZWZHUlppTUczaDNLc0VmdFVmSHlJUzFVT3pkS3JGVmQwTEt0MURQN1FDN1hCTlB1ZGlpRmRaRzJ4RlpOZWtMZXVscTVBQjRZX2E1MFBLcldYdk40YzhJZHpHeHJfNXlVT2NRcWpYWGhrNllvMkhz?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T15:26:45+00:00"
+  },
+  {
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "source": "TechCrunch",
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "coverage": 1,
+   "published": "2026-12-09T15:25:26+00:00"
+  },
+  {
+   "title": "Artificial Intelligence Is Reshaping Residential Real Estate’s Information Infrastructure",
+   "source": "citybiz",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb3F5WFdsZTM1VnlpQ0hIcmE1eExYZlY5UWF3SHpVaDROdlNxMlFqbWtXcXE1b2FnNGlHTHBjM3NXcFMwTUQyRU9uWTZCb1B3VDB2Tkc2RmRlWjZYREs2Z29YVkFNQVZYbzc2Y2NpNjVWRVZzQ05uZGhFSXVMeUM0bjY4b3BMUmRQZG9MVkpGb3JnWk9PZXc0VXVSR1RCZnJrd19MZXJsaUxYeURPS0V2NkFLNTB1RnNhQlNPSGJ1N1AwbXp0SGc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T15:25:02+00:00"
+  },
+  {
+   "title": "Artificial intelligence must help public servants — not replace them | Opinion",
+   "source": "Ottawa Citizen",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFA0YkNFbkpGcnhpOWFwUHFaVWU2YTVocnZBdGdrUWl4aUo4dWMtS3E1VmxXZFRVU1VRaFBuRU5UOHY1YWx2YXlCWkMwTHQ1WXNRc21RVExOcmlSNGV5RTRZT1ZYaGNMTmlhUVpGMHpGcFBQZjVpMi0tVEo1SUVudHNlcE5Bams0a3NsY0tpYmxPLTY3dDJQRlUzUVVIbFJFSmJr?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T15:14:30+00:00"
+  },
+  {
+   "title": "“ศุภชัย–เจฟ จอห์นสัน” ประสานวิสัยทัศน์ AI for Everyone ชี้อนาคตประเทศต้องสร้างทั้งโครงสร้างพื้นฐาน-โอกาสเข้าถึงเทคโนโลยี",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LcUs0b0RwN2JpV24zU2xad0VOMERmLXJ4T2JyblR3R0Vsd1FvWGxmQTVibU4tWS0zWmNmbEl1aWMxT3M4ZjFvZTJsR1JXbm80bDVtR1dLTEFiQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T15:00:00+00:00"
+  },
+  {
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "source": "MIT Tech Review",
+   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former…",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "coverage": 1,
+   "published": "2026-12-09T14:54:05+00:00"
+  },
+  {
+   "title": "กรุงเทพธุรกิจ. . โลกผวา ‘ภัยไซเบอร์’ ‘โจมตีหนัก’ ทุกอุตสาหกรรม หวั่น AI เร่งวิกฤติ | กรุงเทพธุรกิจINSIGHT ทั่วโลกกำลังเผชิญภัยคุกคามทางไซเบอร์ที่รุนแรงขึ้น จากเดิมที่มุ่งเจาะระบบขโมยข้อมูล วันนี้การโจมตีได้ลุกลามจนทำให้โรงงานหยุดผลิต ท่าเรือหยุดดำเนินงาน ธนาคารระงับบริการ…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingdBVV95cUxQdkVNSnkwV256RE5laHVMajN0NTV0anRZS2FqN0dtRTJsWFB4YnJneC1ScGZmSUpUWlprRS1XLV9PdER6alNabVdXTlFxaFA1WF9wcjB6cURTX2Nsc011M21RaVBkZWRiMnFVSGFoMGUwc1huNFNjTkxlRFUtOTVZWFZKY2J1VFppVHN1TFN4Yk5TUVFVRHZRYzhIMmYxa3RrTng4cC1GY1E2YV9mUDc0RUJKaVMwdEhhaFJsb2xKbXpQTHE5TF9ZSi1obUFRaU40ZlhoS29sVnVPdjQ3SlNKMl9hS3gwZXFDV3YwR1dzOG1sNUFyV2QwN29Ka3l6OHhGT0Jtdk9yRWlkaFA2alBFSWFFNFpnNUhNNzJmbGxWdWNXbnh4N2hYWXVFclpzOGlKek1VaTJKYk85X2RTblRZbXVVb19NaHNfMko1cmdZN1k0VGZzdUdaNFBiUGpJbVFuQ1FXbXlCVGpkTDNjUlp4MUxWSE1yNGI0cmRKV3gtMm1EYUNTalREVHVyX01TVDlBNWFZdDVpYVVGbDNobGdWLUxnT2hQY29aMnR0Z3czem1DbEhzOUZUYzFPZ3NqVGwxTF93XzU2bEd1Y2d4V2J6U0lCNmdjYy1IMTYyTFdaRl9KSkR6M3VyTjB2OTNvR2JIUUhZYndYNEFFWlo5dVA4VThRN3Q5cTVRWmtUTWhlZ0t0WHltZzM2MlQ3M0M4a1V6RWNiamRza200b19oYmE0bEZ1ajRITmxiOUxBVUlTZU9VNkFyX2NZdjRmejA0NTNFMTlueU9MS0dUYTA0cTZ5Z3F4THVxOVp3Y2NtZ3Q2UURsUk0yeFFMdHVteWh4dU5UTG5Qa2FUVkRnczZ5aTctdkpXb01FSUVGcHh1WTZ5MzY5THIweE53ZWc1QUNJb0ZhdmFJMzJENXM4QzZHMFpSWEFLV3k4MTVsSE4ybnRIYlA4ZWhzOUt4VzhmaXE3ZGFMVjJIYVVlWGdUY0t0azRrU3REbngxSVh0RldFM1ItNm4zZzJjYXpDMXMxWEttR00wdF9qd1dKaWpIc1l4enZIU0pGZmc1TjMwXzBfMWN2Sm5VWGpUaThfcDFzdTdPdkRaMDNHWVRwS1F5N2puN0NvRmpEVVpubEo4eUd2djhJell4MnZaTFhoWENkZ2FuRjBGcDNIMnBCMndDdktkM1N5dXdFU01mME5wUjVXejQyaHp6YzJDWFI4ODBzckw5Zw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T14:41:44+00:00"
+  },
+  {
+   "title": "Artificial intelligence is becoming a threat to internet security: Anthropic has introduced new restrictions for Claude",
+   "source": "Українські Національні Новини (УНН)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORUVjYlkwVTFjeHVQalBIWU51N2NKNjE5Q3NWTFVkMnhYU3lvbjFhS281MkhINDVrZkllbENuWkRxSnFPS2RSeXFQNmk0U3JvZWpzZS13Q0NIRzVVblJETmFDZzY3LU12djc3dmY2eF9wU0k5dUR1WXFsb1hlTFBHNjRldG9JWW1WY2YtRG9aa3VRa3dkeW81c3ZDMktjdmlaRFhJSGFGbVNzQnU0cklDRXUtSXBOUXRsLUVkSXh4VUFNQ1FLQjZNQXF2QXBlaHQ4UWpfRjRVZGTSAdcBQVVfeXFMUEhsM2ZQd2drUzFhaFJtT25BNExRbHNnaHVQR19zVGpMeUVDREZzR3hNeDZxYmxuNkt6TFdVZTNLM3N0bDltdnAxcm9nczFjSXZkTE1vb29PWGRDbDJuNUxuZUZBWWxaUkdodTk4SXdSYUJNSmNRU2NjQ3NETFZkMUFaUzY0YmtLbU1fTUltTGNxSEl0b2QyaWN2Nl9ua2VzZnF3NHpqNU8wZGFtd3VtVEJzLTVuWHo0akhHcG5FT1RyMXd4b29scVZ2X1Bub2l6UnFPSTl3ZTA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T14:31:41+00:00"
+  },
+  {
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "source": "The Verge",
+   "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual…",
+   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "coverage": 1,
+   "published": "2026-12-09T14:30:00+00:00"
+  },
+  {
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "source": "TechCrunch",
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "coverage": 1,
+   "published": "2026-12-09T14:30:00+00:00"
+  },
+  {
+   "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA",
+   "source": "Morningstar",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSm1zVGJDWjJybF9NV3F5OXRSSXFZQmNHRF8xd1JuR3plOGlWMzBaM21sd1c0WXlZbWdCRGdta3h2cktWZVpWbUthVkVsTlFLczZrSl85TTdSMUVBU09kM3ZJRE9DV2djdDdiYk1kcml0Z2ZENFJSaENOc0VJUHFFZDR0ZktXWUhTdDJBZkNWT1lnLVFJQmlDNnBfYTdfUTNoc3EzRkt0RmpraEZWR2Y4T2JvQjI4UWJfcEhpTzJteHdHaTJwQV9HTGxFY3ZISlplSlRXeWc4UkpBYmpHeDFMaWkxU2FpV294SElhRnJn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-09T14:30:00+00:00"
+  },
+  {
+   "title": "Fraud prevention as a catalyst for growth",
+   "source": "MIT Tech Review",
+   "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process…",
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "coverage": 1,
+   "published": "2026-12-09T14:22:13+00:00"
   }
  ],
  "brief_urls": [
