@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-10T06:41:55+07:00",
+  "generated": "2026-12-10T21:08:59+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "OpenAI เพิ่มมาตรการใน ChatGPT รับมือบทสนทนาที่เสี่ยงนำไปสู่ความรุนแรง",
-      "summary_th": "OpenAI ระบุว่าจะแจ้งเตือนในแชต ยุติการสนทนา และระงับการเข้าใช้บัญชีชั่วคราว หากผู้ใช้แสดงความสนใจเรื่องความรุนแรงอย่างต่อเนื่องและน่ากังวล",
-      "title_en": "OpenAI adds ChatGPT interventions for conversations with a risk of violence",
-      "summary_en": "OpenAI says ChatGPT will show in-chat warnings, end conversations and temporarily pause account access when users show persistent, concerning interest in violence.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "source": "The Verge"
+      "title_th": "ซักฟอกโครงการ TH-AI Passport ฝ่ายค้านกล่าวหา “ล็อกสเปก” รัฐมนตรีแจงปรับสัญญาเป็นจ่ายตามการใช้จริง",
+      "summary_th": "ฝ่ายค้านอภิปรายไม่ไว้วางใจ โดยกล่าวหาว่าโครงการ TH-AI Passport ล็อกสเปก TOR ด้าน รมว.ไชยชนกแจงว่าปรับสัญญาเป็นใช้จริงจ่ายจริง และพร้อมให้ตรวจสอบการประมูล ขณะที่ สดช. ระบุมีผู้ลงทะเบียนแล้ว 2.3 ล้านคน",
+      "title_en": "Thai opposition grills government over TH-AI Passport, alleging rigged TOR specs",
+      "summary_en": "In the no-confidence debate, the opposition alleged the TH-AI Passport project's TOR was tailored to specific bidders. Minister Chaichanok said the contract was changed to pay-per-actual-use and invited an audit of the bidding; the digital agency (สดช.) said 2.3 million people have registered.",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzRFprZDRuTm9MOGJfeGxFZENZd09razh5RHNHLXhIbUI2cDhNZXUya3h4YmtYWWtaZFVIZEgtNUYzMmpGYVZ5dWZrdlpMQ25X?oc=5",
+      "source": "สำนักข่าวอินโฟเควสท์"
     },
     {
-      "title_th": "Nvidia เตือนนักลงทุนถึงผลกระทบทางการเงินจากเรื่องอื้อฉาวของ Jensen Huang",
-      "summary_th": "Nvidia เปิดเผยรายละเอียดการสอบสวนของรัฐบาลและบทบาทของทำเนียบขาวในการคืนตำแหน่ง CEO ให้ Huang ในรายงานล่าช้า และลดเงินเดือน Huang เหลือ 1 ดอลลาร์ถึงสิ้นปีงบประมาณ",
-      "title_en": "Nvidia warns investors of financial fallout from the Jensen Huang scandal",
-      "summary_en": "In a delayed filing, Nvidia disclosed details on government investigations and the White House's role in reinstating Huang as CEO, and cut his salary to $1 through the end of the fiscal year.",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "title_th": "ผลสำรวจ Pew: คนอเมริกัน 52% มองว่า AI จะส่งผลเสียต่อสิ่งแวดล้อม",
+      "summary_th": "รายงานระบุว่ากระแสต่อต้าน AI ในสหรัฐฯ เพิ่มขึ้น โดยผู้ตอบแบบสำรวจของ Pew 52% เห็นว่า AI จะเป็นอันตรายต่อสิ่งแวดล้อม",
+      "title_en": "Pew survey: 52% of Americans say AI will harm the environment",
+      "summary_en": "Reports say AI backlash is growing in the US, with 52% of Pew survey respondents saying AI will harm the environment.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVlmOFljUXZwZ2U4VVk4V0NrblZDeTFqanVIcnNneWtDQW5WZmtQb1NMbjBzdG8yTmRCdml0Ri1yRGdGaEYzM25mNjVWMzB6cnRWdFJrYUtZTk5INFNScVYwTHFsaE1adTZLRTVRQlVFTWZYUWl3ZFVpNWp1Z0tKNVVmeXM2SThjTXBxaFU3bnpIdkRIZXppV083aVEzbTdwZnN3M0JucVlEWXhRblJoeEd6Z0hqTkM2WF9yetIBxAFBVV95cUxOSHR3c3VFb2Z1X2lFRnF5eUgxOG4yeHRXTzhMU3NldzczcGZUN3RKR0pyelpVN2NNaVQyTTRqSV95bzRaWndqYThTVTNxQjVtRzloYktNZXRqNTE4RWhoc0ZFdDhhbHBRb01hNHVCZVJnV2dBX2RRb0o0a2RzMm1laWZTSkFTdkRVWU9nN2lpYmx3SGgyTUFucWdfMGlEb3Fld2p2SlVkWHIyb1lmWjRjaExrZjRaZW9BQ1kycTI2QmNvSFJw?oc=5",
+      "source": "NDTV"
+    },
+    {
+      "title_th": "Black Forest Labs ขยายจากโมเดลสร้างภาพสู่หุ่นยนต์ หวังช่วยยุโรปแข่งด้านการผลิตกับจีน",
+      "summary_th": "Wired รายงานว่า Black Forest Labs ผู้พัฒนาโมเดล AI สร้างภาพ จะนำเทคโนโลยีไปใช้กับหุ่นยนต์ผ่านการเข้าซื้อ Mimic Robotics โดยหวังดึงบทบาทด้านการผลิตกลับสู่ยุโรป",
+      "title_en": "Black Forest Labs moves from image models into robotics to challenge China in manufacturing",
+      "summary_en": "Wired reports that Black Forest Labs, known for image-generating AI models, is betting it can use that technology to power robots, via its acquisition of Mimic Robotics, aiming to bring manufacturing back to Europe.",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
       "source": "Wired"
     },
     {
-      "title_th": "วุฒิสมาชิก Hawley เสนอร่างกฎหมายระงับการสร้างดาต้าเซ็นเตอร์ ครั้งแรกจากพรรครีพับลิกัน",
-      "summary_th": "Hawley เสนอร่างกฎหมายพักการสร้างดาต้าเซ็นเตอร์ หลังการเลือกตั้งกลางเทอมสะท้อนว่าผู้มีสิทธิเลือกตั้งไม่เห็นด้วยกับโครงการเหล่านี้",
-      "title_en": "Sen. Hawley introduces data center moratorium bill, the first from a Republican",
-      "summary_en": "Hawley introduced a data center moratorium bill, as the midterms showed how unpopular data centers are with voters.",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "title_th": "Conduct สตาร์ตอัปที่ก่อตั้งโดยอดีตพนักงาน Palantir มูลค่ากิจการแตะ 1.35 พันล้านดอลลาร์",
+      "summary_th": "TechCrunch รายงานว่ามูลค่าของ Conduct เพิ่มขึ้น 4.5 เท่าในเวลาไม่ถึงหกเดือน ขณะที่นักลงทุนเพิ่มการลงทุนในซอฟต์แวร์ปรับปรุงระบบองค์กรด้วย AI",
+      "title_en": "Palantir alumni's Conduct reaches $1.35B valuation",
+      "summary_en": "TechCrunch reports Conduct's valuation has risen 4.5-fold in under six months as investors back AI-driven software modernization for enterprises.",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
       "source": "TechCrunch"
     },
     {
-      "title_th": "ทรัมป์ประชุมที่ปรึกษาด้าน AI และผู้บริหาร หารือการโจมตีทางไซเบอร์ที่ใช้ AI",
-      "summary_th": "ทรัมป์พบที่ปรึกษาด้าน AI และผู้บริหารบริษัทเรื่องการแฮ็กด้วย AI ขณะที่ Warsh ระบุว่าเฟดเฝ้าระวังความเสี่ยงต่อระบบการเงิน",
-      "title_en": "Trump meets AI advisers and executives about AI-powered hacks",
-      "summary_en": "Trump met AI advisers and corporate executives about AI-powered hacks, while Warsh said the Fed is alert to AI-linked attack risks to the financial system.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title_th": "Reid Hoffman เสนอ ‘AI New Deal’ รับมือการเลิกจ้างจาก AI",
-      "summary_th": "Reid Hoffman เสนอแนวคิด ‘AI New Deal’ เนื่องจากกังวลว่า AI อาจทำให้เกิดการสูญเสียงานในวงกว้าง",
-      "title_en": "Reid Hoffman floats an ‘AI New Deal’ as AI threatens job displacement",
-      "summary_en": "Reid Hoffman floated an ‘AI New Deal’ amid concern that AI threatens widespread job displacement.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYm4zTzVXLU5qcTk4ZENKaEQ1ZjVQR0QtRE42WkxmMVRRcFpzZ1VzN2MwQVJwb0w1RFFWUFFTekYwTmZ1RmJRTnhNRGhqLW41OUJYdjdhX0tZcXhYNFgtTDJVQnZZbF9uR1dyTTdEdDdFQkh0Y1BURHpVVzZ2ZkRyN2VpQ3Y1c1NqV2xJYkxncUI1bUNFSTdsNmR3?oc=5",
-      "source": "Benzinga"
+      "title_th": "รีวิวแว่น AI ของ Google รุ่น Android XR ใช้จริงหนึ่งสัปดาห์ พูดคุยกับ Gemini ได้ขณะเดินถนน",
+      "summary_th": "The Verge ทดลองใส่แว่นอัจฉริยะที่ร่วมกับ Warby Parker และ Gentle Monster เป็นเวลาหนึ่งสัปดาห์ โดยใช้พูดคุยกับผู้ช่วย Gemini ระหว่างอยู่นอกอาคาร",
+      "title_en": "Hands-on: a week with Google's new Android XR AI glasses",
+      "summary_en": "The Verge wore the Warby Parker and Gentle Monster glasses for a week, using them to chat with the Gemini assistant outdoors.",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge"
     }
   ]
 }
