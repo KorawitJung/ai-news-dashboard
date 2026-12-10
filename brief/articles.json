@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:41:31+07:00",
+ "generated": "2026-12-11T06:43:13+07:00",
  "articles": [
   {
    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
@@ -266,6 +266,14 @@
    "published": "2026-12-10T19:00:00+00:00"
   },
   {
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "source": "Hacker News",
+   "summary": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 166 # Comments: 148",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "coverage": 1,
+   "published": "2026-12-10T18:59:11+00:00"
+  },
+  {
    "title": "Gemini in Chrome can now automatically apply saved AI skills",
    "source": "TechCrunch",
    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
@@ -312,21 +320,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzFwTlF1V0F1WC1ySGVUbkZkMkRZYjN3Um1DeHlIbTRuYkUxQzJINTg3eWxPd292RlUySmhMbERNWkVNR3RjaWw2b2NhN0oyOVNaakxJOTQxM19URmRWZ1BxU0JSMmtDZ1MybmNXUkF4OW93Sl9STEJWZ1g2QW4zRkxmZC04bGwxdjd1X2I2X1p0UnZXTmNrRXJwZ21KU2x5QkpXaWNhRFJYRXQ1MWZXVElKRVZLZ3Rq?oc=5",
    "coverage": 1,
    "published": "2026-12-10T18:13:01+00:00"
-  },
-  {
-   "title": "Avengers: Doomsday Was Made With No Generative AI, Marvel Claims",
-   "source": "IMDb",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZbTRnUkcxNEduSEVGYkN4cGJ0b1dlTENuYUU0ZmF3SGVlckZXeVpqZmk0bjlkWkRENlU2ZUtseW5KVzN2NmVwYnpnN3lXdlA2Z2MyTnVRYURBNHdhaDhtYnVKai14N0E?oc=5",
-   "coverage": 1,
-   "published": "2026-12-10T18:05:30+00:00"
   }
  ],
  "brief_urls": [
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzRFprZDRuTm9MOGJfeGxFZENZd09razh5RHNHLXhIbUI2cDhNZXUya3h4YmtYWWtaZFVIZEgtNUYzMmpGYVZ5dWZrdlpMQ25X?oc=5",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVlmOFljUXZwZ2U4VVk4V0NrblZDeTFqanVIcnNneWtDQW5WZmtQb1NMbjBzdG8yTmRCdml0Ri1yRGdGaEYzM25mNjVWMzB6cnRWdFJrYUtZTk5INFNScVYwTHFsaE1adTZLRTVRQlVFTWZYUWl3ZFVpNWp1Z0tKNVVmeXM2SThjTXBxaFU3bnpIdkRIZXppV083aVEzbTdwZnN3M0JucVlEWXhRblJoeEd6Z0hqTkM2WF9yetIBxAFBVV95cUxOSHR3c3VFb2Z1X2lFRnF5eUgxOG4yeHRXTzhMU3NldzczcGZUN3RKR0pyelpVN2NNaVQyTTRqSV95bzRaWndqYThTVTNxQjVtRzloYktNZXRqNTE4RWhoc0ZFdDhhbHBRb01hNHVCZVJnV2dBX2RRb0o0a2RzMm1laWZTSkFTdkRVWU9nN2lpYmx3SGgyTUFucWdfMGlEb3Fld2p2SlVkWHIyb1lmWjRjaExrZjRaZW9BQ1kycTI2QmNvSFJw?oc=5",
-  "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-  "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+  "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRHRpVGhYNGM4R0pSSEd0eUxmZi1IRW13YWxJMDZ3WVVYNUt5RERZT2J1SkdXak52RUhfUkkweW1aRXEzdk1CamNTVHN6V3B0UER6QUtQSzg2a00wZjM0UFNTdWhfNVRMaFpwWFdteFBMaHJZQ0VGenFB0gF_QVVfeXFMTjdKMEwwQUswdW43NkRVd09PaGVsYV8zclhtRG9CVFF0Qm9YdHZUcUFJODZKSDRjVGZFeW93eE1HNWUtUnIyRmdrQXFqMV92azRSZC03RlFyYjhuTVgzemdPWUdoWGpvQXpqSmE2Y1dTRl92Y1RaVU5LVVR5MjQ3RQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NHk0QnU3T3NMa0RfM1JqVXVhTlV1b0RUUDZmbzNEUHdXU2xXTlFMVFZCeW5wMDNCN2diWHNoc2VBQlZpeGhIVHQ3QTZyUEQ5SjVkVGNJUEtVT0HSAWBBVV95cUxPWXZBMDN0ZjJKb0lKMUFTbjlMallpT3hyTm9LQVRJV2Y3MGI2RHhkelhjQ0VzSXpLenZvWlRTT2RUVFY1UXlyNUxMeHhPUGtwWnFKWVgtb3dkNlZndVlhNWs?oc=5",
+  "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+  "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
  ]
 }
