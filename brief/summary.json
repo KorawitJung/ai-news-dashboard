@@ -1,45 +1,45 @@
 {
-  "generated": "2026-12-10T21:08:59+07:00",
+  "generated": "2026-12-11T06:41:55+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "ซักฟอกโครงการ TH-AI Passport ฝ่ายค้านกล่าวหา “ล็อกสเปก” รัฐมนตรีแจงปรับสัญญาเป็นจ่ายตามการใช้จริง",
-      "summary_th": "ฝ่ายค้านอภิปรายไม่ไว้วางใจ โดยกล่าวหาว่าโครงการ TH-AI Passport ล็อกสเปก TOR ด้าน รมว.ไชยชนกแจงว่าปรับสัญญาเป็นใช้จริงจ่ายจริง และพร้อมให้ตรวจสอบการประมูล ขณะที่ สดช. ระบุมีผู้ลงทะเบียนแล้ว 2.3 ล้านคน",
-      "title_en": "Thai opposition grills government over TH-AI Passport, alleging rigged TOR specs",
-      "summary_en": "In the no-confidence debate, the opposition alleged the TH-AI Passport project's TOR was tailored to specific bidders. Minister Chaichanok said the contract was changed to pay-per-actual-use and invited an audit of the bidding; the digital agency (สดช.) said 2.3 million people have registered.",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzRFprZDRuTm9MOGJfeGxFZENZd09razh5RHNHLXhIbUI2cDhNZXUya3h4YmtYWWtaZFVIZEgtNUYzMmpGYVZ5dWZrdlpMQ25X?oc=5",
-      "source": "สำนักข่าวอินโฟเควสท์"
+      "title_th": "เจนเซน หวง: Nvidia จะ “คงความเป็นเจ้าของ” ระบบคลาวด์ AI เพื่อสกัดการลักลอบส่งชิป",
+      "summary_th": "ซีอีโอ Nvidia ระบุว่าบริษัทจะใช้นโยบายกำกับดูแลใหม่ตอบข้อกังวลเรื่องการลักลอบส่งชิป ตามคำแถลงที่เตรียมไว้สำหรับการไต่สวนปิดของคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรสหรัฐฯ สื่อหลายแห่งรายงานว่า Nvidia จะหยุดขายระบบ AI ขั้นสูงขาดให้ลูกค้าบางราย",
+      "title_en": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+      "summary_en": "Nvidia's CEO said the company will adopt a new compliance policy in response to chip-smuggling concerns, according to remarks prepared for a closed-door US House Intelligence hearing. Other outlets report Nvidia will stop selling advanced AI systems outright to certain customers.",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge"
     },
     {
-      "title_th": "ผลสำรวจ Pew: คนอเมริกัน 52% มองว่า AI จะส่งผลเสียต่อสิ่งแวดล้อม",
-      "summary_th": "รายงานระบุว่ากระแสต่อต้าน AI ในสหรัฐฯ เพิ่มขึ้น โดยผู้ตอบแบบสำรวจของ Pew 52% เห็นว่า AI จะเป็นอันตรายต่อสิ่งแวดล้อม",
-      "title_en": "Pew survey: 52% of Americans say AI will harm the environment",
-      "summary_en": "Reports say AI backlash is growing in the US, with 52% of Pew survey respondents saying AI will harm the environment.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVlmOFljUXZwZ2U4VVk4V0NrblZDeTFqanVIcnNneWtDQW5WZmtQb1NMbjBzdG8yTmRCdml0Ri1yRGdGaEYzM25mNjVWMzB6cnRWdFJrYUtZTk5INFNScVYwTHFsaE1adTZLRTVRQlVFTWZYUWl3ZFVpNWp1Z0tKNVVmeXM2SThjTXBxaFU3bnpIdkRIZXppV083aVEzbTdwZnN3M0JucVlEWXhRblJoeEd6Z0hqTkM2WF9yetIBxAFBVV95cUxOSHR3c3VFb2Z1X2lFRnF5eUgxOG4yeHRXTzhMU3NldzczcGZUN3RKR0pyelpVN2NNaVQyTTRqSV95bzRaWndqYThTVTNxQjVtRzloYktNZXRqNTE4RWhoc0ZFdDhhbHBRb01hNHVCZVJnV2dBX2RRb0o0a2RzMm1laWZTSkFTdkRVWU9nN2lpYmx3SGgyTUFucWdfMGlEb3Fld2p2SlVkWHIyb1lmWjRjaExrZjRaZW9BQ1kycTI2QmNvSFJw?oc=5",
-      "source": "NDTV"
+      "title_th": "ฝรั่งเศสทดสอบบิน Mirage 2000D พร้อมระบบปัญญาประดิษฐ์บนเครื่องเป็นครั้งแรก",
+      "summary_th": "รายงานระบุว่าเครื่องบินขับไล่ Mirage 2000D ของฝรั่งเศสขึ้นบินพร้อมระบบ AI บนเครื่องเป็นครั้งแรก ซึ่งสะท้อนการนำ AI เข้าสู่งานด้านการทหาร",
+      "title_en": "France's Mirage 2000D takes to the skies with AI onboard",
+      "summary_en": "France's Mirage 2000D has flown for the first time with artificial intelligence onboard, reflecting AI's move into military aviation.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRHRpVGhYNGM4R0pSSEd0eUxmZi1IRW13YWxJMDZ3WVVYNUt5RERZT2J1SkdXak52RUhfUkkweW1aRXEzdk1CamNTVHN6V3B0UER6QUtQSzg2a00wZjM0UFNTdWhfNVRMaFpwWFdteFBMaHJZQ0VGenFB0gF_QVVfeXFMTjdKMEwwQUswdW43NkRVd09PaGVsYV8zclhtRG9CVFF0Qm9YdHZUcUFJODZKSDRjVGZFeW93eE1HNWUtUnIyRmdrQXFqMV92azRSZC03RlFyYjhuTVgzemdPWUdoWGpvQXpqSmE2Y1dTRl92Y1RaVU5LVVR5MjQ3RQ?oc=5",
+      "source": "AeroTime"
     },
     {
-      "title_th": "Black Forest Labs ขยายจากโมเดลสร้างภาพสู่หุ่นยนต์ หวังช่วยยุโรปแข่งด้านการผลิตกับจีน",
-      "summary_th": "Wired รายงานว่า Black Forest Labs ผู้พัฒนาโมเดล AI สร้างภาพ จะนำเทคโนโลยีไปใช้กับหุ่นยนต์ผ่านการเข้าซื้อ Mimic Robotics โดยหวังดึงบทบาทด้านการผลิตกลับสู่ยุโรป",
-      "title_en": "Black Forest Labs moves from image models into robotics to challenge China in manufacturing",
-      "summary_en": "Wired reports that Black Forest Labs, known for image-generating AI models, is betting it can use that technology to power robots, via its acquisition of Mimic Robotics, aiming to bring manufacturing back to Europe.",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "source": "Wired"
+      "title_th": "อภิปรายไม่ไว้วางใจ: ฝ่ายค้านซักโครงการ TH-AI Passport กล่าวหา “ล็อกสเปก” ผ่าน TOR",
+      "summary_th": "ในการอภิปรายไม่ไว้วางใจ ฝ่ายค้านกล่าวหาว่า รมต. ไชยชนก ล็อกสเปกโครงการ TH-AI Passport ผ่านร่างขอบเขตงาน (TOR) ขณะที่ นพ.วรงค์ เดชกิจวิกรม เตรียมส่งหลักฐานเพิ่มเติมให้ ป.ป.ช. วันที่ 11 ธ.ค.",
+      "title_en": "No-confidence debate: opposition accuses minister of rigging TH-AI Passport specs via TOR",
+      "summary_en": "In the no-confidence debate, the opposition alleged the minister rigged specifications for the TH-AI Passport project through its TOR. Dr. Warong Dechgitvigrom plans to submit more evidence to the NACC on 11 Dec.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NHk0QnU3T3NMa0RfM1JqVXVhTlV1b0RUUDZmbzNEUHdXU2xXTlFMVFZCeW5wMDNCN2diWHNoc2VBQlZpeGhIVHQ3QTZyUEQ5SjVkVGNJUEtVT0HSAWBBVV95cUxPWXZBMDN0ZjJKb0lKMUFTbjlMallpT3hyTm9LQVRJV2Y3MGI2RHhkelhjQ0VzSXpLenZvWlRTT2RUVFY1UXlyNUxMeHhPUGtwWnFKWVgtb3dkNlZndVlhNWs?oc=5",
+      "source": "BBC"
     },
     {
-      "title_th": "Conduct สตาร์ตอัปที่ก่อตั้งโดยอดีตพนักงาน Palantir มูลค่ากิจการแตะ 1.35 พันล้านดอลลาร์",
-      "summary_th": "TechCrunch รายงานว่ามูลค่าของ Conduct เพิ่มขึ้น 4.5 เท่าในเวลาไม่ถึงหกเดือน ขณะที่นักลงทุนเพิ่มการลงทุนในซอฟต์แวร์ปรับปรุงระบบองค์กรด้วย AI",
-      "title_en": "Palantir alumni's Conduct reaches $1.35B valuation",
-      "summary_en": "TechCrunch reports Conduct's valuation has risen 4.5-fold in under six months as investors back AI-driven software modernization for enterprises.",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "title_th": "วิศวกร Google ลาออกหลังทำงาน 14 ปี ประณาม “ความเร็วที่ประมาท” ในการพัฒนา AI",
+      "summary_th": "เจฟฟ์ คลิงเนอร์ ลาออกอย่างเปิดเผย โดยระบุว่า Google ละทิ้งจุดยืนเดิมเรื่องการสร้างอาวุธ AI และพัฒนา AI อย่างประมาทเกินไป",
+      "title_en": "Google engineer resigns over 'reckless pace of AI development'",
+      "summary_en": "After 14 years at Google, Jeff Klingner publicly resigned over the company's break with its stance on building AI weapons and its 'reckless pace of AI development.'",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "source": "TechCrunch"
     },
     {
-      "title_th": "รีวิวแว่น AI ของ Google รุ่น Android XR ใช้จริงหนึ่งสัปดาห์ พูดคุยกับ Gemini ได้ขณะเดินถนน",
-      "summary_th": "The Verge ทดลองใส่แว่นอัจฉริยะที่ร่วมกับ Warby Parker และ Gentle Monster เป็นเวลาหนึ่งสัปดาห์ โดยใช้พูดคุยกับผู้ช่วย Gemini ระหว่างอยู่นอกอาคาร",
-      "title_en": "Hands-on: a week with Google's new Android XR AI glasses",
-      "summary_en": "The Verge wore the Warby Parker and Gentle Monster glasses for a week, using them to chat with the Gemini assistant outdoors.",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "title_th": "Apple HomeView อัปเดตแรก คุยกับผู้ช่วย AI อย่าง ChatGPT, Gemini และ Claude ได้",
+      "summary_th": "HomeView Software Version 27.3 ซึ่งเป็นอัปเดตใหญ่ครั้งแรกของอุปกรณ์ เปิดให้ผู้ใช้พูดคุยกับแชตบอต AI ของบริษัทอื่นได้",
+      "title_en": "Apple's HomeView first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary_en": "HomeView Software Version 27.3, the device's first major update, lets users talk with third-party AI chatbots including ChatGPT, Gemini and Claude.",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "source": "The Verge"
     }
   ]
