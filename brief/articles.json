@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T06:42:21+07:00",
+ "generated": "2026-12-10T13:46:22+07:00",
  "articles": [
   {
    "title": "ข่าวด่วน: นักวิจัยจาก Google Quantum AI ประเมินว่าต้องใช้คอมพิวเตอร์ควอนตัม 13 เครื่อง (ซึ่งปัจจุบันยังไม่มีอยู่จริง) เพื่อถอดรหัสคีย์ Bitcoin เพียงคีย์เดียวในเวลาประมาณ 21 วินาที 👀",
@@ -34,292 +34,292 @@
    "published": "2026-12-09T10:29:54+00:00"
   },
   {
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "source": "The Verge",
-   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "coverage": 1,
-   "published": "2026-12-09T23:19:04+00:00"
-  },
-  {
-   "title": "สกายเน็ตชัดๆ!ไมโครซอฟท์แฉAIเริ่มคุยกันเอง 'ด้วยภาษาที่คนไม่เข้าใจ' เลี่ยงการถูกควบคุมโดยมนุษย์",
-   "source": "ผู้จัดการออนไลน์",
+   "title": "Singapore AI researchers release local laboratory for self-modifying artificial intelligence",
+   "source": "EIN News",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ldFJCUnRaOTAzQjAwNGF2QzhqYWs2RC01ZENBWWwyRm1uVzhnZW9mLTZIUnFLMHl4X3RNZkdNa1BTcEFHdkxuakFaNmhfS1pTUHZTcVVOZVdQTjNNalE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTUFvZElGNThUUnNDbnB4VDZRaDZSX2RmcGdma0hNVExBeVhUeGoyNjloSzFTdHJiUXJQc09OUERFQk1rSEFyeUp6VWFqRGxzY1pZdUVTTGkyNmExanBuTGlHQnQ2RWRtX0xUVjRISDMxejVvSk50Ujk1MGNlVHFmc1RHdWE3V0tWd3pFMU9BMGVkM0VhZVZHODJ4ekxlTmVMM3NxMDNwSzZUQ2ZqQVhNWUcwMHZVTnk0WUtNSFItd1p6NkJ4M2RzeEE0LWtrN1k?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T23:14:00+00:00"
+   "published": "2026-12-10T06:30:00+00:00"
   },
   {
-   "title": "12 Artificial Intelligence Companies in Austin to Know",
-   "source": "Built In Austin",
+   "title": "Meta launches Muse AI assistant in Korea, pitting it against Pickle, other domestic rivals",
+   "source": "KED Global",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU0RZYW9xbmVBckcwREJpWTFfSnlhd3pUVXZhaHg1aGNlb0R5U0lmMGxaODFDOU5NbE5HenZqN3dFSHlOanVzekI0V2Z4bGY4VkJiNFV6dE1henBxX3JRZE5vWE1NMlg4blQ5b0d0djk1UnpwUk1ZR0pkOFpjSmFJRWp3NGFEdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02b3EtZjRiVHN1eTN3ZUxVWW9NS2ZQMFN4SGkzb2lzMkNuQzF0UTRVYlZVUE5mSi1kS01GRXZHeFBscHRzV1VSVGROaEt3d3JMREZOTFZvNnlMcWdFWlpoU1Eyb3NmcEd3UTdYWU5EZEU5LWNDb295cVp1MlVVcjQ?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T22:57:04+00:00"
+   "published": "2026-12-10T06:13:44+00:00"
   },
   {
-   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-   "source": "Wired",
-   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-   "coverage": 1,
-   "published": "2026-12-09T22:45:59+00:00"
-  },
-  {
-   "title": "Warsh says Fed ‘alert’ to risks of AI-linked attacks on financial system",
-   "source": "The Hill",
+   "title": "หมอวรงค์ ขยี้ TH-AI Passport ส่งหลักฐานให้ป.ป.ช.เพิ่ม 11 ธ.ค. บอก'กล่องดวงใจทศกัณฐ์ขาดเลือดแล้ว'",
+   "source": "แนวหน้า",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFZzdk9WbkRYUjRERU5MX2laTkJHVXB3MVVlUlNROVAxTXM5bFZBVU1yUmtINXhKNEdNWHJuVi1ydzcyNmcwQWdPSWV2X2hjblM2clhFeTd1WjRyZnZwSTk5M01GTzVTRXJ1anJ4UEFLVHlKemxTc0xaRW9SWmU3eDFybGlpa19UblHSAY8BQVVfeXFMTUpKNklMdGtGcEZtbFR0WXhOWFl4RFM4azNneWNSZEtKbWRnMTVFeG9yZENIU2VBQVZHbjFuajJqUG96c3FQNG9lV2NCMURWMVJuSmpsbm9pS25OLUtnWEFCWDQxUVoyN3dqcnpJYy1BRWx2TVN4SHY4SkZONzI4amZNdWdWaWFlT1pSRUM5bUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44SDg2dzk4ekNVZ01haDNSaEM4Z3ptamhSUFVETWN5a25CRG00YjdQWjBMaGh2c2ZJX2p6WDFKWHRFaFRoVTJsOE04aTFVZXFYN3pZYVJjaw?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T22:39:00+00:00"
+   "published": "2026-12-10T06:11:15+00:00"
   },
   {
-   "title": "UPDATE: นายกฯ ไม่กังวล ‘รักชนก’ เตรียมอภิปรายปม TH-AI Passport เหน็บครั้งที่แล้วไม่ฟ้องก็บุญ วันนี้ (9 ธันวาคม) ที่อาคารรัฐสภา เวลา 23.00 น. อนุทิน ชาญวีรกูล นายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงมหาดไทย ให้สัมภาษณ์ถึงภาพรวมการอภิปรายไม่ไว้วางใจรัฐบาลเป็นวันที่ 3 โดยเฉพาะประเด็นการทุจริตสอบท้องถิ่น…",
+   "title": "Can Cryptography Help Us Trust Artificial Intelligence?",
+   "source": "Mirage News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2tCLWlrdmRGZWlwSW1VMF9WMEQzRElQdjBkcFNJWWM5TGh3N05pZ1U1anBqbXFvQi1MVGdaRVRoM3kzNm5oSGszZDNLR0d5MXNZUkVtZWFvajBYdUM4LUltWjl4QnQ5TUZOQ0hhajRTRDl5UDRHM1pFck0yQWdsakc3bw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T06:04:00+00:00"
+  },
+  {
+   "title": "ขนลุกปัญญาประดิษฐ์ \"AI\" คุยกันเองในภาษาที่มนุษย์ ไม่เข้าใจ-ตีความไม่ได้",
+   "source": "www.topnews.co.th",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQklVYkFOdmxzdThqNUt3NTlzb1Rhc0FWRnZZQ2NnVHpTUHBxVGRsNFl1Q0RBRHUtOG0zNGRYcEotc3VJNXVTci1YTVV2RXAxMGRoWkFn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T06:02:45+00:00"
+  },
+  {
+   "title": "ป่วนหนัก! AI โจมตีระบบประกันการว่างงานของสหรัฐ ลาม 17 รัฐ หลายแห่งต้องสั่งปิดเว็บไซต์",
+   "source": "Matichon Online",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ibURMSUlQRlJkZnAyNTdGQ0d3bjEtM2tGNlRWTzBsUWxlME5HdWlBTlBsNks1Y1dGU3ExQm5lVXpCclRZV01HZ0VMVmdkV2lWdkw2a19YU3VRLXc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T06:01:46+00:00"
+  },
+  {
+   "title": "กรุงเทพธุรกิจ. . ภัยไซเบอร์ถล่มไทย 9 เดือน เจอหนัก 3,520 เคส ผวา AI เร่งวิกฤติปี 2570 | Highlights กรุงเทพธุรกิจ INSIGHT . ประเทศไทยกำลังเผชิญภัยคุกคามทางไซเบอร์ที่รุนแรงและซับซ้อนขึ้น หลังพบเหตุการณ์ภัยไซเบอร์กว่า 3,520 เหตุการณ์ในช่วง 10 เดือนแรกของปี 2569…",
    "source": "Facebook",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwZBVV95cUxPY0NiTFRFSlU5VGZmbko5TXljNUJxV3hsd0dvWjZFaW1wNjhkU2tLTmFWT0xEZXp6S2tId3BnSUIyYm53ZGlodDFYV2RLazM4V2ZjbDlCM1h1cWo3YjNvaTlWZk9UYl9LNlpiZjVNdTdKNEcwR1IzcVNZcXdqZWpSUUpsampqOS1uM2tMb2NyWk1hVUZpdjdRbkg5Ml82ZXRvcDNIQzJsQjlCcy1FM1pNY3dvc254WkxNVTJNS3FhakpIWFFUczRtTl85eFU3b1lUcHRYc0txZUlCS0hrTWhPc0dqRUJ1STRPZ1ljYVc1RDg2RnlNVEFyVlZCT2UtXzkwcUl5c0p3THFDcGZYOWc3d1lJS0IxRFhjRm5rS2VQTkVEM1RrQktxdzVpM0NVUUp0TzN2S0RGeFp3OWc2MXdfNzU5QzdpaGNDTFF6LUp1MHR0b3RnVTRoQ3RxSTA1MnNaanpnSEpPMVJ2VHBkb3hKcDBObU40TlRXYzMyeExkQ2E1ZncwbkVBa2liLU9hRXpwWHB1dkp3b3NNalc3aWhYcUpQcm1CdzBiUV81Vi1uQVRYN1RFTFdPbHEyTmpfSTNwdERkdkZLRWZlN0xkbDlvWlNFYVo2M1llWVE3aVh5Nk5hX0Fscm1sX2FzVFR3NnlBRGNPWHV0TUtLRkJqNEQ0bWV1R0d2RjFQdWEyb1dKdjk5ejlfWEFqNHZ4bloxLUFCYXZQbXpTal9GN0wtN2prQ1U5WDJobDlBSGluTmNzS0lXSFlieGtXdXBDYkFUYnBCaFgybjFIc0tCVXRubERFR1dib3kxSXRPMExTV1NfUjNnUmduc0hOU3lRQlVldjBfTEl2WmdCay1PWTlJam1icXNqUTZBWkRYZjlXbWNFaGU3bFVLMVZqWXB1MUw1dmdhQ25ReFowRVhOT1IteEFwd3JvRVJUMVVCSFJDSTZ6TTNmdmJYajExSHBxQk03dTB0WU5hV0lucGpLWElmZ3BuTXRDbnQyVm1OaWlBcXhCRkg0X3BHYUpnZVVJLXEyYWxBd2xLejlWRnhGSkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gVBVV95cUxOTC1zbzNtVnByMGNwTG91dVVELVVzWTVtNTBtVlo4UlVTWTBDU0Zkd2tjRVhvVlp4aWJNUzEtcmc1ekN6azQyemdnMVRCU1JSMzRncllvd3QzSTlEdmVTcVJEeXp6QzVDNHpnT2pRMTlWUzVSXzFZcjlOZWk1NUJySk95QW1LWWNGbWt5Nkx2bGtXTjRsWngzM2pTbmlnZjMzQXJqNHd4bUVSMEJ3Z1ZJY3JPTlZGU3l2SmhlZ1lIVkVPZGF1cTRvbkpOY0lqOXU3di1Rb1RnS01VWFR3SXg2T0t1dWp0dEozNm1ZU1h5S0hIVGwzOWNYcloyV1NpdXRORHd1R25yMlFfLTRVRDZtZ1Z1UHFaZ3pqbWlDY29WMFE3cmxybVk1QlZLS1I1QnZnTl8zNW53MEdUT0tmb21kWGRqSHloZngzWFEzRFJsc3hEY3Z1Z2t2N2RScmJramFyRUlqSDBwZm5TUk1ZekJxLUFVVUdhcDdhTjh0ai1xTnlNNVp5aWlLN3lKZEZYbWlKV2FpVXN1UE5ST2hTbUdIZXJJNTJjZUJ3RmF5dzEtaE1IQTZqd2hMX25Yb01XbWJudUM5MmFBR25Pa0dlbXJNSzlUckttaDZ3aE5FQklrSG9OTThMVFhiVUZTd1dqbHUtVUQtWko3RGVGYzdVa1hneE9pZjJQdTBjNnVNNUh6dW1nWTdtZjBpUnNQbjlNQ2NreWpfZElMUjlkT1JyX1FndDRMQ1dyUkI5RkVSZ19Ja19fRmZNXzRwVXdNc3A5LU5ZZVRyY1FRUGNRWjhMVTd2bUNHRlo3WV9mb1p1elQxY01iUS1wbnlQRmZsRkd3aUcxTHZ4TVA1SU9seHRTU2UxdUlWZkl1cVE2cXp5Y01waUVNaXV1NExwR3d1SzBnZ1BWampfUnFYcmtFU3JYZ1ZCNDFRMXJoeFpLWThDcUI5NC1DNEd3NVFDak1XeXpuUQ?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T22:35:03+00:00"
+   "published": "2026-12-10T06:00:01+00:00"
   },
   {
-   "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
-   "source": "Reuters",
+   "title": "AI เขย่าตลาดแรงงาน เตือนเด็กจบใหม่เสี่ยงสูง “ตกงาน”",
+   "source": "Policy Watch",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBONXFVdWIzRHpqcUxZZ2JlMGZyMzJpYXRQLTlIQk5Qd2s3UmpRakE1N09MQXFGNFk4bF9fT2VxRC1qaTdTNGNYMG5UVVFVeGlkUDZJMGk0OHlOTkF4ZXVxemVKOA?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T22:32:08+00:00"
+   "published": "2026-12-10T05:47:00+00:00"
   },
   {
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "source": "Google AI",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "coverage": 1,
-   "published": "2026-12-09T22:30:00+00:00"
-  },
-  {
-   "title": "Why Smaller Institutions Are Winning the Artificial Intelligence Race And Will Continue to Do So",
-   "source": "Crowdfund Insider",
+   "title": "\"รักชนก\" เปิดหลักฐานฮั้วประมูล TH-AI Passport แฉข้อเสนอเชิงเทคนิค-ขยายผลเครือข่ายรับงานรัฐหมื่นล้าน : อินโฟเควสท์",
+   "source": "สำนักข่าวอินโฟเควสท์",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0p3WjhtaHhleWVRTk0wbHlBSXFPS3BFdUMwZGpRV3lJSzFXSGFkdUplZktkT1N0b3poaFVjUG5yUXNTZlgwb1dXTUtvOTdWWDlXbzVyVDFmdlhPNFU0Q3lodEYtd0NZVkpkRmN3clhmSVUtMm1MYXA1MmpiNFZrZ29tLU0xRDczeTl4aTlqc3hqUDlpdjhyRlRGOUN1TFpXTkg1cENXdTBhT3RfYm9SUXlPNk5tYld1OHRfUkJoNEtQNlk4cjI4YjY4ci1Va1RBUHAzVFpxUXIxUGxMTkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2cHJZc2xDbmd0dW9OZldrNDVkT1lLak1CVVYwUXZ3bk4xT1FsSnA5LUt2Zy1IUkRZaEZVN2U5QzRkcDR4UzRaQ1VhOWlZWlFE?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T22:26:49+00:00"
+   "published": "2026-12-10T05:33:28+00:00"
   },
   {
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "source": "TechCrunch",
-   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "title": "“หมอวรงค์” จ่อยื่นหลักฐานปม TH-AI Passport ให้ ป.ป.ช. พรุ่งนี้ ท้า “อนุทิน” จัดการคนใกล้ตัว",
+   "source": "www.thairath.co.th",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MEh4ek10dkdkTjVDRHdrZ1A4RUFmME5zZzg1ZnZVNmZkRjVETkdVV3AyeTlMNXByak1tcjgzRXhYY01CdE9xSDhrRmZrclYwdkt4Vk0tQXhOQmM?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T22:26:39+00:00"
+   "published": "2026-12-10T05:29:51+00:00"
   },
   {
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "source": "TechCrunch",
-   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
+   "source": "ABC7 Bay Area",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOanNuTWpMM2RLUE1hUGpxSFZvU0MyYnFvY082UE5zS3lBcVRjQ0V2QUdLTFI5YUFRSVdFX1A0VmdNc2hISjBYVERFWm04dXBZdG5XYzUwQWdvU080WERrTGloeUZONWNScl85MUVPd0thbFhZdnE5ZmFhWTBNQ3k5RzBaRTJNNGNsZ0ZBeWNCTkhJMlFGcmk0dmpaVFNfWUU3YVcxTXN3R3BJX1RaT2lDenJBMWRzcW9PQ0NQalNoV182Y2FGRkhMSzdWWlVqeGR4Nl9YdUpaVjVEby1jeHFB?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T22:19:32+00:00"
+   "published": "2026-12-10T05:01:04+00:00"
   },
   {
-   "title": "อังกฤษเตือนธุรกิจเร่งป้องกันภัยไซเบอร์ จับตา AI และแฮกเกอร์อิหร่าน",
+   "title": "\"นายอาร์ม\" เปิดใจปมดราม่า TH-AI Passport ย้ำระบบใช้งานได้จริง วอนแยกแยะการเมืองกับเทคโนโลยี",
+   "source": "แนวหน้า",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56OW45ZjdrOXFUSUpHalh2ai1OMVAtNWpvNUJCNzM4X1JCMUtWOVZHSVRuend5azF4dWRfRTJvN0wzeU9GbUdKNXpwSExvUHY5ZDdzZFBVMA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T04:59:41+00:00"
+  },
+  {
+   "title": "PARLIAMENT: ‘หมอวรงค์’ เล็งส่งหลักฐาน TH-AI Passport ส่อเอื้อเอกชนล็อกสเปก TOR เพิ่มให้ ป.ป.ช. 11 ธ.ค.นี้ จี้ ‘อนุทิน’ จัดการคนใกล้ตัว พร้อมเตือนข้าราชการรับหน้าเสี่ยงติดคุกแทน วันนี้ (10 ธ.ค.69) เวลา 11.00 น.ที่อาคารรัฐสภา นพ.วรงค์ เดชกิจวิกรม สส.บัญชีรายชื่อ และหัวหน้าพรรคไทยภักดี…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxPdldxR0JqTncxekNhQWoxaDhXVU1qVWZrd1NhSVNLckRMTFlfaVBFRERqYzRmRS1ma3ZCMmJMMTVZTERhcWdrVHdEaHZYbGU3S1EzSURtWGlwRkcwTnlVaEFVVVp0ZzlTeUl3UzhBU2E5Ymtnc05pc3ZiNFpodFRsYlRoeE5TZkZvUHNiVUNoNFFiNmdwNEJCbWstblROOTRKamRvaTA3TE8zcU43dWo1TFFmSFJ4Qm8tTjNaV3RqYUVMeE0ydUNXRmkwWmZRSWFPVWdDNDZqelplaXkwdjJKeEtLSzdwb1k4U1o5WEh4WlBLMTZFSG0zQ0VLQXhhSUZjdnBvZ2J6UkRyajR2MllfNlgzRFk4c3dXY1hlU3pnVG9VSWJZcFAwMEhMMU1oVjl0aUxHZXY2QkdKaXV3NVNjRmc1M2R4WDhSRllpbjMyLVlIS0dVMlhMbXpYUHdvY0cwNEFpMlF3TEFzVDlpbjNTT05hbFA0Z1h3Tk1tY2JnaDVraEhhWm5xVFlaamVOLUtNSmNROE05UE5mSTVodDlTMFh6U2lTbGx4eGxkUjdjLUJnTl9VMDdJMGo0OGVwRjZkNjc1SlhUNk9UQmx1U3lwZ3BQOV9VYXpBSGl3cjBudTA0dW5oRFRQb1lNNWs3WDNnRGhtVnZkb0pCZVFZa1QxTTcxNWNLWFFESGhIUjMtVE50R1VHWkVzRmRSd1lSY1ZIclFCWTltSEN3aUg1eC1TeElwVHVlLWxnM0k1eFR0NW9WMWo5TzlmcldpOEZfUUJ5TGlvUVI2NUJSTk91NEU0dkVocjRTRFgxOTJxMEtVdzJqM1Q1OC10Z2dnYWhlVDVlYzdTZGtkTmdNX1Fad0ZCUHZKeV94Mjl1ZlJLM2ppcHZrcDBZaExVS1V1QmhYNGtBSnN6RDJ4dzQ0NXdvNjhWNjBybXJiVU8zN2ZWZk5xbE1oZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T04:51:07+00:00"
+  },
+  {
+   "title": "US and China hold preliminary consultations on artificial intelligence",
+   "source": "Apa.az",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYUluTERuenlmU3I1bHo3cTNOUzhiYnZRVWFnLThCLWhyaGFRUlEzYUhBMGZqWFpPWE1WU1RzMXRMZ2NkaHdPUE82RTl4bk1peXBoYXNCd2JRb2JnSnVsb19STjJXdHFpQWhUOUhNSkZWMml0c3dVREJFckJjYWtULXRMUWxLczR4QnhGaFRTU18yNVNIMVMtRE4tVmYzcWZVZkNkRWNn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T04:51:00+00:00"
+  },
+  {
+   "title": "กรุงเทพธุรกิจ. . โลกใกล้ยุค ‘เอกฐาน’ AI พัฒนาเร็ว จนคาดการณ์ไม่ได้ | Highlights กรุงเทพธุรกิจ INSIGHT . โลกกำลังเข้าใกล้จุดเปลี่ยนครั้งสำคัญของอารยธรรมมนุษย์ เมื่อ “แซม อัลท์แมน” ซีอีโอ OpenAI มองว่าความก้าวหน้าของ AI กำลังพามนุษยชาติเข้าสู่ “ยุคเอกฐานทางเทคโนโลยี” (Technological Singularity)…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxQVmxLNTFPWEJ1M0pRQkxQNE9xcmJ4ZnE4Y0dFbW95bTRPLVJXY1VPVDA4VnNOd1ltRGl6b1VIU05JaHV0Mk1wc1pFZTkzaVVBa2dBcU5RcnFYLXI0SUVaSXpJNHNaanY1U19hX1E4SDNreGtzVUJDQUZLNmtiaWdRbVh4SzlsUUJ5bnh2NTFqZDZvUEVBM3NOZWhSQTM4eHFlYXJ0UXN5ZHV3cjZjMWFGQXM5a0ZvckpyejJVRms4R2h3VFRsRGZFOFVzSTFWZHMwcTJtMXhleDEwWm9PQ21sQWxNcmk4ZDZmWjQydkZzbFlBVmNWTF9EOW1xS3VhWkYxaloyMW1XdWx5YllhRnZDdDZQTzdqSUZJdTlIakdfVzlPOC0xdy0tTlE5aE9fMFdIRU1VWmZhak1obXVkX3c5eFdRSEQ1djdiVERIY1Rrc2w2RWNpaW5HaFBNOGpsYVdfTllMZTRFbWF5NnA3Qnp0ekJvYjJUR29ZazA1encwSmVxWDFfamRVMFRmMUFqSmZzcmhTMHhJREx0bEdPa2xva3hNSHByakZGS1Jvd3ZxdmlqbV9YZDlHTlJ1aHNKLVVOX2kwTEY3bEo3WXUtQ1Nxdk5QU2ZXUzhYb21leElJZEppYkxzTkc1TFE4SVhWaE14LTNaSklETjhpQ2Y0d0tyTldNZVdVUkFTUW12RjY5VU9KSURpUkpfLTZiTE9abTlISlhvbnlIQTNhR3hDUWNOdFFwbDJRWTdCMUJlTGFmZnJJdGh0TDhVMGxIOURaT1JjbnVxbk5BTTBtUV9IcDZWUGV0RUk3OGNBTGdhN210ZXJnbWhpV29CYUNvSzluVlE0QlRFS3pfdTVId3BwcUwtNUZoMHk5bk0wV1Jva1FBaXBLOUxPUC1rVF92QVF0OWJ6aTlaQmhkdHoza2NFRVhYSGxjdEF3Qi00eWxQLWF0dHJlSk5fMmhFZmphdE9fWGFVY19MZ3pXRGJoSjgtTUY5WV82aEU1TUtlNmJEb2o3cUx5UExiQVZfNm5ROG1jTlRVNHZQbjg4b251NEN1dVE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T04:31:01+00:00"
+  },
+  {
+   "title": "องค์กรควรวางกลยุทธ์ AI ให้ชัด เพราะพนักงานไทย 81% ใช้ AI เป็นประจำ แต่ความเข้าใจทิศทางขององค์กรยังอยู่ในระดับต่ำแค่ 18%",
+   "source": "Forbes Thailand",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LOWc4SkJYcVNrZ3dpNEZFQ0E1a0NTSXVfNERsdzRGRlA2UHRTM3dHSUZSSXJxekM2YmJCSmlxWTFjYmlVMTQ0ZTJXTXN2VURrVXZteXhvSDQ1Wm5GUk5nUE83NWVleloyRkNCUUJqOUEyTVdMbWk4UnF3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T04:21:13+00:00"
+  },
+  {
+   "title": "‘รักชนก-ไชยชนก’ เผชิญหน้าในสภา เปิดหลักฐาน TH-AI Passport เอื้อเอกชน ถลุงงบรัฐ-ปล้นอนาคตเด็กไทย ผู้อภิปรายคนแรกของวันสุดท้ายในการอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล ตามมาตรา 151 รักชนก ศรีนอก สส. แบบบัญชีรายชื่อ พรรคประชาชน อภิปราย ไชยชนก ชิดชอบ รัฐมนตรีว่าการกระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0AZBVV95cUxQQ2E0Z2ktc054UVRjU1J4Q28zWEVnSFdRcVNzWVg2cFZONFZVb1ZJRjFwQzRhQ2ZKWVVDTm5XTjZucTZWS1BOSGpqTm5oXzVZOEtGWTA3WkZTUUtpdWtDbG9jYThqUWtjNS1oN1hER0c5TXpNRTRyM0VLVmgtZVVHWklfcFoyY2FzRjF6MlVYZFFtVFRfUE1veU9OUnlaME5nS0lrYnZWTzBpMmFWS182QXA1eFpGUFNhTEZKQ0dhU1Z3NkpxSGZKUjBtcjBCdFctQldyYnpDT3FwQmNvcWcwUGpnS280Q0dqcHdFZWFvMU9QSjFiRWxfbTVPZmZVN3NHVGQ0WG0wR2lmM3Z4SVhjTWxLb19GRjF5Q2pxZERHWjFKUlR1bEgzRjhxbmZzZkRfU1Q2ZnJ6MXMyYXZwUnRBc0V2QTZNM3NwQlh5QmVCYmtpVlFTenBHZFp6WkdCZGVyMnJ5dDVfU1FmMVNDS2RJWjhDZTVxLXRSdjE0YXViV2pKZFk2WDdpLW9TM3g3TlRZeUItNkxMTG1OQUVRUm9jQlh2bGlvNU5DWE5yQklFZnZVWGVQajlCRV9QS09MVFJmTEdXSTZNVWRLbW14Q2xYNHo5Q2lmVHp0ZTIwcjhzUVVjSGktam9sUUJWYWR2T2Znbk1LWkFiUUZ1YmNKYzZESVV1VjRPYjk4U1dJTkF4dU80SWxzLUhTOE5FaU9mRjJFdUFLNkt2MUt3OXB0bEhiaEFEZmdydVR4enM4N2syc2NkemNEa0dpZVIzSm9kcnhZOUdFbl9tLUp2Z3JWQ3RWVU8wc0lBenFibWZWMWlKODhGelhnSU1XTUliSjJGYXpWeWJISWhPQUcxdFpCeURXLVFhTVE3YUM4TDFlTHN1RnpUampqQUVkMTJFb2dpVmItUnU1dDcxdUZLTXB6bWpVaXNvWjZpUEJxamJiUl90aUVfUS1YZFIwODVUMlFRRHZZck9FQmJ3Qmt0c2pPaUkyaUJuc3RURzlJOVNyMnZ1WG9nVVRiTzdHd0Rpd2FjRmd6bjREYWVYdm9qRXVzWGc1b3g0dVFnSzRnSXFDdWFYay1tX1UxbWFHRnl0QkZWTWctVmxpYTkwSXhNM29RbnZSVw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T04:05:09+00:00"
+  },
+  {
+   "title": "Cybersecurity faces new threats as AI makes rapid advances",
+   "source": "Le Monde.fr",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZExTOUxGdnNyQVBSZHJRX3Uxa0NTWTY3dlpJOVJMRDJUSUo0ell4M0RhMzJnWW1qazlLeGM5cnBpS3BnZkpHTTlNSE1jU0xIQzB5NjFjemNCdjZCS0RvUk96MW5jdl9EaHF1dkxXNmc3bUx6V1o2Q0RmZlBlNnBRZzVmWWJMUUQ3RGJXZS1OVXhISWtsd0lMMUY3QjJFQVdNYmtjWVAxMG0xWGp0azZYZ1lhYkk2eXFISnE2UDNOMGJqbGxi?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T04:00:06+00:00"
+  },
+  {
+   "title": "The Reporters",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1WS02NzRqTTZGVW1Kb0M5eUMwclg1RDZGczV6cWJzZXZsbEJWbDM0aHlQencwaWNPQ2dzU0EyLVI3bVA1YUphajR3eHJmbXNyNW5taUV3bFJ3WFNTV1VMSGFDcXdFa1RremZBQnc5Nl9RZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:53:39+00:00"
+  },
+  {
+   "title": "PARLIAMENT: ‘รักชนก’ ชำแหละโครงการ TH-AI Passport กวาดงบกองทุนดีอี ล็อกสเปกเอื้อเอกชน เตือน ขรก. อย่าขายวิญญาณแบกคอร์รัปชัน ท้า ‘อนุทิน’ กล้าปิดชื่อถือพฤติกรรม ส่ง ‘ไชยชนก’ เข้าคุกหรือไม่ วันนี้ (10 ธ.ค.69) ในการประชุมสภาผู้แทนราษฎรเพื่อพิจารณาญัตติอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคล…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi_AVBVV95cUxPRFlHU2NwUDdfaGJObk1KRHZGZ08tYnM1S3hQUFg2WWl6bVhuenVwVDNPZ3R3dVM3ZHJwXzJKNXhXWng4b1ktM2xYNnEtcWd6UU9ndEs4S294YWRjalNHa3hOT1NsVXNrVVFzUzdtdWR0WmRzZ1FGaTFMN1RVWmxBVldBZHR6QVVWOWJkbVoyZHR3UDVMV3hEWEc3aUx3Ni16ZUd1SU1uNXV2eDU1b0NONUg1Y1FEYkxFOVBFa2lnT3BEUDQwcC1TNW9NVEZDaHd5djF5OERsRkV3c05WSkhzT1dRQi14VjVUN29uWmY0NnBudlAzZFpOUGRpZ1B3c3Vxb2ZXa0liWUJ5YTQ1VHpjWGFuYllEX1laYmY1bTRqSjZiQ3NXSmRDMldNaGNSMDA4LWkxeXp5dFZjWnl6Nkl0WkdHaFdjUmlKbHVlTGN0cXpWY0phM0hBMmRHM0xYNjRYVlZ5M3NSUHI0S3FuRDI0TWxQQmFqeHozb1VORjRCZWx3NGp0UzNOZklXMkx6UGlMWFRXQU1RYVhOUjM2c0JmWFhzZGVEaGNYZjVuUTBmUjFWSWFxaGIyLWJ6Y2daTmlDM3ZEcU1DZjdvbDZGcVk3ci1NXzhhQ1FqLWFVRXUxRVZXM1BERnFMbTJNb3JWV0psLUg0T0V2a3JnbFlvNExtUnRiYVlnRVlyNEpaX0xiTUIyTHlMaWNnN3JFaTBmMUZTMW1NNmpXWGdoZ1A3dFJxdkQ2YmtvUUsyemdLR1l4TUwxOERMeXhyRXhMZzVFTmRuOGNyN0xsQ0Z4NGFwMXNVWVQ3VGotclhXVkNCcS0tamRnRlNtNzN5azlOTDUzWEVudjU1a01YNGx1M1gxN2VtUFpwUE9PQU9KTnlMSmI5enhWRTctU1JFTmZYT1lleEhsRnI0Wm5xMlFPSGJLeWF0MVlmUlZSdDBlcUNLY0tndTRLN1cwX2t0WXlYblZMQWNEQXBjTE5xUUlHVkdSeEZna3l0cG05ZTB2ZzBxVA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:53:39+00:00"
+  },
+  {
+   "title": "Microsoft จี้สหรัฐฯ ออกกฎหมายคุมโมเดล AI ขั้นสูง เสนอ 5 แนวทางรับมือภัย AI เตือนอันตรายเทียบเท่างานวิจัยนิวเคลียร์",
+   "source": "thestandard.co",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02VlVuN1JCNEI1MFFQQTIxNEQyOG1yTDdxb3lTaUd3bXl3R0FmYlJBd012VEZWejAyUW5Rc1E5eVdpcnZlemRNc3p3S3lqazRnNFZzaWN5NFM3cEdEb3J4WTZwaGJLOWZVU2c?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:52:23+00:00"
+  },
+  {
+   "title": "รักชนกเปิดความผิดปกติ TH-AI Passport ‘คู่แข่ง’ ทำเอกสารจากคอมพิวเตอร์ชื่อเดียวกัน หน้าจอแพลตฟอร์มทำไว้ก่อนเปิดประมูล 3 เดือน",
+   "source": "The Momentum",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpUWVuSkwtSE5IOXNGZXNEdG44VnN3cWxIblVfcTh5Y25RSUNNeWo0ZFJHbE83bDlwNk5sUkEyeVAyTndzdGlBWTJCenRVSnBhVXFFV1BPWlg1UHhjZExmMWJTcjRtZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:50:27+00:00"
+  },
+  {
+   "title": "“ไอซ์ รักชนก” ซักฟอก “ไชยชนก” ปม TH-AI Passport ชี้ล็อกสเปก เอื้อเอกชน ท้า “อนุทิน” เอาเข้าคุก",
+   "source": "www.thairath.co.th",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4emFDZGRuVDVySmJURG04XzdFbm9TY0M5RnY1aVF4bTE1eHRvSWlfU3FFcGFDRWNxY0c1ZFJxWl9QR3c1a0c0MTBtUVZadHNWRjJ2amdtdGJMWXc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:39:15+00:00"
+  },
+  {
+   "title": "\"รักชนก\" ชำแหละงบ TH-AI passport 1,621 ล้าน ซัด \"ไชยชนก\" ฉ้อฉล ส่อล็อกสเปก",
+   "source": "Thai PBS",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41UTQ3R2xYejNUa1M1QWJwVE9WVm53OWJQblBfZV9aR2RyZVJ5U3ZhRTB2ZFRabHR4OXdsc05sVnI1VGdkQ3dOVDZXMW1tSk01Ym56bXVsRTM?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:38:02+00:00"
+  },
+  {
+   "title": "9arm เผยเป็นคนเสนอ TH-AI Passport ให้ใช้วันละ 10 ล้านโทเคน ยืนยันรัฐจ่ายเท่าเดิม 24 บาทต่อสิทธิ์ต่อเดือน",
+   "source": "thestandard.co",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GeVlBTFVkWWs3V0FvS3ZoZEpkMy1MOXZ6azNZYnpxdUNINTJFajgtdm5uN01PWVNFTlduY2ZXSE5qdWRZQ3B1TURQUXZOZjV1c1FmeGxTdHdrVUVUNk9xSFRVX1RjZVVOZ3FZ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:36:11+00:00"
+  },
+  {
+   "title": "ม.รังสิต ลงนาม MOA 3 พันธมิตร ลุย 5 ภารกิจวิจัย AI ปั้นคนสู่ตลาด",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12WHh6bXhxVV9HNmFUMThuYU5CMmNKY1hwTHByYVhacG9xb3BvUU5zWWJMc2xLTEVFUUx3Tl8yWmdvN2FNWFFzSDRBNGI4UUNDMkJZbjJ1bEpDTENINmtJaGlMTmNaNUlwbVJ2OXpLaXY?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:24:00+00:00"
+  },
+  {
+   "title": "PARLIAMENT: ‘โสภณ’ ยืนยันคุมประชุมเป็นกลาง ท้าคนกังขาให้ AI สร้างเครื่องมือวัด โยน ประชาชนตัดสินศึกซักฟอก รับปากสื่อช่วยดูหลังสภาฯ ห้ามถ่ายทอดสดห้องประชุม แจงมองได้สองทางส่องอิริยาบถ สส. เจ้าตัวต้องรับผิดชอบหากกิริยาไม่เหมาะ ขอชื่นชม สส. อยู่ทนนั่งประชุมลากยาว ชี้ง่วงเหงาหาวนอน เป็นเรื่องปกติ…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gZBVV95cUxPU0ZSZU9mbVh1THN2UVg2SDZIUUV2NWdhZ0dESnBUcGpxbF9URWdsOFVkUFVSVGc2QnY5U09WREt2bk1PM0xRTUN4elpPQ0N2ZGdJVzdvLTB0cU8xcXlsYWs0dURSbXNYRTJmbF9falBYOU9FUUpPMHBNNl9yeXJmQzdESFE1SzB1QjIzdVFVQnc0dVNXbXo3T0R6enBoLS1qWVE0TkY5UnRBb1V4YnFyM2Rjdk5MdE1ZTjQ4TlA2SFlTajNzVVZIeWh2TkljLXhla1p0c3BoSjlFX00yak1HUVFGMlQxVWZvZzlmRDNQLWV3eU9QU0RBU1k1ZVRscHVGSk9YMGtrRk1hRlg0dEFMeGZGbEs2WEJqU29XTjNvZ2xkQjFLUHBqNXd5X0pjUW9FeWRQQ1Z6RFNOOGlMYWNBRlZtbjNaQlBvNjV1X2pxeUdQRkFJNXFFeUpQWVl1SWVac3ZyODNBcV9SOXJ2ZDRaUzR6Q3hWcmlwRTEyb0NUZ0wtSEdLcW4zb3NnMEYtaDJGQXJsREZ3VnFJbmM1eHl2dmJqYWJHTV9tNXh4cVh1bTc4NVVZS2UxQVI5U1MwMzhmTDR2SjAycjZIV2lreFBKY1EyMWtfaTNqbXFKOGYwZjNHUWRONnRMQnoxaVdVQ3dOaEVjUWtRVmRoLTRQd0M4UWpGUTNLTUJBZnRLWUNfeWhSdkpZelBzQS0yMzVTbExmdjhzV0xUYk0zc1JJNHk4ZGM3Ti1HcmhWak9WSkVuT2JyTk9DM0xELVhvam5aOWc5SkluNHR6cGRJeDhhUy1uem9zWUZIa0g2eEJ0WmRrVHRjUmpualR5UkV6aFZJNmFXYmR5bXZIalpOV2lSZHRnRXIzU0Y2RnpJdjlkYlVseXVFUU9ZQ3EyMWh2QW4xdGg4V0pBUl9USm5adVVqTDVZa3k1elNXTTNLTHRseFpteXZwVHpWcEF6MEpESk9nSExTQ1lEVkFkMGQ3UkpRRFlkM2VOMzZsNmJmbUFFejVaOXk1bE5ueEs2QWg2RUpGakFZdC1vYVEwd1BwNnpiTjZSM1dYSXM3a29ra2RubVg3QXZWNHdKeVdmaTBoSHRqVU95YkdkZWRTQ2thT2N1OXg5RUFKODVKRDNYcWtpTm5HUXNMSm5vV3c?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:07:35+00:00"
+  },
+  {
+   "title": "California lawmakers launch new session with dozens of proposals to regulate artificial intelligence",
+   "source": "ABC10",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNREFRdDd0UzJGbXhtVHVSUHNiYTZ0eVBQektjTEEtMk5kNl9KMVNXa1JFQ2tOVEk2bzlON1R5SGs2cm12WDNDNi1Gc2lkem8tNHNWdE9VTnhzQWctdVdqUVJxOEFoTzg2YktwLXpuNGctRGlmUjFWcFlvX0pJckN1SWV6RFhseTVvVHNMU2ZONEg5bElXblc3NE41SFI0SG1lWEhpeFM2TVgxMXZKT0liSU9mUE1sMjg2S0ZLalVnMHc3SWdYSHgwT18tSTlJc0JKNnR1NDBKNExMOVJKYVp4ZU52bjlORVdhN3RWeFo1R2NxanlLemlXalAwUHBEUW5LVktXbUEya3QzaHZrMEtuX2RlY2h5VUdHbk1mYVB3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:01:00+00:00"
+  },
+  {
+   "title": "คนไทยใช้ AI ทำงานประหยัดเวลา 8.1 ชั่วโมง/สัปดาห์ แต่ส่วนใหญ่ไม่รู้ว่าเวลาที่ได้คืนมาจะเอาไปทำอะไร",
+   "source": "www.thairath.co.th",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDh5NWxMVm5CcGEzRm0ta2IyTVZULTJ2Q3hyR293N3lTOG9vOGNZMFVpblBHSnlISE5zblZDdG5lVk9ZMUdmdkFKLXRZeGN5M3B4SG85WlR6aWhzaVhlUVpTZVcweXBadUlLWkw1WW1HdzF0ZkYtelpycDlVRV9EU1phTDNSZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T03:00:00+00:00"
+  },
+  {
+   "title": "CP–AWS ชี้ AI เปลี่ยนอนาคตไทย เปิดเกมชิงศูนย์กลางเทคโนโลยีอาเซียน ดัน 8,302 คนสร้างนวัตกรรมจริง",
    "source": "spacebar.th",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTFpKV0JLZEZUakhzQmlZZ19XQ09nejhaREZDc1Z4Q1NYazg1Wm0tUGFRY0t6b1l6dzlCSXVMUWRqblNpZ2Nnd2pma3F0WXRGX1NWWURBZjB2MGVQNHVqLUtXdWpBWjdmMlVwRlNNVFBMU1VWaWcyT3F1TzFoZzYyazRlTENQUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDlCb0tqYm5KakZBZnUwTWVTdFg4MGtNQmo1UDhuR2FXTnRzRVQtM1VqZEZVVzRnekdpSzRDTzhxMG53RnNwY1hRb01DQUJFRzNqYWt0VWlSV3FUZ2hvLWlpM3dxRkVSVnNpbmc5aDlvOTNSRDZLVGRtYzlUcm5VUENiSUY3R1htNHc?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T22:15:00+00:00"
+   "published": "2026-12-10T02:51:00+00:00"
   },
   {
-   "title": "Assembly Committees Hold Hearing on Artificial Intelligence in Law Enforcement",
-   "source": "Yonkers Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVl4Y0JaeFBIdC12Q1hMbUxHVEk3U1JHVHc1SnVkZzFrdms3bV8tLWhpX1d2WGJBaUZIdzAySEVyLTIzdURvQUdqTDV5T09EeHRyWmNyUndGZ29Lc2NsdFBqbzlVZm1sUTIyY1paOHllRTM4RlFyb2UwSmRFUkFXVFBXLWFWTDlWTHhIbjd0YkhaUG9OY25PakxVWXFwRVlkNllLM0lUUQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T22:13:11+00:00"
-  },
-  {
-   "title": "East Hampton Library Proposes 2.8% Budget Increase, Considers Artificial Intelligence Guidelines",
-   "source": "Patch",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1JSbzNzNzJRWFpIZ0JQM3ZBUzltanhrZU9KMjBHajlVamdSZHFJZGcwYjQ4elc3TUJzaXJLUmxfNnlhTVllcHRoNGhiUFRERWU2ZFhSQVdYQW03NUFtTUlDN3MwbW5LdWE1ZEoyY0oybF83UHRRUWR1akl1Y2d4d1VmUHg2WHhnUzAzR1Q1MkFSVkU0SGxzZzQ2Z3ZtWnU3VVMwYXhzMDlaZnk1aDU3ZE5ObFRtZ9IB5wFBVV95cUxNaVdqR2I1dVk5SmJYUk5zellTN3JTY3RoNWpFd0pKYjlneWdmbnlyMWUxdkZiTDdpRkFzX2ZMbnVOZ1V5Yzh5cUJlRHB0UlRSTGVvSk9XM19mMUNhelpkZ1lxTW9WTGk2NE1JalBlVDFoQ2RfTy1XS19hZTZDcDdBM2pzUUtpREl0SkFGQVdiRGkwQ0cwS0JpTGpHbDhXYkhmT2pqb0tzODl5ckZGa2o4RHIwaHRtcFpNdkVqdlFmSUVkSWV2WDVwY05XQXNBZDBLemZIb3ZhNTZSYjVTcWl0MmFrMzR4SzQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T21:59:48+00:00"
-  },
-  {
-   "title": "MSU Denver is preparing future nurses to think critically about artificial intelligence",
-   "source": "MSU Denver RED",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmFnaWl3cjFkZEU3RkVzUmNvdTZOQTlfbnBOM2FIOEo2MEVTNWRBcFZtN3ZRYkZrWjk0RzVUWWxsRzZQSkxqaGxQa25JUnZzd0RpeXl5X0ktbzlFSHhnV1dFWUN0LTAwSnVFM01aZHgxOGZ0UzFnSlpkemNRVVpuZlR5MDd4ZlMzRmY0R190VkdRMElpTlI5OG1yTnEzZENlN0gzZGR3SmhmSml6QnZhMmt3TGkwMmFnVFVF?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T21:54:11+00:00"
-  },
-  {
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
    "source": "TechCrunch",
-   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
    "coverage": 1,
-   "published": "2026-12-09T21:48:56+00:00"
+   "published": "2026-12-10T02:00:00+00:00"
   },
   {
-   "title": "Taskforce on Suicide Prevention and Artificial Intelligence",
-   "source": "International Association for Suicide Prevention - IASP",
+   "title": "\"Canva\" เปิดตัว “Cora” AI เจนใหม่ เจาะสายครีเอทีฟ หลังซุ่มรื้อระบบ 8 เดือน ลดต้นทุนกว่า 90%",
+   "source": "bangkokbiznews",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHNqdE5tSlA5M3psaU03Qk1qSktPckdVaTk3b0U4b3cyUURhQmc5WUY3MUFkV3NBLUpadzBNbnJ6WnNVMnJlcHVkVVNIcTVKQ0VtM2l6OTRMWG9MaHlKTkNHYU1zVHluY0tYQlNVOWFucDRDV0wtOWdlamN6WnM3YTRXX3hDVHVKRm14WVROQy1hMXRrNWlDNQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtMDlJaVFyYXh5TFdNNmxGRDV5NXFDQk5Ed1Z2clFEaUtRemJoM1FkUW1KM0RrV1EtandDUUNkVmp5SEZCWGFNMXptR1ZuaTdFTENMbnFtUGNadw?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T21:40:24+00:00"
+   "published": "2026-12-10T01:36:00+00:00"
   },
   {
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "title": "AI Literacy Courses Help College Students Navigate Confusion",
+   "source": "GovTech",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdm5VSDAzd0NpZG1CM2tzZnFySl9Dc1otc2xuNmlDMFJMNGV5eDE0aDAweVBPYXNxMWVnZ2xDNWJyVzBtbkJMM1c4NnJXS2lnT2Qxa0Q5X0Fkc2JkZV9tVGJnN1Y4cnR4enhzTnVnYUxPa0daMW9VeGFNbWdPMmg4bTV4b1FibTBIbzBmdHIyTXRKcVVzX0xSNUNkZXdNTkpvR3FWLXk2cw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-10T00:52:25+00:00"
+  },
+  {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
    "source": "TechCrunch",
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "coverage": 1,
-   "published": "2026-12-09T21:17:22+00:00"
+   "published": "2026-12-10T00:38:14+00:00"
   },
   {
-   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "source": "Ars Technica",
-   "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "coverage": 1,
-   "published": "2026-12-09T21:15:28+00:00"
-  },
-  {
-   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-   "source": "Wired",
-   "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-   "coverage": 1,
-   "published": "2026-12-09T21:00:00+00:00"
-  },
-  {
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "source": "TechCrunch",
-   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "coverage": 1,
-   "published": "2026-12-09T20:53:13+00:00"
-  },
-  {
-   "title": "Artificial intelligence and hard drives beyond 60 TB",
-   "source": "KarloBag.eu",
+   "title": "Can generative AI help Israeli-Palestinian reconciliation and peacebuilding?",
+   "source": "The Jerusalem Post",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGVRdHNwV2FiN1ozRWt4Z1hsdldXcl93UHJ6WXo0ZWpnX0NLblRhRFQwQ1k1MzRPVFQ2Ymh3cF8yS1BlUzVKUDBJT3JzSmh2cGpySTZEWVVrdlVaQXAwYVZvNlJGQ2NMQmQ2MGlEY1pSZWJ1a25feTUzcXV6eldMeWszek0wYmJzVTNsV041aXkzbjZEUHFWTU9Ka2ZYTHowNlFSWG43OWkxWWl2aEFVbExRNXk3VWgyNkdVbw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT25LSE42Q1VrcU9xd2Y2eGJqbjVpMkJweHg1alhRaHhIR0dkOHA2eWRnc051ZEtmNGg0RWo1cjF5dmhlaUhTbHRFWmJrX0JQOWxSSVpBV2ZOb2hPdnNWcmFQWWx5NWc3V0tyVWJ6YThCbTZqT3ZOUkJUR2hQaVhPRGpqLUVPZw?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T20:17:06+00:00"
+   "published": "2026-12-10T00:33:18+00:00"
   },
   {
-   "title": "AI’s Jevons paradox may be losing steam",
-   "source": "TechCrunch",
-   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "coverage": 1,
-   "published": "2026-12-09T20:04:30+00:00"
-  },
-  {
-   "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-   "source": "Wired",
-   "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-   "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-   "coverage": 1,
-   "published": "2026-12-09T19:45:00+00:00"
-  },
-  {
-   "title": "Amarillo business owners connect at AI workshop",
-   "source": "KVII",
+   "title": "Pasadena Police Draft Rules for Artificial Intelligence-Assisted Reports Go to Oversight Commission Thursday",
+   "source": "Pasadena Now",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOYVhIYW5KNWpYdFlXcjh0NEJIZFBiUjYyOGd6M3BFSm1WMWdlbTZNTzhLMXJTRlM5b0tEYjZ2LUZhQ1RpSE9OdjJUa2VHWVNBdEtNQVR1ejZtMjFzTXd1UVZsUGhIVndBZzVHSTNNZnVsbmtSRXg4Q1RKT2dTdXE0YXd5SEMtWnF5QURnRmNmYUxOSm9aR09tUlhBbm41OHFhNy05N1BSV1VvbUdZMV9OVWhWZHdKOXAyLWlHa0lwdWZSMkpxaXFHR0dFMHdBdXNLQzBseHUzSkFXTTMteTJsRlVWZmpSM19YZE5GQmhkQ1lLX3JidjZJMkpKTWwxY21OZ1ZSTFB5dlFVa1dPSFJrRERwcl9Ja1V3ZW52c014SkxGaXdjRGtsUUtsTkV1Tm5ab2dVT3VCQUdNMVE5MUVmRWpqbFE4N2pxMjlyWDdmNDQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMnMwZ2Yzdy1qOHJ3cEhOTXYxdU9DZlBCREhtT0F6LXdkeUM2S2FibGMxT19nTzk5M2NBQVZGYm5HUmQycHduNUNoaF91N0lmMFMwZHJKa1EtSVZtamJ5b181ZWJZbjh3T3RCSk05b3V1SlZFVXNkTk8tT1NfdlZFU0FRUjV3RlI3bjM2NHk0c0dBX0Yzay1KYzZzN0tfZFl6WmlUaTF1ZjRFUFZkem15Sk5YVmJ5bkJycEVxVjgxM2FBOV83WXc3ZnJxUF9vMzZzVGxZ?oc=5",
    "coverage": 1,
-   "published": "2026-12-09T19:23:35+00:00"
-  },
-  {
-   "title": "Virginia lawmakers are embracing a more flexible approach to regulating artificial intelligence as the rapidly evolving technology is expected to become a key legislative priority in the upcoming General Assembly session. Full story: https://www.henricocitizen.c",
-   "source": "Instagram",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ib0tGZ01wX2xmYkl1RlpUSHRzbHdNU1lmWUh3VjhyNEhyVUVrVU53TEZha01EMWNMSEFwRUwtd1FhSHpLSkpPYnNiRTNDNGZQaWc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T19:12:48+00:00"
-  },
-  {
-   "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
-   "source": "HR Dive",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTDJmYzI0RXBDVW1FeVEtRTNJRjBDRkxualJyeml6ZER6UGh0ZXNIWW5wVTJFWUlkQUJ4VWM2UWpoWFo2RUF6OXFWOWVGZXNMTWZ1cm5sMDNfZ21ZVnV2NXdPY2Q4b3ZBcWRwWktTbkxXemVqT0ctRUxpS0lVMG1uQVl0NEF3Z3VkeUtoQW1zWHdleURfd0ZrSEhCSkdPcmV1aGx3NzBEckZRc0pxTEYyQw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T19:07:48+00:00"
-  },
-  {
-   "title": "Alachua County considers yearlong moratorium on AI data centers",
-   "source": "Gainesville Sun",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT1FFM0ZvMVNVMXY2N1FzblZDSFFBRTkyc3R2SGZ6UExtODVTTWVhbjR1dmdrcUQzdEtzdWlzSHl1SEVfVkxLbjRxcnN3LVRYaksxZXhtV0NpR2pjbzNoazUyQW9ZTWlMLVF6d3doZnlteHo3eEpaZ1JoQVhxSlI3RHNDbnlZYmxzWkpWYTBpbFd3MGpjek1zSnFOOWtZNmh0eUJVc0FPYlVnbV9UNW15a3AtNDlPcG1qYUNxb1VoV0x6UQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T19:02:00+00:00"
-  },
-  {
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "source": "TechCrunch",
-   "summary": "Anthropic is also releasing a curated page of public artifacts.",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "coverage": 1,
-   "published": "2026-12-09T19:00:00+00:00"
-  },
-  {
-   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-   "source": "The Verge",
-   "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and…",
-   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-   "coverage": 1,
-   "published": "2026-12-09T18:20:18+00:00"
-  },
-  {
-   "title": "Student interns in Career Innovation Lab pilot generative AI training to Clemson staff",
-   "source": "Clemson News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zY280NjZ5M0hubUl6dDNtNGJfTXlkSlpSNTZYa0c1Yll6UGtIVU8wTlZreFVnUjRtOVdOV055QlVlWEh5dFlmNzU1T2pGT0tVOGoxaGp5aDR3VTNOb1FnTVp6UXE1aVl6ODM4?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T18:04:23+00:00"
-  },
-  {
-   "title": "Speakology AI – แพลตฟอร์มเรียนภาษา สนทนากับ AI และรับข้อเสนอแนะด้านการพูด",
-   "source": "quasa.io",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelZZZzlDaV9NMkZMOTYtbl9sYWlaVDM5SmFrSHBjVVlDcWtrXzJKRnllNHVtcm01RGhQS3ZMSkxweXkzaEZDUkUtNmVCRlJlNTdEaTdkUkNwbW4yMzdWRDJHX1FjZk9WRklLNllVQXlzNXZ4Wl9ncUp5aDBYOWR2Wnl0SnBtczhJY3hZc0pwMHRZOE5leTV1TkRWck1XV0hEQzRHc0FxVjBjQQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T18:00:21+00:00"
-  },
-  {
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "source": "OpenAI",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "coverage": 1,
-   "published": "2026-12-09T18:00:00+00:00"
-  },
-  {
-   "title": "Aiva – ผู้ช่วยสร้างเพลงด้วย AI พร้อมการแก้ไขแทร็กและส่งออก MIDI",
-   "source": "quasa.io",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFJlRnhicE8xRkZ3SlBfYjZDblZYaDdGQ0VZbllxOGpVVUU2N1d1WFh5R2lqd2FGeFJReW1XMDZUQTVyWWprcjAxY3VDbjZQbmI2QWVoZC05WVo2d293R2dHRnlfWnZDNVd0UGgwVVVwbkljT1J1LXFHemVxcU5YQnRBSUFiaThrd0hsdlphRXdGWGdLUF9r?oc=5",
-   "coverage": 1,
-   "published": "2026-12-09T17:53:47+00:00"
-  },
-  {
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "source": "TechCrunch",
-   "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "coverage": 1,
-   "published": "2026-12-09T17:50:19+00:00"
-  },
-  {
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "source": "TechCrunch",
-   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "coverage": 1,
-   "published": "2026-12-09T17:47:47+00:00"
+   "published": "2026-12-10T00:01:15+00:00"
   }
  ],
  "brief_urls": [
