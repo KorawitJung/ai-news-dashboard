@@ -1,45 +1,45 @@
 {
-  "generated": "2026-12-11T06:41:55+07:00",
+  "generated": "2026-12-11T21:08:37+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "เจนเซน หวง: Nvidia จะ “คงความเป็นเจ้าของ” ระบบคลาวด์ AI เพื่อสกัดการลักลอบส่งชิป",
-      "summary_th": "ซีอีโอ Nvidia ระบุว่าบริษัทจะใช้นโยบายกำกับดูแลใหม่ตอบข้อกังวลเรื่องการลักลอบส่งชิป ตามคำแถลงที่เตรียมไว้สำหรับการไต่สวนปิดของคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรสหรัฐฯ สื่อหลายแห่งรายงานว่า Nvidia จะหยุดขายระบบ AI ขั้นสูงขาดให้ลูกค้าบางราย",
-      "title_en": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
-      "summary_en": "Nvidia's CEO said the company will adopt a new compliance policy in response to chip-smuggling concerns, according to remarks prepared for a closed-door US House Intelligence hearing. Other outlets report Nvidia will stop selling advanced AI systems outright to certain customers.",
+      "title_th": "Jensen Huang เผยแผนสกัดการลักลอบส่งชิป Nvidia ยืนยันถือกรรมสิทธิ์ระบบ AI คลาวด์เอง",
+      "summary_th": "Huang เตรียมใช้นโยบายกำกับดูแลใหม่ตอบข้อกังวลเรื่องการลักลอบชิป ตามคำแถลงที่เตรียมไว้สำหรับการไต่สวนปิดของคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรสหรัฐ",
+      "title_en": "Jensen Huang outlines plan to curb Nvidia chip diversion, says company will keep ownership of AI cloud systems",
+      "summary_en": "Huang says Nvidia will adopt a new compliance policy in response to chip smuggling concerns, according to remarks prepared for a closed-door House Intelligence Committee hearing.",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "source": "The Verge"
     },
     {
-      "title_th": "ฝรั่งเศสทดสอบบิน Mirage 2000D พร้อมระบบปัญญาประดิษฐ์บนเครื่องเป็นครั้งแรก",
-      "summary_th": "รายงานระบุว่าเครื่องบินขับไล่ Mirage 2000D ของฝรั่งเศสขึ้นบินพร้อมระบบ AI บนเครื่องเป็นครั้งแรก ซึ่งสะท้อนการนำ AI เข้าสู่งานด้านการทหาร",
-      "title_en": "France's Mirage 2000D takes to the skies with AI onboard",
-      "summary_en": "France's Mirage 2000D has flown for the first time with artificial intelligence onboard, reflecting AI's move into military aviation.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRHRpVGhYNGM4R0pSSEd0eUxmZi1IRW13YWxJMDZ3WVVYNUt5RERZT2J1SkdXak52RUhfUkkweW1aRXEzdk1CamNTVHN6V3B0UER6QUtQSzg2a00wZjM0UFNTdWhfNVRMaFpwWFdteFBMaHJZQ0VGenFB0gF_QVVfeXFMTjdKMEwwQUswdW43NkRVd09PaGVsYV8zclhtRG9CVFF0Qm9YdHZUcUFJODZKSDRjVGZFeW93eE1HNWUtUnIyRmdrQXFqMV92azRSZC03RlFyYjhuTVgzemdPWUdoWGpvQXpqSmE2Y1dTRl92Y1RaVU5LVVR5MjQ3RQ?oc=5",
-      "source": "AeroTime"
+      "title_th": "ผู้ว่าการรัฐเวอร์จิเนียประกาศแผนออกกฎหมายกำกับดูแล AI",
+      "summary_th": "Gov. Abigail Spanberger ประกาศแผนออกกฎหมายเพื่อกำกับดูแลปัญญาประดิษฐ์ในรัฐเวอร์จิเนีย",
+      "title_en": "Virginia governor announces legislation to regulate AI",
+      "summary_en": "Gov. Abigail Spanberger announced a plan for legislation to regulate artificial intelligence in Virginia.",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFd1TGlEeGRNRHhhZ1VJN0hSMjlfUDl4emZzWm5qM2liZnh2TFdTM3k0ZS0yd1I5c0F6aTJBMk1YS1FOUjVFRUN2SUppb1Z3SlBSYm5nTDFhVVdjbmd3aEJWSXNQUU1hUEJ2STliYWFvaGJDdHZTUEdST2tydThCTHUzRlFfa0hnTndZNC0zTm11NHZGVzVBdWRZZHdXRE04ZXZpWDZiOUZ5eGtDNmRSa1NSNHVoU0xVUmd5UEFHQTBJZHN6akd5eEItdzkxTzBvZWg5SzJVUDhzc2xYQjlnV3pweGJnM0RGUVZSdXFiQ29hU1NMWkRJ?oc=5",
+      "source": "WUSA9"
     },
     {
-      "title_th": "อภิปรายไม่ไว้วางใจ: ฝ่ายค้านซักโครงการ TH-AI Passport กล่าวหา “ล็อกสเปก” ผ่าน TOR",
-      "summary_th": "ในการอภิปรายไม่ไว้วางใจ ฝ่ายค้านกล่าวหาว่า รมต. ไชยชนก ล็อกสเปกโครงการ TH-AI Passport ผ่านร่างขอบเขตงาน (TOR) ขณะที่ นพ.วรงค์ เดชกิจวิกรม เตรียมส่งหลักฐานเพิ่มเติมให้ ป.ป.ช. วันที่ 11 ธ.ค.",
-      "title_en": "No-confidence debate: opposition accuses minister of rigging TH-AI Passport specs via TOR",
-      "summary_en": "In the no-confidence debate, the opposition alleged the minister rigged specifications for the TH-AI Passport project through its TOR. Dr. Warong Dechgitvigrom plans to submit more evidence to the NACC on 11 Dec.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NHk0QnU3T3NMa0RfM1JqVXVhTlV1b0RUUDZmbzNEUHdXU2xXTlFMVFZCeW5wMDNCN2diWHNoc2VBQlZpeGhIVHQ3QTZyUEQ5SjVkVGNJUEtVT0HSAWBBVV95cUxPWXZBMDN0ZjJKb0lKMUFTbjlMallpT3hyTm9LQVRJV2Y3MGI2RHhkelhjQ0VzSXpLenZvWlRTT2RUVFY1UXlyNUxMeHhPUGtwWnFKWVgtb3dkNlZndVlhNWs?oc=5",
-      "source": "BBC"
+      "title_th": "Elizabeth Warren เตรียมใช้ตำแหน่งประธานกรรมาธิการธนาคารวุฒิสภาคุมอุตสาหกรรม AI",
+      "summary_th": "วุฒิสมาชิก Warren ซึ่งจะเป็นประธานกรรมาธิการธนาคารวุฒิสภา พร้อมใช้อำนาจกำกับดูแล AI แม้ต้องขู่ดำเนินคดีจำคุกผู้บริหารบริษัท",
+      "title_en": "Elizabeth Warren sharpens her knives for the AI industry",
+      "summary_en": "Sen. Warren, incoming chair of the Senate Banking Committee, says she is ready to use that power to rein in AI, even if it means threatening executives with prison.",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge"
     },
     {
-      "title_th": "วิศวกร Google ลาออกหลังทำงาน 14 ปี ประณาม “ความเร็วที่ประมาท” ในการพัฒนา AI",
-      "summary_th": "เจฟฟ์ คลิงเนอร์ ลาออกอย่างเปิดเผย โดยระบุว่า Google ละทิ้งจุดยืนเดิมเรื่องการสร้างอาวุธ AI และพัฒนา AI อย่างประมาทเกินไป",
-      "title_en": "Google engineer resigns over 'reckless pace of AI development'",
-      "summary_en": "After 14 years at Google, Jeff Klingner publicly resigned over the company's break with its stance on building AI weapons and its 'reckless pace of AI development.'",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch"
+      "title_th": "นายกรัฐมนตรีออสเตรเลียจ่อพบซีอีโอบริษัท AI หลังฐานข้อมูลถูกแฮ็กต่อเนื่อง",
+      "summary_th": "รายงานระบุว่านายกรัฐมนตรีออสเตรเลียเตรียมหารือกับผู้นำบริษัท AI รายใหญ่ 3 แห่งเรื่องเหตุภัยไซเบอร์ที่ฐานข้อมูลถูกแฮ็กอย่างต่อเนื่อง",
+      "title_en": "Australian PM to meet AI company CEOs over repeated database hacks",
+      "summary_en": "The Australian prime minister is reported to be preparing talks with three major AI companies over continued hacking of databases.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIMHpQcFdza2ZWY2U1YkFDSzZORElDM0oycHZILTIxLWNSWkthS0xOb1VZaEYtUWZwMExIbHpWRGw4VGtFb2dvQXhMbVpCZWpoN1IzbGlicFRFTVRtTVpxMWcyS0hGTms?oc=5",
+      "source": "bangkokbiznews"
     },
     {
-      "title_th": "Apple HomeView อัปเดตแรก คุยกับผู้ช่วย AI อย่าง ChatGPT, Gemini และ Claude ได้",
-      "summary_th": "HomeView Software Version 27.3 ซึ่งเป็นอัปเดตใหญ่ครั้งแรกของอุปกรณ์ เปิดให้ผู้ใช้พูดคุยกับแชตบอต AI ของบริษัทอื่นได้",
-      "title_en": "Apple's HomeView first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary_en": "HomeView Software Version 27.3, the device's first major update, lets users talk with third-party AI chatbots including ChatGPT, Gemini and Claude.",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "title_th": "Chamberlain ยกเลิกเงื่อนไขใช้ข้อมูลผู้ใช้หลังถูกวิจารณ์",
+      "summary_th": "หลังเสียงวิจารณ์ Chamberlain แก้ข้อกำหนด MyQ ที่เคยให้สิทธิ์ใช้ข้อมูลผู้ใช้ได้ไม่จำกัด รวมถึงการฝึก AI โดยระบุว่าไม่ได้เป็นเจ้าของข้อมูลของผู้ใช้",
+      "title_en": "Chamberlain says it doesn't own your data after outcry",
+      "summary_en": "After criticism, Chamberlain revised its MyQ terms, which had seemed to grant it a perpetual license over user data including for AI training.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
       "source": "The Verge"
     }
   ]
