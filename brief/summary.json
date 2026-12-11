@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-11T21:08:37+07:00",
+  "generated": "2026-12-12T06:42:25+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "Jensen Huang เผยแผนสกัดการลักลอบส่งชิป Nvidia ยืนยันถือกรรมสิทธิ์ระบบ AI คลาวด์เอง",
-      "summary_th": "Huang เตรียมใช้นโยบายกำกับดูแลใหม่ตอบข้อกังวลเรื่องการลักลอบชิป ตามคำแถลงที่เตรียมไว้สำหรับการไต่สวนปิดของคณะกรรมาธิการข่าวกรองสภาผู้แทนราษฎรสหรัฐ",
-      "title_en": "Jensen Huang outlines plan to curb Nvidia chip diversion, says company will keep ownership of AI cloud systems",
-      "summary_en": "Huang says Nvidia will adopt a new compliance policy in response to chip smuggling concerns, according to remarks prepared for a closed-door House Intelligence Committee hearing.",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "title_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงใหม่ รองรับวิดีโอและเสียงโดยตรง",
+      "summary_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงที่มีประสิทธิภาพมากขึ้น และเป็นครั้งแรกที่รับรู้ทั้งเสียงและวิดีโอได้โดยตรง แทนการใช้เครื่องมือแยกขั้นตอนแบบเดิม",
+      "title_en": "OpenAI launches GPT-6.3 Astra, a flagship model with native video and audio understanding",
+      "summary_en": "OpenAI introduced GPT-6.3 Astra, a more efficient flagship model that perceives audio and video natively for the first time, instead of relying on separate tools.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "source": "The Verge"
     },
     {
-      "title_th": "ผู้ว่าการรัฐเวอร์จิเนียประกาศแผนออกกฎหมายกำกับดูแล AI",
-      "summary_th": "Gov. Abigail Spanberger ประกาศแผนออกกฎหมายเพื่อกำกับดูแลปัญญาประดิษฐ์ในรัฐเวอร์จิเนีย",
-      "title_en": "Virginia governor announces legislation to regulate AI",
-      "summary_en": "Gov. Abigail Spanberger announced a plan for legislation to regulate artificial intelligence in Virginia.",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFd1TGlEeGRNRHhhZ1VJN0hSMjlfUDl4emZzWm5qM2liZnh2TFdTM3k0ZS0yd1I5c0F6aTJBMk1YS1FOUjVFRUN2SUppb1Z3SlBSYm5nTDFhVVdjbmd3aEJWSXNQUU1hUEJ2STliYWFvaGJDdHZTUEdST2tydThCTHUzRlFfa0hnTndZNC0zTm11NHZGVzVBdWRZZHdXRE04ZXZpWDZiOUZ5eGtDNmRSa1NSNHVoU0xVUmd5UEFHQTBJZHN6akd5eEItdzkxTzBvZWg5SzJVUDhzc2xYQjlnV3pweGJnM0RGUVZSdXFiQ29hU1NMWkRJ?oc=5",
-      "source": "WUSA9"
-    },
-    {
-      "title_th": "Elizabeth Warren เตรียมใช้ตำแหน่งประธานกรรมาธิการธนาคารวุฒิสภาคุมอุตสาหกรรม AI",
-      "summary_th": "วุฒิสมาชิก Warren ซึ่งจะเป็นประธานกรรมาธิการธนาคารวุฒิสภา พร้อมใช้อำนาจกำกับดูแล AI แม้ต้องขู่ดำเนินคดีจำคุกผู้บริหารบริษัท",
-      "title_en": "Elizabeth Warren sharpens her knives for the AI industry",
-      "summary_en": "Sen. Warren, incoming chair of the Senate Banking Committee, says she is ready to use that power to rein in AI, even if it means threatening executives with prison.",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "title_th": "Google ให้ SynthID Detector ตรวจ C2PA content credentials ได้แล้ว",
+      "summary_th": "SynthID Detector ของ Google ตรวจจับข้อมูล C2PA ได้ด้วย ช่วยระบุสื่อที่สร้างหรือแก้ไขด้วย AI ได้มากขึ้น พร้อมข้อมูลว่าสื่อนั้นถูกสร้างมาอย่างไร",
+      "title_en": "Google's SynthID Detector now checks C2PA metadata",
+      "summary_en": "Google's SynthID Detector can now also spot C2PA content credentials, flagging more AI-generated or AI-edited media and giving background on how it was made.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "source": "The Verge"
     },
     {
-      "title_th": "นายกรัฐมนตรีออสเตรเลียจ่อพบซีอีโอบริษัท AI หลังฐานข้อมูลถูกแฮ็กต่อเนื่อง",
-      "summary_th": "รายงานระบุว่านายกรัฐมนตรีออสเตรเลียเตรียมหารือกับผู้นำบริษัท AI รายใหญ่ 3 แห่งเรื่องเหตุภัยไซเบอร์ที่ฐานข้อมูลถูกแฮ็กอย่างต่อเนื่อง",
-      "title_en": "Australian PM to meet AI company CEOs over repeated database hacks",
-      "summary_en": "The Australian prime minister is reported to be preparing talks with three major AI companies over continued hacking of databases.",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIMHpQcFdza2ZWY2U1YkFDSzZORElDM0oycHZILTIxLWNSWkthS0xOb1VZaEYtUWZwMExIbHpWRGw4VGtFb2dvQXhMbVpCZWpoN1IzbGlicFRFTVRtTVpxMWcyS0hGTms?oc=5",
-      "source": "bangkokbiznews"
+      "title_th": "AWS เปิดตัว Claude Managed Agents บน Amazon Bedrock แบบพรีวิว",
+      "summary_th": "AWS ประกาศ Claude Managed Agents สำหรับ Amazon Bedrock ในรุ่นพรีวิว",
+      "title_en": "AWS introduces Claude Managed Agents for Amazon Bedrock (preview)",
+      "summary_en": "AWS announced Claude Managed Agents for Amazon Bedrock in preview.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5",
+      "source": "Amazon Web Services (AWS)"
     },
     {
-      "title_th": "Chamberlain ยกเลิกเงื่อนไขใช้ข้อมูลผู้ใช้หลังถูกวิจารณ์",
-      "summary_th": "หลังเสียงวิจารณ์ Chamberlain แก้ข้อกำหนด MyQ ที่เคยให้สิทธิ์ใช้ข้อมูลผู้ใช้ได้ไม่จำกัด รวมถึงการฝึก AI โดยระบุว่าไม่ได้เป็นเจ้าของข้อมูลของผู้ใช้",
-      "title_en": "Chamberlain says it doesn't own your data after outcry",
-      "summary_en": "After criticism, Chamberlain revised its MyQ terms, which had seemed to grant it a perpetual license over user data including for AI training.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge"
+      "title_th": "Anthropic สำรวจความต้องการต่อ AI จากผู้คนใน 180 ประเทศ",
+      "summary_th": "Anthropic สอบถามผู้คนใน 180 ประเทศว่าต้องการอะไรจาก AI โดยประเทศร่ำรวยต้องการ AI ที่ปลอดภัยขึ้น ส่วนประเทศรายได้น้อยต้องการ AI ที่จ่ายไหว",
+      "title_en": "Anthropic surveys people in 180 countries on what they want from AI",
+      "summary_en": "Anthropic asked people in 180 countries what they want from AI: wealthier countries want safer AI, while lower-income countries want AI they can afford.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FRFZkczZidUluZWY4Ump3dFZQUmluQ3J4WktMNzhBSnZyWHpMbmU2MGtFbmh1WWg1YTk0eW43VXVDelVyUm5WZ1l1aWNJVklrZTV5SWlUZEJkM0JxclNUV2lMc3JpYndnajJYSFVzdTZMQTZ3Ni1Cd2NGb1BHQQ?oc=5",
+      "source": "Techsauce"
+    },
+    {
+      "title_th": "สหรัฐฯ พิจารณา “เข้าควบคุมบางส่วน” ของ AI แต่ติดปัญหาการตรวจสอบประวัติบุคลากร",
+      "summary_th": "เจ้าหน้าที่สหรัฐฯ กำลังพิจารณา soft nationalization ของ AI แต่เรื่องสัญชาติต่างประเทศ การใช้ยา และวิถีชีวิต อาจทำให้บุคลากรเด่นบางคนผ่านการตรวจสอบความมั่นคงได้ยาก",
+      "title_en": "US officials explore 'soft nationalization' of AI, with clearance hurdles",
+      "summary_en": "U.S. officials are exploring soft nationalization of AI, but foreign citizenship, drug use and unconventional lifestyles could complicate security clearances for some top Silicon Valley talent.",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch"
     }
   ]
 }
