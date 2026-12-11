@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T03:45:53+07:00",
+ "generated": "2026-12-12T06:41:55+07:00",
  "articles": [
   {
    "title": "Artificial Intelligence Technology Solutions Inc. Through Its Subsidiary Robotic Assistance Devices Inc. Launches Security Cost Review Program",
@@ -26,36 +26,20 @@
    "published": "2026-12-11T11:13:00+00:00"
   },
   {
-   "title": "Gov. Spanberger announces legislation to regulate AI in Virginia",
-   "source": "WSET",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNURPc3NCM1F4X3JDN1VSNkhLYndhM0hmMFc1WlVYNnpVSDNZVU5COENvelgwSEl0SkNBaDU1TUY4bkhBeEVBUjlVczdYYjJmTklndWVjRGRaOTdGZXoxXzlodGh4S2trWmJKMXZDYndFSzFVUEQ3cWM1elo2dWhKMW1lRWpMdGUwMzBXYlNUOUJlQkFRalhXZWZYNjNNSWVocnp1ZlhNY3F0RVQ4Z1N2NU5ER0hnRXBKQlZpeXROUG1sUlBORmdXbDhnWUg4TjJndGl6YjlzcmptN3REY3NQSHFad2IzQldvOEJ0NHFNZV9raEU?oc=5",
-   "coverage": 2,
-   "published": "2026-12-11T07:10:21+00:00"
-  },
-  {
-   "title": "Virginia Gov. Abigail Spanberger announces plan to regulate artificial intelligence",
-   "source": "WUSA9",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFd1TGlEeGRNRHhhZ1VJN0hSMjlfUDl4emZzWm5qM2liZnh2TFdTM3k0ZS0yd1I5c0F6aTJBMk1YS1FOUjVFRUN2SUppb1Z3SlBSYm5nTDFhVVdjbmd3aEJWSXNQUU1hUEJ2STliYWFvaGJDdHZTUEdST2tydThCTHUzRlFfa0hnTndZNC0zTm11NHZGVzVBdWRZZHdXRE04ZXZpWDZiOUZ5eGtDNmRSa1NSNHVoU0xVUmd5UEFHQTBJZHN6akd5eEItdzkxTzBvZWg5SzJVUDhzc2xYQjlnV3pweGJnM0RGUVZSdXFiQ29hU1NMWkRJ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-10T21:42:00+00:00"
-  },
-  {
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
    "source": "The Verge",
-   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems…",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "coverage": 2,
-   "published": "2026-12-10T21:28:16+00:00"
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI,…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "coverage": 1,
+   "published": "2026-12-11T23:13:05+00:00"
   },
   {
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
    "source": "TechCrunch",
-   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "coverage": 2,
-   "published": "2026-12-10T21:20:03+00:00"
+   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "coverage": 1,
+   "published": "2026-12-11T20:57:05+00:00"
   },
   {
    "title": "Guyana to Establish Safeguards For the Use of Artificial Intelligence",
@@ -320,6 +304,22 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tM2x2d1M5N0Q3RWZDemhMWk9RSWJVTzNURWpPVElXMHFsNkdhUDA2QnFaVE50N2lwQnRVVENPRURaRjZrMVlXZHhzNmtRaWY4SzRMaFpfUDM3dw?oc=5",
    "coverage": 1,
    "published": "2026-12-11T14:43:00+00:00"
+  },
+  {
+   "title": "TRUE ผนึก CPF ยกระดับ “ชุนเซ้งฟาร์ม” ชู AI บริหารพลังงาน คาดลดค่าไฟ 3.6 ล้านบาทต่อปี",
+   "source": "ข่าวหุ้นธุรกิจออนไลน์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IUDFkWkF4bEFHdHJwQVIyODlBQ0pGLUNLZlA3TndYaUNKSllfSVVyLWJRNzhJbDhhVTZJclUxZHc1VDhYcURIRW1paw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-11T14:13:36+00:00"
+  },
+  {
+   "title": "Artificial intelligence doomsday warnings: A wake-up call or needless fear?",
+   "source": "Baltimore Sun",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHNxRjZ0VWZEVXJhWVNwYnVzeDNtNHJJQmU4MHVMN2VYSy1PM1h5aEd1d1Fzc1hTdC1ZRENiVnlyczB1WjBQS1NPSWhmeEQydTlQR3JtekxtS2R4SmFNNlhkRzhrX2t6ODlyRHF4WWhCYkFlRms1U0lNbnRxQ1FKVmhfQnRnUkwyRktPbUFSamF0VTY0bzZ2ZWtIa1VRS1lNVWRqNkc1V3lIS3NWWG9aZ3NJZ04?oc=5",
+   "coverage": 1,
+   "published": "2026-12-11T14:02:22+00:00"
   }
  ],
  "brief_urls": [
