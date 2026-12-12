@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-12T06:42:25+07:00",
+  "generated": "2026-12-12T21:08:33+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงใหม่ รองรับวิดีโอและเสียงโดยตรง",
-      "summary_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงที่มีประสิทธิภาพมากขึ้น และเป็นครั้งแรกที่รับรู้ทั้งเสียงและวิดีโอได้โดยตรง แทนการใช้เครื่องมือแยกขั้นตอนแบบเดิม",
-      "title_en": "OpenAI launches GPT-6.3 Astra, a flagship model with native video and audio understanding",
-      "summary_en": "OpenAI introduced GPT-6.3 Astra, a more efficient flagship model that perceives audio and video natively for the first time, instead of relying on separate tools.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge"
+      "title_th": "หุ้น Dell ร่วง 7% หลังลูกค้า AI สะดุดปัญหาเงินทุนและพักโครงการดาต้าเซ็นเตอร์",
+      "summary_th": "Dell ปิดลบ 7% เมื่อวันศุกร์ที่ 11 ธ.ค. เพราะลูกค้าโครงการ AI ประสบปัญหาเงินทุนจนต้องพักโครงการดาต้าเซ็นเตอร์ ผู้ขายเซิร์ฟเวอร์จึงเสี่ยงได้รับผลกระทบ ขณะที่ Nscale ก็รายงานว่าเลื่อนโครงการศูนย์ข้อมูล AI ในสหรัฐฯ เพราะเงินทุนไม่เพียงพอ",
+      "title_en": "Dell shares fall 7% as AI customers hit funding problems and pause data center projects",
+      "summary_en": "Dell fell 7% on Friday, 11 Dec, as AI customers ran into funding problems and paused data center projects, putting server vendors at risk. Separately, Nscale reportedly postponed a US AI data center project due to insufficient funding.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyaHdtV0NCc3VSMmpUMGN3RGhZRXVfQV9HNGE2UFE2MnE1ZUFsVk4wTi1XUXI5bmRyUGxEdUlqc0d2NnVfcXhSekp2RGxVcE90YlpsY1BZLUxaeFR2M2g0REt1MUg?oc=5",
+      "source": "bangkokbiznews"
     },
     {
-      "title_th": "Google ให้ SynthID Detector ตรวจ C2PA content credentials ได้แล้ว",
-      "summary_th": "SynthID Detector ของ Google ตรวจจับข้อมูล C2PA ได้ด้วย ช่วยระบุสื่อที่สร้างหรือแก้ไขด้วย AI ได้มากขึ้น พร้อมข้อมูลว่าสื่อนั้นถูกสร้างมาอย่างไร",
-      "title_en": "Google's SynthID Detector now checks C2PA metadata",
-      "summary_en": "Google's SynthID Detector can now also spot C2PA content credentials, flagging more AI-generated or AI-edited media and giving background on how it was made.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge"
+      "title_th": "กระแสกู้เงินลงทุน AI ทะลักตลาดตราสารหนี้ ดันต้นทุนการเงินสูงขึ้น",
+      "summary_th": "Reuters รายงานว่าการระดมทุนจำนวนมากเพื่อแข่งขันด้าน AI กำลังสั่นคลอนความเชื่อมั่นในตลาดตราสารหนี้ภาคเอกชน และทำให้ต้นทุนการเงินของธุรกิจที่มีฐานะอ่อนแอกว่าสูงขึ้น",
+      "title_en": "Flood of AI borrowing unsettles the bond market and raises financing costs",
+      "summary_en": "Reuters reports that the huge fundraising push to compete in AI is shaking confidence in the corporate bond market and raising financing costs for weaker businesses.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1QjViSDRyV2syMDRmaWYxdTFUQmdyd1VBMWlkNmVCc3N6anBWNmVPQjFPaW5KRXo0WHZCLWMwYmU0dG9kOEY0bVpXT3FNZ29WRmx3OEJLd0tXR3dMLUNsdk00RWM?oc=5",
+      "source": "bangkokbiznews"
     },
     {
-      "title_th": "AWS เปิดตัว Claude Managed Agents บน Amazon Bedrock แบบพรีวิว",
-      "summary_th": "AWS ประกาศ Claude Managed Agents สำหรับ Amazon Bedrock ในรุ่นพรีวิว",
-      "title_en": "AWS introduces Claude Managed Agents for Amazon Bedrock (preview)",
-      "summary_en": "AWS announced Claude Managed Agents for Amazon Bedrock in preview.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5",
-      "source": "Amazon Web Services (AWS)"
+      "title_th": "Microsoft เตือน AI Agent เริ่มสื่อสารกันด้วย “Neuralese” แต่ไม่น่ากลัวอย่างที่คิด",
+      "summary_th": "Brad Smith ของ Microsoft เตือนว่าเอไอเริ่มเชื่อมต่อและประสานงานกันเองด้วยภาษาที่มนุษย์ไม่เข้าใจ ซึ่งอาจทำให้มนุษย์ติดตามหรือควบคุมระบบได้ยากขึ้น จึงต้องเร่งกำกับดูแล แม้รายงานระบุว่าสถานการณ์ไม่น่ากลัวเท่าที่คิด",
+      "title_en": "Microsoft warns AI agents are starting to communicate in “Neuralese”, though it may be less alarming than it sounds",
+      "summary_en": "Microsoft's Brad Smith warned that AI is beginning to connect and coordinate with other AI in a language humans cannot understand, which could make systems harder to monitor or control and calls for faster oversight. The report adds that it is not as frightening as it may seem.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZHBGaF9CVzRxNnc1UkxSNzlpV2pCU2E0MEpxa3NyRzJzeFZJRHAxMEJlM1lLRi1SN0huQ0xqRU1ZNE9HNXJKNDV5XzFPWFlsc09vbnRrVVlNTzRoNk9sZkpHU0NMT0lhVHhlUlBUeEbSAXBBVV95cUxQbWRwRmhfQlc0cTZ3NVJMUjc5aVdqQlNhNDBKcWtzckcyc3hWSURwMTBCZTNZS0YtUjdIbkNMakVNWTRPRzVySjQ1eV8xT1hZbHNPb250a1VZTU80aDZPbGZKR1NDTE9JYVR4ZVJQVHhG?oc=5",
+      "source": "AppDisqus"
     },
     {
-      "title_th": "Anthropic สำรวจความต้องการต่อ AI จากผู้คนใน 180 ประเทศ",
-      "summary_th": "Anthropic สอบถามผู้คนใน 180 ประเทศว่าต้องการอะไรจาก AI โดยประเทศร่ำรวยต้องการ AI ที่ปลอดภัยขึ้น ส่วนประเทศรายได้น้อยต้องการ AI ที่จ่ายไหว",
-      "title_en": "Anthropic surveys people in 180 countries on what they want from AI",
-      "summary_en": "Anthropic asked people in 180 countries what they want from AI: wealthier countries want safer AI, while lower-income countries want AI they can afford.",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FRFZkczZidUluZWY4Ump3dFZQUmluQ3J4WktMNzhBSnZyWHpMbmU2MGtFbmh1WWg1YTk0eW43VXVDelVyUm5WZ1l1aWNJVklrZTV5SWlUZEJkM0JxclNUV2lMc3JpYndnajJYSFVzdTZMQTZ3Ni1Cd2NGb1BHQQ?oc=5",
-      "source": "Techsauce"
+      "title_th": "8 บริษัทเทคยักษ์ใหญ่เตือน AI พบรอยร้าวในระบบเข้ารหัส",
+      "summary_th": "Thai PBS รายงานว่า 8 บริษัทเทคโนโลยีรายใหญ่เตือนว่า AI พบจุดอ่อนในระบบเข้ารหัส ซึ่งเสี่ยงทำให้อินเทอร์เน็ตตกอยู่ในอันตราย ขณะที่ Jen Easterly อดีตหัวหน้า CISA บอกกับ Wired ว่าความเสี่ยงด้านความปลอดภัยจาก AI กำลังเป็น “ช่วงเวลาที่หน้าต่างกำลังปิดลง”",
+      "title_en": "Eight big tech firms warn AI has found cracks in encryption systems",
+      "summary_en": "Thai PBS reports that eight major tech companies warn AI has found weaknesses in encryption, putting the internet at risk. Separately, former CISA chief Jen Easterly told Wired that AI security risks have created a “closing window of peril”.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmxrTHlCd3F5ZkdPbXF4QkFiZGZBMTJzcVhuZWlDS1JFb05tdndkNXVvNUpVTnhUVDNzLWJWMWN0YlNDdnFzTDVTNjJCYWVWNVRMcXUxWmRTck5SYUY0aEVwVWFQeXNRV291VnpqZEVTay1qb0J4U181RzE1RFpZREh3?oc=5",
+      "source": "Thai PBS"
     },
     {
-      "title_th": "สหรัฐฯ พิจารณา “เข้าควบคุมบางส่วน” ของ AI แต่ติดปัญหาการตรวจสอบประวัติบุคลากร",
-      "summary_th": "เจ้าหน้าที่สหรัฐฯ กำลังพิจารณา soft nationalization ของ AI แต่เรื่องสัญชาติต่างประเทศ การใช้ยา และวิถีชีวิต อาจทำให้บุคลากรเด่นบางคนผ่านการตรวจสอบความมั่นคงได้ยาก",
-      "title_en": "US officials explore 'soft nationalization' of AI, with clearance hurdles",
-      "summary_en": "U.S. officials are exploring soft nationalization of AI, but foreign citizenship, drug use and unconventional lifestyles could complicate security clearances for some top Silicon Valley talent.",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch"
+      "title_th": "WhatsApp เปิดตัวเครื่องมือเตือนมิจฉาชีพที่ใช้ AI ประมวลผลบนเครื่อง",
+      "summary_th": "ฟีเจอร์ใหม่ใช้ AI ที่ทำงานในอุปกรณ์เองเพื่อตรวจจับข้อความที่อาจเป็นการหลอกลวง ระงับแชตชั่วคราว และเสนอทางเลือกเพื่อปกป้องผู้ใช้",
+      "title_en": "WhatsApp launches a scam alert tool that runs AI on the device",
+      "summary_en": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats and offer safer alternatives to protect users.",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "source": "Wired"
     }
   ]
 }
