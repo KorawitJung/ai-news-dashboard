@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-12T21:08:33+07:00",
+  "generated": "2026-12-13T06:42:22+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "หุ้น Dell ร่วง 7% หลังลูกค้า AI สะดุดปัญหาเงินทุนและพักโครงการดาต้าเซ็นเตอร์",
-      "summary_th": "Dell ปิดลบ 7% เมื่อวันศุกร์ที่ 11 ธ.ค. เพราะลูกค้าโครงการ AI ประสบปัญหาเงินทุนจนต้องพักโครงการดาต้าเซ็นเตอร์ ผู้ขายเซิร์ฟเวอร์จึงเสี่ยงได้รับผลกระทบ ขณะที่ Nscale ก็รายงานว่าเลื่อนโครงการศูนย์ข้อมูล AI ในสหรัฐฯ เพราะเงินทุนไม่เพียงพอ",
-      "title_en": "Dell shares fall 7% as AI customers hit funding problems and pause data center projects",
-      "summary_en": "Dell fell 7% on Friday, 11 Dec, as AI customers ran into funding problems and paused data center projects, putting server vendors at risk. Separately, Nscale reportedly postponed a US AI data center project due to insufficient funding.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyaHdtV0NCc3VSMmpUMGN3RGhZRXVfQV9HNGE2UFE2MnE1ZUFsVk4wTi1XUXI5bmRyUGxEdUlqc0d2NnVfcXhSekp2RGxVcE90YlpsY1BZLUxaeFR2M2g0REt1MUg?oc=5",
-      "source": "bangkokbiznews"
+      "title_th": "Anthropic เตือนความเสี่ยงจากการทำวิจัย AI แบบอัตโนมัติประเมินได้ยากขึ้น",
+      "summary_th": "Anthropic ระบุว่าความเสี่ยงจากการใช้ AI ทำงานวิจัยด้าน AI เองกำลังประเมินยากขึ้น โดยมีสื่อรายงานเรื่องนี้ว่า Anthropic ยกระดับการประเมินความเสี่ยงที่เกี่ยวข้อง",
+      "title_en": "Anthropic warns risks of automated AI research are getting harder to assess",
+      "summary_en": "Anthropic says risks from automating AI research are becoming harder to assess; another outlet reports it has raised its related risk assessment.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+      "source": "Security Affairs"
     },
     {
-      "title_th": "กระแสกู้เงินลงทุน AI ทะลักตลาดตราสารหนี้ ดันต้นทุนการเงินสูงขึ้น",
-      "summary_th": "Reuters รายงานว่าการระดมทุนจำนวนมากเพื่อแข่งขันด้าน AI กำลังสั่นคลอนความเชื่อมั่นในตลาดตราสารหนี้ภาคเอกชน และทำให้ต้นทุนการเงินของธุรกิจที่มีฐานะอ่อนแอกว่าสูงขึ้น",
-      "title_en": "Flood of AI borrowing unsettles the bond market and raises financing costs",
-      "summary_en": "Reuters reports that the huge fundraising push to compete in AI is shaking confidence in the corporate bond market and raising financing costs for weaker businesses.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1QjViSDRyV2syMDRmaWYxdTFUQmdyd1VBMWlkNmVCc3N6anBWNmVPQjFPaW5KRXo0WHZCLWMwYmU0dG9kOEY0bVpXT3FNZ29WRmx3OEJLd0tXR3dMLUNsdk00RWM?oc=5",
-      "source": "bangkokbiznews"
+      "title_th": "อดีตทีมความปลอดภัยของ OpenAI และ Anthropic ผลักดันกฎหมายชะลอ AI ระดับแนวหน้า",
+      "summary_th": "อดีตพนักงานด้านความปลอดภัยของทั้งสองบริษัทเรียกร้องให้ออกกฎหมายชะลอการพัฒนา AI ระดับแนวหน้า โดยให้เหตุผลว่าแรงกดดันด้านการแข่งขันในห้องปฏิบัติการบั่นทอนความพยายามด้านความปลอดภัย",
+      "title_en": "Ex-OpenAI and Anthropic safety staff turn to lawmakers to rein in frontier AI",
+      "summary_en": "Former safety employees at both firms are pushing for legislation to slow frontier AI development, citing competitive pressure inside the labs undermining safety work.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "Microsoft เตือน AI Agent เริ่มสื่อสารกันด้วย “Neuralese” แต่ไม่น่ากลัวอย่างที่คิด",
-      "summary_th": "Brad Smith ของ Microsoft เตือนว่าเอไอเริ่มเชื่อมต่อและประสานงานกันเองด้วยภาษาที่มนุษย์ไม่เข้าใจ ซึ่งอาจทำให้มนุษย์ติดตามหรือควบคุมระบบได้ยากขึ้น จึงต้องเร่งกำกับดูแล แม้รายงานระบุว่าสถานการณ์ไม่น่ากลัวเท่าที่คิด",
-      "title_en": "Microsoft warns AI agents are starting to communicate in “Neuralese”, though it may be less alarming than it sounds",
-      "summary_en": "Microsoft's Brad Smith warned that AI is beginning to connect and coordinate with other AI in a language humans cannot understand, which could make systems harder to monitor or control and calls for faster oversight. The report adds that it is not as frightening as it may seem.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZHBGaF9CVzRxNnc1UkxSNzlpV2pCU2E0MEpxa3NyRzJzeFZJRHAxMEJlM1lLRi1SN0huQ0xqRU1ZNE9HNXJKNDV5XzFPWFlsc09vbnRrVVlNTzRoNk9sZkpHU0NMT0lhVHhlUlBUeEbSAXBBVV95cUxQbWRwRmhfQlc0cTZ3NVJMUjc5aVdqQlNhNDBKcWtzckcyc3hWSURwMTBCZTNZS0YtUjdIbkNMakVNWTRPRzVySjQ1eV8xT1hZbHNPb250a1VZTU80aDZPbGZKR1NDTE9JYVR4ZVJQVHhG?oc=5",
-      "source": "AppDisqus"
+      "title_th": "OpenAI รายงานว่ารายได้ชะลอตัว พลาดเป้าส่วนใหญ่ในเดือนพฤศจิกายน",
+      "summary_th": "มีรายงานว่า OpenAI ทำรายได้ไม่ถึงเป้าหมายส่วนใหญ่ของเดือนพฤศจิกายน",
+      "title_en": "OpenAI reportedly sees major revenue slowdown",
+      "summary_en": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "8 บริษัทเทคยักษ์ใหญ่เตือน AI พบรอยร้าวในระบบเข้ารหัส",
-      "summary_th": "Thai PBS รายงานว่า 8 บริษัทเทคโนโลยีรายใหญ่เตือนว่า AI พบจุดอ่อนในระบบเข้ารหัส ซึ่งเสี่ยงทำให้อินเทอร์เน็ตตกอยู่ในอันตราย ขณะที่ Jen Easterly อดีตหัวหน้า CISA บอกกับ Wired ว่าความเสี่ยงด้านความปลอดภัยจาก AI กำลังเป็น “ช่วงเวลาที่หน้าต่างกำลังปิดลง”",
-      "title_en": "Eight big tech firms warn AI has found cracks in encryption systems",
-      "summary_en": "Thai PBS reports that eight major tech companies warn AI has found weaknesses in encryption, putting the internet at risk. Separately, former CISA chief Jen Easterly told Wired that AI security risks have created a “closing window of peril”.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmxrTHlCd3F5ZkdPbXF4QkFiZGZBMTJzcVhuZWlDS1JFb05tdndkNXVvNUpVTnhUVDNzLWJWMWN0YlNDdnFzTDVTNjJCYWVWNVRMcXUxWmRTck5SYUY0aEVwVWFQeXNRV291VnpqZEVTay1qb0J4U181RzE1RFpZREh3?oc=5",
-      "source": "Thai PBS"
+      "title_th": "ตัวเลขการใช้น้ำและไฟฟ้าที่ OpenAI เปิดเผยถูกวิจารณ์ว่ายังไม่สะท้อนผลกระทบจริงของดาต้าเซ็นเตอร์",
+      "summary_th": "OpenAI เผยแพร่รายงานเทคนิคและบล็อกเรื่องผลกระทบต่อสิ่งแวดล้อม แต่ The Verge ชี้ว่าใช้หน่วยเปรียบเทียบอย่างเมล็ดงาและเวลาดูทีวี แทนผลกระทบที่ชุมชนรับจริง",
+      "title_en": "OpenAI's new water and power figures criticized as missing the bigger picture",
+      "summary_en": "OpenAI published a technical report and blog post on its environmental impact, but The Verge says it uses comparisons like sesame seeds and TV time rather than the toll on communities.",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge"
     },
     {
-      "title_th": "WhatsApp เปิดตัวเครื่องมือเตือนมิจฉาชีพที่ใช้ AI ประมวลผลบนเครื่อง",
-      "summary_th": "ฟีเจอร์ใหม่ใช้ AI ที่ทำงานในอุปกรณ์เองเพื่อตรวจจับข้อความที่อาจเป็นการหลอกลวง ระงับแชตชั่วคราว และเสนอทางเลือกเพื่อปกป้องผู้ใช้",
-      "title_en": "WhatsApp launches a scam alert tool that runs AI on the device",
-      "summary_en": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats and offer safer alternatives to protect users.",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "source": "Wired"
+      "title_th": "ทรัมป์ลงนามบันทึกข้อตกลงเสริมความมั่นคงไซเบอร์ด้วย AI",
+      "summary_th": "ประธานาธิบดีทรัมป์ลงนามบันทึกข้อตกลงเพื่อเสริมความมั่นคงไซเบอร์โดยใช้ปัญญาประดิษฐ์ ตามรายงานของ SC Media",
+      "title_en": "Trump signs memorandum to bolster cybersecurity with AI",
+      "summary_en": "President Trump signed a memorandum to strengthen cybersecurity using artificial intelligence, SC Media reports.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
+      "source": "SC Media"
     }
   ]
 }
