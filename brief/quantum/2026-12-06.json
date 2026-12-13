@@ -1,0 +1,77 @@
+{
+  "week_start": "2026-12-06",
+  "generated": "2026-12-13T10:10:00+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "title_th": "ควอนตัมเข้าห้องเรียนและห้องค้า: เงินไหลเข้า ขณะบิตคอยน์ถูกขู่ด้วยเครื่องที่ยังไม่มี",
+  "title_en": "Quantum moves into the lab and the trading room: money flows in while Bitcoin is spooked by a machine that does not exist",
+  "intro_th": "สัปดาห์นี้ข่าวควอนตัมเพิ่มจำนวนขึ้นอย่างมาก โดยหมวดธุรกิจมี 93 ข่าว หมวดความปลอดภัยและการเข้ารหัสหลังยุคควอนตัม (PQC) มี 49 ข่าวเทียบกับ 9 ในสัปดาห์ก่อน และหมวดวิจัย 44 ข่าวเทียบกับ 3 ตัวเลขสัปดาห์ก่อนต่ำมาก (รวม 14 ข่าว) จึงควรอ่านเป็นแนวโน้มคร่าว ๆ มากกว่าการเติบโตที่แม่นยำ\n\nเรื่องที่ครองสัปดาห์คือรายงานจากนักวิจัย Google ที่ว่าเครื่องควอนตัม 13 เครื่องเชื่อมกันอาจกู้กุญแจบิตคอยน์ได้ใน 21 วินาที ซึ่งกระทบราคาและทำให้วงการคริปโตเร่งแผนป้องกัน ขณะเดียวกันฝั่งธุรกิจมีทั้ง Google ติดตั้งเครื่องควอนตัมที่ MIT, Atom Computing ระดมทุน 355 ล้านดอลลาร์ และ IBM ประเมินรายได้ควอนตัมไว้ 30 พันล้านดอลลาร์ต่อปีในอีกสิบปี ทั้งหมดเป็นตัวเลขคาดการณ์และเงินระดมทุน ไม่ใช่รายได้ที่เกิดขึ้นแล้ว",
+  "intro_en": "Quantum news grew sharply this week: 93 Business stories, 49 in Security and post-quantum cryptography (PQC) against 9 last week, and 44 in Research against 3. Last week's total was only 14 headlines, so read this as a rough trend, not precise growth.\n\nThe dominant story was a report from Google researchers that 13 networked quantum computers could recover a Bitcoin key in 21 seconds, which moved prices and pushed crypto to speed up defenses. On the business side, Google is installing a quantum computer at MIT, Atom Computing raised 355 million dollars, and IBM projected 30 billion dollars a year in quantum revenue within a decade. These are forecasts and fundraising, not revenue already earned.",
+  "sections": {
+    "progress": [
+      {
+        "title_th": "Google ส่งเครื่องควอนตัมไปติดตั้งที่ MIT เป็นครั้งแรกนอกห้องแล็บของตัวเอง",
+        "body_th": "Google ประกาศข้อตกลงเชิงพาณิชย์ฉบับแรกในการติดตั้งคอมพิวเตอร์ควอนตัมที่ MIT โดยเป็นการติดตั้งในสถานที่ของลูกค้า และบางรายงานระบุว่าเครื่องจะเริ่มใช้งานในปี 2028\n\nสำหรับผู้อ่านธุรกิจ นี่เป็นสัญญาณว่าผู้พัฒนาเริ่มขายการเข้าถึงเครื่องจริงให้สถาบัน ไม่ได้มีแค่เปิดให้เช่าผ่านคลาวด์ แต่พาดหัวไม่ได้บอกว่าเครื่องทำงานได้เร็วกว่าคอมพิวเตอร์ทั่วไปในงานใดหรือไม่ และ Barron's ชี้ว่าดีลนี้ไม่น่าทำให้หุ้น Alphabet ขยับ จึงควรมองเป็นก้าวด้านการวิจัยและการสร้างบุคลากร มากกว่าตัวชี้วัดรายได้",
+        "title_en": "Google sends a quantum computer to MIT, its first outside its own labs",
+        "body_en": "Google announced its first commercial deal to install a quantum computer at MIT, on the customer's site, and some reports say the machine will start work in 2028.\n\nFor a business reader this suggests developers are starting to sell access to real machines to institutions, not only cloud rental. The headlines do not show whether the machine beats ordinary computers on any task, and Barron's says the deal is unlikely to move Alphabet stock, so it is better read as a research and talent step than a revenue signal.",
+        "refs": [96, 177, 262]
+      },
+      {
+        "title_th": "JPMorganChase ทดลองโจทย์สินเชื่อบนคิวบิตแบบ logical แต่ยังเป็นการทดสอบ",
+        "body_th": "JPMorganChase และ Infleqtion ทดสอบ logical qubits กับโจทย์การรวมสินเชื่อจำนอง (mortgage pooling) บนเครื่อง Sqale ส่วน Quantinuum เผยผลเปรียบเทียบการขยายขนาดแบบทนต่อความผิดพลาดของสถาปัตยกรรม Helios\n\nคิวบิตแบบ logical คือคิวบิตที่ผ่านการแก้ไขข้อผิดพลาดแล้ว ต่างจากคิวบิตแบบ physical ที่เป็นชิ้นส่วนฮาร์ดแวร์ดิบและผิดพลาดง่าย พาดหัวไม่ได้บอกจำนวนคิวบิตหรือการเทียบกับวิธีคำนวณแบบเดิม ดังนั้นยังสรุปไม่ได้ว่าได้เปรียบทางธุรกิจ แต่สถาบันการเงินไทยที่สนใจควรติดตามว่าโจทย์ลักษณะนี้เริ่มถูกทดลองกับเครื่องจริงแล้ว",
+        "title_en": "JPMorganChase tries a lending problem on logical qubits, still a test",
+        "body_en": "JPMorganChase and Infleqtion tested logical qubits on a mortgage pooling problem on the Sqale machine, and Quantinuum published fault-tolerance scaling benchmarks for its Helios architecture.\n\nLogical qubits are qubits with error correction applied, unlike physical qubits, the raw hardware pieces that err easily. The headlines do not give qubit counts or a comparison with classical methods, so no business advantage can be concluded, but Thai financial institutions should note that problems like this are now being tried on real machines.",
+        "refs": [274, 176]
+      }
+    ],
+    "business": [
+      {
+        "title_th": "เงินไหลเข้าอุตสาหกรรม: Atom Computing ระดมทุน 355 ล้านดอลลาร์ IBM ตั้งเป้ารายได้ 30 พันล้าน",
+        "body_th": "Atom Computing ระดมทุนซีรีส์ D มูลค่า 355 ล้านดอลลาร์ที่การประเมินมูลค่า 5.9 พันล้านดอลลาร์ ส่วน IBM ประเมินว่ารายได้ควอนตัมอาจแตะ 30 พันล้านดอลลาร์ต่อปีภายในสิบปี และมีรายงานว่าวางแผนลงทุนกว่า 10 พันล้านดอลลาร์ใน 5 ปี นอกจากนี้ D-Wave ตกลงซื้อ Davidson Technologies ผู้รับเหมาด้านกลาโหม และมี Roundhill เปิด ETF ควอนตัม\n\nตัวเลขของ IBM เป็นการคาดการณ์ ไม่ใช่รายได้ปัจจุบัน และมีรายงานว่าธุรกิจที่จองไว้ราว 5 พันล้านดอลลาร์ภายในปี 2030 ซึ่งชี้ว่าเส้นทางยังยาว นักลงทุนไทยควรแยกข่าวเงินระดมทุนซึ่งสะท้อนความเชื่อมั่นของนักลงทุนรายใหญ่ ออกจากยอดขายจริงของบริษัท และระวังราคาหุ้นที่เคลื่อนไหวตามข่าวมากกว่ากำไร นี่ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+        "title_en": "Money pours in: Atom Computing raises 355 million dollars, IBM targets 30 billion",
+        "body_en": "Atom Computing raised a 355 million dollar Series D at a 5.9 billion dollar valuation, and IBM projected quantum revenue could reach 30 billion dollars a year within a decade, with a report that it plans to invest over 10 billion dollars in five years. D-Wave also agreed to buy defense contractor Davidson Technologies, and Roundhill launched a quantum ETF.\n\nIBM's figure is a forecast, not current revenue, and a report puts its booked business at nearly 5 billion dollars by 2030, which shows the road is long. Thai investors should separate funding news, which reflects big investors' confidence, from actual sales, and be careful with stock prices that move on news more than profit. This is not advice to buy or sell.",
+        "refs": [21, 265, 16]
+      },
+      {
+        "title_th": "ภาครัฐลงเงินสร้างตลาด: NSF 33 ล้านดอลลาร์ และ Wellcome Leap 40 ล้านดอลลาร์",
+        "body_th": "NSF ของสหรัฐเปิดการแข่งขัน Quantum+X มูลค่า 33 ล้านดอลลาร์เพื่อนำควอนตัมไปใช้งานจริง และ Wellcome Leap เปิดโครงการควอนตัมด้านชีววิทยา 40 ล้านดอลลาร์ โดยมี IBM, Quantinuum และ QuEra ร่วม ขณะที่ IQM ระดมทุน 82.5 ล้านยูโรจากการเสนอขายหุ้นครั้งแรก\n\nเงินสาธารณะลักษณะนี้มักช่วยสร้างลูกค้ารายแรกและบุคลากรให้ผู้ผลิตก่อนตลาดเอกชนจะโตจริง ซึ่งเป็นการอนุมานจากรูปแบบข่าว ธุรกิจไทยที่อยากเริ่มศึกษาอาจใช้ช่องทางโครงการเปิด หรือความร่วมมือกับมหาวิทยาลัย แทนการซื้อเครื่องของตัวเอง",
+        "title_en": "Public money builds the market: NSF 33 million dollars and Wellcome Leap 40 million",
+        "body_en": "The US NSF opened the 33 million dollar Quantum+X challenge to put quantum to real use, and Wellcome Leap launched a 40 million dollar quantum-for-biology program with IBM, Quantinuum and QuEra, while IQM raised 82.5 million euros in its first share offering.\n\nPublic money like this often creates first customers and talent for makers before the private market truly grows, which is an inference from the pattern of news. Thai businesses that want to start learning may use open programs or university partnerships rather than buying their own machine.",
+        "refs": [28, 23, 43]
+      }
+    ],
+    "watch": [
+      {
+        "title_th": "บิตคอยน์ 21 วินาที: ตัวเลขน่ากลัว แต่เครื่องที่ใช้ยังไม่มี",
+        "body_th": "นักวิจัย Google จำลองว่าเครื่องควอนตัม 13 เครื่องเชื่อมเครือข่ายอาจกู้กุญแจบิตคอยน์ได้ใน 21 วินาที ราคาบิตคอยน์ตกใกล้ 40,000 ดอลลาร์ในบางรายงาน ก่อนฟื้นเหนือ 50,000 ดอลลาร์ หลังรายงานช่วยคลายกังวล สื่อบางแห่งย้ำว่าเครื่องแบบนั้นยังไม่มีอยู่จริง\n\nสิ่งที่พาดหัวไม่ได้บอกคือต้องใช้คิวบิตจำนวนเท่าใด และเมื่อใดเครื่องเช่นนี้จะสร้างได้ ผู้ถือคริปโตไทยควรอ่านเป็นการประมาณการเชิงทฤษฎี ซึ่งมีแนวโน้มทำให้ราคาผันผวนตามข่าวมากกว่าสะท้อนความเสี่ยงที่เกิดทันที ฝั่งอุตสาหกรรมเริ่มตอบสนองแล้ว เช่น 83 บริษัทรวมกลุ่มป้องกัน และ Ethereum Foundation เข้าสู่ โหมดสงคราม เพื่ออัปเกรดความปลอดภัย",
+        "title_en": "Bitcoin in 21 seconds: a scary number, but the machine does not exist",
+        "body_en": "Google researchers modeled that 13 networked quantum computers could recover a Bitcoin key in 21 seconds. Some reports have Bitcoin falling near 40,000 dollars before recovering above 50,000 after the report eased worries, and some outlets stress that such a machine does not exist.\n\nThe headlines do not show how many qubits would be needed or when such a machine could be built. Thai crypto holders should read this as a theoretical estimate, which is likely to move prices on news more than reflect an immediate risk. The industry is already responding: 83 firms formed a group for defense and the Ethereum Foundation entered war mode to upgrade security.",
+        "refs": [120, 152, 251]
+      },
+      {
+        "title_th": "สหรัฐคุมส่งออกเทคโนโลยีควอนตัม และ AI ทำให้นาฬิกา PQC เดินเร็วขึ้น",
+        "body_th": "สหรัฐเตรียมบังคับขอใบอนุญาตส่งออกเทคโนโลยีควอนตัมและเซมิคอนดักเตอร์บางประเภท ขณะที่มีรายงานว่า AI ไม่ใช่เครื่องควอนตัม ที่ทำให้เวลาของการเปลี่ยนไปสู่การเข้ารหัสหลังยุคควอนตัมสั้นลง และ NSA เตือนว่า AI กับควอนตัมคุกคามระบบเข้ารหัสปัจจุบัน ธนาคารกลางอินเดียมีข้อเสนอเป้าหมายระบบการเงินที่ทนควอนตัมในปี 2029\n\nสำหรับธุรกิจไทยที่นำเข้าอุปกรณ์หรือทำงานกับคู่ค้าสหรัฐ ข้อจำกัดส่งออกอาจกระทบการจัดซื้อ ซึ่งยังต้องรอรายละเอียดบังคับใช้ ส่วนองค์กรการเงินควรเริ่มทำบัญชีระบบเข้ารหัสตั้งแต่ตอนนี้ เพราะกำหนดการของผู้กำกับดูแลในต่างประเทศเริ่มปรากฏ",
+        "title_en": "US controls quantum exports, and AI speeds up the post-quantum clock",
+        "body_en": "The US plans to require export licenses for some quantum and semiconductor technology, while one report says AI, not quantum computers, reset the post-quantum cryptography clock, and the NSA warns AI and quantum threaten current encryption. A central bank panel in India proposed a 2029 target for quantum-safe finance.\n\nFor Thai businesses that import equipment or work with US partners, export limits may affect purchasing, though enforcement details are awaited. Financial organizations should start an inventory of their encryption systems now, since foreign regulators' timelines are starting to appear.",
+        "refs": [361, 246, 83]
+      }
+    ]
+  },
+  "learn": [
+    {
+      "stage": "error-correction",
+      "title_th": "คิวบิต physical กับ logical",
+      "body_th": "ข่าว JPMorganChase ที่ทดสอบ logical qubits ต้องเข้าใจคำนี้ก่อนจึงอ่านได้ถูก คิวบิตแบบ physical คือชิ้นส่วนฮาร์ดแวร์ดิบที่ผิดพลาดง่าย ส่วน logical คือกลุ่มคิวบิตที่ใช้แก้ข้อผิดพลาดร่วมกันเพื่อให้เชื่อถือได้ ผู้อ่านธุรกิจควรถามเสมอว่าตัวเลขที่ประกาศเป็นแบบใด เพราะจำนวนต่างกันมาก",
+      "title_en": "Physical versus logical qubits",
+      "body_en": "The JPMorganChase story on logical qubits needs this term to be read correctly. Physical qubits are raw hardware that errs easily, while a logical qubit is a group working together to correct errors so it can be trusted. A business reader should always ask which kind a headline number refers to, because the counts differ greatly.",
+      "refs": [274]
+    },
+    {
+      "stage": "security",
+      "title_th": "การเข้ารหัสหลังยุคควอนตัม (PQC)",
+      "body_th": "PQC คือวิธีเข้ารหัสแบบใหม่ที่ออกแบบให้ทนต่อเครื่องควอนตัมในอนาคต ข่าวบิตคอยน์ 21 วินาที การเตรียมตัวของ Ethereum และข้อเสนอของธนาคารกลางอินเดียล้วนเกี่ยวกับการย้ายไปใช้ PQC ธุรกิจไทยควรเข้าใจว่าการย้ายระบบใช้เวลานาน จึงต้องเริ่มจากการสำรวจว่าระบบใดใช้การเข้ารหัสแบบเดิมอยู่",
+      "title_en": "Post-quantum cryptography (PQC)",
+      "body_en": "PQC is a new kind of encryption designed to resist future quantum machines. The 21-second Bitcoin story, Ethereum's preparations and the Indian central bank proposal are all about moving to PQC. Thai businesses should understand that migration takes time, so it starts with a survey of which systems still use older encryption.",
+      "refs": [86, 83]
+    }
+  ]
+}
