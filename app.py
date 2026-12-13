@@ -10,6 +10,7 @@ import os
 import re
 import threading
 import time
+from collections import Counter
 from datetime import datetime, timedelta
 
 from flask import Flask, abort, jsonify, render_template, request
@@ -85,23 +86,32 @@ def add_coverage(articles: list[dict]) -> None:
         article["coverage"] = len(sources)
 
 
-def pick_featured(articles: list[dict], count: int = 3) -> list[int]:
+def pick_featured(articles: list[dict], count: int = 3, per_outlet: int = 2) -> list[int]:
     def score(a: dict) -> float:
         age_hours = (datetime.now().astimezone() - datetime.fromisoformat(a["published"])).total_seconds() / 3600
         return (a["coverage"] * 3 + (4 if a["image"] else 0) + (2 if a["source"] in TOP_SOURCES else 0)
                 + (1 if a["summary"] else 0) - age_hours / 6)
 
     ranked = sorted((a for a in articles if a["category"] != "Thailand"), key=score, reverse=True)
-    featured, seen_titles = [], []
+    featured, seen_titles, outlets = [], [], Counter()
     for a in ranked:
         words = _words(a["title"])
         if any(len(words & s) >= 2 or len(words & s) / max(len(words | s), 1) >= 0.3 for s in seen_titles):
             continue  # don't feature the same story twice
+        if outlets[a["source"]] == per_outlet:
+            continue
+        outlets[a["source"]] += 1
         featured.append(a["id"])
         seen_titles.append(words)
         if len(featured) == count:
             break
     return featured
+
+
+def pick_china(articles: list[dict], featured: list[int], count: int = 6) -> list[int]:
+    """Technology stories for the China section: no politics, and nothing Top stories already shows."""
+    return pick_featured([a for a in articles if a["china"] and news.TECH_RE.search(a["title"])
+                          and a["category"] != "Policy & Society" and a["id"] not in featured], count)
 
 
 # --------------------------------------------------------------------------- payload
@@ -158,9 +168,11 @@ def load_summary() -> dict | None:
 def build_payload(days: int) -> dict:
     articles = news.get_articles(days)
     add_coverage(articles)
+    featured = pick_featured(articles)
     return {
         "articles": articles,
-        "featured": pick_featured(articles),
+        "featured": featured,
+        "china_featured": pick_china(articles, featured),
         "trending": news.trending_keywords(articles),
         "summary": load_summary(),
         "last_updated": news.get_meta("last_updated"),

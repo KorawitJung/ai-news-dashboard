@@ -24,9 +24,19 @@ KEEP_DAYS = 30
 USER_AGENT = "Mozilla/5.0 (AI-News-Dashboard; personal RSS reader)"
 MAX_FEED_BYTES = 5 * 1024 * 1024
 
+# China is a place, not a topic: a Chinese chip story stays under Chips & Hardware and is also marked as China.
+CHINA_RE = re.compile(r"\b(china|chinese|beijing|shanghai|shenzhen|hangzhou|hong kong|deepseek|qwen|alibaba|ant group|"
+                      r"huawei|hisilicon|tencent|baidu|bytedance|xiaomi|xiaohongshu|byd|catl|smic|unitree|moonshot ai|"
+                      r"kimi k\d|zhipu|minimax|xpeng|sensetime|iflytek|cambricon)\b|จีน", re.I)
+CHINA_FEEDS = {"Pandaily", "SCMP Tech"}  # everything kept from these is about China
+TECH_RE = re.compile(r"\b(ai|llms?|models?|agents?|software|open[- ]sourc\w*|robot\w*|humanoids?|autonomous|self-driving|"
+                     r"chips?|chipmak\w*|semiconductors?|[cg]pus?|quantum|batter(y|ies)|evs?|electric|solar|fusion|"
+                     r"satellites?|spacecraft|space|rockets?|drones?|6g|tech|technolog\w*)\b", re.I)
+
 # Feeds need no API keys. Add or remove freely.
 # A feed can set "category" to override keyword tagging for everything it returns,
-# and "limit" to cap how many of its newest items are kept per refresh (default 40).
+# "limit" to cap how many of its newest items are kept per refresh (default 40),
+# and "match" to keep only the items whose headline or summary matches a pattern.
 FEEDS = [
     {"name": "Google News", "limit": 50, "url": "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+%22generative+AI%22+when:2d&hl=en-US&gl=US&ceid=US:en"},
     {"name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
@@ -40,13 +50,17 @@ FEEDS = [
     {"name": "Google AI", "url": "https://blog.google/technology/ai/rss/"},
     {"name": "Google News TH", "category": "Thailand", "limit": 25,
      "url": "https://news.google.com/rss/search?q=AI+OR+%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B4%E0%B8%A9%E0%B8%90%E0%B9%8C+when:2d&hl=th&gl=TH&ceid=TH:th"},
+    # China technology and innovation. The query leaves out US-China politics, which would crowd out the technology.
+    {"name": "Google News China", "match": TECH_RE, "url": "https://news.google.com/rss/search?q=when%3A2d+%28intitle%3AChina+OR+intitle%3AChinese%29+%28humanoid+OR+robotaxi+OR+%22open-source%22+OR+battery+OR+scientists+OR+unveils+OR+breakthrough+OR+innovation%29+-Trump+-Nvidia+-military+-stock&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "SCMP Tech", "match": CHINA_RE, "url": "https://www.scmp.com/rss/36/feed"},
+    {"name": "Pandaily", "limit": 20, "url": "https://pandaily.com/feed/"},
 ]
 
 # Keyword rules for topic tagging. The category with the most hits wins.
 CATEGORIES = {
     "Models & Research": r"\b(models?|llms?|gpt-?[\w.]*|gemini|claude|llama|mistral|deepseek|qwen|grok|research\w*|scientists?|study|studies|paper|benchmarks?|reasoning|open[- ](source|weights?)|training|datasets?|arxiv|agi|neural|machine learning)\b",
     "Business": r"\b(funding|raises?|raised|valuation|acqui\w+|ipo|invest\w*|revenue|startups?|deals?|billions?|millions?|trillions?|layoffs?|jobs|earnings|stocks?|shares?|markets?|economy|economic|companies|ceo|profit\w*|imf|bubble|correction)\b",
-    "Policy & Society": r"\b(regulat\w+|laws?|legal|polic(y|ies)|safety|safeguard\w*|copyright|lawsuits?|sues?|sued|bans?|congress|senate|lawmakers?|eu|ai act|governments?|governance|ethic\w*|moral\w*|deepfakes?|privacy|courts?|white house|bills?|guardrails?|risks?|security|misinformation|schools?|students?|education|teachers?|college|cyber\w*|fbi|trump|china|apec)\b",
+    "Policy & Society": r"\b(regulat\w+|laws?|legal|polic(y|ies)|safety|safeguard\w*|copyright|lawsuits?|sues?|sued|bans?|congress|senate|lawmakers?|eu|ai act|governments?|governance|ethic\w*|moral\w*|deepfakes?|privacy|courts?|white house|bills?|guardrails?|risks?|security|misinformation|schools?|students?|education|teachers?|college|cyber\w*|fbi|trump|apec)\b",
     "Products": r"\b(launch\w*|apps?|features?|releases?|released|rolls? out|updates?|chatbots?|assistants?|available|introduc\w+|unveil\w*|announc\w+|copilot|agents?|agentic|tools?|chatgpt|search|browser|users|developers?|lenses)\b",
     "Health & Science": r"\b(health\w*|medic\w*|clinic\w*|doctors?|hospitals?|patients?|fda|cms|drugs?|cancer|diagnos\w*|biolog\w*|biotech|genom\w*|protein|climate|agricultur\w*|scien\w*|physics|echocardiograph\w*|imaging)\b",
     "Chips & Hardware": r"\b(nvidia|chips?|gpus?|data ?cent(er|re)s?|semiconductors?|tpus?|amd|intel|tsmc|compute|robot\w*|hardware|devices?|smartphones?|glasses|energy|power|drones?|uav)\b",
@@ -187,6 +201,8 @@ def _parse_feed(feed: dict, rules: dict[str, re.Pattern]) -> list[dict]:
             summary = ""  # Google News summaries just repeat the title
         else:
             summary = _clean_text(entry.get("summary", ""))
+        if "match" in feed and not feed["match"].search(f"{title} {summary}"):
+            continue
 
         items.append({
             "url": url,
@@ -200,6 +216,10 @@ def _parse_feed(feed: dict, rules: dict[str, re.Pattern]) -> list[dict]:
             "published": _published(entry).isoformat(),
         })
     return items
+
+
+def is_china(article) -> bool:
+    return article["feed"] in CHINA_FEEDS or bool(CHINA_RE.search(article["title"]))
 
 
 # --------------------------------------------------------------------------- refresh
@@ -253,9 +273,9 @@ def get_articles(days: int = 1, path: Path = DB_PATH) -> list[dict]:
     since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
     with connect(path) as conn:
         rows = conn.execute(
-            "SELECT * FROM articles WHERE published >= ? ORDER BY published DESC LIMIT 600", (since,)
+            "SELECT * FROM articles WHERE published >= ? ORDER BY published DESC LIMIT 1500", (since,)
         ).fetchall()
-    return [dict(row) for row in rows]
+    return [{**dict(row), "china": is_china(row)} for row in rows]
 
 
 def trending_keywords(articles: list[dict], top: int = 14) -> list[tuple[str, int]]:

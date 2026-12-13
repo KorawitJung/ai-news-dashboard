@@ -24,6 +24,7 @@ const store = {
 const state = {
   days: store.get("days", 1),
   category: "All",
+  china: false,   // show only China stories; combines with the topic
   query: "",
   sort: "new",
   limit: PAGE_SIZE,
@@ -76,6 +77,7 @@ function filtered() {
   if (!state.data) return [];
   const q = state.query.trim().toLowerCase();
   let list = state.data.articles.filter((a) =>
+    (!state.china || a.china) &&
     (state.category === "All" || a.category === state.category) &&
     (!q || `${a.title} ${a.summary} ${a.source}`.toLowerCase().includes(q)));
   if (state.sort === "coverage") {
@@ -203,8 +205,18 @@ function renderFeatured() {
     : `<div class="empty" style="grid-column:1/-1"><strong>No top stories yet</strong>Check back after the next update.</div>`;
 }
 
+function renderChina() {
+  const byId = new Map(state.data.articles.map((a) => [a.id, a]));
+  const items = (state.data.china_featured || []).map((id) => byId.get(id)).filter(Boolean);
+  $("#china").hidden = $("#china-jump").hidden = !items.length;
+  $("#china-grid").innerHTML = items.map(cardHtml).join("");
+  $("#china-all").textContent = `See all ${plural(state.data.articles.filter((a) => a.china).length, "China headline")} ↓`;
+}
+
 function renderChips() {
-  const all = state.data.articles;
+  const china = state.data.articles.filter((a) => a.china);
+  if (!china.length) state.china = false;
+  const all = state.china ? china : state.data.articles;
   const counts = new Map(countBy(all, "category"));
   const cats = ["All", ...Object.keys(CATEGORY_COLORS).filter((c) => counts.has(c))];
   if (state.category !== "All" && !counts.has(state.category)) state.category = "All";
@@ -212,7 +224,11 @@ function renderChips() {
     <button class="chip" data-cat="${escapeHtml(c)}" aria-pressed="${state.category === c}" style="--cat:${c === "All" ? "var(--accent)" : colorOf(c)}">
       ${c === "All" ? "" : '<span class="dot" aria-hidden="true"></span>'}${escapeHtml(c)}
       <span class="count">${c === "All" ? all.length : counts.get(c)}</span>
-    </button>`).join("");
+    </button>`).join("")
+    + (china.length ? `
+    <button class="chip chip-china" data-china="toggle" aria-pressed="${state.china}"><span><span lang="th">จีน</span> · China</span>
+      <span class="count">${china.length}</span>
+    </button>` : "");
 }
 
 function renderFeed() {
@@ -282,6 +298,7 @@ function renderAll() {
   renderStats();
   renderBrief();
   renderFeatured();
+  renderChina();
   renderChips();
   renderFeed();
   renderSidebar();
@@ -549,6 +566,13 @@ function setSearch(term) {
   $("#feed-title").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
+function setChina(on) {
+  state.china = on;
+  state.limit = PAGE_SIZE;
+  renderChips();
+  renderFeed();
+}
+
 function setCategory(cat) {
   state.category = cat;
   state.limit = PAGE_SIZE;
@@ -558,12 +582,18 @@ function setCategory(cat) {
 
 // ---------------------------------------------------------------- events
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-save],[data-cat],[data-term],[data-days],[data-clear-search],[data-read]");
+  const t = e.target.closest("[data-save],[data-cat],[data-china],[data-term],[data-days],[data-clear-search],[data-read]");
   if (!t) return;
   if (t.dataset.save !== undefined) { e.preventDefault(); toggleSave(t.dataset.save); }
   else if (t.dataset.cat !== undefined) {
     setCategory(t.dataset.cat === state.category && t.closest(".bars") ? "All" : t.dataset.cat);
     if (t.closest(".sidebar")) $("#feed-title").scrollIntoView({ behavior: "smooth" });
+  }
+  else if (t.dataset.china === "toggle") setChina(!state.china);
+  else if (t.dataset.china === "show") {
+    state.category = "All";
+    setChina(true);
+    $("#feed-title").scrollIntoView({ behavior: "smooth", block: "start" });
   }
   else if (t.dataset.term !== undefined) setSearch(t.dataset.term);
   else if (t.dataset.clearSearch !== undefined) setSearch("");

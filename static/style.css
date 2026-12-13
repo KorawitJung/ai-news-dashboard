@@ -17,6 +17,7 @@
   --c-chips: #d48a00;
   --c-thailand: #0aa5b5;
   --c-general: #7b8394;
+  --china: #c8102e;
 }
 
 [data-theme="light"] {
@@ -214,6 +215,22 @@ button { cursor: pointer; }
 .feature .meta { color: rgba(255, 255, 255, .75); }
 .feature .badge { background: rgba(255, 255, 255, .16); color: #fff; }
 
+/* ------------------------------------------------------------------ china */
+.china {
+  margin-bottom: 38px; padding: 18px 20px 20px; scroll-margin-top: 80px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--china) 9%, var(--surface)) 0%, var(--surface) 55%);
+  border: 1px solid var(--border); border-left: 4px solid var(--china); border-radius: var(--radius);
+}
+.china-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 14px; }
+.china-head .section-title { margin: 0; }
+.china-all { padding: 4px 0; border: 0; background: none; font: inherit; font-size: 13px; font-weight: 600; color: var(--accent); cursor: pointer; }
+.china-all:hover { text-decoration: underline; }
+.china-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.china-grid .card { margin: 0; }
+.chip.chip-china { border-color: color-mix(in srgb, var(--china) 55%, var(--border)); }
+.chip.chip-china[aria-pressed="true"] { background: var(--china); border-color: var(--china); color: #fff; }
+.chip.chip-china[aria-pressed="true"] .count { color: rgba(255, 255, 255, .85); }
+
 /* ------------------------------------------------------------------ layout */
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: start; }
 .feed-head { display: flex; align-items: center; justify-content: space-between; }
@@ -382,6 +399,8 @@ button { cursor: pointer; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .featured { grid-template-columns: 1fr; grid-template-rows: none; min-height: 0; }
   .feature { min-height: 200px; }
+  .china-grid { grid-template-columns: minmax(0, 1fr); }
+  .china { scroll-margin-top: 172px; }
   .feature:first-child { grid-row: auto; min-height: 300px; }
   .day-label { top: 112px; }
   .stat-value-text { font-size: 17px; }

@@ -12,12 +12,17 @@ import app
 import news
 
 MAX_ARTICLES = 40
-FIELDS = ("title", "source", "summary", "url", "coverage", "published")
+CHINA_SLOTS = 8  # every brief carries a China story, so the input always offers a choice of them
+FIELDS = ("title", "source", "summary", "url", "coverage", "published", "china")
 
 
 def pick_articles(articles: list[dict]) -> list[dict]:
-    ranked = sorted(articles, key=lambda a: (a["coverage"], a["published"]), reverse=True)
-    return [{field: a[field] for field in FIELDS} for a in ranked[:MAX_ARTICLES]]
+    china = set(app.pick_china(articles, [], CHINA_SLOTS))
+    # The brief is about AI. The China feed covers all technology, so it only fills the China slots.
+    rest = [a for a in articles if a["id"] not in china and a["feed"] != "Google News China"]
+    rest.sort(key=lambda a: (a["coverage"], a["published"]), reverse=True)
+    picked = [a for a in articles if a["id"] in china] + rest[:MAX_ARTICLES - len(china)]
+    return [{field: a[field] for field in FIELDS} for a in picked]
 
 
 def published_brief_urls() -> list[str]:

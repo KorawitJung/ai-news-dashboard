@@ -118,6 +118,7 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 
 - **Top stories**: three featured cards, ranked by how many outlets ran the story, recency, and whether there's an image
 - **Topic filters**: Models & Research, Business, Policy & Society, Products, Health & Science, Chips & Hardware, Thailand
+- **China tech & innovation**: six China technology stories under Top stories, and a China filter that combines with any topic. A story counts when its headline names China or a Chinese company
 - **Search**: press `/` to jump to the search box. Click a trending term or outlet to search for it
 - **Today / 3 days / Week** time range
 - **"N outlets" badge** on stories that many publishers are covering
@@ -135,7 +136,7 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 | `quantum.py` | Quantum page: feeds and topic rules, `data/quantum.db`, the week's input for the routine (`export`), its digest (`digest`), the check of the routine's analysis (`check`), and the analysis data for the site |
 | `static/quantum-path.json` | The quantum learning path: 7 stages with terms, why they matter to a business, a self-test and links, plus a checklist for reading quantum news |
 | `weekly.py` | Weekly trends: reads a week from the news archive (`export`), writes it for the routine in Read-sized parts (`digest`), checks the routine's article (`check`), and builds the section's data and counts for the site |
-| `export_brief_input.py` | Writes the day's top 40 stories to `brief/articles.json` for the Claude Code routine |
+| `export_brief_input.py` | Writes 40 stories to `brief/articles.json` for the Claude Code routine: up to 8 about Chinese technology, the rest the day's top AI stories. Each brief carries at least one China story |
 | `brief/quantum/` | Per week: `<week>.input.json` (the week's quantum headlines, written by the workflow) and `<week>.json` (the analysis the weekly routine writes) |
 | `brief/weekly/` | Per week: `<week>.input.json` (the week's headlines from the archive, written by the workflow) and `<week>.json` (the article the weekly routine writes) |
 | `brief/` | `request.json` (the routine's request for fresh news), `articles.json` (the routine's input) and `summary.json` (the Thai + English brief the routine writes, shown above Top stories) |
@@ -149,8 +150,9 @@ Edit `FEEDS` at the top of `news.py`. Any RSS or Atom URL works. Optional keys:
 
 - `"category"` puts everything from that feed under one topic.
 - `"limit"` caps how many items the feed keeps per refresh (default 40).
+- `"match"` keeps only items whose headline or summary matches a pattern, such as `CHINA_RE` or `TECH_RE`.
 
-Topic keywords are in `CATEGORIES` in the same file.
+Topic keywords are in `CATEGORIES` in the same file. The China names are in `CHINA_RE`.
 
 A feed that fails is skipped and the rest still update. For example, VentureBeat sometimes rate-limits.
 
