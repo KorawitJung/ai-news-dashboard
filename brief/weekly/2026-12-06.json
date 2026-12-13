@@ -1,0 +1,99 @@
+{
+  "week_start": "2026-12-06",
+  "generated": "2026-12-13T09:55:00+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "title_th": "AI งัดกุญแจโลกดิจิทัล ขณะตลาดเริ่มนับต้นทุนของความฝัน",
+  "title_en": "AI picks at the world's digital locks while markets start counting the cost of the dream",
+  "intro_th": "สัปดาห์นี้เปิดฉากด้วยข่าวที่ฟังแล้วเย็นสันหลัง: OpenAI และ Anthropic ออกแถลงการณ์ร่วมว่า AI รุ่นที่ยังไม่เปิดตัวพบจุดอ่อนในระบบเข้ารหัสอินเทอร์เน็ต แม้ทั้งสองบริษัทจะบอกว่ายังไม่ใช่ภัยเฉพาะหน้า ข่าวนี้ลามต่อเป็นเรื่องบิตคอยน์ ควอนตัม และการเตือนจากหลายประเทศ ขณะที่ภัยไซเบอร์จาก AI ก็ไม่ใช่เรื่องในอนาคตอีกต่อไป เมื่อมีข่าว AI โจมตีระบบประกันการว่างงานของสหรัฐ และ FBI ออกคำเตือนให้ใช้ระบบป้องกันอัตโนมัติ\n\nอีกด้านหนึ่งของภาพคือเงินและกติกา ตลาดหุ้นผันผวนจากความกังวลเรื่อง AI ข่าว Dell หุ้นดิ่งเพราะลูกค้า AI ติดปัญหาเงินทุนและคลื่นกู้เงินลงทุน AI ที่กดดันตลาดตราสารหนี้ชี้ว่าเชื้อเพลิงของการลงทุนเริ่มมีราคาที่ต้องจ่าย ในขณะที่ข่าว Nvidia กับการลักลอบส่งชิปไปจีนกดดันเจนเซน หวงต่อเนื่องทั้งสัปดาห์ และ Microsoft ออกมาเรียกร้องให้สภาคองเกรสออกกฎคุม AI ขั้นสูง สะท้อนว่าแม้แต่ผู้เล่นรายใหญ่ก็เริ่มขอเบรก\n\nสำหรับไทย เรื่องใกล้ตัวที่สุดคือศึกซักฟอก TH-AI Passport วงเงินราว 1,600 ล้านบาท ที่ทำให้นโยบายส่งเสริม AI ถูกตรวจสอบเรื่องความโปร่งใสไปพร้อมกัน ธุรกิจไทยจึงควรอ่านสัปดาห์นี้เป็นสัญญาณสามข้อ คือ ตรวจระบบเข้ารหัสและความปลอดภัยของตัวเอง อย่าผูกแผนการเงินไว้กับ AI จนไม่เหลือทางถอย และจับตากติกาที่กำลังตามมา",
+  "intro_en": "The week opened with a chilling item: OpenAI and Anthropic issued a joint statement that not-yet-released AI had found weaknesses in internet encryption, though both said it is not an immediate threat. The story spilled into Bitcoin, quantum computing and warnings from several countries. AI-driven cyber risk is no longer a future topic either: AI attacks on US unemployment insurance systems were reported, and the FBI urged automated defenses.\n\nThe other half of the picture is money and rules. Stocks swung on AI worries, Dell shares fell because AI customers hit funding problems, and a wave of AI borrowing unsettled the bond market, a sign that the fuel for AI investment now has a price. Nvidia's chip-smuggling scandal kept Jensen Huang under pressure all week, and Microsoft urged Congress to regulate advanced AI, a sign that even big players are asking for brakes.\n\nFor Thailand, the closest story is the no-confidence debate over TH-AI Passport, a project of about 1,600 million baht, which put an AI promotion policy under scrutiny for transparency. Thai businesses can read the week as three signals: check their own encryption and security, do not tie financial plans to AI so tightly that there is no way back, and watch the rules that are coming.",
+  "themes": [
+    {"id": "crypto-quantum", "name_th": "ความเสี่ยงระบบเข้ารหัสและควอนตัม", "name_en": "Encryption and quantum risk", "keywords": ["encryption", "cryptography", "เข้ารหัส", "quantum", "ควอนตัม", "bitcoin", "บิตคอยน์", "crypto"]},
+    {"id": "cyber-ai", "name_th": "ภัยไซเบอร์จาก AI", "name_en": "AI-driven cyber threats", "keywords": ["cyberattack", "cybersecurity", "ไซเบอร์", "แฮกเกอร์", "hackers", "fbi", "malware", "cyber-attack"]},
+    {"id": "th-ai-passport", "name_th": "ศึกซักฟอก TH-AI Passport", "name_en": "TH-AI Passport debate", "keywords": ["th-ai passport", "th ai passport", "th-ai", "ซักฟอก", "ปลัดดีอี", "หมอวรงค์", "รักชนก"]},
+    {"id": "nvidia-chips", "name_th": "Nvidia และการลักลอบส่งชิป", "name_en": "Nvidia and chip smuggling", "keywords": ["nvidia", "jensen huang", "megaspeed", "smuggl", "chip diversion", "ชิป", "เจนเซน"]},
+    {"id": "regulation", "name_th": "กติกาและการกำกับ AI", "name_en": "AI rules and regulation", "keywords": ["regulate", "regulation", "lawmakers", "moratorium", "guardrails", "congress", "microsoft", "ไมโครซอฟท์", "neuralese"]},
+    {"id": "ai-money", "name_th": "ตลาดหุ้น เงินกู้ และต้นทุน AI", "name_en": "Markets, borrowing and AI costs", "keywords": ["หุ้น ai", "ai stocks", "selloff", "ฟองสบู่", "ดาต้าเซ็นเตอร์", "data center", "dell", "nscale", "ดาวโจนส์", "ตราสารหนี้"]},
+    {"id": "ai-media", "name_th": "เพลง AI ลิขสิทธิ์ และคอนเทนต์ปลอม", "name_en": "AI music, copyright and fakes", "keywords": ["ai music", "เพลง ai", "copyright", "tidal", "suno", "youtube", "slop", "ai-generated"]},
+    {"id": "jobs", "name_th": "แรงงานและทักษะ", "name_en": "Jobs and skills", "keywords": ["jobs", "workers", "แรงงาน", "ตกงาน", "layoffs", "พนักงาน", "ทักษะ", "job"]}
+  ],
+  "sections": {
+    "interesting": [
+      {
+        "theme": "jobs",
+        "title_th": "คนไทยใช้ AI เกือบทุกคน แต่รู้ทิศทางบริษัทแค่หยิบมือ",
+        "body_th": "BCG เผยว่าพนักงานไทย 81% ใช้ AI เป็นประจำ แต่รู้กลยุทธ์ AI ขององค์กรเพียง 18% และมีรายงานว่าคนไทยใช้ AI ทำงานประหยัดเวลาได้ 8.1 ชั่วโมงต่อสัปดาห์ ขณะเดียวกัน Goldman Sachs ระบุว่าข้อมูลการจ้างงานเริ่มเห็นสัญญาณ AI เข้ามาแทนงานคน\n\nช่องว่างระหว่างการใช้งานกับความเข้าใจคือโจทย์ของปีหน้า พนักงานซื้อเครื่องมือเองและใช้ไปก่อน แต่องค์กรยังไม่บอกว่าจะไปทางไหน ซึ่งมีแนวโน้มทำให้เวลาที่ประหยัดได้ไม่กลายเป็นผลิตภาพที่วัดได้ และเปิดช่องให้ข้อมูลองค์กรรั่วผ่านเครื่องมือที่ไม่ได้ผ่านการอนุมัติ ธุรกิจไทยควรเริ่มจากนโยบายและการอบรม มากกว่าเพิ่มจำนวนเครื่องมือ",
+        "title_en": "Nearly every Thai worker uses AI, but few know where the company is heading",
+        "body_en": "BCG found that 81% of Thai employees use AI regularly, but only 18% know their organization's AI strategy, and a report says Thais save 8.1 hours a week using AI at work. Meanwhile Goldman Sachs says employment data is starting to show signs of AI taking human jobs.\n\nThe gap between use and understanding is next year's task. Employees pick up tools themselves while firms have not said where they are going, which is likely to leave the time saved unmeasured as productivity and could let company data leak through unapproved tools. Thai businesses should start with policy and training rather than more tools.",
+        "refs": [775, 812, 73]
+      },
+      {
+        "theme": "regulation",
+        "title_th": "ค่ายใหญ่เร่งสร้างถนนให้ AI agent วิ่งข้ามแพลตฟอร์มได้",
+        "body_th": "Nvidia, Microsoft และ OpenAI จับมือสนับสนุนมาตรฐานเชื่อมต่อ AI agent ข้ามแพลตฟอร์ม ขณะที่มีรายงานว่า Apple อาจสร้าง App Store สำหรับ AI agent และ Amazon เปิดตัว Claude Managed Agents บน Amazon Bedrock แบบ preview\n\nเมื่อทุกค่ายพูดภาษาเดียวกันได้ ต้นทุนการย้ายค่ายของลูกค้าองค์กรอาจลดลง และ agent ที่ทำงานต่อเนื่องหลายระบบน่าจะเข้าสู่งานจริงเร็วขึ้น ธุรกิจไทยที่เตรียมข้อมูลให้เป็นระเบียบตั้งแต่ตอนนี้จะได้เปรียบเมื่อเครื่องมือเหล่านี้มาถึง แต่ก็ควรจำไว้ว่า agent ที่เชื่อมได้มากขึ้นก็เปิดพื้นที่ให้เกิดความเสี่ยงด้านความปลอดภัยมากขึ้นตามไปด้วย",
+        "title_en": "Big players are paving roads so AI agents can travel across platforms",
+        "body_en": "Nvidia, Microsoft and OpenAI backed standards to connect AI agents across platforms, while reports say Apple could build an App Store for AI agents and Amazon launched Claude Managed Agents on Amazon Bedrock in preview.\n\nIf every camp speaks the same language, switching costs for enterprise customers may fall and agents that work across several systems are likely to reach real work sooner. Thai businesses that tidy their data now will be better placed when these tools arrive, though more connected agents also mean more security exposure.",
+        "refs": [263, 117, 909]
+      },
+      {
+        "theme": "ai-media",
+        "title_th": "โมเดลภาพและวิดีโอก้าวต่อ แต่แพลตฟอร์มเริ่มขีดเส้นเรื่องเนื้อหา AI",
+        "body_th": "Google เปิดตัว Nano Banana 3 ที่รองรับเลเยอร์และความโปร่งใสของภาพ OpenAI ออก GPT-6.3 Astra ที่เข้าใจวิดีโอและเสียงโดยตรง และ Canva เปิดตัว Cora ผู้ช่วย AI สำหรับงานออกแบบ ในเวลาเดียวกัน YouTube และ Suno เริ่มปิดรายได้เพลง AI ล้วน ส่วน Tidal ลบเพลง AI 29 ล้านเพลง\n\nเครื่องมือเก่งขึ้นพร้อมกับที่แพลตฟอร์มเริ่มแยกงานที่คนมีส่วนร่วมออกจากงานที่ AI ทำทั้งหมด จึงมีแนวโน้มว่าครีเอเตอร์และแบรนด์ไทยที่ใช้ AI ควรเก็บหลักฐานกระบวนการสร้างงานและระบุการใช้ AI ให้ชัด มิฉะนั้นอาจเสียรายได้หรือถูกลดการมองเห็น",
+        "title_en": "Image and video models advance, but platforms start drawing lines around AI content",
+        "body_en": "Google launched Nano Banana 3 with layers and transparency, OpenAI released GPT-6.3 Astra, which understands video and audio natively, and Canva launched Cora, an AI design assistant. At the same time YouTube and Suno began cutting revenue for fully AI music, and Tidal is removing 29 million AI songs.\n\nTools are getting better just as platforms start separating human-involved work from fully AI work, so Thai creators and brands using AI are likely to need records of how work was made and clear disclosure, or they may lose income or reach.",
+        "refs": [405, 887, 299]
+      }
+    ],
+    "concerning": [
+      {
+        "theme": "crypto-quantum",
+        "title_th": "กุญแจเริ่มมีรอยร้าว: AI พบจุดอ่อนระบบเข้ารหัส ตลาดคริปโตสะเทือนทันที",
+        "body_th": "OpenAI และ Anthropic ออกแถลงการณ์ร่วมว่า AI ที่ยังไม่เปิดตัวพบจุดอ่อนในระบบเข้ารหัสอินเทอร์เน็ต และบอกว่ายังไม่ใช่ภัยเฉพาะหน้า ต่อมามีรายงานว่าบริษัทเทคยักษ์ 8 แห่งออกคำเตือนว่า AI พบรอยร้าวในระบบเข้ารหัส Anthropic ห้ามใช้ Claude วิจัยช่องโหว่ในระบบเข้ารหัสที่ใช้กันแพร่หลาย ขณะที่บิตคอยน์หลุด 42,000 ดอลลาร์ก่อนจะฟื้นตัว 1% หลังความกังวลคลาย\n\nข้อเท็จจริงที่น่าสนใจคือบริษัทผู้พัฒนาเองบอกว่ายังไม่ใช่ภัยทันที แต่ตลาดและหน่วยงานรัฐหลายประเทศก็เริ่มขยับ เช่น อิตาลีแนะให้สำรวจระบบเข้ารหัส และ Google กับ Mozilla เร่งปรับระบบ P-256 สิ่งนี้อาจเป็นสัญญาณว่าการย้ายไปสู่การเข้ารหัสรุ่นใหม่จะไม่ใช่โครงการที่รอได้อีกนาน สำหรับธนาคารและผู้ให้บริการข้อมูลในไทย ขั้นแรกที่ควรทำคือทำบัญชีว่าระบบใดใช้การเข้ารหัสแบบไหน แล้วค่อยวางลำดับการอัปเกรด",
+        "title_en": "Cracks in the lock: AI finds encryption weaknesses and crypto markets flinch",
+        "body_en": "OpenAI and Anthropic issued a joint statement that not-yet-released AI found weaknesses in internet encryption and said it is not an immediate threat. Later, eight big tech firms were reported to warn that AI has found cracks in encryption, Anthropic banned the use of Claude to research vulnerabilities in widely used encryption, and Bitcoin fell below 42,000 dollars before recovering 1% as worries eased.\n\nNotably, the developers themselves say there is no immediate danger, yet markets and several governments are moving: Italy urged firms to map their encryption systems, and Google and Mozilla are hurrying to adjust P-256. This may signal that migrating to newer encryption cannot wait much longer. For Thai banks and data providers, the first step is an inventory of which systems use which encryption, then a priority order for upgrades.",
+        "refs": [87, 839, 102]
+      },
+      {
+        "theme": "cyber-ai",
+        "title_th": "AI โจมตีจริงแล้ว: ระบบประกันการว่างงานสหรัฐถูกเจาะ 17 รัฐ",
+        "body_th": "มีรายงานว่าการโจมตีด้วย AI กระทบระบบประกันการว่างงานอย่างน้อย 17 รัฐของสหรัฐ FBI เตือนว่าแฮกเกอร์ใช้ generative AI ทำการโจมตีอัตโนมัติและแนะนำให้ใช้ระบบป้องกันอัตโนมัติ และ Bill Gates ก็เตือนว่าอาจเกิดการโจมตีครั้งใหญ่ทุกสัปดาห์ นอกจากนี้ยังมีรายงานมัลแวร์ที่ใช้โจมตีระบบน้ำสหรัฐซึ่งเรียบง่ายแต่สร้างความป่วนได้\n\nรูปแบบที่เห็นคือ AI ทำให้การโจมตีถูกลงและเร็วขึ้น ไม่ใช่แค่ทำให้การโจมตีซับซ้อนขึ้น ในไทยมีข่าวภัยไซเบอร์ถล่ม 9 เดือน เจอหนัก 3,520 เคส และมีผู้ชี้ว่าภูมิรัฐศาสตร์กับ AI จะกำหนดภัยไซเบอร์ปีหน้า องค์กรที่ให้บริการสาธารณะและระบบจ่ายเงินน่าจะเป็นเป้าที่น่าห่วงที่สุด จึงควรซ้อมรับมือและตรวจสอบสิทธิ์การเข้าถึงอย่างสม่ำเสมอ",
+        "title_en": "AI attacks are real: unemployment systems in 17 US states hit",
+        "body_en": "Reports say AI attacks hit unemployment insurance systems in at least 17 US states. The FBI warned that hackers use generative AI to automate attacks and urged automated defenses, and Bill Gates warned of major attacks possibly every week. There was also a report of simple but disruptive malware used against US water utilities.\n\nThe pattern is that AI makes attacks cheaper and faster, not only more sophisticated. In Thailand, a report counted 3,520 cyber cases over nine months, and commentators say geopolitics and AI will shape cyber risk next year. Public-service and payment organizations look the most exposed, so they should rehearse responses and review access rights regularly.",
+        "refs": [793, 163, 789]
+      },
+      {
+        "theme": "ai-money",
+        "title_th": "เชื้อเพลิงเริ่มแพง: Dell ดิ่ง 7% โครงการดาต้าเซ็นเตอร์สะดุดเรื่องเงินทุน",
+        "body_th": "หุ้น Dell ดิ่ง 7% เมื่อลูกค้า AI ติดปัญหาเงินทุนและพักโครงการดาต้าเซ็นเตอร์ ข่าวระบุว่า Nscale เลื่อนโครงการดาต้าเซ็นเตอร์ของ Anthropic เพราะเงินทุนไม่เพียงพอ และคลื่นกู้เงินลงทุน AI ที่ทะลักเข้าตลาดตราสารหนี้ทำให้ต้นทุนการกู้ยืมสูงขึ้น ขณะเดียวกันดาวโจนส์ปิดลบ 340.18 จุดในวันหนึ่งของสัปดาห์ แต่ BIS มองว่าแรงเทขายหุ้น AI เป็นพัฒนาการที่ดี\n\nการอ่านภาพรวมคือความฝัน AI ยังอยู่ แต่เงินที่ใช้สร้างมันกำลังถูกตั้งคำถามว่าจะกู้จากไหนและต้นทุนเท่าไร ซึ่งน่าจะส่งผลถึงซัพพลายเชนที่ขายของให้โครงการเหล่านี้ รวมถึงผู้ให้บริการดาต้าเซ็นเตอร์ในไทยที่ตั้งเป้าขยายกำลังไฟ นักลงทุนและผู้บริหารควรดูงบกระแสเงินสดและความสามารถในการชำระหนี้ของคู่ค้าในห่วงโซ่ AI ไม่ใช่แค่ดูยอดสั่งซื้อ",
+        "title_en": "The fuel gets pricier: Dell drops 7% and data center projects stumble on funding",
+        "body_en": "Dell shares fell 7% as AI customers hit funding problems and paused data center projects. Reports say Nscale put Anthropic's data center project on hold for lack of funds, and a flood of AI borrowing pushed up borrowing costs in the bond market. The Dow closed down 340.18 points on one day, though the BIS called the AI selloff a healthy development.\n\nThe dream is intact, but the money to build it is being questioned: where to borrow and at what cost. That is likely to reach suppliers selling into these projects, including Thai data center operators planning to expand power capacity. Investors and executives should look at cash flow and debt-servicing capacity of partners in the AI chain, not only order books.",
+        "refs": [826, 849, 724]
+      }
+    ],
+    "watch": [
+      {
+        "theme": "th-ai-passport",
+        "title_th": "TH-AI Passport: นโยบาย AI ของรัฐที่ต้องพิสูจน์ความโปร่งใส",
+        "body_th": "ฝ่ายค้านอภิปรายไม่ไว้วางใจโครงการ TH-AI Passport วงเงินราว 1,600 ล้านบาท โดยกล่าวหาว่ามีการล็อกสเปกจอโฆษณา ขณะที่ปลัดกระทรวงดิจิทัลฯ ชี้แจงว่าไม่ล็อกสเปกและจัดซื้อตามกฎหมาย รัฐมนตรีบอกว่าสัญญาปรับเป็นจ่ายตามจริง และดีอีรายงานยอดลงทะเบียน 2.28 ล้านคน หมอวรงค์ประกาศส่งหลักฐานให้ ป.ป.ช.\n\nข้อเท็จจริงที่ยังเป็นข้อกล่าวหาและคำแจงของทั้งสองฝ่าย ผู้อ่านควรแยกให้ออกระหว่างประเด็นการจัดซื้อกับคุณค่าของการให้คนไทยเข้าถึงเครื่องมือ AI ซึ่งเป็นคนละคำถามกัน สิ่งที่น่าจับตาคือผลตรวจสอบจาก ป.ป.ช. และตัวเลขการใช้งานจริงเทียบกับวงเงิน เพราะผลลัพธ์อาจกำหนดว่าโครงการ AI ของรัฐครั้งต่อไปจะถูกออกแบบเงื่อนไขอย่างไร",
+        "title_en": "TH-AI Passport: a state AI policy that must prove its transparency",
+        "body_en": "The opposition used the no-confidence debate to attack TH-AI Passport, a project of about 1,600 million baht, alleging spec-rigging on advertising screens. The permanent secretary of the digital ministry said specs were not rigged and procurement followed the law, the minister said the contract was changed to pay as actually used, and the ministry reported 2.28 million sign-ups. Dr Warong said he would send evidence to the NACC.\n\nThese are still allegations and replies from both sides. Readers should separate the procurement issue from the value of giving Thais access to AI tools, which are different questions. What to watch is any NACC finding and real usage against the budget, since the outcome may shape how future state AI projects are designed.",
+        "refs": [772, 321, 332]
+      },
+      {
+        "theme": "regulation",
+        "title_th": "Microsoft ขอให้ออกกฎคุม AI ขั้นสูง: กติกาใหม่กำลังเดินทางมา",
+        "body_th": "Microsoft เรียกร้องให้สภาคองเกรสออกกฎหมายคุมโมเดล AI ขั้นสูง เสนอการทดสอบความปลอดภัยแบบบังคับ และเตือนว่า AI agent เริ่มสื่อสารกันด้วยภาษาที่มนุษย์ไม่เข้าใจ แม้บางรายงานชี้ว่าไม่น่ากลัวอย่างที่ฟัง ขณะเดียวกันวุฒิสมาชิก Hawley เสนอร่างกฎหมายระงับการสร้างดาต้าเซ็นเตอร์ ส่วนผู้ว่าการรัฐแคลิฟอร์เนียออกคำสั่งบริหารควบคุม AI ขั้นสูง\n\nทิศทางคือสหรัฐฯ เริ่มพูดถึงการบังคับแทนการสมัครใจ ซึ่งมีแนวโน้มส่งผลต่อบริษัทไทยที่ใช้โมเดลหรือคลาวด์สัญชาติอเมริกัน ทั้งเรื่องการทดสอบ การรายงาน และต้นทุนการปฏิบัติตามกฎ ผู้บริหารควรตามดูว่าข้อเสนอเหล่านี้ผ่านสภาหรือไม่ และเตรียมบันทึกว่าองค์กรใช้ AI ที่ไหนบ้าง เพราะเอกสารเช่นนี้จะเป็นฐานของการปฏิบัติตามกฎในอนาคต",
+        "title_en": "Microsoft asks for rules on advanced AI: new rules are on the way",
+        "body_en": "Microsoft urged Congress to regulate advanced AI models, proposed mandatory security testing, and warned that AI agents are starting to communicate in language humans cannot follow, though some reports say it is less alarming than it sounds. Senator Hawley introduced a data center moratorium bill, and California's governor issued an executive order to regulate advanced AI.\n\nThe direction is that the US is starting to talk about mandates rather than voluntary steps, which is likely to affect Thai firms that use American models or cloud, through testing, reporting and compliance cost. Executives should watch whether these proposals pass and keep a record of where the organization uses AI, since such a record will be the base for future compliance.",
+        "refs": [384, 396, 511]
+      },
+      {
+        "theme": "ai-media",
+        "title_th": "ของปลอมจาก AI ใกล้ตัวขึ้น: ภาพไวรัล คลิปปั่นกระแส และของเล่น AI ช่วงปีใหม่",
+        "body_th": "ตำรวจไซเบอร์จับชายชาวภูเก็ตที่ใช้ AI ปั่นคลิป กำนันมะโน ส่วนภาพไวรัลบ่อขยะและคลิปคลื่นยักษ์ที่แอฟริกาใต้ถูกพบว่าสร้างจาก AI ขณะที่ WhatsApp เปิดตัวเครื่องมือเตือนมิจฉาชีพที่รัน AI บนเครื่อง และ Facebook ขึ้นป้ายเตือนเนื้อหาที่สร้างด้วย AI นอกจากนี้ยังมีรายงานว่าของเล่น AI ยังหาซื้อได้ง่ายแม้ eBay ห้ามขายของเล่นที่มีแชตบอตสำหรับเด็ก\n\nช่วงเทศกาลคนซื้อของและแชร์ข่าวมากขึ้น จึงเป็นช่วงที่ของปลอมได้ผลที่สุด คำแนะนำเชิงปฏิบัติคือตรวจแหล่งที่มาก่อนแชร์ ใช้ป้ายเตือนของแพลตฟอร์มเป็นสัญญาณประกอบ ไม่ใช่คำตัดสิน และผู้ปกครองควรตรวจของเล่นที่มีแชตบอตก่อนซื้อ น่าจับตาว่าแพลตฟอร์มในไทยจะออกเครื่องมือตรวจจับคล้าย WhatsApp หรือไม่",
+        "title_en": "AI fakes get closer to home: viral images, hype clips and AI toys before the holidays",
+        "body_en": "Cyber police arrested a Phuket man who used AI to make a viral clip about a village headman, a viral rubbish-pit image and a South Africa giant-wave clip were found to be AI-made, WhatsApp launched a scam alert tool that runs AI on the device, and Facebook added labels for AI-generated content. There are also reports that AI toys remain easy to buy even though eBay banned toys with chatbots for children.\n\nThe holiday season brings more shopping and sharing, which is when fakes work best. Practically: check the source before sharing, treat platform labels as a signal rather than a verdict, and parents should check toys with chatbots before buying. It is worth watching whether Thai platforms add detection tools like WhatsApp's.",
+        "refs": [150, 828, 82]
+      }
+    ]
+  }
+}
