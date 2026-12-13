@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-13T06:42:22+07:00",
+  "generated": "2026-12-13T21:08:49+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "Anthropic เตือนความเสี่ยงจากการทำวิจัย AI แบบอัตโนมัติประเมินได้ยากขึ้น",
-      "summary_th": "Anthropic ระบุว่าความเสี่ยงจากการใช้ AI ทำงานวิจัยด้าน AI เองกำลังประเมินยากขึ้น โดยมีสื่อรายงานเรื่องนี้ว่า Anthropic ยกระดับการประเมินความเสี่ยงที่เกี่ยวข้อง",
-      "title_en": "Anthropic warns risks of automated AI research are getting harder to assess",
-      "summary_en": "Anthropic says risks from automating AI research are becoming harder to assess; another outlet reports it has raised its related risk assessment.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
-      "source": "Security Affairs"
+      "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แก้แสง แยกเลเยอร์ และแก้ข้อความในภาพได้",
+      "summary_th": "Wired ทดลองใช้แล้วระบุว่าเครื่องมือแก้ภาพด้วย AI แม่นยำขึ้น แต่ก็ทำให้ภาพสังเคราะห์ถูกนำไปอ้างเป็นของจริงได้ง่ายขึ้น",
+      "title_en": "Google's Nano Banana 3 image model edits lighting, layers and text",
+      "summary_en": "Wired's hands-on says the model edits more precisely, which also makes it easier to pass synthetic edits off as real.",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired"
     },
     {
-      "title_th": "อดีตทีมความปลอดภัยของ OpenAI และ Anthropic ผลักดันกฎหมายชะลอ AI ระดับแนวหน้า",
-      "summary_th": "อดีตพนักงานด้านความปลอดภัยของทั้งสองบริษัทเรียกร้องให้ออกกฎหมายชะลอการพัฒนา AI ระดับแนวหน้า โดยให้เหตุผลว่าแรงกดดันด้านการแข่งขันในห้องปฏิบัติการบั่นทอนความพยายามด้านความปลอดภัย",
-      "title_en": "Ex-OpenAI and Anthropic safety staff turn to lawmakers to rein in frontier AI",
-      "summary_en": "Former safety employees at both firms are pushing for legislation to slow frontier AI development, citing competitive pressure inside the labs undermining safety work.",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch"
+      "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน",
+      "summary_th": "รายงานระบุว่า OpenAI มองการ IPO ช่วงต้นปี 2027 ต่อจากที่คู่แข่งอย่าง Anthropic เข้าตลาดแล้ว",
+      "title_en": "OpenAI reportedly eyes an early-2027 IPO after rival Anthropic's public debut",
+      "summary_en": "Reports say OpenAI is looking at an IPO in early 2027, following rival Anthropic's public listing.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
+      "source": "China Labour Bulletin"
     },
     {
-      "title_th": "OpenAI รายงานว่ารายได้ชะลอตัว พลาดเป้าส่วนใหญ่ในเดือนพฤศจิกายน",
-      "summary_th": "มีรายงานว่า OpenAI ทำรายได้ไม่ถึงเป้าหมายส่วนใหญ่ของเดือนพฤศจิกายน",
-      "title_en": "OpenAI reportedly sees major revenue slowdown",
-      "summary_en": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch"
+      "title_th": "Nvidia เปลี่ยนจากขายชิป AI มาเป็นให้เช่าชิป AI",
+      "summary_th": "รายงานระบุว่า Nvidia ปรับโมเดลธุรกิจจากการขายชิป AI เป็นการให้เช่าชิปแทน",
+      "title_en": "Nvidia shifts from selling AI chips to renting them out",
+      "summary_en": "Reports say Nvidia is changing its business model from selling AI chips to leasing them.",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OdFBoekhGbG5WVGR6bWFZdVVWMGJ0Y2ZUc043eFBKY3YzNTFRQWozb0FaY2dGS0JVNEwweGRURnVWQ3k5TUZsVEttYUdKeThaVGJLSjlJYlhreFk2VkFCTjdkcXNVRW5IT1hmSkZhV0otV0NFTjZn?oc=5",
+      "source": "Vietnam.vn"
     },
     {
-      "title_th": "ตัวเลขการใช้น้ำและไฟฟ้าที่ OpenAI เปิดเผยถูกวิจารณ์ว่ายังไม่สะท้อนผลกระทบจริงของดาต้าเซ็นเตอร์",
-      "summary_th": "OpenAI เผยแพร่รายงานเทคนิคและบล็อกเรื่องผลกระทบต่อสิ่งแวดล้อม แต่ The Verge ชี้ว่าใช้หน่วยเปรียบเทียบอย่างเมล็ดงาและเวลาดูทีวี แทนผลกระทบที่ชุมชนรับจริง",
-      "title_en": "OpenAI's new water and power figures criticized as missing the bigger picture",
-      "summary_en": "OpenAI published a technical report and blog post on its environmental impact, but The Verge says it uses comparisons like sesame seeds and TV time rather than the toll on communities.",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge"
+      "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ที่เข้าใจโครงสร้างไฟล์ Canva ดีขึ้น",
+      "summary_th": "Blognone รายงานว่า Cora เป็นผู้ช่วย AI รุ่นใหม่ของ Canva ที่เข้าใจโครงสร้างไฟล์งานใน Canva ได้ดีกว่าเดิม",
+      "title_en": "Canva launches Cora, a new AI assistant that better understands Canva file structure",
+      "summary_en": "Blognone reports Cora is Canva's new AI assistant, with a better grasp of how Canva files are structured.",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
+      "source": "Blognone"
     },
     {
-      "title_th": "ทรัมป์ลงนามบันทึกข้อตกลงเสริมความมั่นคงไซเบอร์ด้วย AI",
-      "summary_th": "ประธานาธิบดีทรัมป์ลงนามบันทึกข้อตกลงเพื่อเสริมความมั่นคงไซเบอร์โดยใช้ปัญญาประดิษฐ์ ตามรายงานของ SC Media",
-      "title_en": "Trump signs memorandum to bolster cybersecurity with AI",
-      "summary_en": "President Trump signed a memorandum to strengthen cybersecurity using artificial intelligence, SC Media reports.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
-      "source": "SC Media"
+      "title_th": "สภาพัฒน์เตือนความเสี่ยงเศรษฐกิจไทยปี 2570 ทั้งหนี้กลุ่มเทคและฟองสบู่ AI",
+      "summary_th": "เลขาธิการสภาพัฒน์คาดเศรษฐกิจไทยปี 2570 โต 2.0–3.0% และเตือนปัจจัยเสี่ยงจากหนี้กลุ่มเทค ฟองสบู่ AI และภูมิรัฐศาสตร์",
+      "title_en": "NESDC flags 2027 risks for Thailand's economy, including tech debt and an AI bubble",
+      "summary_en": "The NESDC secretary-general expects Thai growth of 2.0–3.0% in 2027 and warns of risks from tech-sector debt, an AI bubble and geopolitics.",
+      "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxOaHRSeVBEcVBhZ1duMmRsTlRoRTNjNDlVY3RVN0ZlT0JVRGFubkRmNDM1ZXhqYUhyMDcxYW56cFpiZEUxR25yRnpqUnV2WUNGSTBldktpdU9NSTNSVmtHaG5pNmFybF80aFBVTi1MRVh2dE1Cb3JldmcwOXl3enFsYXp1QkhqYlU1dDNSVlgzZE1pdFBsUUNNRTgzMGdpa21LMllnZlpJbXBqNTVscm45dDFjUWQxcjFYV0ZsWkpfWmVQTjlvT3U3T3pUWDhHQ2k1emwyaWhmN01mUlVsdVMtVkVqeGYwUmNjT1habkszRjB6dFpBekgxalNnbkU5LU5MaTR0UU5YTnh2OVdUcVZ3ZDRfamkwVzVxYk5ZMzN5WlMxeU5mQWo5MVJTRlRwRzJBdnRJb0hMUmkxa2tDSU12dWRIR2dhMG1WUGRHVGlWSHZLb0ZXM1BUUjFJM0dMVDl3TVpncDV2TWw4dFB0dkVsaDRQY3ZoSWJaMXN4bHNvYXVPb3RsZXQ1YXExLTF5c01wbjZ6bmgwNE1nQW1pb2IyT1dfRC1CalNINk5UNy1GZWd3TFlQTzVqdXRObV9oNGJrSDJ1cUIzNVRWelBkV3BfamVIbzRBalh0UXJBVmdRSUpUbUZYRzZKOUM5NTEyZVR3a1Q5SDJXeVVqQmNpWHhlWE4yRDBONWhhUFRENjRjMllmWVNXREZraGpjc0ZSVDJNcGZ5d0ZNUFhyMTk3aWtaVnpDZjNvVFQ2dDdwbDhrZ0ktaU84VnFuMEpFaEFDTURtQTlsajVrc1dvSkptS0ZiaGUxUFp5cEg3aEhDZGRja05xNGNPaHpHUmh3MHIwRzNmTnVQMTJoTXNWRC14Nkg5STNFcVc1eC1ENm5YVFdZOEstWlEtV1o4Yl9Ld2dPT3EzdTlQejhQWlRPOEVydldoSDhfWW9Ic0tBb2tXUVVwSWs3M3IwZDh1WUIzcWdfUURFU2tSNFpzWl82cC1mTDAwZGVVMm9TNlpWd0R1RUJRMjFrZEFyTXpIRWh3c2szVGw1aWpwT1RoSDN3RDBnWTVXZENGbm9ibG1tMENCdmR0SDVXOVVKdXg2bzJmUTkxcTNuSTJsbWJRQmJXM3I4bDRLS29YVVpuVHJiMFl6NFY5QWxMOWtaOEphMFFWQUg4ZjBtUjR6QUZSLXpQbW4wWHBNajdQeGFSLWQ5WTBJal9LZGRmdUl0NGllNE9vb3RETVFjNHh4X0J6Y3RrSVcwa0xKNTBXekJ4WkdRX1B1Q0swdzQ0LU5DbzV3?oc=5",
+      "source": "Facebook"
     }
   ]
 }
