@@ -1,13 +1,31 @@
 {
- "generated": "2026-12-14T01:59:25+07:00",
+ "generated": "2026-12-14T06:41:36+07:00",
  "articles": [
   {
-   "title": "When will China’s new 19-seat electric plane enter service?",
-   "source": "The Tanzania Times",
+   "title": "US-China tech war expands to humanoid robots as Chinese companies dominate global market",
+   "source": "RNZ",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZmlEWDR5a0JvUzRPbWxubnQxcDRiR09nRjdIVW5qOXNfbVQ2dWtIN1VEa2hOTWRXR1pQZ2s3ZDJzRU9fQUdUc0M0V2VYeDNZbUJwS0pmMlg5ZUYyemZvTkF6c2F3c19RaTRnVU9tMl9jSThBa0hkb2VqbE9ucHFLZFVEMU1TdE9sWjRHOQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWQ1UmVnY1RhX2NJOXMwM3N2eFcyMVM5R2hWNUZrRjNMZ3VYemNZbFluZUF1ZHlRSkFQSUlkODlyajRlY2dFN011OHBKelVFMnRVNUtjN1FnY1NNLVZIUy1seVJUQVo2ZDV5Tl9sZGVsbW5qLVZ0RS01Rnc2RGpZdTE2QVRjWDNoanphODhhblNNenZDMFd3d05TdERfeTZxSXpjREFnUklkcXQ0MnBRaHNRdlRsQ2lVOUJHcUZZa2RsZDlXUUJsZEhTVkhINVY3UXRXekp3?oc=5",
    "coverage": 1,
-   "published": "2026-12-13T11:39:01+00:00",
+   "published": "2026-12-13T22:45:09+00:00",
+   "china": true
+  },
+  {
+   "title": "WATCH VIDEO: What Happens When An Electric Car Faces An Emergency? China Tests EVs With Ejectable Batteries",
+   "source": "The Sunday Guardian",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY0hOT2hFd1FRWWV5X3B0Ymg4aENmN2FWVUJtVzVJcHJlU0lVQXd4ZExPRzJ5c2hJeFZUQ21hOVFBOXJxalQ5NnNOb1JEbmlSZjd3d3ppdFFsTjlkd1dablFPV2NET2FEV1FMMGpFNkI0ZjNfVGJpbXdSQmJvV2EweGRLWEc4UWVzX0J0RlhsNEoyZmtPU21EeVZhZHJ0LV9OcWJtSUkyY0RocFZ2Z3JJdENHR19HQlhHX1VHNWpvUExkV2lWNnZiVDJJRWM4X2tzYnE3eUUtTEs4dE94WVZjaGxOMmN6YlVxWWtqd3JB?oc=5",
+   "coverage": 1,
+   "published": "2026-12-13T20:26:38+00:00",
+   "china": true
+  },
+  {
+   "title": "A 92Wh Battery and a 15.6-Hour Claim Headline a China-First Laptop Launch",
+   "source": "The Gadgeteer",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WTnpCVHdoNUgwa0tLV2RGam5HUHlBWm95WlgxN0J2WGU1a3p4cHc0cF9nbUltaXpaMEpvRjNKVGQ5ZlBBaWJzTUpRQ0JSOXB6bG5nYUx6S0szdElNaHBXUlhCRTAwNXE1c0poczBR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-13T19:00:00+00:00",
    "china": true
   },
   {
@@ -56,21 +74,48 @@
    "china": true
   },
   {
-   "title": "This American Battery Could Break China’s Grip On The EV Supply Chain",
-   "source": "InsideEVs",
+   "title": "Anthropic survey: Claude users, AI safety and dependence",
+   "source": "KarloBag.eu",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QR0QxdEpVUW5DdjBsLXQtT01jQWNNZWt2cF92eHR0cktWSGROOTVQU1VNNzRwY1M2cVhlWl9uM0tFR01COTdsRk5zbWJLSUVOZDdHWmphelJEM09pbDRmYWFGbTlOT1NPbVdOTFhscjV0Zk1lTDRxamNNeVU0dw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T02:46:27+00:00",
-   "china": true
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3U3bU5xTktqRldXSEw0XzgtWmM2UW9CTWVrb25BUFFsZ1hva09EOHM0dlJMVm9NaXVWMjJnNlRFVUdTT0xBeTVPQ1dJbUJBdjlPNUFTUTE3ZlhnSjBCUEQ1aVFKaVRfUFFpSzJuNXctVlJzcXRQVGxxN2dKbGV5RkVhNC1xQmc0dW54QzRmTnphWkQ3ejZUSzNCZmJkQnp3MV9kZVFHRmlFU2NHVjNYV0hmdU1YS0EtbjhOSGJn?oc=5",
+   "coverage": 2,
+   "published": "2026-12-13T20:07:11+00:00",
+   "china": false
+  },
+  {
+   "title": "Claude users’ biggest request is AI safety",
+   "source": "TechCrunch",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "coverage": 2,
+   "published": "2026-12-13T19:33:17+00:00",
+   "china": false
   },
   {
    "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
    "source": "Nasdaq",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXFKYnFrSFZZaEVmaS1tclNkaHRsbFBaUDhseWlqbHFVODFJYzRPTmxnREYzSmJKN0dOZ3pQeTg5V203U2pCTzZsbjZnaGJycUUwR2IzQ0txODdpOXRSRW1IcEllWmdURFV3YWNrV19MNzE5T2x2Z3JRaXZoNURPV2RfMnhtenVGMlBTODhnUnpiTmdkUjFQV2dEWHRsWW5PRmRvUVE4X2daNHF1Yi13?oc=5",
-   "coverage": 3,
+   "coverage": 2,
    "published": "2026-12-13T16:33:00+00:00",
+   "china": false
+  },
+  {
+   "title": "French Air Force Tests First Onboard Artificial Intelligence Flight on Mirage 2000D",
+   "source": "Aviation News.eu",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbndNWE1sdFlQY0JDVTJyVUE4a29EakE4UHYzWEx4eXE3VmtNTVJoWWJWRjJVTlE2dE5ncFl3WHRFb1RvenpxSFZsTDlsTGdIcnE0TFdpRXNoV21uU016Y3otN2RhbjlYM2drQjk5d3Fva0UxTjA4aFoyWXNCUWZsajRMQkFLT01iTjRUcVQ3cFJIZ0JwWExGNFYzT2h2emwxbV9kdnVWV2JPS3VEU1UzQ0tzUzBNNTVUOWs3RzB3?oc=5",
+   "coverage": 2,
+   "published": "2026-12-13T13:30:34+00:00",
+   "china": false
+  },
+  {
+   "title": "Artificial intelligence in Mirage 2000D: Thales flight AI",
+   "source": "KarloBag.eu",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWFyM2ltX2k0dS16ZkRkRHV0QU5nN2txcDhpOG1oSlZRbGpZZGpiQnZpSzV6V29vQzFvMDk2Ql9JVkdQdmVxeVlDZE1HekdVb2ZsZmxMY0dZRk5pSUFUaC1tOWU1VDV0WGR3bGhJRzN0UmZ4Zm9hUm5VOEVoRDBETFBuRzZ2TGRqaXBQNHRycTBHOWdWbzJVcXVMT0I3WFpUU243a0JGajlzMmRjQkV0eExxX2xwWEdoaEIyMEdR?oc=5",
+   "coverage": 2,
+   "published": "2026-12-13T10:28:14+00:00",
    "china": false
   },
   {
@@ -78,35 +123,62 @@
    "source": "Yahoo Finance",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
-   "coverage": 3,
+   "coverage": 2,
    "published": "2026-12-13T07:47:00+00:00",
    "china": false
   },
   {
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-   "source": "The Motley Fool",
+   "title": "Global Markets Face Turbulence as Artificial Intelligence Trade Cracks",
+   "source": "Sharecafe",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5",
-   "coverage": 3,
-   "published": "2026-12-12T21:15:46+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTTdKMWpCQWROZUR5WVgtOG1CelZreGU0RU5vZGdSbU1XWUFILVdsV25PN09XUlNIcE5ZZjE5VEdWV0d5NDdZM3hfcV84Y3VzOGJfbDdYQjZ1VjFWVndSa3RXUFNEVlhpZ0piUVByb29aa1dWS2F4Y1hWRmc2dWlpREVHc0xtUjZoS0o0Z194cDdURFRMdnpmcXNYMkFpcEpIZnVmWGpoVEFvT2JEdUJSUQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-13T23:30:41+00:00",
    "china": false
   },
   {
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "title": "Geneva Dialogues on Artificial Intelligence and the Environment",
+   "source": "Geneva Environment Network",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWHMzRWlaNHBGaGxSbHdiU3FxaVBRZkNLc2ZjLVNONW53aWNqNzhSSFE0VDJQcUN0X25mOG9paE9rOUFVUlNkcjA1ZWkwbjRzYnVic0wyN0ROZE92eHgtUm56aTRrc1pzcUl2Z2hEc1FINEY5SU5mZENoclhYelFHZ1AtZnNQT2h2VTBOQlFBb3B1T1hacVZ1Vm1CWWFwRERJcHA0RFQ3S3hCYUxaX0x5SGVvNWMzdlpLSDZVSGJoNno?oc=5",
+   "coverage": 1,
+   "published": "2026-12-13T22:41:47+00:00",
+   "china": false
+  },
+  {
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
    "source": "TechCrunch",
-   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "coverage": 2,
-   "published": "2026-12-13T15:00:00+00:00",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "coverage": 1,
+   "published": "2026-12-13T21:51:05+00:00",
    "china": false
   },
   {
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "source": "The Verge",
-   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "coverage": 2,
-   "published": "2026-12-12T19:13:02+00:00",
+   "title": "Booze tax | EDITORIAL CARTOON",
+   "source": "Baltimore Sun",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoN0Qtb1lvNGo0VmZOd205Y0hwRHk1dFR3TmZ2ZlRNX0RFSjZzSU5ta1NzZENDd20xLXRLWU9KN3JCWXVpTWdYOTZuQ0NBdEd3YXc3eGNvd09keTJlcDdXRF8tRGVPenJDRDg1dkhvWGF1ZnJDOUVuNw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-13T20:16:16+00:00",
+   "china": false
+  },
+  {
+   "title": "เคทีซีเปิดเกมรุกปี 2570 ชูธง 'Leap Forward' ต่อยอดรากฐานเทคโนโลยี-AI",
+   "source": "springnews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42V2FQREFoQTdzXzVRc2tESm8xODludERrZFRmRU1ybmFoWkMtWDhWSEFza2ZZb0FiYk42SUw2OVpaNnpqaGhuM1ZmZWhWc0RyLTFjWEdCTFFiQWs2SXpN?oc=5",
+   "coverage": 1,
+   "published": "2026-12-13T19:26:35+00:00",
+   "china": false
+  },
+  {
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "source": "Hacker News",
+   "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 294 # Comments: 217",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "coverage": 1,
+   "published": "2026-12-13T19:06:06+00:00",
    "china": false
   },
   {
@@ -245,6 +317,33 @@
    "china": false
   },
   {
+   "title": "ไชยชนก โต้ล้มโครงการเดิม ดึงเงินทำ TH-AI Passport สวนข้อหา ‘พรากอนาคต’ ลั่นไม่หลอกเยาวชนติดคุกแทน",
+   "source": "thestandard.co",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94YzEwcWZyWW1wRDE3SGVJbWdhSENkMW9XVFlpbG5NdWgwTFZfRmdxTm9ONG1JclhwZ2pMSU9mUEczbjBKdEVvUUFvNHY3STdEbE56RE1uWUt5a0dmbVZqOEJkOGpQUllXSm5hdjVNeE5mQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-13T15:10:31+00:00",
+   "china": false
+  },
+  {
+   "title": "AI4SDF 2026 เชื่อมโยงงานวิจัยด้านปัญญาประดิษฐ์เข้ากับการพัฒนาอย่างยั่งยืน",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR1hXbE9zdkM2UnliX3pOenV6MDhvQk9JNUdsUWV1OGJIcnVxVDlaYXFvZkl4TXVMejdSSG1HUEl5U1otdXFlQ29Bd0lGTjJyNUxOanNuVkJRaDh5RlhGUFB4R0J1YlVmeW5jTFA3cERNMHQ3WWhoTWJTelVQTDdKOTRQeDdHbWtDWWYw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-13T15:00:47+00:00",
+   "china": false
+  },
+  {
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "source": "TechCrunch",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "coverage": 1,
+   "published": "2026-12-13T15:00:00+00:00",
+   "china": false
+  },
+  {
    "title": "Artificial intelligence is changing the labour market – Why businesses are rehiring the employees they laid off",
    "source": "Ink.com",
    "summary": "",
@@ -260,105 +359,6 @@
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
    "coverage": 1,
    "published": "2026-12-13T13:34:06+00:00",
-   "china": false
-  },
-  {
-   "title": "การประยุกต์ใช้ปัญญาประดิษฐ์ (AI) ในงานสร้างพรรค",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObzVFNl9yX2xMYlVMOWFlNFBmQkxEWGtOYS1pSndqeEg0SUY2eDVtOFdtTlpFM0t0RW5paUlVUlFlNGVzcmFFM2FpVzgtQ2dHdDJ4MEdNQ1UySDU2MXFqNk5lR1ZfUi1qUThoN2swQ3FmUlMyRGMzTlpMcXI4R3pLOTZ2b1N2T3k1TkJV?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T13:09:24+00:00",
-   "china": false
-  },
-  {
-   "title": "‘สภาพัฒน์’ เตือนปัจจัยเสี่ยงเศรษฐกิจปี 70 จับตาหนี้กลุ่มเทค-ฟองสบู่ AI-ภูมิรัฐศาสตร์ . นายดนุชา พิชยนันท์ เลขาธิการสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) หรือ สภาพัฒน์ เปิดเผยถึงแนวโน้มเศรษฐกิจไทยในปี 2570 ว่า คาดการณ์ว่าเศรษฐกิจจะยังขยายตัวได้ต่อเนื่องตามกรอบที่ประเมินไว้ที่ 2.0% ถึง 3.0%…",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxOaHRSeVBEcVBhZ1duMmRsTlRoRTNjNDlVY3RVN0ZlT0JVRGFubkRmNDM1ZXhqYUhyMDcxYW56cFpiZEUxR25yRnpqUnV2WUNGSTBldktpdU9NSTNSVmtHaG5pNmFybF80aFBVTi1MRVh2dE1Cb3JldmcwOXl3enFsYXp1QkhqYlU1dDNSVlgzZE1pdFBsUUNNRTgzMGdpa21LMllnZlpJbXBqNTVscm45dDFjUWQxcjFYV0ZsWkpfWmVQTjlvT3U3T3pUWDhHQ2k1emwyaWhmN01mUlVsdVMtVkVqeGYwUmNjT1habkszRjB6dFpBekgxalNnbkU5LU5MaTR0UU5YTnh2OVdUcVZ3ZDRfamkwVzVxYk5ZMzN5WlMxeU5mQWo5MVJTRlRwRzJBdnRJb0hMUmkxa2tDSU12dWRIR2dhMG1WUGRHVGlWSHZLb0ZXM1BUUjFJM0dMVDl3TVpncDV2TWw4dFB0dkVsaDRQY3ZoSWJaMXN4bHNvYXVPb3RsZXQ1YXExLTF5c01wbjZ6bmgwNE1nQW1pb2IyT1dfRC1CalNINk5UNy1GZWd3TFlQTzVqdXRObV9oNGJrSDJ1cUIzNVRWelBkV3BfamVIbzRBalh0UXJBVmdRSUpUbUZYRzZKOUM5NTEyZVR3a1Q5SDJXeVVqQmNpWHhlWE4yRDBONWhhUFRENjRjMllmWVNXREZraGpjc0ZSVDJNcGZ5d0ZNUFhyMTk3aWtaVnpDZjNvVFQ2dDdwbDhrZ0ktaU84VnFuMEpFaEFDTURtQTlsajVrc1dvSkptS0ZiaGUxUFp5cEg3aEhDZGRja05xNGNPaHpHUmh3MHIwRzNmTnVQMTJoTXNWRC14Nkg5STNFcVc1eC1ENm5YVFdZOEstWlEtV1o4Yl9Ld2dPT3EzdTlQejhQWlRPOEVydldoSDhfWW9Ic0tBb2tXUVVwSWs3M3IwZDh1WUIzcWdfUURFU2tSNFpzWl82cC1mTDAwZGVVMm9TNlpWd0R1RUJRMjFrZEFyTXpIRWh3c2szVGw1aWpwT1RoSDN3RDBnWTVXZENGbm9ibG1tMENCdmR0SDVXOVVKdXg2bzJmUTkxcTNuSTJsbWJRQmJXM3I4bDRLS29YVVpuVHJiMFl6NFY5QWxMOWtaOEphMFFWQUg4ZjBtUjR6QUZSLXpQbW4wWHBNajdQeGFSLWQ5WTBJal9LZGRmdUl0NGllNE9vb3RETVFjNHh4X0J6Y3RrSVcwa0xKNTBXekJ4WkdRX1B1Q0swdzQ0LU5DbzV3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T13:03:02+00:00",
-   "china": false
-  },
-  {
-   "title": "BEL and AI: Centres, Policy and Partners",
-   "source": "Envanter Medya",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGFfNXBjN0IzamRBSl96ZHZTeklpRVc1QVdzZVlHMXNkV3pvQ2JrX1pfSXZVMDNXSDEtdXptUUtnSTRNbWJzbE52TTFEQVZNU0hzREFuR1NRRlJ5MkwtdnoyVVpEelFxdHBPck00Y3BiMURQbTY1bml3d3FVbTFlcHJmYw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T12:52:00+00:00",
-   "china": false
-  },
-  {
-   "title": "เคทีซีเผย 77% ของผู้ใช้จ่ายหมวดหนังสือเป็นวัยทำงาน ชี้ยิ่ง AI เก่ง คนยิ่งต้องอ่าน!",
-   "source": "Sanook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Qamd1Z2J4RTdQZy10RFUtX0xBZjF4V09GN3ZZczhuS25CV29yQ1RDblpOVEpKeUpKNWViYm92OVp6NDdmS2NSMF94Qmw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T12:50:00+00:00",
-   "china": false
-  },
-  {
-   "title": "Arnold Gordon-Bray: Who’s afraid of artificial intelligence?",
-   "source": "Rocky Mount Telegram",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR2RCUzJPMktQb1R0M3RLWW9XMGZsc20xUVA4UG9GQ1luUEljNng2T3RVaDV2SVBiSGdmcU5WVzMyOHgxVmpYeGhYSzhPb2liMzZCNVAta3lxNlJfWVpRUkJYS1lwbWgzT0dLYmZPVVNJYXlMRGU2OW5SME9maEVXYm9zX0Jmbm9wT3c3QXptLWFFenVPazlBMzZkVGtQelkzZ3NUTFZXRDFZQlp6NHl2MnFGV256MzJVdFJBV2dyVk9BTGZWeGViaFlSOFQ3ZjYycTBGdVV5dWJFRjlNTWMtejFOTl8wTUlSUlpKV29FM1RnZDN4QmtleG8zN2RhVTFXVWc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T12:45:00+00:00",
-   "china": false
-  },
-  {
-   "title": "‘ไทม์’ ยก ‘ดาริโอ อาโมเดอี’ ซีอีโอแอนโทรปิก ‘บุคคลแห่งปี 2569’ ชี้ผู้นำกำหนดอนาคตโลก AI | The Bangkok Insight",
-   "source": "LINE TODAY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12YlhUWnJ4eXR0dkpRY0E1UFJxS29xMXY1cUlueGtEa2NYeHNLbUpqdkwxMzVCSXpfbUE5TklZVFQ2YjdEa2dPdmJxN1B1bXFMUnlDdk5n?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T12:32:59+00:00",
-   "china": false
-  },
-  {
-   "title": "มีการคาดการณ์ว่าปัญญาประดิษฐ์จะก้าวล้ำความสามารถของมนุษย์ภายในสองปี",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWV0paYVVlZUQ0Umg2emVKdDhzRDNiTmFFYklwc3d1OWQ4RGNzcXVZSERMT25YVnM4MnR5YkdoX3NlQW1oVnBXTHg3ZGFIZG5mbGVwdTdMVlFhMXpSbnZBbGRUY3hsUlFVUlBhV3d6RkdBRHIxZnd0QVoyTnY?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T12:17:29+00:00",
-   "china": false
-  },
-  {
-   "title": "'AI-generated content are not books': Over 170 writers warn of threats to creation and knowledge",
-   "source": "Le Monde.fr",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYkJMOFNYTnVQSjJMT1VaWnNpT2REdTVLVmM2aVNLZDZFdVRFS09rRU1pMVhYbFFua2VlS1RPSmVzTlpJZjBZQ0J0UlVpX29tOTF1N3JOMl9OUDQ5bENMTFNsbHBkZVp6b3NtWHpPLWs1WWdET3gtVU5LX0U1V0k5el9wYi1keFNTZDhTeUVTeURSNF9VR1FFYVRvR1V3NmZkQ2d0OURmc21jWVE3c3F2R0ZHbS1oSzV0TnhwYUljSzRNcHFHdnZPYVF0NUFwSXgyVWRoZTVDYUw5UzBFMUN3SXhoalMyRlJEUGdBclg2MG9wU05n?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T12:01:31+00:00",
-   "china": false
-  },
-  {
-   "title": "Nvidia เปลี่ยนจากการขายชิป AI มาเป็นการให้เช่าชิป AI แทน",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OdFBoekhGbG5WVGR6bWFZdVVWMGJ0Y2ZUc043eFBKY3YzNTFRQWozb0FaY2dGS0JVNEwweGRURnVWQ3k5TUZsVEttYUdKeThaVGJLSjlJYlhreFk2VkFCTjdkcXNVRW5IT1hmSkZhV0otV0NFTjZn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T12:01:19+00:00",
-   "china": false
-  },
-  {
-   "title": "Learn, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
-   "source": "Business Standard",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc3lYa09BOUROSjFJS2p6YmdVaWNqTmVGSjdTbThDWUFGZUtQaTZJaHVzaUVXVlJpWUlseUNHZ0lSOFNOZzRBdHEtbjFBbk1LLUZ1NVl0Wm11eFNWZlJ1TVpoa3BsdUE5bGwxbjEyX3hjZXVmSFMtb3g4MTFvNUJUT2FWNmFGQ3BuQlpzRGxXWXBlVzlkWFRQSFFDUVJpdmx3ZS1mZHdXRnNhOEFJcjFIWXUzbVVNYmJCQk84M1BIandsbUhpNWNfT3JWcl9fU0ZhN2VDbG9pdEtja0RjZzV4N0pvZlotaU82ZWtYcFRlY3TSAfYBQVVfeXFMTXJTei1DRUhRYmtKLTRRaHdkcTU4MDFYalFSb1RqQ1IwQVJqU2dsZ0pkMWZ5eW1Gek0wQm96REk5NGVIX25nMjM1VFlsRVIwSEJ6eFpaNzhZSHMwM2NHVDhjTkRWX1NqTENucnBHd2IwMlBVNFhwaWp1aFFQUDZGNVA5OXVBbGI1WkhaSWNaS3FpN0RSQWdKTzZadTBFYncydWplTG9PZU55d1plZ283dFpBeHZmOXlGYi1fa2UwTHFONlBxUGcwS0NmOGhRM19jTno5OXh1czFjUmJtcWg4MEhYdnNWd3Q3TjdJOWR2QkE4X0pIS2ZR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-13T11:31:17+00:00",
-   "china": false
-  },
-  {
-   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-   "source": "Wired",
-   "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-   "coverage": 1,
-   "published": "2026-12-13T11:30:00+00:00",
    "china": false
   }
  ],
