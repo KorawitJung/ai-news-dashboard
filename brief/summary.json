@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-13T21:08:49+07:00",
+  "generated": "2026-12-14T06:42:05+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แก้แสง แยกเลเยอร์ และแก้ข้อความในภาพได้",
-      "summary_th": "Wired ทดลองใช้แล้วระบุว่าเครื่องมือแก้ภาพด้วย AI แม่นยำขึ้น แต่ก็ทำให้ภาพสังเคราะห์ถูกนำไปอ้างเป็นของจริงได้ง่ายขึ้น",
-      "title_en": "Google's Nano Banana 3 image model edits lighting, layers and text",
-      "summary_en": "Wired's hands-on says the model edits more precisely, which also makes it easier to pass synthetic edits off as real.",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "Wired"
+      "title_th": "ผู้ใช้ Claude ขอให้ Anthropic เน้นความปลอดภัยของ AI มากที่สุด",
+      "summary_th": "Anthropic สำรวจความเห็นผู้ใช้ Claude และ Claude Code 490,074 คนว่า AI ส่งผลต่อชีวิตอย่างไรและอยากให้บริษัททำอะไร โดยคำขอที่พบมากที่สุดคือเรื่องความปลอดภัยของ AI",
+      "title_en": "Claude users' top request is AI safety",
+      "summary_en": "Anthropic surveyed 490,074 Claude and Claude Code users on how AI has affected their lives and what they want from the company; AI safety was the most common request.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch"
     },
     {
-      "title_th": "รายงานระบุ OpenAI พิจารณาเข้าตลาดหลักทรัพย์ต้นปี 2027 หลัง Anthropic เข้าจดทะเบียนก่อน",
-      "summary_th": "รายงานระบุว่า OpenAI มองการ IPO ช่วงต้นปี 2027 ต่อจากที่คู่แข่งอย่าง Anthropic เข้าตลาดแล้ว",
-      "title_en": "OpenAI reportedly eyes an early-2027 IPO after rival Anthropic's public debut",
-      "summary_en": "Reports say OpenAI is looking at an IPO in early 2027, following rival Anthropic's public listing.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
-      "source": "China Labour Bulletin"
+      "title_th": "สถาบัน Shanghai Innovation Institute เปิดซอร์สโมเดล ETA0-27B ควบคุมแขนหุ่นยนต์",
+      "summary_th": "สถาบันในจีนเปิดซอร์สโมเดล embodied agent ที่สั่งงานแขนหุ่นยนต์ผ่านห้าขั้นพื้นฐาน ในวงรอบสังเกต คิด ลงมือ และตรวจสอบ",
+      "title_en": "Shanghai Innovation Institute open-sources ETA0-27B embodied agent model for robot control",
+      "summary_en": "The Chinese institute open-sourced an embodied agent model that controls robot arms through five primitives in an observe, think, act and verify loop.",
+      "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model",
+      "source": "Pandaily"
     },
     {
-      "title_th": "Nvidia เปลี่ยนจากขายชิป AI มาเป็นให้เช่าชิป AI",
-      "summary_th": "รายงานระบุว่า Nvidia ปรับโมเดลธุรกิจจากการขายชิป AI เป็นการให้เช่าชิปแทน",
-      "title_en": "Nvidia shifts from selling AI chips to renting them out",
-      "summary_en": "Reports say Nvidia is changing its business model from selling AI chips to leasing them.",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OdFBoekhGbG5WVGR6bWFZdVVWMGJ0Y2ZUc043eFBKY3YzNTFRQWozb0FaY2dGS0JVNEwweGRURnVWQ3k5TUZsVEttYUdKeThaVGJLSjlJYlhreFk2VkFCTjdkcXNVRW5IT1hmSkZhV0otV0NFTjZn?oc=5",
-      "source": "Vietnam.vn"
+      "title_th": "กองทัพอากาศฝรั่งเศสทดสอบ AI บนเครื่องบิน Mirage 2000D เป็นครั้งแรก",
+      "summary_th": "กองทัพอากาศฝรั่งเศสทดสอบการบินด้วย AI บนเครื่อง Mirage 2000D เป็นครั้งแรก โดยมี Thales ที่เกี่ยวข้องกับ AI ในการบินครั้งนี้",
+      "title_en": "French Air Force tests first onboard AI flight on Mirage 2000D",
+      "summary_en": "The French Air Force tested onboard artificial intelligence in flight on a Mirage 2000D for the first time; Thales is linked to the flight AI.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbndNWE1sdFlQY0JDVTJyVUE4a29EakE4UHYzWEx4eXE3VmtNTVJoWWJWRjJVTlE2dE5ncFl3WHRFb1RvenpxSFZsTDlsTGdIcnE0TFdpRXNoV21uU016Y3otN2RhbjlYM2drQjk5d3Fva0UxTjA4aFoyWXNCUWZsajRMQkFLT01iTjRUcVQ3cFJIZ0JwWExGNFYzT2h2emwxbV9kdnVWV2JPS3VEU1UzQ0tzUzBNNTVUOWs3RzB3?oc=5",
+      "source": "Aviation News.eu"
     },
     {
-      "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ที่เข้าใจโครงสร้างไฟล์ Canva ดีขึ้น",
-      "summary_th": "Blognone รายงานว่า Cora เป็นผู้ช่วย AI รุ่นใหม่ของ Canva ที่เข้าใจโครงสร้างไฟล์งานใน Canva ได้ดีกว่าเดิม",
-      "title_en": "Canva launches Cora, a new AI assistant that better understands Canva file structure",
-      "summary_en": "Blognone reports Cora is Canva's new AI assistant, with a better grasp of how Canva files are structured.",
+      "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่",
+      "summary_th": "Canva เปิดตัวผู้ช่วย AI ชื่อ Cora ซึ่งเข้าใจโครงสร้างไฟล์ Canva ได้ดีกว่าเดิม",
+      "title_en": "Canva launches Cora, a new AI assistant",
+      "summary_en": "Canva launched Cora, an AI assistant that understands the structure of Canva files better than before.",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
       "source": "Blognone"
     },
     {
-      "title_th": "สภาพัฒน์เตือนความเสี่ยงเศรษฐกิจไทยปี 2570 ทั้งหนี้กลุ่มเทคและฟองสบู่ AI",
-      "summary_th": "เลขาธิการสภาพัฒน์คาดเศรษฐกิจไทยปี 2570 โต 2.0–3.0% และเตือนปัจจัยเสี่ยงจากหนี้กลุ่มเทค ฟองสบู่ AI และภูมิรัฐศาสตร์",
-      "title_en": "NESDC flags 2027 risks for Thailand's economy, including tech debt and an AI bubble",
-      "summary_en": "The NESDC secretary-general expects Thai growth of 2.0–3.0% in 2027 and warns of risks from tech-sector debt, an AI bubble and geopolitics.",
-      "url": "https://news.google.com/rss/articles/CBMixwdBVV95cUxOaHRSeVBEcVBhZ1duMmRsTlRoRTNjNDlVY3RVN0ZlT0JVRGFubkRmNDM1ZXhqYUhyMDcxYW56cFpiZEUxR25yRnpqUnV2WUNGSTBldktpdU9NSTNSVmtHaG5pNmFybF80aFBVTi1MRVh2dE1Cb3JldmcwOXl3enFsYXp1QkhqYlU1dDNSVlgzZE1pdFBsUUNNRTgzMGdpa21LMllnZlpJbXBqNTVscm45dDFjUWQxcjFYV0ZsWkpfWmVQTjlvT3U3T3pUWDhHQ2k1emwyaWhmN01mUlVsdVMtVkVqeGYwUmNjT1habkszRjB6dFpBekgxalNnbkU5LU5MaTR0UU5YTnh2OVdUcVZ3ZDRfamkwVzVxYk5ZMzN5WlMxeU5mQWo5MVJTRlRwRzJBdnRJb0hMUmkxa2tDSU12dWRIR2dhMG1WUGRHVGlWSHZLb0ZXM1BUUjFJM0dMVDl3TVpncDV2TWw4dFB0dkVsaDRQY3ZoSWJaMXN4bHNvYXVPb3RsZXQ1YXExLTF5c01wbjZ6bmgwNE1nQW1pb2IyT1dfRC1CalNINk5UNy1GZWd3TFlQTzVqdXRObV9oNGJrSDJ1cUIzNVRWelBkV3BfamVIbzRBalh0UXJBVmdRSUpUbUZYRzZKOUM5NTEyZVR3a1Q5SDJXeVVqQmNpWHhlWE4yRDBONWhhUFRENjRjMllmWVNXREZraGpjc0ZSVDJNcGZ5d0ZNUFhyMTk3aWtaVnpDZjNvVFQ2dDdwbDhrZ0ktaU84VnFuMEpFaEFDTURtQTlsajVrc1dvSkptS0ZiaGUxUFp5cEg3aEhDZGRja05xNGNPaHpHUmh3MHIwRzNmTnVQMTJoTXNWRC14Nkg5STNFcVc1eC1ENm5YVFdZOEstWlEtV1o4Yl9Ld2dPT3EzdTlQejhQWlRPOEVydldoSDhfWW9Ic0tBb2tXUVVwSWs3M3IwZDh1WUIzcWdfUURFU2tSNFpzWl82cC1mTDAwZGVVMm9TNlpWd0R1RUJRMjFrZEFyTXpIRWh3c2szVGw1aWpwT1RoSDN3RDBnWTVXZENGbm9ibG1tMENCdmR0SDVXOVVKdXg2bzJmUTkxcTNuSTJsbWJRQmJXM3I4bDRLS29YVVpuVHJiMFl6NFY5QWxMOWtaOEphMFFWQUg4ZjBtUjR6QUZSLXpQbW4wWHBNajdQeGFSLWQ5WTBJal9LZGRmdUl0NGllNE9vb3RETVFjNHh4X0J6Y3RrSVcwa0xKNTBXekJ4WkdRX1B1Q0swdzQ0LU5DbzV3?oc=5",
-      "source": "Facebook"
+      "title_th": "งานวิจัยชี้ AI เขียนข้อความเทียบเท่าอินเทอร์เน็ตสาธารณะทุก 15 วัน",
+      "summary_th": "งานวิจัยจาก Sid.ai เปรียบเทียบปริมาณข้อความที่ LLM สร้างกับข้อความของมนุษย์ และระบุว่า AI เขียนข้อความเท่ากับอินเทอร์เน็ตสาธารณะทุก 15 วัน",
+      "title_en": "AI is writing the equivalent of the public internet every 15 days",
+      "summary_en": "Research from Sid.ai comparing LLM output with human text says AI writes the equivalent of the public internet every 15 days.",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News"
     }
   ]
 }
