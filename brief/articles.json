@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:44:07+07:00",
+ "generated": "2026-12-15T06:41:28+07:00",
  "articles": [
   {
    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -32,12 +32,12 @@
    "top": true
   },
   {
-   "title": "China warns GM over vehicle ban; Global Battery Materials CEO on China’s battery grip",
-   "source": "Automotive News",
+   "title": "Battery electric vehicles outsell petrol and diesel in China for first time over a 12-month period",
+   "source": "The Driven",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGt1ampjczhLdHl6eXQzRWxlY3RoOXNIeWduZEUybEVYdzRoUlAta2pFTmc1dTk3MWx3SFZfaUpqRWZGeGVOTmV3c1pBNFJYLUVDOC1seEhVT1RCZVNKYTh6NVJqNWh6WFRDaGQxeU91enpwNjRYVHUwYk04Qkp0aGs1QXhnQWxiZHB5SW9zajV5MklmNXYtZDBDN0xGY1JTUF9YSWwyZUtiQjdJXzdwcA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUzJrQTBPNFhjT21vWWctc19NS3VKdTlyMmpxRVRYM0JfT2h3THBnNndjQ3Y3OU91OHA1WjdoU1hGaWcya2YxNU1PY1dLZnp1VERGSUpMUWFjRUdGYlpXSmw2U2U1U1RNbGVTSGh0dnh3aVRiR0RxOUpSSld3XzZnbl9Tbjl5ak1YMFhkcXN5SVY1OERZY0xFblUtakd6anJxclI3MW5QdVBFZjgxeElvS2o5N3RiTEhfSEFoWEx3cXlnSDhLQjZoNXRPOA?oc=5",
    "coverage": 1,
-   "published": "2026-12-14T17:30:00+00:00",
+   "published": "2026-12-14T22:06:30+00:00",
    "china": true,
    "top": false
   },
@@ -252,6 +252,46 @@
    "top": false
   },
   {
+   "title": "Epic Games COO says generative AI could have made GTA 6 map in months",
+   "source": "Notebookcheck",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmQxTjVNYVl5QWZ0U0NlWEJCeFpKcWU2RDJEU0hWaTFJSVYycXhEeXZjNUlUSUgtMmh2UC1ZUU9tMzdNSDZQSDRIVGZuYTM1TWcyZ09zZ1hJbjV5aXZYY1hDRldSdzN6Uk9QNTZRSjJDVXVQaDVkeGlnYWhJSWVKV1FZS2NKeU9lMTFudUhGc0s5NjVhMnB4bUtIQ0RvZzlXWEo2alNPYm1UVzdDajI0aGVfMVU?oc=5",
+   "coverage": 1,
+   "published": "2026-12-14T22:47:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AEDC Opens Online Marketplace for AI Tools & Training",
+   "source": "ExecutiveGov",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZndDUk9QZERwaGNBM1lxZG5pMmQ4VHV0el9hYWVtRV95dVNycUh4c0gxYlV0NVJuY21keDljZTduRGsyd3NJZktaMm5rNE9LMi1ZSlR6dFMwUjRxRVN5VzlEV3FoWVpZTTVwUG1pY2tva2E2R216aUVfc2hJTzVzUklfVWRubm96ZnZXWWZR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-14T22:40:12+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "OpenAI เปิดตัว Skydive ผู้ช่วย AI สั่งให้ทำงานต่าง ๆ ในคอมพิวเตอร์ด้วยเสียง ตอบสนองรวดเร็วระดับเรียลไทม์",
+   "source": "Blognone",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mNWdSUElFNk5zclF2ejVTR1VkREZNUVR3dVl6c1o0b1ltWTJtUHNQaU41QVY4blQxZjdkRDlZX2k0SS1VTURnZmJqR3M?oc=5",
+   "coverage": 1,
+   "published": "2026-12-14T22:27:48+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "A Managers Playbook: Artificial intelligence — a helping hand for hiring",
+   "source": "Olean Times Herald",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUEN2OWpaWFpuamR0NXN0MjFMal9kU05SYUU0RDRmSW5HOWxtNEl0STluU3BPcnpoNkwzMzdEMjA1WjVjVlZvNC1fam5ZLUJ6UGNvelQydXdCbExxdGhaSHZ2clhGaU5oc1lJU2IydXJMbDJvVzBIY05rZnlMalF4c184U0pnTzZGd1d1SzN1a3g2cGNKOWRHQ1Qtc0NXT0NfdDRfUzBnN0dfQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-14T22:26:43+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
    "source": "TechCrunch",
    "summary": "Perplexity's pivot to enterprise AI is working.",
@@ -272,12 +312,32 @@
    "top": false
   },
   {
+   "title": "What Artificial Intelligence Can Teach Us About the Human Mind",
+   "source": "Carleton University",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUDJpZ3p4RHZic2dHbWxEU0ppOFpJR3p6YVZIYXRzOUtpS3FBWEt4V2ZTcXVFOHNEbHpOTnhSYVFuVGNXNWdRV2gwbTd4eGsyT2hGVXBYU2VmcS0tNHNod0k5aTY0a0ljY2FwZG8tc2d1MjE3bHNGSloyNFdKT2lHQkVhV1h0SnJCNENzbEpEcGJ1UHk3bUdOSkJn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-14T20:29:21+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Artificial Intelligence (AI) Across Public Health",
    "source": "Yale School of Public Health",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZV9XMGRJXy10SUhIbW1nY2ZEeFhKQUduc0JvOWc1M2kzRGgtSkVpTXQ2ZjZZenp6alliaHBFMllxZnd0b0M3MzM4NURTNUt6a0Zjc0dFZ0dfLTVDWHlyYVBJQTB1aG1XX2xVTDBObDdFaHQzZDdmbmRNMVptVmFlVU5idV83X2FaVUk0?oc=5",
    "coverage": 1,
    "published": "2026-12-14T20:12:20+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "วิธีที่ Roblox ใช้ AI เพื่อตรวจสอบการเปลี่ยนแปลงโค้ด 30,000 ครั้งต่อสัปดาห์",
+   "source": "Roblox",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNjhkamtCTEZjenMwdmNhTFNnNk5IdUNtYkVCd203M19sWWRBcUNjeXpXenl3Zng5a1p2cnpxUDFzUl9oaEd3QWpwdDJ2MXpGTzVLYm9vSXBEdDZHWHIydVFySFk2Ri1PR1A4cVZZMlhuWnhDMUY5aTNMZ1k1M0QtQVZ0dVViOGlhVWtxTnM2WnVLcTU0TWN4NFJ4MktDTVVf?oc=5",
+   "coverage": 1,
+   "published": "2026-12-14T20:07:38+00:00",
    "china": false,
    "top": false
   },
@@ -312,6 +372,16 @@
    "top": false
   },
   {
+   "title": "Star Wars: KOTOR Remake Won’t Use Generative AI",
+   "source": "PlayDayOne",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdk9ac1VZbkFobHhIVFpWUDNUNU5kODVpdFZFMlEwRF9yVUp3OUdSTE5ld3hKR3RYbXpqeVFCUF9nRFpYc3lyRW5rdDU2TmxvMGRzSVVONFpuNkZkSzZ4ZzRnaUJxYXVyU1B0WGE2YXlvOTk0ZnIta2VUOE1leXh3Rnplbw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-14T19:32:21+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "New York City Artificial Intelligence",
    "source": "Times Argus",
    "summary": "",
@@ -322,82 +392,12 @@
    "top": false
   },
   {
-   "title": "APTOPIX New York City Artificial Intelligence",
-   "source": "Rutland Herald",
+   "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
+   "source": "AP News",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2NLQ21qV01DdUNQeURXR3BaQS1BeUlWSjA1Y2pSVEN5MHNQOFZQTTR2RFZMNUF5OHFlbWk2NExxU0l6QVU0SnhFOEVMajhxdWRtR21xZlA0dkw4eFNVWlpick0xMFV5ejdSbHVUeU1YNm44UmxjSVRyNkVZRjN6WVdmOEpSamI5dHgzMHY3MXlndVEybGdWZUJxcUloOXBtTFFnNlhkZGdHMUVMaE11TlpHbTExejBfSm1YUVEwQl8xM2VydThWWEtWVk8tcFlq?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkRueHVPVTBmTlBmWEV5cl8yWlVNLW8xUXdPc3o3NFRDQjd5OTBXcC15dTNQWTZIb3NiNmhKSmlCTlFOSWQ0R01rOFZPZEliYnl3Y1ZUdThLMkRrZVVqY01FTDU0UTRiRXRXZkVQVlNXbGdKOTNoYmc3c3dFRXNjWUdrSVJRQkE?oc=5",
    "coverage": 1,
-   "published": "2026-12-14T19:09:57+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AIS เสริมโครงข่าย 5G ดึง AI ดูแล 24 ชม. รับปีใหม่ 2570 จัดงานใหญ่สยาม",
-   "source": "BiztalkNEWS",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSkY5aDM5Z0tSbDN1WkZCWmZFd2JqVzM2V2tBY0ZXMjlnQlVjY3o3N2RnVU5NVzUyaFB3dTFpZlljNXNjOGlVRTBZVmdmcnZEY0ZZUVpPckJCUGFZbmNzXzJPcXFUNmUzY3RlN0tuOTVZeTBGcEdXTkd2NFdySWF5c2Q0bktZRWFQRXpWeQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-14T18:51:58+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The Rapid Evolution of AI: How Artificial Intelligence Is Transforming Our World in 2026",
-   "source": "My County Link",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb21KdE1KbnJxd2ZmeVI0eVhBTGVvSmJkN1Q3a1J4VzR2VUNvQU1rVC12aGN2VF9iODlaTUQyRVBYM2I0bGY1WDEyNTNBWVdEQWs5dFNSNWxtbV9mOXBhZy1RRTF3bXFFOGlJQlFDNDVyclppZklBUnlLeWZmbFVsUDNUMTBxMU1meGFyVkpaVUxDbkpiQVo5T2pnbDF4V0ZHNnppamZHYjhOT01kb2pGM09lQQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-14T18:46:31+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "source": "The Verge",
-   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September,…",
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "coverage": 1,
-   "published": "2026-12-14T18:32:19+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Stubb warned the G20 of a possible artificial intelligence disaster within six months",
-   "source": "Українські Національні Новини (УНН)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0hCcWhsb0N4OFA2a2JxRktnYVczek5wLVpSRFJ3NEkwaTd2dzlSRVVuMkdxdkg4SlZKVGNSbm1Wb2RGY3IzSkNmVUdkSVFOOWc2UW9pNG9ZUTJWMGpsQ2RfSEtfc1hhRDRDY1pVZjVmc1g5b3M4Mmk1QmQ2WXpBdXdyX0RyNkl2VWJHYWVRSHVfcDQ4c2hGX9IBlwFBVV95cUxOV1M1eXhGNzVvOF9nczV1OE1JejlacnF1ejBKbjM5WTVRZUNab0hqTGZGZGhXdlNRYnFJd3VENFZWWkREREpsRDZuN21Pb2tGYzNhREptdUoyQWlVY0liWXYxeVNIWld4XzJ2VkE5Y3NZUk9Vd0lod3NuVDlhQ3dsaF85T0FWX2lOaGliWFBHT2lFTzJwU1VZ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-14T18:21:33+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The AI clone economy",
-   "source": "MIT Tech Review",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys),…",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "coverage": 1,
-   "published": "2026-12-14T18:07:49+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Meet Skydive",
-   "source": "OpenAI",
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "url": "https://openai.com/index/meet-skydive",
-   "coverage": 1,
-   "published": "2026-12-14T18:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "How artificial intelligence is impacting the holiday shopping season | 9NEWS Business Buzz",
-   "source": "9News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQ3lyVkRaanZHTzI3MVYyd2plQTZ5M05iTHJQREVFOWFwWnliZDlad19HR1p2RWxiX21qVXp2Q01WYTdJZFdoc2FPc3FMNU96aW1iMDNwUjE3QV84dVkyRHFRZFdlZzNUcWQ2TGprTDl5QjRSNkp2UjhrNnUyZG1xTDFPekE5NXRLeWtQN1FEdjZQd3dJaXpwMWhsSU5rS0o1NFRSLUZwVlE3d09ZWE5kNmRaaFB5a25PMDhRYnFLX0Q2Yk13RWhLaXRHY01WLVoyeTV5QTZRaE1DN0tYSmZMcjRDQkE5SUl2ME9uemdR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-14T17:57:00+00:00",
+   "published": "2026-12-14T19:25:00+00:00",
    "china": false,
    "top": false
   }
