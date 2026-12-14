@@ -85,7 +85,7 @@ The section sits at the bottom of the main page, with a link to it under the gre
 1. Push this folder to a GitHub repository named `ai-news-dashboard`.
 2. In the repository, open **Settings > Pages** and set **Source** to **GitHub Actions**.
 3. Install the Claude GitHub App on this repository only, so the routine can push.
-4. Create the routine at <https://claude.ai/code/routines> with the settings and prompt in `routine-prompt.md`.
+4. Create the routines at <https://claude.ai/code/routines>. A brief routine's prompt covers the pushes and the wait for fresh news, then tells Claude to follow `brief/RULES.md`.
 
 ## When something goes wrong
 
@@ -138,6 +138,8 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 | `weekly.py` | Weekly trends: reads a week from the news archive (`export`), writes it for the routine in Read-sized parts (`digest`), checks the routine's article (`check`), and builds the section's data and counts for the site |
 | `export_brief_input.py` | Writes 40 stories to `brief/articles.json` for the Claude Code routine: the Top stories, up to 8 about Chinese technology, the rest the day's top AI stories. Each brief carries at least one China story. It leaves out every link that ran in a brief on an earlier day, and lists the headlines of the last 14 days' briefs for the routine to compare with |
 | `brief_check.py` | The routine runs it before it publishes a brief. It blocks a story that ran on an earlier day and prints similar headlines for the routine to judge. The evening brief may repeat that morning's stories |
+| `brief/RULES.md` | What both brief routines follow: which stories to pick, the format, the checks and the final reply. Edit it to change the briefs; the routines read it on their next run |
+| `CLAUDE.md` | Notes for Claude Code chats that work on this project |
 | `brief/quantum/` | Per week: `<week>.input.json` (the week's quantum headlines, written by the workflow) and `<week>.json` (the analysis the weekly routine writes) |
 | `brief/weekly/` | Per week: `<week>.input.json` (the week's headlines from the archive, written by the workflow) and `<week>.json` (the article the weekly routine writes) |
 | `brief/` | `request.json` (the routine's request for fresh news), `articles.json` (the routine's input) and `summary.json` (the Thai + English brief the routine writes, shown above Top stories) |
