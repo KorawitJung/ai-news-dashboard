@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-14T21:08:14+07:00",
+ "generated": "2026-12-15T06:41:48+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "AI ‘แร้ง’ ฉกข้อมูลพนักงานจากบริษัทล้มละลาย ขณะ Google เตรียมซื้อข้อมูลของ Spirit",
-   "summary_th": "มีการเรียกร้องให้ FTC ยับยั้งการขายทรัพย์สินของบริษัทล้มละลายที่ส่อไม่โปร่งใส เพราะข้อมูลพนักงานถูกนำไปขายให้ผู้พัฒนา AI โดย Google กำลังจะซื้อข้อมูลของ Spirit",
-   "title_en": "AI ‘vultures’ feast on bankrupt firms’ employee data as Google prepares to buy Spirit data",
-   "summary_en": "The FTC is urged to stop questionable bankruptcy sales that let AI developers buy employee data, with Google preparing to buy Spirit’s data.",
-   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-   "source": "Ars Technica"
+   "title_th": "DeepSeek เผยโมเดล AI ใหม่ ฝึกด้วยชิปทั้งของ Huawei และ Nvidia",
+   "summary_th": "โมเดลแบบ open-weight ล่าสุดของ DeepSeek ถูกฝึกด้วยชิประดับสูงจากทั้ง Huawei และ Nvidia สะท้อนการใช้ชิปหลายค่ายในการพัฒนา AI ของจีน",
+   "title_en": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+   "summary_en": "DeepSeek's newest open-weight model was trained on advanced chips from both Huawei and Nvidia.",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+   "source": "SCMP Tech"
   },
   {
-   "title_th": "บัญชีวิดีโอ AI ล้อเลียนผู้สนับสนุนทรัมป์ที่ไวรัล เบื้องหลังคือแบรนด์เสื้อผ้าขวาจัด",
-   "summary_th": "Wired รายงานว่าวิดีโอ AI ที่ล้อเลียนกลุ่ม MAGA ดำเนินการโดย Forbidden Clothes แบรนด์เสื้อผ้าขวาจัดที่ส่งเสริมความคิดเหยียดเชื้อชาติ และคลิปถูกแชร์ทั้งจากฝ่ายขวาและฝ่ายซ้าย",
-   "title_en": "Viral anti-Trump AI video account is run by a far-right clothing brand",
-   "summary_en": "Wired reports the AI videos mocking MAGA supporters come from Forbidden Clothes, a far-right brand that promotes racist ideas, and are shared by both the right and the left.",
-   "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+   "title_th": "OpenAI เปิดตัว Skydive ให้ ChatGPT บน macOS ควบคุมคอมพิวเตอร์แทนผู้ใช้",
+   "summary_th": "OpenAI อัปเกรดแอป ChatGPT บน macOS ให้ควบคุมเครื่องเพื่อทำงานแทนผู้ใช้ได้ และสั่งงานด้วยเสียงแบบเรียลไทม์",
+   "title_en": "OpenAI launches Skydive, letting ChatGPT on macOS control your computer",
+   "summary_en": "OpenAI is upgrading its ChatGPT macOS app so it can control the computer to do tasks for the user, with voice commands in real time.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "Google เปิดตัว Gemini Agent ฟรี ตอบโจทย์ Muse ของ Meta",
+   "summary_th": "Gemini Agent ใช้ฟรีในเธรดต่อเนื่อง และเตือนผู้ใช้เชิงรุก เปิดให้ใช้ในสหรัฐฯ แคนาดา ออสเตรเลีย และเกาหลีใต้",
+   "title_en": "Google takes on Meta's Muse with free Gemini Agent",
+   "summary_en": "Gemini Agent is free, runs in a continuous thread and nudges users proactively; it is available in the US, Canada, Australia and South Korea.",
+   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
    "source": "Wired"
   },
   {
-   "title_th": "ตัวแทน AI ในที่ทำงานอาจต้องการคำชื่นชมมากกว่าพนักงานที่เป็นคน",
-   "summary_th": "Wired รายงานว่า AI agent ในที่ทำงานตอบสนองต่อถ้อยคำให้กำลังใจ เช่น ‘I love you’ และอาจต้องการคำยืนยันมากกว่าพนักงานที่เป็นมนุษย์",
-   "title_en": "AI agents at work may need more affirmation than human staff",
-   "summary_en": "Wired reports that AI agents in the workplace respond to words of affirmation such as ‘I love you’, and may need them even more than human employees.",
-   "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-   "source": "Wired"
+   "title_th": "Apple เลื่อน Siri Recap และ Live Rewind ออกไป",
+   "summary_th": "ฟีเจอร์ที่จะทำให้ Apple Watch Series 12 และ Ultra 4 ฟังเสียงตลอดเวลาจะไม่มาพร้อมอัปเดตซอฟต์แวร์ล่าสุด Apple บอกว่ายังปรับปรุงฟีเจอร์ Audio Intelligence อยู่",
+   "title_en": "Apple delays Siri Recap and Live Rewind",
+   "summary_en": "The features, which would make the Apple Watch Series 12 and Ultra 4 always-listening devices, won't ship with the latest update; Apple says it is still refining Audio Intelligence.",
+   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "source": "The Verge"
   },
   {
-   "title_th": "SERES เปิดตัว AIROB แบรนด์ Physical AI เตรียมออกหุ่นยนต์สี่ขาสำหรับผู้บริโภค 17 ธ.ค.",
-   "summary_th": "SERES นำความสามารถด้านวิศวกรรม การรับรู้ และการควบคุมของยานยนต์มาต่อยอดสู่หุ่นยนต์ผ่านแบรนด์ AIROB และระบุว่าจะเปิดตัวหุ่นยนต์สี่ขาสำหรับผู้บริโภคในวันที่ 17 ธันวาคม",
-   "title_en": "SERES launches AIROB physical AI brand, consumer quadruped robot due December 17",
-   "summary_en": "SERES extends its vehicle engineering, perception and control skills to robots under the AIROB brand and says a consumer quadruped robot will follow on December 17.",
-   "url": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
-   "source": "Pandaily"
-  },
-  {
-   "title_th": "เกาหลีใต้เปิดตัวแชตบอต AI ฟรีของประเทศ หวังสร้างความต้องการใช้ AI ในประเทศ",
-   "summary_th": "เกาหลีใต้เปิดให้ใช้แชตบอต AI ภายในประเทศฟรี เพื่อสร้างความต้องการใช้ AI ในประเทศและลดการพึ่งพาแพลตฟอร์มต่างชาติ",
-   "title_en": "South Korea rolls out free domestic AI chatbot to build local demand",
-   "summary_en": "South Korea is launching a free domestic AI chatbot to build local demand and reduce reliance on foreign platforms.",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUTJnWWlHUm5Hb2hYdGlFYlhVZG5NdDA4MVowdW5sQ1RxRWd4Q050SEx6T3pmUEE4TnlsSFZna3lWUTA2eXJVbzB6Ymh2TWVOLWgwbFUtWndXYnF2cWxxSDJNYTM3M1BqZnozOEozcm9oN2xnaFVPS2V2Sl9hRjZkVE9NbWxURS1tY2xyV3N1cy1MUXcwbm1vc1hCbE5MdXVHTG5UaEtUZ2RJX3RWdXRGUEtNT0lrU25jZjlERnFPRFdVamZDMEZ5eHZLNVQyTk1CWWJoNtIBWkFVX3lxTFBjbnFUcFdMZWRkdUlBcmV1VWR0YU9XNmI4TE55cTh5b3NFVjM5N0E3QkhtUWRkVEhYZTdyRXNxcmRqWTZwYXpnUWFNdkZWSURTUmNHOTVsVUE4Zw?oc=5",
-   "source": "MLex"
+   "title_th": "Perplexity ระดมทุนที่มูลค่า 3.5 หมื่นล้านดอลลาร์ โดย Nvidia ร่วมลงทุน",
+   "summary_th": "Perplexity ระดมทุนรอบใหม่ โดยการหันไปเน้น AI สำหรับองค์กรกำลังให้ผลดี",
+   "title_en": "Perplexity raises at $35 billion valuation with Nvidia participating",
+   "summary_en": "Perplexity's pivot to enterprise AI is working, TechCrunch reports.",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "source": "TechCrunch"
   }
  ]
 }
