@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-14T06:42:05+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "ผู้ใช้ Claude ขอให้ Anthropic เน้นความปลอดภัยของ AI มากที่สุด",
-      "summary_th": "Anthropic สำรวจความเห็นผู้ใช้ Claude และ Claude Code 490,074 คนว่า AI ส่งผลต่อชีวิตอย่างไรและอยากให้บริษัททำอะไร โดยคำขอที่พบมากที่สุดคือเรื่องความปลอดภัยของ AI",
-      "title_en": "Claude users' top request is AI safety",
-      "summary_en": "Anthropic surveyed 490,074 Claude and Claude Code users on how AI has affected their lives and what they want from the company; AI safety was the most common request.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "สถาบัน Shanghai Innovation Institute เปิดซอร์สโมเดล ETA0-27B ควบคุมแขนหุ่นยนต์",
-      "summary_th": "สถาบันในจีนเปิดซอร์สโมเดล embodied agent ที่สั่งงานแขนหุ่นยนต์ผ่านห้าขั้นพื้นฐาน ในวงรอบสังเกต คิด ลงมือ และตรวจสอบ",
-      "title_en": "Shanghai Innovation Institute open-sources ETA0-27B embodied agent model for robot control",
-      "summary_en": "The Chinese institute open-sourced an embodied agent model that controls robot arms through five primitives in an observe, think, act and verify loop.",
-      "url": "https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model",
-      "source": "Pandaily"
-    },
-    {
-      "title_th": "กองทัพอากาศฝรั่งเศสทดสอบ AI บนเครื่องบิน Mirage 2000D เป็นครั้งแรก",
-      "summary_th": "กองทัพอากาศฝรั่งเศสทดสอบการบินด้วย AI บนเครื่อง Mirage 2000D เป็นครั้งแรก โดยมี Thales ที่เกี่ยวข้องกับ AI ในการบินครั้งนี้",
-      "title_en": "French Air Force tests first onboard AI flight on Mirage 2000D",
-      "summary_en": "The French Air Force tested onboard artificial intelligence in flight on a Mirage 2000D for the first time; Thales is linked to the flight AI.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbndNWE1sdFlQY0JDVTJyVUE4a29EakE4UHYzWEx4eXE3VmtNTVJoWWJWRjJVTlE2dE5ncFl3WHRFb1RvenpxSFZsTDlsTGdIcnE0TFdpRXNoV21uU016Y3otN2RhbjlYM2drQjk5d3Fva0UxTjA4aFoyWXNCUWZsajRMQkFLT01iTjRUcVQ3cFJIZ0JwWExGNFYzT2h2emwxbV9kdnVWV2JPS3VEU1UzQ0tzUzBNNTVUOWs3RzB3?oc=5",
-      "source": "Aviation News.eu"
-    },
-    {
-      "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่",
-      "summary_th": "Canva เปิดตัวผู้ช่วย AI ชื่อ Cora ซึ่งเข้าใจโครงสร้างไฟล์ Canva ได้ดีกว่าเดิม",
-      "title_en": "Canva launches Cora, a new AI assistant",
-      "summary_en": "Canva launched Cora, an AI assistant that understands the structure of Canva files better than before.",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZFN2NXhLTndhdzREWmtUZHNwUlRDZm5MdUgxc1E2ZU1BbkxUaHBERVNDcGpLYkhkb2swZnNwS3VxTDVmZm1PdWNPSlk?oc=5",
-      "source": "Blognone"
-    },
-    {
-      "title_th": "งานวิจัยชี้ AI เขียนข้อความเทียบเท่าอินเทอร์เน็ตสาธารณะทุก 15 วัน",
-      "summary_th": "งานวิจัยจาก Sid.ai เปรียบเทียบปริมาณข้อความที่ LLM สร้างกับข้อความของมนุษย์ และระบุว่า AI เขียนข้อความเท่ากับอินเทอร์เน็ตสาธารณะทุก 15 วัน",
-      "title_en": "AI is writing the equivalent of the public internet every 15 days",
-      "summary_en": "Research from Sid.ai comparing LLM output with human text says AI writes the equivalent of the public internet every 15 days.",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "source": "Hacker News"
-    }
-  ]
+ "generated": "2026-12-14T21:08:14+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "AI ‘แร้ง’ ฉกข้อมูลพนักงานจากบริษัทล้มละลาย ขณะ Google เตรียมซื้อข้อมูลของ Spirit",
+   "summary_th": "มีการเรียกร้องให้ FTC ยับยั้งการขายทรัพย์สินของบริษัทล้มละลายที่ส่อไม่โปร่งใส เพราะข้อมูลพนักงานถูกนำไปขายให้ผู้พัฒนา AI โดย Google กำลังจะซื้อข้อมูลของ Spirit",
+   "title_en": "AI ‘vultures’ feast on bankrupt firms’ employee data as Google prepares to buy Spirit data",
+   "summary_en": "The FTC is urged to stop questionable bankruptcy sales that let AI developers buy employee data, with Google preparing to buy Spirit’s data.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "source": "Ars Technica"
+  },
+  {
+   "title_th": "บัญชีวิดีโอ AI ล้อเลียนผู้สนับสนุนทรัมป์ที่ไวรัล เบื้องหลังคือแบรนด์เสื้อผ้าขวาจัด",
+   "summary_th": "Wired รายงานว่าวิดีโอ AI ที่ล้อเลียนกลุ่ม MAGA ดำเนินการโดย Forbidden Clothes แบรนด์เสื้อผ้าขวาจัดที่ส่งเสริมความคิดเหยียดเชื้อชาติ และคลิปถูกแชร์ทั้งจากฝ่ายขวาและฝ่ายซ้าย",
+   "title_en": "Viral anti-Trump AI video account is run by a far-right clothing brand",
+   "summary_en": "Wired reports the AI videos mocking MAGA supporters come from Forbidden Clothes, a far-right brand that promotes racist ideas, and are shared by both the right and the left.",
+   "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+   "source": "Wired"
+  },
+  {
+   "title_th": "ตัวแทน AI ในที่ทำงานอาจต้องการคำชื่นชมมากกว่าพนักงานที่เป็นคน",
+   "summary_th": "Wired รายงานว่า AI agent ในที่ทำงานตอบสนองต่อถ้อยคำให้กำลังใจ เช่น ‘I love you’ และอาจต้องการคำยืนยันมากกว่าพนักงานที่เป็นมนุษย์",
+   "title_en": "AI agents at work may need more affirmation than human staff",
+   "summary_en": "Wired reports that AI agents in the workplace respond to words of affirmation such as ‘I love you’, and may need them even more than human employees.",
+   "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+   "source": "Wired"
+  },
+  {
+   "title_th": "SERES เปิดตัว AIROB แบรนด์ Physical AI เตรียมออกหุ่นยนต์สี่ขาสำหรับผู้บริโภค 17 ธ.ค.",
+   "summary_th": "SERES นำความสามารถด้านวิศวกรรม การรับรู้ และการควบคุมของยานยนต์มาต่อยอดสู่หุ่นยนต์ผ่านแบรนด์ AIROB และระบุว่าจะเปิดตัวหุ่นยนต์สี่ขาสำหรับผู้บริโภคในวันที่ 17 ธันวาคม",
+   "title_en": "SERES launches AIROB physical AI brand, consumer quadruped robot due December 17",
+   "summary_en": "SERES extends its vehicle engineering, perception and control skills to robots under the AIROB brand and says a consumer quadruped robot will follow on December 17.",
+   "url": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
+   "source": "Pandaily"
+  },
+  {
+   "title_th": "เกาหลีใต้เปิดตัวแชตบอต AI ฟรีของประเทศ หวังสร้างความต้องการใช้ AI ในประเทศ",
+   "summary_th": "เกาหลีใต้เปิดให้ใช้แชตบอต AI ภายในประเทศฟรี เพื่อสร้างความต้องการใช้ AI ในประเทศและลดการพึ่งพาแพลตฟอร์มต่างชาติ",
+   "title_en": "South Korea rolls out free domestic AI chatbot to build local demand",
+   "summary_en": "South Korea is launching a free domestic AI chatbot to build local demand and reduce reliance on foreign platforms.",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUTJnWWlHUm5Hb2hYdGlFYlhVZG5NdDA4MVowdW5sQ1RxRWd4Q050SEx6T3pmUEE4TnlsSFZna3lWUTA2eXJVbzB6Ymh2TWVOLWgwbFUtWndXYnF2cWxxSDJNYTM3M1BqZnozOEozcm9oN2xnaFVPS2V2Sl9hRjZkVE9NbWxURS1tY2xyV3N1cy1MUXcwbm1vc1hCbE5MdXVHTG5UaEtUZ2RJX3RWdXRGUEtNT0lrU25jZjlERnFPRFdVamZDMEZ5eHZLNVQyTk1CWWJoNtIBWkFVX3lxTFBjbnFUcFdMZWRkdUlBcmV1VWR0YU9XNmI4TE55cTh5b3NFVjM5N0E3QkhtUWRkVEhYZTdyRXNxcmRqWTZwYXpnUWFNdkZWSURTUmNHOTVsVUE4Zw?oc=5",
+   "source": "MLex"
+  }
+ ]
 }
