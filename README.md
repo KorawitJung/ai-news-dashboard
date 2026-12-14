@@ -116,7 +116,7 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 
 ## Features
 
-- **Top stories**: three featured cards, ranked by how many outlets ran the story, recency, and whether there's an image
+- **Top stories**: three featured cards, ranked by how many outlets ran the story, recency, and whether there's an image. At most one is about China, which has its own section. The briefs start from these stories
 - **Topic filters**: Models & Research, Business, Policy & Society, Products, Health & Science, Chips & Hardware, Thailand
 - **China tech & innovation**: six China technology stories under Top stories, and a China filter that combines with any topic. A story counts when its headline names China or a Chinese company
 - **Search**: press `/` to jump to the search box. Click a trending term or outlet to search for it
@@ -136,7 +136,7 @@ News text comes from public RSS feeds, so anyone can write it. The project treat
 | `quantum.py` | Quantum page: feeds and topic rules, `data/quantum.db`, the week's input for the routine (`export`), its digest (`digest`), the check of the routine's analysis (`check`), and the analysis data for the site |
 | `static/quantum-path.json` | The quantum learning path: 7 stages with terms, why they matter to a business, a self-test and links, plus a checklist for reading quantum news |
 | `weekly.py` | Weekly trends: reads a week from the news archive (`export`), writes it for the routine in Read-sized parts (`digest`), checks the routine's article (`check`), and builds the section's data and counts for the site |
-| `export_brief_input.py` | Writes 40 stories to `brief/articles.json` for the Claude Code routine: up to 8 about Chinese technology, the rest the day's top AI stories. Each brief carries at least one China story. It leaves out every link that ran in a brief on an earlier day, and lists the headlines of the last 14 days' briefs for the routine to compare with |
+| `export_brief_input.py` | Writes 40 stories to `brief/articles.json` for the Claude Code routine: the Top stories, up to 8 about Chinese technology, the rest the day's top AI stories. Each brief carries at least one China story. It leaves out every link that ran in a brief on an earlier day, and lists the headlines of the last 14 days' briefs for the routine to compare with |
 | `brief_check.py` | The routine runs it before it publishes a brief. It blocks a story that ran on an earlier day and prints similar headlines for the routine to judge. The evening brief may repeat that morning's stories |
 | `brief/quantum/` | Per week: `<week>.input.json` (the week's quantum headlines, written by the workflow) and `<week>.json` (the analysis the weekly routine writes) |
 | `brief/weekly/` | Per week: `<week>.input.json` (the week's headlines from the archive, written by the workflow) and `<week>.json` (the article the weekly routine writes) |

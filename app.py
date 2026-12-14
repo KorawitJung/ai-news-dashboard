@@ -86,21 +86,23 @@ def add_coverage(articles: list[dict]) -> None:
         article["coverage"] = len(sources)
 
 
-def pick_featured(articles: list[dict], count: int = 3, per_outlet: int = 2) -> list[int]:
+def pick_featured(articles: list[dict], count: int = 3, per_outlet: int = 2, max_china: int = 1) -> list[int]:
+    """Top stories. China stories have their own section, so by default they get one place here."""
     def score(a: dict) -> float:
         age_hours = (datetime.now().astimezone() - datetime.fromisoformat(a["published"])).total_seconds() / 3600
         return (a["coverage"] * 3 + (4 if a["image"] else 0) + (2 if a["source"] in TOP_SOURCES else 0)
                 + (1 if a["summary"] else 0) - age_hours / 6)
 
     ranked = sorted((a for a in articles if a["category"] != "Thailand"), key=score, reverse=True)
-    featured, seen_titles, outlets = [], [], Counter()
+    featured, seen_titles, outlets, china = [], [], Counter(), 0
     for a in ranked:
         words = _words(a["title"])
         if any(len(words & s) >= 2 or len(words & s) / max(len(words | s), 1) >= 0.3 for s in seen_titles):
             continue  # don't feature the same story twice
-        if outlets[a["source"]] == per_outlet:
+        if outlets[a["source"]] == per_outlet or (a["china"] and china == max_china):
             continue
         outlets[a["source"]] += 1
+        china += a["china"]
         featured.append(a["id"])
         seen_titles.append(words)
         if len(featured) == count:
@@ -111,7 +113,7 @@ def pick_featured(articles: list[dict], count: int = 3, per_outlet: int = 2) -> 
 def pick_china(articles: list[dict], featured: list[int], count: int = 6) -> list[int]:
     """Technology stories for the China section: no politics, and nothing Top stories already shows."""
     return pick_featured([a for a in articles if a["china"] and news.TECH_RE.search(a["title"])
-                          and a["category"] != "Policy & Society" and a["id"] not in featured], count)
+                          and a["category"] != "Policy & Society" and a["id"] not in featured], count, max_china=count)
 
 
 # --------------------------------------------------------------------------- payload

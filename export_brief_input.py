@@ -16,7 +16,7 @@ MAX_ARTICLES = 40
 CHINA_SLOTS = 8  # every brief carries a China story, so the input always offers a choice of them
 PAST_DAYS = 14  # how far back the routine compares headlines; links are compared with every brief ever
 BANGKOK = timezone(timedelta(hours=7))
-FIELDS = ("title", "source", "summary", "url", "coverage", "published", "china")
+FIELDS = ("title", "source", "summary", "url", "coverage", "published", "china", "top")
 
 
 def _git(*args: str) -> str:
@@ -50,13 +50,14 @@ def past_briefs(today: date, history: list[tuple[date, list[dict]]]) -> dict[str
     return {day: list(dict.fromkeys(day_titles)) for day, day_titles in titles.items()}
 
 
-def pick_articles(articles: list[dict]) -> list[dict]:
-    china = set(app.pick_china(articles, [], CHINA_SLOTS))
+def pick_articles(articles: list[dict], top: set[int]) -> list[dict]:
+    """Top stories, then China technology stories, then the rest by coverage."""
+    china = set(app.pick_china(articles, list(top), CHINA_SLOTS))
     # The brief is about AI. The China feed covers all technology, so it only fills the China slots.
-    rest = [a for a in articles if a["id"] not in china and a["feed"] != "Google News China"]
+    rest = [a for a in articles if a["id"] not in china | top and a["feed"] != "Google News China"]
     rest.sort(key=lambda a: (a["coverage"], a["published"]), reverse=True)
-    picked = [a for a in articles if a["id"] in china] + rest[:MAX_ARTICLES - len(china)]
-    return [{field: a[field] for field in FIELDS} for a in picked]
+    picked = [a for a in articles if a["id"] in top] + [a for a in articles if a["id"] in china] + rest
+    return [{field: a[field] for field in FIELDS} for a in ({**a, "top": a["id"] in top} for a in picked[:MAX_ARTICLES])]
 
 
 def published_brief_urls(history: list[tuple[date, list[dict]]]) -> list[str]:
@@ -80,10 +81,11 @@ def main() -> None:
     today, history = datetime.now(BANGKOK).date(), brief_history()
     articles = news.get_articles(1)
     app.add_coverage(articles)
+    top = set(app.pick_featured(articles))  # the same three the site shows
     shown = urls_before(today, history)
     brief_input = {
         "generated": datetime.now().astimezone().isoformat(timespec="seconds"),
-        "articles": pick_articles([a for a in articles if a["url"] not in shown]),
+        "articles": pick_articles([a for a in articles if a["url"] not in shown], top),
         "brief_urls": published_brief_urls(history),
         "past_briefs": past_briefs(today, history),
     }
