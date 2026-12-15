@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-15T21:08:33+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "Nvidia ระงับการส่งชิป AI อย่างน้อย 4 รุ่นไปยังจีน ท่ามกลางการตรวจสอบการส่งออกของสหรัฐฯ",
-      "summary_th": "แหล่งข่าว 2 รายระบุว่า Nvidia หยุดส่งชิป AI อย่างน้อย 4 รุ่นให้ลูกค้าในจีน นับเป็นการถอยครั้งใหญ่ของธุรกิจในจีน ขณะที่วอชิงตันเข้มงวดการตรวจสอบการปฏิบัติตามกฎควบคุมการส่งออก",
-      "title_en": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny",
-      "summary_en": "Two people familiar with the matter say Nvidia has halted shipments of at least four AI chip models to Chinese clients, a major retreat in its China business as Washington intensifies scrutiny of its export control compliance.",
-      "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
-      "source": "SCMP Tech"
-    },
-    {
-      "title_th": "Google เปิดตัว Gemini Agent ใช้ฟรี สู้ Muse ของ Meta",
-      "summary_th": "Gemini Agent ใช้งานฟรี อยู่ในเธรดสนทนาต่อเนื่อง และเตือนผู้ใช้ก่อนที่จะถาม Wired มองว่าเป็นการปิดฉากยุคแชตบอตแบบเดิม",
-      "title_en": "Google takes on Meta's Muse with free Gemini Agent",
-      "summary_en": "Gemini Agent is free, lives in a continuous thread and taps you on the shoulder before you ask, which Wired says marks the end of the traditional chatbot era.",
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "source": "Wired"
-    },
-    {
-      "title_th": "Apple เลื่อนปล่อย Siri Recap และ Live Rewind",
-      "summary_th": "Apple เลื่อนการเปิดตัวสองฟีเจอร์ที่จะทำให้ Apple Watch Series 12 และ Ultra 4 ฟังเสียงตลอดเวลา โดยระบุว่าต้องการปรับปรุงและรับฟังความเห็นผู้ใช้ก่อน",
-      "title_en": "Apple delays Siri Recap and Live Rewind",
-      "summary_en": "Apple is delaying the two features that would turn the Apple Watch Series 12 and Ultra 4 into always-listening devices, saying it will keep refining them and address feedback.",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "หน่วยงานกำกับดูแลอังกฤษสั่ง WhatsApp เปิดทางให้เอเจนต์ AI คู่แข่ง",
-      "summary_th": "CMA ของอังกฤษสั่งให้ Meta อนุญาตเอเจนต์ AI ของรายอื่นบน WhatsApp ระหว่างที่การสอบสวนยังดำเนินอยู่ หลังจากที่เคยบล็อก Instinct",
-      "title_en": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary_en": "The CMA said Meta must allow rival AI agents on WhatsApp while its investigation continues, after it blocked Instinct.",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "The Verge: ปี 2026 งานบันเทิงจาก AI ยังหยาบเกินไป",
-      "summary_th": "บทวิเคราะห์ชี้ว่าปีที่แล้วมีการพูดถึงการที่ generative AI จะเปลี่ยนฮอลลีวูดมากกว่าจำนวนหนังหรือซีรีส์ที่ทำจริง แม้ในปี 2026 สตูดิโอและบริษัทเทคโนโลยีจะออกผลงานหลายชิ้น",
-      "title_en": "In 2026, AI entertainment was still too sloppy for its own good",
-      "summary_en": "Last year there was far more talk about generative AI transforming Hollywood than films or series actually made with it; in 2026 several studios and tech companies released projects, though the piece finds the results still too sloppy.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "source": "The Verge"
-    }
-  ]
+ "generated": "2026-12-16T06:41:39+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "นิวยอร์กไทมส์ทำข้อตกลงอนุญาตใช้เนื้อหากับ Google สำหรับ AI",
+   "summary_th": "นิวยอร์กไทมส์ประกาศข้อตกลงหลายปีกับ Google ให้ Google ฝึกโมเดล AI จากบทความของ NYT และแสดงสรุปกับข้อความตัดตอนในผลิตภัณฑ์ AI ของ Google ได้",
+   "title_en": "The New York Times reaches AI licensing deal with Google",
+   "summary_en": "Under a multiyear agreement, Google can train its AI models on NYT articles and include summaries and excerpts of them across its AI products.",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "Gemini บน Mac ใช้งาน computer use ได้ฟรีแล้ว",
+   "summary_th": "Google เปิดให้ใช้ computer use ในแอป Gemini บน macOS ฟรี ให้ Gemini ทำงานซ้ำซากบนเดสก์ท็อปในหน้าต่างเบื้องหลัง พร้อมพรีวิวสดที่ดูได้จากแชต",
+   "title_en": "Gemini’s computer use is now free on Mac",
+   "summary_en": "Google says computer use is now free in the macOS Gemini app, letting Gemini handle repetitive desktop tasks in a background window with a live preview you can watch from the chat.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "AIsphere เปิดตัวโมเดลวิดีโอ PixVerse V7 สร้างภาพพร้อมเสียงต่อเนื่องได้ถึง 60 วินาที",
+   "summary_th": "AIsphere ออก PixVerse V7 เพิ่มโหมดเบต้าสร้างวิดีโอพร้อมเสียงต่อเนื่องสูงสุด 60 วินาที ควบคุมเวลาละเอียด 0.1 วินาที และสร้างได้เร็วขึ้น",
+   "title_en": "AIsphere releases PixVerse V7 video model with 60-second audio-video beta",
+   "summary_en": "AIsphere released PixVerse V7, adding a beta mode for up to 60 seconds of continuous audio-video generation, 0.1-second timestamp control and faster generation.",
+   "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
+   "source": "Pandaily"
+  },
+  {
+   "title_th": "พบการโจมตีไซเบอร์รูปแบบใหม่เล็งเป้าไปที่ coding agent",
+   "summary_th": "ไวรัสนี้ทำงานโดยแก้ไฟล์ตั้งค่าของเป้าหมาย ซึ่ง AI agent จะอ่านทุกครั้งที่เริ่มเซสชัน",
+   "title_en": "A new kind of cyberattack is targeting coding agents",
+   "summary_en": "The virus works by altering a target’s configuration files, which an AI agent reads every time it starts a session.",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "Google Flow เพิ่มเอเจนต์สร้างสรรค์ที่ช่วยงานได้มากขึ้น",
+   "summary_th": "Google เปิดตัวเอเจนต์สร้างสรรค์ใหม่ใน Google Flow ในรุ่นพรีวิว",
+   "title_en": "A more helpful creative agent in Google Flow",
+   "summary_en": "Google introduces a creative agent in Google Flow, in preview.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google AI"
+  }
+ ]
 }
