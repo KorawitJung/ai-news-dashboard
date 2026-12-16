@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:08:00+07:00",
+ "generated": "2026-12-16T21:09:08+07:00",
  "articles": [
   {
    "title": "Modernizing enterprise infrastructure for AI",
@@ -62,12 +62,12 @@
    "top": false
   },
   {
-   "title": "Skydive Chinese Version Released: Lower Cost, More Open Source Features",
-   "source": "36Kr",
+   "title": "G20 summit: China calls for deeper global sci-tech cooperation for all",
+   "source": "El Paso Times",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LZ2ZWUUZwaXVwWjNFYTdyOUdmZ09tNFlkbmFxelF1RWpycjVpNHNJZzhrWUJJR3dPMHE1NmdubWlPaGhJQm5SVUtfdWNZUUoxb0Z3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T11:01:26+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGNUVElfQmVCalRURlNVRWU1cXNMVUIxdG9BUWs3VWVlN19iNmVsT3VZNGc2Q1E4Z0JtYnduVWVsVGYxZVdXNXpIYl9UekRXQUhRN2xoRGdsbERGQ0d3SmpRNURCVmdweWpEV3RDNG9vX0JVQl9wdy1CRXE2U3BicjRzWWV6eC1pcHVIQnE1YjdSbTB1QTVxbE9VR2E3a1k1aWF6bXN1UHhMend3eVFmN2NnblZZT2RTS0tYa1JtdmRGOUk?oc=5",
+   "coverage": 2,
+   "published": "2026-12-16T11:33:03+00:00",
    "china": true,
    "top": false
   },
@@ -312,6 +312,16 @@
    "top": false
   },
   {
+   "title": "ไม่หายนะ มนุษย์สูญพันธุ์เพราะ AI มีโอกาสเกิดต่ำกว่า 10%",
+   "source": "Techhub",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUTUxTkh0dmpoTmJtNTRuOHJzXzc2NlFNb3NXcGt5RkU2Q2N3ckRwTE1BSWkwYTRHZHdmUTBGeXhUbVFVMHA2Q2hGeWVUalBNdEQ4V3NRaDVBLWRaTkVfZUhQUXNEdkdVcDJPR0NSeFdyQTA4TU5vcVlBNjEtaHhlM1ZEM1BYOF9mS1BEZDRqTU5GbE8zYXktZXBubTk2dXU0UHFBS3hvSWszdGx1YlhSZnRBYU0zT3o4OWNvU2dNVV9keFhvWWhFbi1Haw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-16T12:50:48+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "AI โจมตีครั้งใหญ่ เตือนภัยระบบไฟฟ้า อาจตกอยู่ในความเสี่ยง",
    "source": "Techhub",
    "summary": "",
@@ -390,24 +400,14 @@
    "published": "2026-12-16T11:36:42+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "API และเครื่องมือ MCP ของ Telegram สำหรับเอเจนต์ AI — 5 เครื่องมือ เริ่มต้น $0.0011",
-   "source": "OrcaRouter",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ENVNMY20yXzdZQ0swUFdpekljYUdOM19SOC1sblhCaEdtN1o1ejJraW5EQUZQMmZRRFpFRUJvbUdndUduMG4wMzlGNW5zWG5sdVhxM2NR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T11:26:37+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
   "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-  "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
-  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
+  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5"
  ],
  "past_briefs": {
   "2026-12-15": [
