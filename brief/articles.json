@@ -1,35 +1,45 @@
 {
- "generated": "2026-12-16T22:19:22+07:00",
+ "generated": "2026-12-17T06:41:26+07:00",
  "articles": [
   {
-   "title": "Turn Off AI in Photoshop and Lightroom: Adobe Adds a Switch",
-   "source": "Digital Boom",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VbVZCOHY1Yl9HZEJkQXJJc0lHZVZnR19fR3BGTG45MHFjZWo2ckcxemJ1SWJIMDZ2cGdWS2FITXk1Yll6Y1FHTHBXQWJqWlBYMUNKMU5jS3BLQjRZbHkweEpGUDdDNDhHaHRjX3R3czM?oc=5",
-   "coverage": 7,
-   "published": "2026-12-16T15:05:13+00:00",
-   "china": false,
-   "top": true
-  },
-  {
-   "title": "Modernizing enterprise infrastructure for AI",
-   "source": "MIT Tech Review",
-   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical…",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "coverage": 1,
-   "published": "2026-12-16T13:30:00+00:00",
-   "china": false,
-   "top": true
-  },
-  {
-   "title": "Gemini’s computer use is now free on Mac",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
    "source": "The Verge",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping,…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
    "coverage": 2,
-   "published": "2026-12-15T21:45:14+00:00",
+   "published": "2026-12-16T18:30:00+00:00",
    "china": false,
    "top": true
+  },
+  {
+   "title": "Adobe Adds a Switch to Disable Generative AI Features in Photoshop and Lightroom",
+   "source": "Imaging Resource",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanBud2F5Tm1WYk03cGhlT3lobldJV3YyUk9RUGVlNDRRSTNXOHZqOGhRdEw2LWxoSUNYbm5zQThCeG5SQ3F3b1VkNm9fVkdubFp2S29vaEZuY19CLUh2cF9GMXpvTUl2STdsZjFCVGcyT2dlN1EwdUJOcldkSmxobmdVVFVrdXZwM0pSdWp6ZTR6RlB2VlAzUm5DTG1QbGZRX1hWdC1jTXpTY0syeU14a1J4RlZPOUR6T2RN?oc=5",
+   "coverage": 14,
+   "published": "2026-12-16T16:34:34+00:00",
+   "china": false,
+   "top": true
+  },
+  {
+   "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
+   "source": "Orlando Sentinel",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTJGTXd2NWJ2d0ZCd1lWYjZYX3h4enNRYk92Z0l5TExZOWpVbXZWQUJoa1Mya0d6OFVfUXNGd1dGRGdITGJja2twTXNGV3NRU0NwaFlBTVB6TjhfSXM3S1ZYSmwwYk9WS2FYODRVMkpEZHJIZnNfTEhSU2RiUDVPMmx3?oc=5",
+   "coverage": 4,
+   "published": "2026-12-16T13:25:49+00:00",
+   "china": false,
+   "top": true
+  },
+  {
+   "title": "Qatar, China to expand co-operation in AI, technology, youth development | Gulf Times",
+   "source": "Gulf Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWYySWIyN0ZSazRPS202VEo5Y1dhTm5JR055Smw1a3ZKZno0WGxvMVBzUFpLSDR5cGJCQXMzbmVJcGwzQlZRRmtBSmZ4bXFZUmJjbzZvWVZ4QmR4MDVBQ2dlbFZqSFdOdjhvamdHNURjTV9NaHpLYVR2VjB4Sk5HZTJiMmN4SjNSRllJdVAwWXpzSC10clpyTUxjY2JXcmxpcUE2allYVkYwS0QwSlg0ZjI3VWdLSEdr0gG-AUFVX3lxTFBTWW5OMVcybzdoc0cyQ0s1UTJHb25naW5jWU9DN1RXNG9sUGJZNDk2UXl1Z09RS1JuUDExU3Rzc3J0bVU0RkpjUXZLTmQ4R0pJM3NtWmxoNlNaM0gxRU10UWh1Z1ZNRVZhYnJ1ZDItNmh0eVpzX3piZG1ETzZNNURpeGpyMjhrZDVSZVZybEpqa3ZWYWpZVlcyb2ZCSi0zY2VsN1Z5WEN4M3JMYjlGVjlfQXFBNG9BOWtzTmRMbmc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-16T21:00:00+00:00",
+   "china": true,
+   "top": false
   },
   {
    "title": "ByteDance CEO: no, AI short dramas aren’t eating up all our computing capacity",
@@ -72,16 +82,6 @@
    "top": false
   },
   {
-   "title": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
-   "source": "SCMP Tech",
-   "summary": "Investment in China’s artificial intelligence and software sector more than quadrupled in the first eight months of 2026 to US$34.6 billion, outpacing the European Union but still trailing far behind the United States, according to a new index published on Wednesday. Capital…",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "coverage": 1,
-   "published": "2026-12-16T10:00:31+00:00",
-   "china": true,
-   "top": false
-  },
-  {
    "title": "FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research",
    "source": "Pandaily",
    "summary": "A Beijing financial AI company released FinGPT v3 Flash Preview, a 125B-parameter financial foundation model for quantitative research, and plans phased open-sourcing.",
@@ -112,11 +112,21 @@
    "top": false
   },
   {
+   "title": "Turn Off AI in Photoshop and Lightroom: Adobe Adds a Switch",
+   "source": "Digital Boom",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VbVZCOHY1Yl9HZEJkQXJJc0lHZVZnR19fR3BGTG45MHFjZWo2ckcxemJ1SWJIMDZ2cGdWS2FITXk1Yll6Y1FHTHBXQWJqWlBYMUNKMU5jS3BLQjRZbHkweEpGUDdDNDhHaHRjX3R3czM?oc=5",
+   "coverage": 13,
+   "published": "2026-12-16T15:05:13+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Adobe adds a one-click switch to turn off generative AI in Photoshop and Lightroom",
    "source": "Startup Fortune",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnNvblhENjdBZ0FzdmM2MEw4RTBFQkIwNG51blpjQnBBYjgzREtVam9pdEpTNFV3V0dvaXRqNXhCZWdKaWltaDlVN2NtNTBRa0ZPN09zX0c1WjNTVDA0bHJ2MklXM2JpOVNlbjI1RkJvdmdmWGItWDhkV21sWlZHaXJMMTlJckdTcDNFemJnUGtSX2N1Mm50X2l1QUZMUDVHQTFRVVNaRGx1VFdSSFd3?oc=5",
-   "coverage": 7,
+   "coverage": 13,
    "published": "2026-12-16T14:30:02+00:00",
    "china": false,
    "top": false
@@ -126,27 +136,17 @@
    "source": "PetaPixel",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjBVNTBvVk9SY3lITVZ2NENUeXVCTjlsRHotVUx0NGpGX3IyR2g0bUF0YzdpQnpxLWo4NG5FYlFKRlRkb1M4dDc4eE5FNlEteWVQVGd3eklUWmRXa1dveVJMSm91MGNsUUplR2lnUVBjU0s4TDFRWVZkX3Q2Q2hrMVU0anRMb2o2UkJVRkJWanJzNzlteUZ1M0o0V0t5dw?oc=5",
-   "coverage": 6,
+   "coverage": 11,
    "published": "2026-12-16T15:08:09+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Adobe Adds Generative AI Opt-Outs to Photoshop and Lightroom Classic",
-   "source": "Unite.AI",
+   "title": "Adobe will let you turn off Photoshop and Lightroom’s generative AI features with a single click",
+   "source": "Yahoo Tech",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlotWDFGTEJJcFQwNDVYckxTTWE1eWdwMkNUSWpRQkdoRUNtcUl3UWd2UXlyb043bk1tSFB5MkdNNTN6dVpCRjkyRnJQZ0lZUGQ2aTV3QjFmZm1VMUpubzQ3aXpTN3lkRjhxd3EtWTJXczhhTEtDTWs4dWM1MmxNNW00ZlBucDN2clJpSVpaR19IMmVB?oc=5",
-   "coverage": 6,
-   "published": "2026-12-16T14:42:05+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "source": "TechCrunch",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5",
-   "coverage": 6,
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ09QMG8tNW9rNVo0WU5UYTJCcDM3NmNKeF9HN2IzbjBiVlBiZktfSHJZUkNpUFpmYnEyczJaTFFKRkFYaTRtSjhSSlRfc2VRTEZCWkRFbWxnenVqYm1SWGp5U0tpR1VqZFZrcDk0OG5OM3lzSGxRWjZMZ2tESWRoOHdqMkw?oc=5",
+   "coverage": 10,
    "published": "2026-12-16T14:00:00+00:00",
    "china": false,
    "top": false
@@ -156,19 +156,179 @@
    "source": "Creative Boom",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNExmQjN2WWFrOW8taHpxV0F2QTdmUmxCcVJtODNrVG1CMTBWWFEwTERBZ3Rac0doQ1RjRnhnQVFmaGZsS2wzeVJLekZOMnlBeDRWY3FFaVItNXpBazNSRF85d1kzOWc3ZkdNeUVseS1oZldwS0lkQzBFTkNzTW1CazhDWVI0NWJqTXNRMTZUdDE3amZORVNZ?oc=5",
-   "coverage": 5,
+   "coverage": 10,
    "published": "2026-12-16T14:00:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Adobe will let you turn off Photoshop and Lightroom’s generative AI features with a single click",
-   "source": "Yahoo Tech",
+   "title": "Adobe Adds Option to Turn Off Generative AI in Photoshop",
+   "source": "Gizmodo",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ09QMG8tNW9rNVo0WU5UYTJCcDM3NmNKeF9HN2IzbjBiVlBiZktfSHJZUkNpUFpmYnEyczJaTFFKRkFYaTRtSjhSSlRfc2VRTEZCWkRFbWxnenVqYm1SWGp5U0tpR1VqZFZrcDk0OG5OM3lzSGxRWjZMZ2tESWRoOHdqMkw?oc=5",
-   "coverage": 4,
-   "published": "2026-12-16T14:00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSmNiTVoxNlFwNXRrZ2RtSFo3RTJpaFE0MjAtWjVSYUROT09ZcjFmcVY2Y0JiTUUteFlUb2RMU01xSWtlM2psMDVkMnN3Zkc1UndkRzVyNXNxMGRvTHpfWmNjTTZyWmI5WlQ2dmUtSWlJNnBjZTEyRGZBcTZBUG53OG5QZ0lwdEpWWTFXZzNkRkVBOUk?oc=5",
+   "coverage": 9,
+   "published": "2026-12-16T19:55:07+00:00",
    "china": false,
+   "top": false
+  },
+  {
+   "title": "Adobe is finally letting you turn off ALL generative AI features in Photoshop and Lightroom with a single switch",
+   "source": "Amateur Photographer",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS1l1aFpuTDF6VnRpcURlbGlXaHRFWnNscUdHOU55d1FlZXpyYjJFOVRlT25Ncm9QeFVQZ0xpdFNiSU1idUk4UmF4c2lncURJSG05dnZqMTA4MmR6SERGT2IzajdFTGFvbHZUTHgtSkxiejlxZ1pueWlaTFd1UHZaaHQ0b01kWWhIa051YTdlTnJnbGlYbmFfaDdvMHAtWENQdU5nT1Q2a2ZsTzNKTlh6Q2VsUlV3QzVGbGRXSlR5Vlp1UmJrUjlJSVlFclU5Sk9UX21oQ0dKUVpKWkpwWG9tb0JDSTNTY0RRVThKM2VOU01TY1o5Q2c?oc=5",
+   "coverage": 9,
+   "published": "2026-12-16T17:22:53+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Adobe Adds Generative AI Opt-Outs to Photoshop and Lightroom Classic",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlotWDFGTEJJcFQwNDVYckxTTWE1eWdwMkNUSWpRQkdoRUNtcUl3UWd2UXlyb043bk1tSFB5MkdNNTN6dVpCRjkyRnJQZ0lZUGQ2aTV3QjFmZm1VMUpubzQ3aXpTN3lkRjhxd3EtWTJXczhhTEtDTWs4dWM1MmxNNW00ZlBucDN2clJpSVpaR19IMmVB?oc=5",
+   "coverage": 9,
+   "published": "2026-12-16T14:42:05+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Adobe caves on generative AI with off switch in Photoshop and more",
+   "source": "Notebookcheck",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemdFeXFfQkxJVGI1WFZyckt6X3J4QUZocjM3eXJQSTdhWGpYRUVtaTd0NTYxRFRxOGU5R0o0NGd2TWg2MlRmSmQzVzNLUFRGbzBqcU1WbXdDRDBRcnBKQTlQSW9zaHUyVzluOHBzdGJpdmtqVDJWRm0xak9kRWs2RHd4dE5tVGViSjdXTHFoa1o4clpyNXFIQko5S1R1b1M4RDl0czFzY2Y4Y2w0MktlbQ?oc=5",
+   "coverage": 8,
+   "published": "2026-12-16T18:15:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Adobe adds an off switch for generative AI in Photoshop and Lightroom by Scott Simmons - ProVideo Coalition",
+   "source": "ProVideo Coalition",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNjNaZEg1M0ZYNW9lWGJYZEVBNjNzc2dFbUlEc3E1NXdrVk9EWFNSYV9rbmdjSGd6MktLZ0tlTzN0NEp6ZzZhNHhtS0NPa0g2N3pjd1NxWlNweVNUbVR2TURtbWh5QXZvaXJmLXdqVkkyQlcxVm40aHAwRG5ZQUVieTN3OFF4eEdnd1pXcDVaUGVOQ25HX2lfd3hPNjM2N3ZNYTdubmstUdIBrAFBVV95cUxNa0dnOUJHWnZPWlBuWjlaRFpKdjh5TV9sWjk0a2RHSU16bHl2cm5YUUJXdnZVcW5kcjVfUjNzUlR3WEpQWGR6VEZISVloSVd3aWduTEF6MVhvRDJ5bjZHemFLZDNrTk5ieFhfUDl6U1M4TUhTNFcwQmpSeUV6NDJQaUNUOWlScEd4UVkxS01KbS1iamZ2ZU13SW1rbzM0WUNEaFdNNTZ2a1pNcVli?oc=5",
+   "coverage": 8,
+   "published": "2026-12-16T16:41:21+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+   "source": "MacRumors",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xOURZY1pLRnRrOU9qenlQYWowWGY3OGh1QjFhb3EwTWdXUC1qMy1vX2lfaGc1RFJnekw2T1VxbDlYT1NidVlIcS1YSGxzY1FZXzBWazJHd3N2eU5Ua1lvaU1LaVBOQWRLQUxJLWxNV3dRMGM?oc=5",
+   "coverage": 5,
+   "published": "2026-12-16T23:24:05+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "How do you turn off generative AI in Photoshop and Lightroom? The new setting, step by step",
+   "source": "Nacionale",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1pzRjJKei1rQzdXM1JUUDRidVV1a3ZKQ1d5c3RFOE1wLTFtcHNzV2xlRnhybnR4aGhqb2pIdGRlSy04eDVOWDFOMHMxeXc5QzNMV3NsVEZHMDZJS2o1aU9XaXJTcEpwS0JuT21OYWR5S3BnYUVwZmQwT3kwUTBEbmRFZ20yQUV5N3hvbWVwaGV6U3dZRzVmbkZBamlieVM5enNWUjY5WQ?oc=5",
+   "coverage": 5,
+   "published": "2026-12-16T19:28:15+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "source": "The Verge",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29rU0k1d2QxRVA5UmxybkI5eVBsNzI5UVV5Q3gxN3VXem9kcW1ESVowWG1KcXZycHJnVmJkNXpEb3JVcHc4OWhtSUlWbmg0SzdrT0o4TEg4TDhPS0hBZlkzaXZLbF9Xd3gtNDJ5VldNRU9PaXpxQjNwN3k2OGI0SVQ1WXIzXzlhTkY2RTd3?oc=5",
+   "coverage": 5,
+   "published": "2026-12-16T15:45:27+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+   "source": "AP News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+   "coverage": 3,
+   "published": "2026-12-16T22:22:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models",
+   "source": "KMVT",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU1BKSGdpekZKQkgyamZXQmw5X04xTFR3Q3Jjd2VtU2dNRHZKU1N5enZ4OFVvdHlBOVFocUpvQUZ4NlFqdjR5ZEtaajVBWmJhdXVQYUIzRlZqN1pXZnhfWDE0LUl5am43ejMxMGFqMDN2QTR3MDdFVmZYMEtVQjVsbjFLYkZUajFaYWtaY2M0WkNOYldaZlIxWU5rRzdSb0ZMYVRIaDRyTUJmVkkwNG1zZ253OUdUSDdRcDItdmpKR1NvaHVXdkdncWVkNHEyT2d0SkQ1VVVIblo0TzE5N3Myb0VmV3U2MEk?oc=5",
+   "coverage": 3,
+   "published": "2026-12-16T19:27:04+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+   "source": "The Washington Post",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+   "coverage": 2,
+   "published": "2026-12-16T23:32:38+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "source": "TechCrunch",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "coverage": 2,
+   "published": "2026-12-16T22:01:11+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "source": "TechCrunch",
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "coverage": 2,
+   "published": "2026-12-16T20:38:07+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "source": "TechCrunch",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "coverage": 2,
+   "published": "2026-12-16T17:39:53+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "source": "Google AI",
+   "summary": "Gemini Titanium logo on a metallic blue background",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "coverage": 2,
+   "published": "2026-12-16T16:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "source": "Hacker News",
+   "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 542 # Comments: 215",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "coverage": 2,
+   "published": "2026-12-16T15:54:59+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "4 US states sue American and Chinese AI firms over ‘abnormally dangerous’ activity",
+   "source": "SCMP Tech",
+   "summary": "Four US states filed a lawsuit on Wednesday against nine leading American and Chinese artificial intelligence companies, alleging the firms are engaging in “abnormally dangerous activity” that poses an “imminent threat” to society. The lawsuit accuses the companies of knowingly…",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity",
+   "coverage": 2,
+   "published": "2026-12-16T15:49:31+00:00",
+   "china": true,
    "top": false
   },
   {
@@ -178,16 +338,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjE3UjRQcXBKSk13MTJ4VVh0NzBlQ0o3eHhJbkdnbWtoYmxTVl9EUS12bXhQNzdNcWdRckwxZ1dMdGY0VG1lM19pYzdWVUw0bXpSRDF5Sl9nRVVVbXJmY09DMTZTMXN0WWtQejlva0htREhEazh3V1hWQWJkWFBIakRlLVhBYWNXdFFrNUx2dnE4SDd5dk5BR0NlQnhJTUNrTFVMUmttQlZRbDJqdjdrVlZEUmJCOU1R0gHAAUFVX3lxTFB0Z1BtU0N5ZGl0cE9zcjI1bDBacDdlVkpkV0c0NXB4VUpCVnpCbms3T0RVb05HQk1VSEMyMlhaUVRRYjVJcEJqRGZWV24xVVZZMWkzRjlOMmtaZExSc2hGMnlUNE5HaHplSE9lM200TU9RcG55VWlaVS1rMzRDeGtqd3FlVDBaaHgxX2N5aVN0MzVlOHJiQlR4TURsNlZvRkY4TVA4UWVwSmRRYzRwOUNqcFA4LWRSU01NcmpwSlJ1Vg?oc=5",
    "coverage": 2,
    "published": "2026-12-16T14:07:58+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
-   "source": "Orlando Sentinel",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTJGTXd2NWJ2d0ZCd1lWYjZYX3h4enNRYk92Z0l5TExZOWpVbXZWQUJoa1Mya0d6OFVfUXNGd1dGRGdITGJja2twTXNGV3NRU0NwaFlBTVB6TjhfSXM3S1ZYSmwwYk9WS2FYODRVMkpEZHJIZnNfTEhSU2RiUDVPMmx3?oc=5",
-   "coverage": 2,
-   "published": "2026-12-16T13:25:49+00:00",
    "china": false,
    "top": false
   },
@@ -202,16 +352,6 @@
    "top": false
   },
   {
-   "title": "KOTOR Remake AI: 2 Games, 0 Generative AI Used",
-   "source": "shattered.io",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSjliUUZfaWEwQnpqbnJpRzlKLVlrWnFibGNETHhyNGxsWDVncnVfRWhuUG4wOGlkbXp3RG4wVzY2NWpXWG9yQkVqM2FJOVRobVcyOXdpLTRzSXlFMzMyY1RGOGFmcDdWRkRiWDkxV3ljNDA0SnpiT192RUd4cmxlenhBRUpwc0NEeFJRTzlCa2ZYMi1yUjFUNjlCZlFPUURlcUJhS3NGRQ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-16T12:21:53+00:00",
-   "china": false,
-   "top": false
-  },
-  {
    "title": "UPDATE: เกาหลีใต้ทุ่มงบ 2.5 แสนล้านวอน เปิดตัว ‘AI for All’ บริการ AI สัญชาติเกาหลีให้ประชาชนใช้ฟรี ผนึก SKT-KT-Kakao ท้าชน ChatGPT ชูจุดเด่นเชื่อมบริการภาครัฐและชีวิตประจำวัน รัฐบาลเกาหลีใต้ทุ่มงบประมาณ 2.5 แสนล้านวอน เปิดตัวโครงการ ‘AI for All’…",
    "source": "Facebook",
    "summary": "",
@@ -222,182 +362,42 @@
    "top": false
   },
   {
-   "title": "A.I. Artificial Intelligence 4K UHD Review: A New Look for a Sci-Fi Classic -",
-   "source": "Nuke The Fridge",
+   "title": "How Is Artificial Intelligence Changing My Classroom as a Teacher?",
+   "source": "Notre Dame de Namur University",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOelBBNFo0aVZONjg3OFFZUGxJZE4tMlRiNGp1dzdoRGFoQVlRTk5HdF9ldlVZbWx3bElVTXdRZnpBakItWGFuTi1yNlhHVnNlYXgzZHVwTWtnWDFZTEU5U3ZnQmVURjJoSlR5NFdKQjNjaWV3ejM1cU1UWlZlX2Q2MkhTc3REQm9wME9pakZrQldBb1Jmd3ZMamdXTlg1UTRs?oc=5",
-   "coverage": 2,
-   "published": "2026-12-16T03:08:01+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Google ปล่อยฟีเจอร์ควบคุม Mac ด้วย AI ให้ผู้ใช้ Gemini ใช้งานได้ฟรีแล้ว",
-   "source": "iMoD",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nOE5MQTc2X2VlaWRubjBzTVZOR3VJNGY0cEpLY0tUbXJKSDFRUGVCWlo4dVZoSnQ4Y0QyaGF4eDZsVVJGZWptYVNRX2M3Uk1QdGdhTGRUaHZoalc2WkYxTE5iR1R6bU1nWWstdTNMb18zWmhBSXc?oc=5",
-   "coverage": 2,
-   "published": "2026-12-16T02:36:25+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI: Artificial Intelligence (4K UHD Steelbook Review)",
-   "source": "Why So Blu?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfQ3R1M19mS09uSlFzUjZ6dm00ZlhtUnRVZFNVUjdFYTctcHlZZDdEclVCWWltVFdTMWs2TFZyb2Z5WGpRX25zcTAzeUhsLWhEcHRPWVphbklZY1FJUm9iaWJvbjExUmw3aEhsRzV6WHJsWlhBVnZTMmlwNzQ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-15T23:15:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "KOTOR Remake dev says no generative AI is being used",
-   "source": "KitGuru",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONEU3Wkw2cjhSUk93TWRid3pIVS01cjN3OVF3cnFzVGY4c19MaVhhYWkyWDVUclV3OTZlRF9pZEx3aDc0YzlyOXZYVEFJUGhHdDRyZzExYnAwdzFTVEZwSDRKZHBYVklYWXIzLWhRUzRtWWloMUJvRFRYTG0tMWJ6X3RrSU83TjY2STZCanZSZThCZGJxMFlSbzdYajRab0wz?oc=5",
-   "coverage": 2,
-   "published": "2026-12-15T16:12:19+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial Intelligence, Government Transparency, Medicaid Fraud, License Plate Recognition Systems, Highlight AG Jackley’s Legislative Package",
-   "source": "South Dakota War College",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUGloLURWY2dLV0xwdjE5RjhON1BwTU5YeGhnZVJRMTV4dGp5N2lsRWtScGYyV0h5VVJSbnM0dUpXM3hzZkpyNlVtdndzelpfaHVvZmlLWHdmYjFLREFBZEszbFB6MmNreFJ6NHk0OFliczQ0QzhHUWRST0RnRVZsVHZSa2xpa090RjNzX0w1enktV1hSczZRa1ZxdHF4ZzVvc19HNFFuS3R5UW9QREh0aTBwYjBqRVBlMldOeW1KU0RjVXlRMk5CbGY3aXE5YmVfbU1kUGhqcU1qMkhhOXVoZFdzRGNJcXRqREFTa21TcmszQTR6VXdNOG5oSWk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5",
    "coverage": 1,
-   "published": "2026-12-16T15:06:26+00:00",
+   "published": "2026-12-16T23:36:50+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "AI เดารหัส iPhone จากคลิปกล้อง MacBook ได้ แม้ไม่เห็นจอ",
-   "source": "iMoD",
+   "title": "Artificial intelligence companies facing federal lawsuit over concerns over the the technology's potential risks",
+   "source": "KTVB",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0YnF0RVJTR1dZTmxSWHFEMXVFYlRLMDFTS3ZHT1Y1V2hHOUthREhhVjlaTjVOYjkxM1ZqSzJIcVBNZkN1UzM3Y19VSWhpWkFPTjhwWEwwNTNJQ3BKdHZuMFVtdWVoY3BTZm1KN0t0M1JnSFQzNC1lakpaQ2pPUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNmZTczh2RmZHODNOckhNWFFfVnpELUlXM29xX3BqZkpIYzRVX09MemRVNl92UWJscjU5dkhIdXkxRFdudFdfTlZYVzgxMGNSNXhzdHA4cjhTcEV1aEU2S0FGcnQ3SnpYX3VseFdNSF9CQmExNW5pdW5LRGFKT3JNSnVLUkdlU0dnZ0VPaFhmbnZWajJ1dlpPU0RzMWZmX1g1RWtfVEItWHF4ZTRBZXRfemlDWXU5eTY1b0tOeWlFMFdad24yX0V6Ukt2eWJoc1o4Qmo3T0lqN0lSNXlxMVZlWmozWHhoYzJMOHJjdWFfMUNBUGhPOUhETFhxOE5GZjVDR1lKcC1tR0t2azRLSXdDRjhrX1QyWW13Q3lSLURB?oc=5",
    "coverage": 1,
-   "published": "2026-12-16T15:01:13+00:00",
+   "published": "2026-12-16T23:26:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "4 รัฐยื่นฟ้องบริษัท AI ขอศาลสั่งให้ระงับการพัฒนา",
-   "source": "ผู้จัดการออนไลน์",
+   "title": "ตลาดหุ้นสหรัฐฯ ฟื้นแรง รับกระแส AI คึกคัก Nvidia-Micron นำหุ้นชิป",
+   "source": "Thansettakij",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRSzdSak5GNUVIWEE1R28zWk5QVTFINW05dDBwalUtdkthZXpEbmtLRnltbUZTLThwOG9Kd25ycEl5SW9IQ0Jqdm1DNFBtLS1XOHI0V3VnbWtqMUdUWGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBUmZ6d05ZRllNZW52R1lUaWZ1LW5GQVpNMTNLRFhiTjl6MFFybVhrcUJGRG9YVU5IMDVYLTBJbDdhNmlzcmhaNjlrMW81MU9yNlBnZmYtb01ESDctczUxQW0xN3FMdw?oc=5",
    "coverage": 1,
-   "published": "2026-12-16T14:38:00+00:00",
+   "published": "2026-12-16T23:19:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Expanding choice, control and transparency over Generative AI across Creative Cloud",
-   "source": "Adobe",
+   "title": "Generative AI tools reshape video creation and industry trends",
+   "source": "Ticker News",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ2t2c0tVc0djcGlNX1hTTHZ3UnZrWHhJY1lzWFoyV3BVLWc5bnVBa1p4eVk0QUdzMFYwM0xEZk40X2xUM2l2Vm04dGRYMUFDWGFOdU1pQjFEODhHeTY1bmFyR1BWaEE5a192cG1xXzNzVmx0VTh1NzBfYnAzWXJ2YzN6Uml3bG1Ya1RJVm5JRHZyVWxYd1dZVnd2blhJYUdnODA0NkhpMXBNR0tPVkFWZmV4SmtuNGFhbENvd0hicFM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNem5hYWxCZjdkUWZmTkZla2FoNHM5dmp6ZGQ5SmVFMTR4N2hteVduYlJNT2JxWlV4Y0tNVm50d20zMElFUGF1ZDJOQW0wOXlYek1rOXFvRlRJcGtIcF94ZkdxZ3JrdlNyYy1EVlllTlRxU3kyN2FQTXNQUWpCR05fUEF2UFlBSzNKdTZpbHBR?oc=5",
    "coverage": 1,
-   "published": "2026-12-16T14:15:32+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ทิสโก้ ส่องปี 2570 ศก.โลกพลิกโฉมสู่ \"AI Economy\" จับตาโอกาสลงทุนระยะยาว",
-   "source": "ผู้จัดการออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvY1JjWjBKRFctTUsxc1J0QUJaOUdlNTJIT3pPUm1LNEpOd0xQaGI4U2s4eXh0MFh2WmU4d2lscW9lZmNLRGkzcldVV0RWQUlnbjh2OWwxemlFN0RaUmlOY05yZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T14:07:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
-   "source": "AP News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T14:03:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Adobe Starts Building an Off Switch for Generative AI Across Creative Cloud",
-   "source": "The AI Economy | Ken Yeung",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFBwZnFMQk9PQm9JMldDSzBGMlZxNHYtZ3VqRDl4ZHJReV9tdVFZX2lDa0NHRVZCZHdBWExyY3V6cTczbjIyQXNKWHZ3UktvUHB4SDdFVU5tNVZEMFppVC1BRlh3VVFYenBsYldRazhUUTRGWERPYmlBbzVObWRGRlJpandQdHQy?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T14:02:37+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Bots have taken over the internet. The data confirms it",
-   "source": "MIT Tech Review",
-   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a…",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "coverage": 1,
-   "published": "2026-12-16T14:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Europeans willing to trade AI performance for national control, report shows",
-   "source": "Reuters",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0TDR5aGdTcFIxamRVY2RQY3F1WUtGbjI2azJPZzJxY2dOVGJKLTQyY0dWcXNZNmY2bFcwZFM3VktzaEVxcmk0T1lqSjNvWkJGMlVsSWN5LXpNT3dpSjV1WXlaQ0F4Wk9iZkpXSG5sME05R1NGekdPT3I5U0pkSF9UXzN6aVRNMkFuX0JlbkVtdjMteW9WdG1TZl9DX0xaTUlweGF4TlZnTGR5b3hMRi1vYVphQkU?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T13:53:45+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "NYC Big Book Award and Independent Press Award Institute a Standardized Artificial Intelligence Disclosure Framework",
-   "source": "The Detroit News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOa2NJOHR3NlkzVGNVVHdXUk9sQjJVTkduOXdxb1lMcmtZX09yakRpWHZqV2xfQ3hodWFiR2ZteWxVajIzaFpBcGdkQVJNdEtqZ2Y4MzMybllaUlVZRTRKNmdISm5oQTFHbHpnV2dMQk5kNFhQRHpDWDE5UkFKdmgwQm84Rl9LVmxkYm9tSzd0NF8wMzVvMnQ3OWt4MGN5eUpMREVWc2NocTAxb0RUX083SHhfdjVERy1MRVFkR2hxQndzMHU4LWFYM0dFUmphOXB5Ry1Xd3JBTExGWHQtZWJLOTBvdGs4WWQ4aHlyU3diS1IzQVNRRWpEX3hnTjRTVDJLTHc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T13:27:48+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
-   "source": "Reuters",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T13:26:09+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "source": "The Verge",
-   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "coverage": 1,
-   "published": "2026-12-16T13:13:06+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ประกาศผลแล้ว! 20 ทีมเข้ารอบสุดท้าย SPU AI HACKATHON 2026",
-   "source": "Sripatum University",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQY0NnRWNnRXo1d0F2Y3ZtUkRSNDN0bzZiOTY3WFhnMlJtVDNNVzhvS3V6aUFHV19XUUEzVnlxc0xSOXFSZGQ2V08yNmxxQ2otd190bmRjMWdqdTF6Y2tTcHNNUzJLZjdLTGFRV0F4REphNG45TnRhWWZtRzVRUk1xeWNqdkgzUUNtay1kYXNySkJ0ZW9QakNSeFRXZHphRkQ1bW9XRFM2WlhKenN2QnBKTGttQnVDVDZyNFU0NkdtQ1ltTzR4eDRMcE93Z2lHd2FybHBtQ09SSmVYQ2xxS3JUVExwU0VBN3NiNVNYTzhnVU05UUV0NmVPX2dfejhnSHkyRENEZ0txV1ZtRGdRcHRGc1Z3YXphZFVuOTViNUpRY25QYTZCVDQyYTlfdVNaOTBfUTJCYWFYNHZPaUN1d1JyZXNkR2dDZ1ByQVlYNTdNVzZQejA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T13:05:49+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Brookfield shrugs off AI bubble fears, forecasts prolonged supply crunch",
-   "source": "KED Global",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4WHlBc1NwZVFLV1ZCSWhQTVhQVUVzQ1dyWHRBTnhGbmxSMEhVbHRQYU9qM1dPdnJ3aEFyc2ZINWZYSFM2X3dxd1JPVloxelA5MS1lRUZRVkFObVBwSGdIcU82UzdTRW1LVEZhOEJkb2ctaE9oOHAxcUd1Y3lkZlk?oc=5",
-   "coverage": 1,
-   "published": "2026-12-16T13:01:35+00:00",
+   "published": "2026-12-16T23:09:57+00:00",
    "china": false,
    "top": false
   }
@@ -410,6 +410,17 @@
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5"
  ],
  "past_briefs": {
+  "2026-12-16": [
+   "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "Gemini’s computer use is now free on Mac",
+   "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
+   "Modernizing enterprise infrastructure for AI",
+   "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "The New York Times reaches AI licensing deal with Google",
+   "AIsphere releases PixVerse V7 video model with 60-second audio-video beta",
+   "A new kind of cyberattack is targeting coding agents",
+   "A more helpful creative agent in Google Flow"
+  ],
   "2026-12-15": [
    "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny",
    "Google takes on Meta's Muse with free Gemini Agent",
@@ -562,17 +573,6 @@
    "Google launches Gemini 4 Live voice model with faster responses",
    "Ex-Google chief scientist Jeff Dean's startup Discovery Loop raises $1.2 billion seed",
    "Bernie Sanders declares AI a \"national emergency\""
-  ],
-  "2026-12-02": [
-   "Amazon releases Ergo, its first open-weight model",
-   "Steam hits monthly record of 5,253 releases in November; 53% disclosed generative AI use",
-   "Parents sue Google over AI in schools",
-   "Ora raises $75M to make the web ready for AI agents",
-   "Motional goes driverless in Las Vegas",
-   "Meta puts $299 Muse Charm AI gadget on sale",
-   "AWS launches AI-powered Quick Docs, Sheets and Slides",
-   "Nvidia to send over 200,000 AI chips to Israel",
-   "Oxford names ‘Slopaganda’ its 2026 Word of the Year"
   ]
  }
 }
