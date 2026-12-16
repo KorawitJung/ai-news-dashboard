@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-16T21:08:44+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "4 รัฐสหรัฐฯ ฟ้อง OpenAI, Anthropic, Google, Meta และ SpaceX เพื่อหยุดพัฒนา AI ที่ “อันตรายยิ่ง”",
-      "summary_th": "สี่รัฐฟ้องบริษัท AI รายใหญ่ ขอให้หยุดการพัฒนาโมเดลที่ทรงพลังขึ้นเรื่อยๆ โดยอ้างว่าเป็นภัยต่อความปลอดภัยสาธารณะ",
-      "title_en": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "summary_en": "Four states are suing OpenAI, Anthropic, Google, Meta and SpaceX, seeking to stop development of ever more powerful AI models they say threaten public safety.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "Gemini บน Mac ใช้ฟีเจอร์ควบคุมคอมพิวเตอร์ได้ฟรีแล้ว",
-      "summary_th": "Google เปิดให้แอป Gemini บน macOS ทำงานซ้ำๆ บนเดสก์ท็อปแทนผู้ใช้ในหน้าต่างเบื้องหลัง พร้อมพรีวิวสดให้ดูจากแชต",
-      "title_en": "Gemini’s computer use is now free on Mac",
-      "summary_en": "Google says computer use is now free in the macOS Gemini app, handling tedious tasks in a background window with a live preview in the chat.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "การลงทุนด้าน AI ของจีนพุ่งเกือบ 4 เท่าในปี 2026 แซงภาคการเงินเป็นอันดับหนึ่ง",
-      "summary_th": "การลงทุนในภาค AI และซอฟต์แวร์ของจีน 8 เดือนแรกของปี 2026 เพิ่มขึ้นกว่า 4 เท่าเป็น 3.46 หมื่นล้านดอลลาร์สหรัฐ แซงสหภาพยุโรป แต่ยังตามหลังสหรัฐฯ มาก",
-      "title_en": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
-      "summary_en": "Investment in China’s AI and software sector more than quadrupled in the first eight months of 2026 to US$34.6 billion, ahead of the EU but far behind the US.",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-      "source": "SCMP Tech"
-    },
-    {
-      "title_th": "บริษัทเริ่มทบทวนแนวคิด cloud-first เมื่อต้องรองรับ AI",
-      "summary_th": "หลัง cloud-first เป็นแนวทางหลักมา 15 ปี ผู้บริหารไอทีหลายรายกำลังประเมินใหม่ และต้องการเก็บระบบสำคัญของธุรกิจไว้ใกล้ตัวมากขึ้น",
-      "title_en": "Modernizing enterprise infrastructure for AI",
-      "summary_en": "After 15 years of cloud-first, IT leaders are reassessing the strategy, with many seeking to keep key business-critical systems closer to home.",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Tech Review"
-    },
-    {
-      "title_th": "Adobe เตรียมให้ผู้ใช้ Photoshop และ Lightroom ปิดฟีเจอร์ generative AI ได้",
-      "summary_th": "Adobe กำลังเพิ่มตัวเลือกปิด generative AI ใน Creative Cloud ให้ผู้ใช้ Photoshop และ Lightroom",
-      "title_en": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary_en": "Adobe is adding an option to turn off generative AI across Creative Cloud for Photoshop and Lightroom users.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5",
-      "source": "TechCrunch"
-    }
-  ]
+ "generated": "2026-12-17T06:41:58+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "Meta เริ่มปล่อย Muse บนแว่น AI ในสหรัฐฯ แบบเบต้า",
+   "summary_th": "Meta เริ่มทยอยเปิดให้ใช้ Muse บนแว่นอัจฉริยะในสหรัฐฯ ผู้ใช้เรียกใช้ด้วยชื่อ Muse เป็นคำปลุก เข้าถึงแอปและบริการที่เชื่อมต่อ และคุยต่อข้ามอุปกรณ์ได้",
+   "title_en": "Muse arrives on Meta AI glasses in the US",
+   "summary_en": "Meta is rolling out Muse in beta on its smart glasses in the US. Users can wake it by name, reach connected apps and services, and continue conversations across devices.",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "Google เปิดตัว Titanium โมเดลด้านความมั่นคงไซเบอร์ตัวแรกของบริษัท",
+   "summary_th": "Google เปิดตัว Titanium โมเดลระดับแนวหน้าที่สร้างมาเพื่องานไซเบอร์โดยเฉพาะ และระบุว่านักวิจัยใช้ค้นพบช่องโหว่ซีโร่เดย์ในระบบสำคัญ",
+   "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+   "summary_en": "Google launched Titanium, its first frontier model built for cyber work. The company says researchers used it to find zero-day vulnerabilities in critical systems.",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "Google จ่าย 1 พันล้านดอลลาร์ ยอมให้โรงเรียนปิด AI ใน Search",
+   "summary_th": "ตามข้อตกลงยุติคดีกับ FTC Google จะให้โรงเรียนปิดฟีเจอร์ AI ใน Search ได้ ทั้งที่ก่อนหน้านี้อ้างว่า AI กับ Search แยกกันไม่ได้",
+   "title_en": "Google to pay $1B and let schools switch off AI in Search",
+   "summary_en": "Under an FTC settlement, Google will let schools turn off AI features in Search. It had earlier claimed AI and Search were too integrated to separate.",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "ซีอีโอ ByteDance ปัดข่าวละครสั้น AI ใช้พลังประมวลผลเกือบหมด",
+   "summary_th": "Liang Rubo ระบุว่า ByteDance รันโมเดลสร้างวิดีโอบนชิปเก่าอายุราว 5 ปีที่นำมาใช้ซ้ำ โต้ข่าวลือว่าการผลิตละครสั้นกินทรัพยากรประมวลผลส่วนใหญ่",
+   "title_en": "ByteDance CEO: AI short dramas aren't eating our computing capacity",
+   "summary_en": "Liang Rubo said ByteDance runs its video-generation models on repurposed five-year-old chips, refuting speculation that short-drama production absorbs most of its compute.",
+   "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
+   "source": "SCMP Tech"
+  },
+  {
+   "title_th": "Meituan เปิดตัว Tabbit 2.0 เบราว์เซอร์ AI พร้อมโหมดงานในเครื่อง",
+   "summary_th": "Tabbit 2.0 เพิ่มโหมดงานในเครื่องที่ใช้ Codex CLI ตัวสร้างแอปเดสก์ท็อปจากประโยคเดียว หน้าแรกปรับแต่งได้ บัญชีแยก และเวอร์ชัน Linux",
+   "title_en": "Meituan launches Tabbit 2.0 AI browser with local task mode",
+   "summary_en": "Tabbit 2.0 adds a Codex CLI-based local task mode, a one-sentence desktop app builder, custom home pages, separate accounts and a Linux client.",
+   "url": "https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client",
+   "source": "Pandaily"
+  }
+ ]
 }
