@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-16T06:41:39+07:00",
- "model": "claude-sonnet-5-5 (routine)",
- "items": [
-  {
-   "title_th": "นิวยอร์กไทมส์ทำข้อตกลงอนุญาตใช้เนื้อหากับ Google สำหรับ AI",
-   "summary_th": "นิวยอร์กไทมส์ประกาศข้อตกลงหลายปีกับ Google ให้ Google ฝึกโมเดล AI จากบทความของ NYT และแสดงสรุปกับข้อความตัดตอนในผลิตภัณฑ์ AI ของ Google ได้",
-   "title_en": "The New York Times reaches AI licensing deal with Google",
-   "summary_en": "Under a multiyear agreement, Google can train its AI models on NYT articles and include summaries and excerpts of them across its AI products.",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "source": "The Verge"
-  },
-  {
-   "title_th": "Gemini บน Mac ใช้งาน computer use ได้ฟรีแล้ว",
-   "summary_th": "Google เปิดให้ใช้ computer use ในแอป Gemini บน macOS ฟรี ให้ Gemini ทำงานซ้ำซากบนเดสก์ท็อปในหน้าต่างเบื้องหลัง พร้อมพรีวิวสดที่ดูได้จากแชต",
-   "title_en": "Gemini’s computer use is now free on Mac",
-   "summary_en": "Google says computer use is now free in the macOS Gemini app, letting Gemini handle repetitive desktop tasks in a background window with a live preview you can watch from the chat.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "source": "The Verge"
-  },
-  {
-   "title_th": "AIsphere เปิดตัวโมเดลวิดีโอ PixVerse V7 สร้างภาพพร้อมเสียงต่อเนื่องได้ถึง 60 วินาที",
-   "summary_th": "AIsphere ออก PixVerse V7 เพิ่มโหมดเบต้าสร้างวิดีโอพร้อมเสียงต่อเนื่องสูงสุด 60 วินาที ควบคุมเวลาละเอียด 0.1 วินาที และสร้างได้เร็วขึ้น",
-   "title_en": "AIsphere releases PixVerse V7 video model with 60-second audio-video beta",
-   "summary_en": "AIsphere released PixVerse V7, adding a beta mode for up to 60 seconds of continuous audio-video generation, 0.1-second timestamp control and faster generation.",
-   "url": "https://pandaily.com/aisphere-pixverse-v7-video-model-60-second-audio-video-beta",
-   "source": "Pandaily"
-  },
-  {
-   "title_th": "พบการโจมตีไซเบอร์รูปแบบใหม่เล็งเป้าไปที่ coding agent",
-   "summary_th": "ไวรัสนี้ทำงานโดยแก้ไฟล์ตั้งค่าของเป้าหมาย ซึ่ง AI agent จะอ่านทุกครั้งที่เริ่มเซสชัน",
-   "title_en": "A new kind of cyberattack is targeting coding agents",
-   "summary_en": "The virus works by altering a target’s configuration files, which an AI agent reads every time it starts a session.",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "source": "TechCrunch"
-  },
-  {
-   "title_th": "Google Flow เพิ่มเอเจนต์สร้างสรรค์ที่ช่วยงานได้มากขึ้น",
-   "summary_th": "Google เปิดตัวเอเจนต์สร้างสรรค์ใหม่ใน Google Flow ในรุ่นพรีวิว",
-   "title_en": "A more helpful creative agent in Google Flow",
-   "summary_en": "Google introduces a creative agent in Google Flow, in preview.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "source": "Google AI"
-  }
- ]
+  "generated": "2026-12-16T21:08:44+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "items": [
+    {
+      "title_th": "4 รัฐสหรัฐฯ ฟ้อง OpenAI, Anthropic, Google, Meta และ SpaceX เพื่อหยุดพัฒนา AI ที่ “อันตรายยิ่ง”",
+      "summary_th": "สี่รัฐฟ้องบริษัท AI รายใหญ่ ขอให้หยุดการพัฒนาโมเดลที่ทรงพลังขึ้นเรื่อยๆ โดยอ้างว่าเป็นภัยต่อความปลอดภัยสาธารณะ",
+      "title_en": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "summary_en": "Four states are suing OpenAI, Anthropic, Google, Meta and SpaceX, seeking to stop development of ever more powerful AI models they say threaten public safety.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge"
+    },
+    {
+      "title_th": "Gemini บน Mac ใช้ฟีเจอร์ควบคุมคอมพิวเตอร์ได้ฟรีแล้ว",
+      "summary_th": "Google เปิดให้แอป Gemini บน macOS ทำงานซ้ำๆ บนเดสก์ท็อปแทนผู้ใช้ในหน้าต่างเบื้องหลัง พร้อมพรีวิวสดให้ดูจากแชต",
+      "title_en": "Gemini’s computer use is now free on Mac",
+      "summary_en": "Google says computer use is now free in the macOS Gemini app, handling tedious tasks in a background window with a live preview in the chat.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge"
+    },
+    {
+      "title_th": "การลงทุนด้าน AI ของจีนพุ่งเกือบ 4 เท่าในปี 2026 แซงภาคการเงินเป็นอันดับหนึ่ง",
+      "summary_th": "การลงทุนในภาค AI และซอฟต์แวร์ของจีน 8 เดือนแรกของปี 2026 เพิ่มขึ้นกว่า 4 เท่าเป็น 3.46 หมื่นล้านดอลลาร์สหรัฐ แซงสหภาพยุโรป แต่ยังตามหลังสหรัฐฯ มาก",
+      "title_en": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
+      "summary_en": "Investment in China’s AI and software sector more than quadrupled in the first eight months of 2026 to US$34.6 billion, ahead of the EU but far behind the US.",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
+      "source": "SCMP Tech"
+    },
+    {
+      "title_th": "บริษัทเริ่มทบทวนแนวคิด cloud-first เมื่อต้องรองรับ AI",
+      "summary_th": "หลัง cloud-first เป็นแนวทางหลักมา 15 ปี ผู้บริหารไอทีหลายรายกำลังประเมินใหม่ และต้องการเก็บระบบสำคัญของธุรกิจไว้ใกล้ตัวมากขึ้น",
+      "title_en": "Modernizing enterprise infrastructure for AI",
+      "summary_en": "After 15 years of cloud-first, IT leaders are reassessing the strategy, with many seeking to keep key business-critical systems closer to home.",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review"
+    },
+    {
+      "title_th": "Adobe เตรียมให้ผู้ใช้ Photoshop และ Lightroom ปิดฟีเจอร์ generative AI ได้",
+      "summary_th": "Adobe กำลังเพิ่มตัวเลือกปิด generative AI ใน Creative Cloud ให้ผู้ใช้ Photoshop และ Lightroom",
+      "title_en": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary_en": "Adobe is adding an option to turn off generative AI across Creative Cloud for Photoshop and Lightroom users.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5",
+      "source": "TechCrunch"
+    }
+  ]
 }
