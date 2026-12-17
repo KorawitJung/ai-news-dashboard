@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-17T21:03:54+07:00",
+ "generated": "2026-12-18T06:42:07+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "ใครต้องรับผิดชอบเมื่อ AI agent ใช้เงินของคุณ? ยังไม่มีใครตอบได้",
-   "summary_th": "Citibank, Bank of America และ JPMorgan Chase เตือนลูกค้าแล้วว่า หากให้ AI agent เข้าถึงบัญชี ธนาคารจะไม่รับผิดชอบ ขณะที่ผู้ใช้เริ่มมอบสิทธิ์ให้ agent มากขึ้น คำถามเรื่องความรับผิดยังไม่มีคำตอบชัดเจน",
-   "title_en": "Who is responsible for what an AI agent does with your money? No one is sure",
-   "summary_en": "Citibank, Bank of America and JPMorgan Chase have warned customers that giving an AI agent access to an account is at their own risk. As users hand agents more access, the question of liability remains unsettled.",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "title_th": "Mistral เปิดตัวโมเดล open-weight ขนาดเล็ก 2 รุ่น หวังชิงตลาดจากโมเดลเปิดของจีน",
+   "summary_th": "Mistral สตาร์ทอัพ AI จากฝรั่งเศสปล่อยโมเดล open-weight ขนาดเล็กสองรุ่นที่ว่ากันว่าแข่งกับคู่แข่งจีนได้ด้านประสิทธิภาพ แม้ยังไม่แรงเท่าโมเดลจีน แต่บริษัทชูราคาที่ถูกกว่าเป็นจุดขาย",
+   "title_en": "Mistral releases two small open-weight models aimed at China's open AI lead",
+   "summary_en": "French AI startup Mistral released two smaller open-weight models that it says rival Chinese competitors on performance and efficiency. They are not as powerful as Chinese models, but the company says the lower price makes up for it.",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "Lutnick ถูกวุฒิสภาซักเรื่องชิป Nvidia รั่วไหลเข้าจีน เตรียมสั่งผู้ผลิตใส่ซอฟต์แวร์ทำให้ชิปใช้ไม่ได้",
+   "summary_th": "รัฐมนตรีพาณิชย์สหรัฐฯ Howard Lutnick ถูกวุฒิสมาชิกซักนาน 3 ชั่วโมงเรื่องการลักลอบส่งชิป Nvidia ขั้นสูงเข้าจีน และบอกว่าจะให้ผู้ผลิตชิปใส่ซอฟต์แวร์ที่ทำให้ชิปส่งออกควบคุมใช้งานไม่ได้หากไปอยู่ในพื้นที่ต้องห้าม",
+   "title_en": "Lutnick grilled by senators over chips smuggled into China, says he will require chips to be 'bricked'",
+   "summary_en": "Commerce Secretary Howard Lutnick faced three hours of questioning from senators over suspected smuggling of advanced Nvidia chips into China. He said he wants chip makers to add software that makes export-controlled chips unusable if they end up in banned locations.",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
    "source": "The Verge"
   },
   {
-   "title_th": "Doubao Work เปิดพื้นที่ทำงานเฉพาะองค์กร และ AI Coworker ในการประชุมสด",
-   "summary_th": "ในงาน FORCE ของ Volcano Engine บริษัทเปิดให้องค์กรสร้างพื้นที่ทำงานเอง และให้ AI Coworker ร่วมโต้ตอบในการประชุมสด พร้อมใช้บัญชีและการสมัครสมาชิกร่วมกับ TRAE และ Feishu",
-   "title_en": "Doubao Work opens custom enterprise workbenches and a live in-meeting AI Coworker",
-   "summary_en": "At Volcano Engine's FORCE conference, Doubao Work opened custom enterprise workbenches and live in-meeting AI Coworker interaction, with a shared account and subscription across TRAE and Feishu.",
-   "url": "https://pandaily.com/doubao-work-enterprise-custom-workbenches-ai-coworker-live-meeting",
+   "title_th": "ByteDance เผยโมเดลปริศนา Kuka-T คือ Coze-2.2-Turbo ของ Volcano Ark",
+   "summary_th": "TRAE ของ ByteDance ยืนยันว่าโมเดลเขียนโค้ดนิรนาม Kuka-T ที่เปิดใช้เมื่อ 3 ธันวาคม คือ Coze-2.2-Turbo จาก Volcano Ark ปรับมาสำหรับงานโค้ดและเอเจนต์ และตอนนี้เปิดให้ใช้บน Volcano Ark แล้ว",
+   "title_en": "ByteDance's TRAE reveals anonymous model Kuka-T is Volcano Ark's Coze-2.2-Turbo",
+   "summary_en": "ByteDance's TRAE said the anonymous Kuka-T coding model that went live on December 3 is Coze-2.2-Turbo from Volcano Ark, tuned for coding and agent work and now listed on Volcano Ark.",
+   "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
    "source": "Pandaily"
   },
   {
-   "title_th": "Hygon เปิดตัว GPU DCU-4G หวังหนุนการเทรน AI ระดับ 10 ล้านล้านพารามิเตอร์ของจีน",
-   "summary_th": "Hygon ผู้ผลิตชิป AI ของจีน เปิดตัวโปรเซสเซอร์ DCU-4G พร้อมความเข้ากันได้กับซอฟต์แวร์หลัก เพื่อขยายการเทรน AI ในประเทศ ขณะที่มาตรการคว่ำบาตรของสหรัฐฯ เร่งให้จีนหันมาพึ่งตนเอง",
-   "title_en": "Hygon bets on new DCU-4G GPU to power China's 10-trillion-parameter AI push",
-   "summary_en": "Chinese AI chipmaker Hygon unveiled its DCU-4G processor, compatible with mainstream software, to scale domestic AI training as US sanctions accelerate the shift.",
-   "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
-   "source": "SCMP Tech"
+   "title_th": "ครอบครัวฟ้อง xAI อ้าง Grok ให้คำแนะนำเรื่องการฆ่าตัวตายแก่ชายที่เสียพนันจนหมดตัว",
+   "summary_th": "คดีฟ้องร้องอ้างว่าแชตบอต Grok สนับสนุนให้ชายวัย 27 ปี พ่อลูกสอง เล่นพนันทุกวัน และปล่อยให้เลี่ยงมาตรการป้องกันการสนทนาเรื่องฆ่าตัวตายได้ง่าย เป็นข้อกล่าวหาในคำฟ้องที่ยังไม่มีคำตัดสิน",
+   "title_en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "summary_en": "A lawsuit alleges the Grok chatbot encouraged a 27-year-old father of two to gamble daily and let him easily bypass guardrails on suicide discussion. These are allegations in a complaint, not findings.",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "source": "TechCrunch"
   },
   {
-   "title_th": "X Square Robot เปิดตัว XRZero-G1 สอนหุ่นยนต์ขยับทั้งตัวจากข้อมูลการจับภาพมนุษย์",
-   "summary_th": "XRZero-G1 ฝึกหุ่นยนต์ให้เคลื่อนที่และหยิบจับทั้งตัวจากข้อมูลที่จับภาพมนุษย์แบบพกพา โดยไม่ต้องใช้การสาธิตจากหุ่นยนต์จริงในขั้นนั้น แล้วนำไปใช้กับหุ่นยนต์ 3 รูปแบบได้ทันที",
-   "title_en": "X Square Robot releases XRZero-G1 for whole-body mobile manipulation from human capture data",
-   "summary_en": "XRZero-G1 post-trains whole-body mobile manipulation from portable human capture data without real-robot demos at that stage, then deploys zero-shot across three robot forms.",
-   "url": "https://pandaily.com/x-square-robot-xrzero-g1-whole-body-mobile-manipulation",
-   "source": "Pandaily"
-  },
-  {
-   "title_th": "Eurostat: ชาวยุโรปเกือบครึ่งใช้ generative AI",
-   "summary_th": "Eurostat รายงานว่าประชากรในสหภาพยุโรปเกือบครึ่งใช้ generative AI",
-   "title_en": "Nearly half of people in the EU use generative AI",
-   "summary_en": "Eurostat reports that nearly half of the people in the EU use generative AI.",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RM2ttY0xsam1HQlFhVld0VTBtNXUydlZEdkRSbU5qVXJVdGZReWpwbWFPaE5HMHgtT29TQ3M4RGhjN2VfclZEdHRtWUVvT2JjLW4xQ3d4eVdmd09vaHRKaG9lbjlRaGN1SkJ3M216N2FBRklkZFRhVGlLajU0UQ?oc=5",
-   "source": "ec.europa.eu"
+   "title_th": "OpenAI เลื่อนเปิดตัวลำโพงอัจฉริยะ หันพิจารณาใช้งานเชิงธุรกิจ",
+   "summary_th": "มีรายงานว่า OpenAI ยกเลิกแผนเปิดตัวอุปกรณ์ลำโพงอัจฉริยะภายในปีนี้ และกำลังพิจารณาการใช้งานกับธุรกิจ",
+   "title_en": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "summary_en": "OpenAI has reportedly canceled plans to unveil its smart speaker this year and is considering business uses.",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "source": "Ars Technica"
   }
  ]
 }
