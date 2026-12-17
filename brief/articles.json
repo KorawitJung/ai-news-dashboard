@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:41:28+07:00",
+ "generated": "2026-12-18T06:43:25+07:00",
  "articles": [
   {
    "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -352,6 +352,16 @@
    "top": false
   },
   {
+   "title": "Public Records Requests in the Age of Generative AI: Answering Questions About AI, and Answering With It",
+   "source": "The National Law Review",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1h1VG9RZVgwVHFaTnVqWjAybzFvWjRoNEttZHhtNm4wcGxIeTZJaUJwVkVNUlQxSlhvMlRsV3FCcFRNYXYzeFV1WTM5QmZPc0tfWG5PLVA0UVBVeXdFakRyc0N4SFBaM1dydVVGVl9PMzVEci1jQzRXcGY5dVpIdWM3c1lpeXJoT3pZOF9lYU1oNUNtbnlSVDVVZjFydDBYXzhnMFVETFllczDSAbABQVVfeXFMTlo5UVJiN3RiZkdyUl9DWUZRNC14aF9lSjJnWGdHMG4wS01Ia0hvc281Ull5V0tuQnRGUkRBbm1sdk9sSWtpNDhqdjR2Ny0ydHBEM2R3S1RqM3VaOFJzOWlzOVdENnFmY0N0VXVfYlczdjJOblJFV2lzNmVDM2pOd0VBemhZQTgweGRFcl9CQmdLdUViZ2ltT3VNdEhJMU9BQXYxRHFTLXpFLUhUaE5QX18?oc=5",
+   "coverage": 1,
+   "published": "2026-12-17T22:14:54+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
    "source": "Ars Technica",
    "summary": "OpenAI canceled plans to unveil the gadget this year.",
@@ -390,24 +400,14 @@
    "published": "2026-12-17T21:06:32+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "source": "TechCrunch",
-   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "coverage": 1,
-   "published": "2026-12-17T20:58:38+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-  "https://pandaily.com/doubao-work-enterprise-custom-workbenches-ai-coworker-live-meeting",
-  "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
-  "https://pandaily.com/x-square-robot-xrzero-g1-whole-body-mobile-manipulation",
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RM2ttY0xsam1HQlFhVld0VTBtNXUydlZEdkRSbU5qVXJVdGZReWpwbWFPaE5HMHgtT29TQ3M4RGhjN2VfclZEdHRtWUVvT2JjLW4xQ3d4eVdmd09vaHRKaG9lbjlRaGN1SkJ3M216N2FBRklkZFRhVGlLajU0UQ?oc=5"
+  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
  ],
  "past_briefs": {
   "2026-12-17": [
