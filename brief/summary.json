@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-17T06:41:58+07:00",
+ "generated": "2026-12-17T21:03:54+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "Meta เริ่มปล่อย Muse บนแว่น AI ในสหรัฐฯ แบบเบต้า",
-   "summary_th": "Meta เริ่มทยอยเปิดให้ใช้ Muse บนแว่นอัจฉริยะในสหรัฐฯ ผู้ใช้เรียกใช้ด้วยชื่อ Muse เป็นคำปลุก เข้าถึงแอปและบริการที่เชื่อมต่อ และคุยต่อข้ามอุปกรณ์ได้",
-   "title_en": "Muse arrives on Meta AI glasses in the US",
-   "summary_en": "Meta is rolling out Muse in beta on its smart glasses in the US. Users can wake it by name, reach connected apps and services, and continue conversations across devices.",
-   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "source": "TechCrunch"
+   "title_th": "ใครต้องรับผิดชอบเมื่อ AI agent ใช้เงินของคุณ? ยังไม่มีใครตอบได้",
+   "summary_th": "Citibank, Bank of America และ JPMorgan Chase เตือนลูกค้าแล้วว่า หากให้ AI agent เข้าถึงบัญชี ธนาคารจะไม่รับผิดชอบ ขณะที่ผู้ใช้เริ่มมอบสิทธิ์ให้ agent มากขึ้น คำถามเรื่องความรับผิดยังไม่มีคำตอบชัดเจน",
+   "title_en": "Who is responsible for what an AI agent does with your money? No one is sure",
+   "summary_en": "Citibank, Bank of America and JPMorgan Chase have warned customers that giving an AI agent access to an account is at their own risk. As users hand agents more access, the question of liability remains unsettled.",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "source": "The Verge"
   },
   {
-   "title_th": "Google เปิดตัว Titanium โมเดลด้านความมั่นคงไซเบอร์ตัวแรกของบริษัท",
-   "summary_th": "Google เปิดตัว Titanium โมเดลระดับแนวหน้าที่สร้างมาเพื่องานไซเบอร์โดยเฉพาะ และระบุว่านักวิจัยใช้ค้นพบช่องโหว่ซีโร่เดย์ในระบบสำคัญ",
-   "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
-   "summary_en": "Google launched Titanium, its first frontier model built for cyber work. The company says researchers used it to find zero-day vulnerabilities in critical systems.",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "source": "TechCrunch"
+   "title_th": "Doubao Work เปิดพื้นที่ทำงานเฉพาะองค์กร และ AI Coworker ในการประชุมสด",
+   "summary_th": "ในงาน FORCE ของ Volcano Engine บริษัทเปิดให้องค์กรสร้างพื้นที่ทำงานเอง และให้ AI Coworker ร่วมโต้ตอบในการประชุมสด พร้อมใช้บัญชีและการสมัครสมาชิกร่วมกับ TRAE และ Feishu",
+   "title_en": "Doubao Work opens custom enterprise workbenches and a live in-meeting AI Coworker",
+   "summary_en": "At Volcano Engine's FORCE conference, Doubao Work opened custom enterprise workbenches and live in-meeting AI Coworker interaction, with a shared account and subscription across TRAE and Feishu.",
+   "url": "https://pandaily.com/doubao-work-enterprise-custom-workbenches-ai-coworker-live-meeting",
+   "source": "Pandaily"
   },
   {
-   "title_th": "Google จ่าย 1 พันล้านดอลลาร์ ยอมให้โรงเรียนปิด AI ใน Search",
-   "summary_th": "ตามข้อตกลงยุติคดีกับ FTC Google จะให้โรงเรียนปิดฟีเจอร์ AI ใน Search ได้ ทั้งที่ก่อนหน้านี้อ้างว่า AI กับ Search แยกกันไม่ได้",
-   "title_en": "Google to pay $1B and let schools switch off AI in Search",
-   "summary_en": "Under an FTC settlement, Google will let schools turn off AI features in Search. It had earlier claimed AI and Search were too integrated to separate.",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "source": "TechCrunch"
-  },
-  {
-   "title_th": "ซีอีโอ ByteDance ปัดข่าวละครสั้น AI ใช้พลังประมวลผลเกือบหมด",
-   "summary_th": "Liang Rubo ระบุว่า ByteDance รันโมเดลสร้างวิดีโอบนชิปเก่าอายุราว 5 ปีที่นำมาใช้ซ้ำ โต้ข่าวลือว่าการผลิตละครสั้นกินทรัพยากรประมวลผลส่วนใหญ่",
-   "title_en": "ByteDance CEO: AI short dramas aren't eating our computing capacity",
-   "summary_en": "Liang Rubo said ByteDance runs its video-generation models on repurposed five-year-old chips, refuting speculation that short-drama production absorbs most of its compute.",
-   "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
+   "title_th": "Hygon เปิดตัว GPU DCU-4G หวังหนุนการเทรน AI ระดับ 10 ล้านล้านพารามิเตอร์ของจีน",
+   "summary_th": "Hygon ผู้ผลิตชิป AI ของจีน เปิดตัวโปรเซสเซอร์ DCU-4G พร้อมความเข้ากันได้กับซอฟต์แวร์หลัก เพื่อขยายการเทรน AI ในประเทศ ขณะที่มาตรการคว่ำบาตรของสหรัฐฯ เร่งให้จีนหันมาพึ่งตนเอง",
+   "title_en": "Hygon bets on new DCU-4G GPU to power China's 10-trillion-parameter AI push",
+   "summary_en": "Chinese AI chipmaker Hygon unveiled its DCU-4G processor, compatible with mainstream software, to scale domestic AI training as US sanctions accelerate the shift.",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
    "source": "SCMP Tech"
   },
   {
-   "title_th": "Meituan เปิดตัว Tabbit 2.0 เบราว์เซอร์ AI พร้อมโหมดงานในเครื่อง",
-   "summary_th": "Tabbit 2.0 เพิ่มโหมดงานในเครื่องที่ใช้ Codex CLI ตัวสร้างแอปเดสก์ท็อปจากประโยคเดียว หน้าแรกปรับแต่งได้ บัญชีแยก และเวอร์ชัน Linux",
-   "title_en": "Meituan launches Tabbit 2.0 AI browser with local task mode",
-   "summary_en": "Tabbit 2.0 adds a Codex CLI-based local task mode, a one-sentence desktop app builder, custom home pages, separate accounts and a Linux client.",
-   "url": "https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client",
+   "title_th": "X Square Robot เปิดตัว XRZero-G1 สอนหุ่นยนต์ขยับทั้งตัวจากข้อมูลการจับภาพมนุษย์",
+   "summary_th": "XRZero-G1 ฝึกหุ่นยนต์ให้เคลื่อนที่และหยิบจับทั้งตัวจากข้อมูลที่จับภาพมนุษย์แบบพกพา โดยไม่ต้องใช้การสาธิตจากหุ่นยนต์จริงในขั้นนั้น แล้วนำไปใช้กับหุ่นยนต์ 3 รูปแบบได้ทันที",
+   "title_en": "X Square Robot releases XRZero-G1 for whole-body mobile manipulation from human capture data",
+   "summary_en": "XRZero-G1 post-trains whole-body mobile manipulation from portable human capture data without real-robot demos at that stage, then deploys zero-shot across three robot forms.",
+   "url": "https://pandaily.com/x-square-robot-xrzero-g1-whole-body-mobile-manipulation",
    "source": "Pandaily"
+  },
+  {
+   "title_th": "Eurostat: ชาวยุโรปเกือบครึ่งใช้ generative AI",
+   "summary_th": "Eurostat รายงานว่าประชากรในสหภาพยุโรปเกือบครึ่งใช้ generative AI",
+   "title_en": "Nearly half of people in the EU use generative AI",
+   "summary_en": "Eurostat reports that nearly half of the people in the EU use generative AI.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RM2ttY0xsam1HQlFhVld0VTBtNXUydlZEdkRSbU5qVXJVdGZReWpwbWFPaE5HMHgtT29TQ3M4RGhjN2VfclZEdHRtWUVvT2JjLW4xQ3d4eVdmd09vaHRKaG9lbjlRaGN1SkJ3M216N2FBRklkZFRhVGlLajU0UQ?oc=5",
+   "source": "ec.europa.eu"
   }
  ]
 }
