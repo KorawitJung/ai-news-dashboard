@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-18T21:03:52+07:00",
+ "generated": "2026-12-19T06:42:57+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "Anthropic เปิดทุนสูงสุด 100 ล้านดอลลาร์ ให้นักวิทย์ทดสอบ “ข้อสันนิษฐาน” ด้านชีววิทยาที่ Claude สร้าง",
-   "summary_th": "Anthropic ระบุว่า Claude agents สร้างข้อค้นพบทางชีววิทยาที่เป็นไปได้หลายหมื่นรายการ และต้องการให้นักวิทยาศาสตร์ช่วยทดสอบในโลกจริง โดยเสนอทุนสูงสุด 100 ล้านดอลลาร์",
-   "title_en": "Anthropic offers up to $100M for scientists to test Claude's biology conjectures",
-   "summary_en": "Anthropic says Claude agents have generated tens of thousands of potential biology discoveries. It needs human scientists to test them and offers up to $100 million in grants.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "title_th": "OpenAI ขยายโหมดควบคุมด้วยเสียง Skydive ไปยัง ChatGPT บน Windows และเปิดให้แผนราคาถูกลง",
+   "summary_th": "หลังเปิดตัวบน macOS เมื่อต้นสัปดาห์ OpenAI ประกาศว่า Skydive ใช้ได้บนแอป ChatGPT สำหรับ Windows แล้ว และจะเปิดให้ใช้ในแผน ChatGPT ที่ราคาถูกลงด้วย",
+   "title_en": "OpenAI brings Skydive voice control to ChatGPT on Windows and opens it to cheaper plans",
+   "summary_en": "After launching on macOS earlier this week, OpenAI says Skydive is now in the ChatGPT desktop app for Windows and is opening access to more affordable ChatGPT plans.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
    "source": "The Verge"
   },
   {
-   "title_th": "Mistral เปิดโมเดล open-weight ใหม่ ราคาถูกพอจะสู้โมเดลจีน",
-   "summary_th": "Wired รายงานว่าโมเดลที่เพิ่งเปิดตัวยังไม่แรงเท่าโมเดลจากจีน แต่ Mistral ของฝรั่งเศสมองว่าราคาที่ต่ำกว่าช่วยชดเชยจุดนี้ได้",
-   "title_en": "Mistral says its new open-weight models are cheap enough to rival China's",
-   "summary_en": "Wired reports the newly released models are not as powerful as Chinese offerings, but the French lab says the lower price makes up for that.",
-   "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-   "source": "Wired"
+   "title_th": "FTC และ DOJ ระบุว่าดีลแบบ reverse acquihire ต้องผ่านการตรวจสอบด้านการผูกขาด",
+   "summary_th": "FTC และ DOJ ออกแถลงการณ์นโยบายว่าดีลที่บริษัทหนึ่งรับทั้งบุคลากรและเทคโนโลยีจากสตาร์ทอัพ ซึ่งพบบ่อยในยุค AI ต้องผ่านการพิจารณาด้านการแข่งขันทางการค้า",
+   "title_en": "FTC and DOJ say reverse acquihires need antitrust review",
+   "summary_en": "The FTC and DOJ issued a policy statement saying deals in which a company takes both talent and technology from a startup, common in the AI era, must go through antitrust review.",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge"
   },
   {
-   "title_th": "Adobe เปิดให้ปิด generative AI ใน Photoshop และ Lightroom ได้ทั้งหมดในครั้งเดียว",
-   "summary_th": "ความคืบหน้าจากข่าวที่ประกาศไว้เมื่อ 16 ธ.ค. ตอนนี้ผู้ใช้ Photoshop และ Lightroom สามารถสลับปิดเครื่องมือ generative AI ทั้งหมดพร้อมกันได้แล้ว",
-   "title_en": "Adobe now lets users switch off all generative AI in Photoshop and Lightroom at once",
-   "summary_en": "Following the Dec 16 announcement, Photoshop and Lightroom users can now turn off every generative AI tool with a single switch.",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX1BzcDA4OTRaUkFQQWtjdTZ5MkM3R1FLaWxHRXExT0NyeDJjMldUUm1MN09BSmNmN01zT1dtSUlvczA0M1o2aEc3TUV1aURtU0VDZFlUV0NpdS1NM2k1QUdwSnFkTkVwVFpORHpfS0lrRmlKbl9xV0pFbkdZVDJZYkY0a2xFc3Q4OGx5T1ZjTGFOYllQ?oc=5",
-   "source": "TechSpot"
+   "title_th": "MOSI เปิดตัว MOSS-Live 1.1 โมเดล AI สนทนาแบบ full-duplex จากจีน เพิ่มโหมดสแตนด์บายตลอดเวลา",
+   "summary_th": "MOSI ของจีนปล่อย MOSS-Live 1.1 เมื่อ 14 ธ.ค. เพิ่มโหมด Always On, การมองเห็นเชิงรุกที่เร็วขึ้น และการแยกแยะผู้พูดหลายคน พร้อมให้ใช้ API ฟรีหนึ่งสัปดาห์",
+   "title_en": "China's MOSI releases MOSS-Live 1.1 full-duplex AI with an always-on standby mode",
+   "summary_en": "MOSI released MOSS-Live 1.1 on December 14, adding an Always On standby mode, faster proactive vision and multi-speaker recognition, with a free API week.",
+   "url": "https://pandaily.com/mosi-moss-live-1-1-full-duplex-ai-always-on-standby-proactive-vision",
+   "source": "Pandaily"
   },
   {
-   "title_th": "รายได้ AI ของ Alibaba ทะลุ 3 หมื่นล้านหยวน ถึงเป้าก่อนกำหนด 3 เดือน",
-   "summary_th": "SCMP รายงานว่ารายได้รายปีที่เกิดซ้ำ (ARR) จากโมเดลและบริการแอป AI ของ Alibaba เกิน 30,000 ล้านหยวน (ราว 4.47 พันล้านดอลลาร์) บรรลุเป้าปีงบประมาณเร็วกว่ากำหนด 3 เดือน โดยมีโมเดลสร้างวิดีโอล่าสุดหนุน",
-   "title_en": "Alibaba's AI revenue passes 30 billion yuan, hitting its target three months early",
-   "summary_en": "SCMP reports Alibaba's annualised recurring revenue from AI models and application services passed 30 billion yuan (US$4.47 billion), reaching its financial-year target three months early, helped by its latest video generation model.",
-   "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-   "source": "SCMP Tech"
+   "title_th": "Paradox Interactive รายงานว่าบังคับให้พนักงานใช้ generative AI เป็นนโยบายของบริษัท",
+   "summary_th": "สื่อเกมรายงานว่า Paradox Interactive วางนโยบายให้ generative AI เป็นทิศทางของบริษัท ไม่ใช่ทางเลือกส่วนบุคคล และกำหนดให้พนักงานใช้",
+   "title_en": "Paradox Interactive reportedly makes generative AI mandatory for employees",
+   "summary_en": "Game-industry outlets report Paradox Interactive has made generative AI a company direction rather than a personal choice, with a policy requiring its use.",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU3Y4Vm43VFp3Q3B1MzdmY2dNTlNvMEJPM0JsV3ViemVuLXhnR3d2NVNjbkotMkxHM25LSlNjQ1J0VV9kN0dRb1VGVW5GLTRsNlhZTHpWYnByekVUU1d6WksxNC1mcUxQRkpRMFBxaFoyQ2N5clZDOENtT0ZLR3VyVzItRWFzampFS3M5NEFQVGZLMHhOLXBTNVR1ak9FZDM4OWtUd0hMdHRoblpoa3VndzVqbFh5WDdwbTE5c1QzU3h1RWhKT1N5VGV4am9FTl9sdkd4RHlQZWxtemNGOWhObHFJUlFzclBuZ0prNQ?oc=5",
+   "source": "GamesIndustry.biz"
   },
   {
-   "title_th": "Google DeepMind เปิดตัว EmbeddingGemma for Biomedicine",
-   "summary_th": "โมเดลช่วยค้นหาภาพเอกซเรย์ รายงานแพทย์ และข้อมูลยีนได้ในตัวเดียว ตามที่ Techsauce รายงาน",
-   "title_en": "Google DeepMind launches EmbeddingGemma for Biomedicine",
-   "summary_en": "The model can search X-ray images, medical reports and gene data in one model, according to Techsauce.",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUjVsNjdGYjdzRWkzOGRxOWVfV0RPdkF0Uzl5aF9EY3lobDhpUW1MWUNfd0tfWXkzdzJkckQwcW1rRDY4UXZ4U0NaeENZMmFGWTdtSkR1TUo5bEN3UnJkNTIyNWQwYVBaMVFnWlRqN2JFNXlxS1RRdktOOUR3U2l3TmcyV2xtWThnWHA5cGI4cllpaEpsZVYxRjVHZw?oc=5",
-   "source": "Techsauce"
+   "title_th": "Anthropic อยากชะลอการพัฒนา AI แต่วอลล์สตรีทเดิมพันว่าจะเร่งขึ้น",
+   "summary_th": "วอลล์สตรีทประเมินว่ารายได้ของ Anthropic จะแตะระดับล้านล้านดอลลาร์ ขณะที่บริษัท นักวิจัยด้านความปลอดภัย และสมาชิกสภานิติบัญญัติผลักดันให้จำกัดความเร็วของโมเดล AI ที่ทรงพลังขึ้น",
+   "title_en": "Anthropic wants to pace AI development; Wall Street is betting on acceleration",
+   "summary_en": "Wall Street projects trillion-dollar revenues for Anthropic, even as the company, safety researchers and lawmakers push for limits on the pace of more powerful AI models.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch"
   }
  ]
 }
