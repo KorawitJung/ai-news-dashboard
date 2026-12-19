@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:41:33+07:00",
+ "generated": "2026-12-20T06:42:26+07:00",
  "articles": [
   {
    "title": "The year AI got better, and the backlash got worse",
@@ -148,6 +148,26 @@
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZnMySVFIS1Fuc1VoT24xN0RKcEZlb3llZDN1dmk4TkcwLWVHMXNSUUFuM2kyOUIyUUUzVjFqUmllZkhCd1BKM0Y2ZDRiTkpZS1FCUU9vdU91S18tckhJMkItdHRGRTlaZDRwX3huZWFURXN4bVNPX0VPOUJFd1JYbVlOUjNWWFRsYm1MbkphMmRsWXBEdTNZSDBZOXhTWGJFaDgzdUhCNHdIY0tON2tBNTlSR3ZpRnFSRXBDOWtYT1JjSUQxaTZYRU56OXI3LUtpNWVlSmo3b1NQYUhBbXhtRl9XT3ExTG1wdmJiazNVZzdqbzAxZldSZ05CMA?oc=5",
    "coverage": 1,
    "published": "2026-12-19T21:57:09+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Citadel Securities’ Frank Flight – Leaning Bull-ai-sh",
+   "source": "The Dark Side Of The Boom",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZFJPZ1Ffc1VfVTJ6Z19wU0kxdzRkMXdiXzhESnNJSFRqUEFORlNXUEVrMXducWhQNl9qTFA2Yl9LTjdTanpJUmdmVWVBM3lPX2d0OXVNNlpBNUlud3kwWWtaa3NjeWl2bmZnMEh1cE95TGtGSEM0RXR0WW9raFdNNHZ6MWxhaVV3ZlRB?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T21:30:32+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Cancel Claude and Keep AI Research Open",
+   "source": "Hacker News",
+   "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 185 # Comments: 43",
+   "url": "https://dumpclaude.com/",
+   "coverage": 1,
+   "published": "2026-12-19T21:29:21+00:00",
    "china": false,
    "top": false
   },
@@ -380,34 +400,14 @@
    "published": "2026-12-19T13:00:00+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "แม้แต่นักพัฒนาเองก็ยังไม่รู้ว่า AI ตัดสินใจอะไรไป",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcTVaRHU4dVV5OU80eWEwa1FnRUJSZ3NSYzZCc29WaHlHWGJWeEQ4bHVVRDNja1RuQ3Frb2dQdHBnVUQ1MVZWazJYNmxrelY2aWxacld0ZDJPYk9XUnJ0UTVISUdnQjZKR1NwY2tDT1hpOFFGX1BRSzVKUm5LV1JQQ3ZxdzVhd3VHUWUxZTVQcjlIVDh4RllNZlJB?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T12:08:16+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Portugal in the New Geography of Artificial Intelligence",
-   "source": "The Portugal News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHoxZVNtVHNRRnQtLXVWRTdXdEF2NkpXQkNxZEhZUXp2WXFIeWEybG1paHlfXzlBQ3k0dFpkSl8wSWJVTFR1a3RKVk5JOHRsVFlPNnc0c2tIRF91ZkNtNXVaNEJ0d2VOTHk1QWg2Y2RPUURkVjFGYlNkaS1oeDZzSG1RYUJWUlFqQTRMV0F4WTVaVUxYWnZpR1pseWxHbWpKYVM4Yl9WVldCc19VaUIySHZ3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T11:29:24+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xLTdINmpXQ3VIc2t2VU02TC1PWkJTYzZDM3VqdXA2dmI2Q21VZlJOa1RMRXdVRjRxRU1LU3Z4aGVmUk9QemZIR2RSQ29HTVpP?oc=5",
-  "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFFQWGdTV09MbC05ckVKWmZ2VTk2NzNoTDFGRVNLa0N5NW45S21XV1QwRm5VTnMwWUhjTkI4TDdnd0RnWGk4YnFSd2kxTDF5azRUQ2l3V3RhQkhvRWxsT3k4blVzYmFYbTlxSzJOMFRVc05nc1JRdHJGZGFfNmZFY1N3OTduQU5kODBnaU9R?oc=5"
+  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3blptWFNtclhBS0FMTkhHdGt3TGFyZS1pTlQ4QWlpUU1hRjIwbDlPc0E5aGVoUkdBZGhVNURPRXZrQVc1UGd0SWJESC1pT2liQUYwajI4OGgxZ2hOc2RsdHB5WnQ1RFRjQUE?oc=5",
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
  ],
  "past_briefs": {
   "2026-12-19": [
