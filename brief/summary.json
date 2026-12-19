@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-19T06:42:57+07:00",
+ "generated": "2026-12-19T21:03:33+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "OpenAI ขยายโหมดควบคุมด้วยเสียง Skydive ไปยัง ChatGPT บน Windows และเปิดให้แผนราคาถูกลง",
-   "summary_th": "หลังเปิดตัวบน macOS เมื่อต้นสัปดาห์ OpenAI ประกาศว่า Skydive ใช้ได้บนแอป ChatGPT สำหรับ Windows แล้ว และจะเปิดให้ใช้ในแผน ChatGPT ที่ราคาถูกลงด้วย",
-   "title_en": "OpenAI brings Skydive voice control to ChatGPT on Windows and opens it to cheaper plans",
-   "summary_en": "After launching on macOS earlier this week, OpenAI says Skydive is now in the ChatGPT desktop app for Windows and is opening access to more affordable ChatGPT plans.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "title_th": "ทำไม AI ถึงสร้าง GTA VI ไม่ได้",
+   "summary_th": "The Verge ชี้ว่า GTA VI ซึ่งเปิดตัวใหญ่ที่สุดของวงการเกมเป็นผลงานที่โดดเด่นเพราะสร้างโดยมนุษย์ ไม่ใช่ AI",
+   "title_en": "Why AI can't make GTA VI",
+   "summary_en": "The Verge argues that Grand Theft Auto VI, the biggest video game launch ever, stands out largely because it was made by people rather than AI.",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
    "source": "The Verge"
   },
   {
-   "title_th": "FTC และ DOJ ระบุว่าดีลแบบ reverse acquihire ต้องผ่านการตรวจสอบด้านการผูกขาด",
-   "summary_th": "FTC และ DOJ ออกแถลงการณ์นโยบายว่าดีลที่บริษัทหนึ่งรับทั้งบุคลากรและเทคโนโลยีจากสตาร์ทอัพ ซึ่งพบบ่อยในยุค AI ต้องผ่านการพิจารณาด้านการแข่งขันทางการค้า",
-   "title_en": "FTC and DOJ say reverse acquihires need antitrust review",
-   "summary_en": "The FTC and DOJ issued a policy statement saying deals in which a company takes both talent and technology from a startup, common in the AI era, must go through antitrust review.",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge"
+   "title_th": "สหรัฐฯ ขึ้นบัญชีดำ 47 บริษัทจาก 12 ประเทศ สกัดการลอบส่งต่อชิป AI ขั้นสูง พบบริษัทไทย 1 ราย",
+   "summary_th": "สหรัฐฯ ขึ้นบัญชีดำ 47 บริษัทที่ถูกระบุว่าเกี่ยวข้องกับการส่งต่อชิป AI ขั้นสูงไปยังจีน หนึ่งในนั้นเป็นบริษัทไทย",
+   "title_en": "US blacklists 47 firms from 12 countries to curb diversion of advanced AI chips, including one Thai company",
+   "summary_en": "The US added 47 companies from 12 countries to a blacklist over diverting advanced AI chips toward China; one is a Thai company.",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xLTdINmpXQ3VIc2t2VU02TC1PWkJTYzZDM3VqdXA2dmI2Q21VZlJOa1RMRXdVRjRxRU1LU3Z4aGVmUk9QemZIR2RSQ29HTVpP?oc=5",
+   "source": "สำนักข่าวอินโฟเควสท์"
   },
   {
-   "title_th": "MOSI เปิดตัว MOSS-Live 1.1 โมเดล AI สนทนาแบบ full-duplex จากจีน เพิ่มโหมดสแตนด์บายตลอดเวลา",
-   "summary_th": "MOSI ของจีนปล่อย MOSS-Live 1.1 เมื่อ 14 ธ.ค. เพิ่มโหมด Always On, การมองเห็นเชิงรุกที่เร็วขึ้น และการแยกแยะผู้พูดหลายคน พร้อมให้ใช้ API ฟรีหนึ่งสัปดาห์",
-   "title_en": "China's MOSI releases MOSS-Live 1.1 full-duplex AI with an always-on standby mode",
-   "summary_en": "MOSI released MOSS-Live 1.1 on December 14, adding an Always On standby mode, faster proactive vision and multi-speaker recognition, with a free API week.",
-   "url": "https://pandaily.com/mosi-moss-live-1-1-full-duplex-ai-always-on-standby-proactive-vision",
+   "title_th": "Tencent WorkBuddy นำโมเดล Qwen4-Max ของ Alibaba ขนาด 2.4 ล้านล้านพารามิเตอร์มาใช้",
+   "summary_th": "WorkBuddy ผู้ช่วย AI สำหรับงานออฟฟิศของ Tencent ผนวกโมเดล Qwen4-Max ที่รองรับภาพและบริบท 1 ล้านโทเคน โดยให้สมาชิกใช้ก่อน",
+   "title_en": "Tencent WorkBuddy integrates Alibaba's 2.4-trillion-parameter Qwen4-Max",
+   "summary_en": "Tencent's AI office agent WorkBuddy integrated Alibaba's Qwen4-Max, with native vision and a 1-million-token context window, available to subscribers first.",
+   "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
    "source": "Pandaily"
   },
   {
-   "title_th": "Paradox Interactive รายงานว่าบังคับให้พนักงานใช้ generative AI เป็นนโยบายของบริษัท",
-   "summary_th": "สื่อเกมรายงานว่า Paradox Interactive วางนโยบายให้ generative AI เป็นทิศทางของบริษัท ไม่ใช่ทางเลือกส่วนบุคคล และกำหนดให้พนักงานใช้",
-   "title_en": "Paradox Interactive reportedly makes generative AI mandatory for employees",
-   "summary_en": "Game-industry outlets report Paradox Interactive has made generative AI a company direction rather than a personal choice, with a policy requiring its use.",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU3Y4Vm43VFp3Q3B1MzdmY2dNTlNvMEJPM0JsV3ViemVuLXhnR3d2NVNjbkotMkxHM25LSlNjQ1J0VV9kN0dRb1VGVW5GLTRsNlhZTHpWYnByekVUU1d6WksxNC1mcUxQRkpRMFBxaFoyQ2N5clZDOENtT0ZLR3VyVzItRWFzampFS3M5NEFQVGZLMHhOLXBTNVR1ak9FZDM4OWtUd0hMdHRoblpoa3VndzVqbFh5WDdwbTE5c1QzU3h1RWhKT1N5VGV4am9FTl9sdkd4RHlQZWxtemNGOWhObHFJUlFzclBuZ0prNQ?oc=5",
-   "source": "GamesIndustry.biz"
+   "title_th": "รายงาน: เจ้าหน้าที่ FAA ผลักดันให้ AI รับหน้าที่ควบคุมการจราจรทางอากาศบางส่วน",
+   "summary_th": "Reuters อ้างรายงานของ NYT ว่าเจ้าหน้าที่ FAA กำลังผลักดันให้ใช้ AI ทำงานควบคุมการจราจรทางอากาศบางส่วน",
+   "title_en": "FAA officials push for AI to take some air traffic control duties, NYT reports",
+   "summary_en": "Reuters, citing the New York Times, reports that FAA officials are pushing for AI to take over some air traffic control duties.",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+   "source": "Reuters"
   },
   {
-   "title_th": "Anthropic อยากชะลอการพัฒนา AI แต่วอลล์สตรีทเดิมพันว่าจะเร่งขึ้น",
-   "summary_th": "วอลล์สตรีทประเมินว่ารายได้ของ Anthropic จะแตะระดับล้านล้านดอลลาร์ ขณะที่บริษัท นักวิจัยด้านความปลอดภัย และสมาชิกสภานิติบัญญัติผลักดันให้จำกัดความเร็วของโมเดล AI ที่ทรงพลังขึ้น",
-   "title_en": "Anthropic wants to pace AI development; Wall Street is betting on acceleration",
-   "summary_en": "Wall Street projects trillion-dollar revenues for Anthropic, even as the company, safety researchers and lawmakers push for limits on the pace of more powerful AI models.",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "source": "TechCrunch"
+   "title_th": "เท็กซัสเตรียมให้เหมือง Bitcoin และดาต้าเซ็นเตอร์ AI จ่ายค่าไฟอย่างน้อย 85% ของยอดใช้",
+   "summary_th": "เท็กซัสเตรียมกำหนดให้เหมือง Bitcoin และดาต้าเซ็นเตอร์ AI จ่ายค่าไฟอย่างน้อย 85% ของปริมาณไฟที่ใช้",
+   "title_en": "Texas to make Bitcoin miners and AI data centers pay at least 85% of their power use",
+   "summary_en": "Texas is preparing to require Bitcoin miners and AI data centers to pay for at least 85% of their electricity use.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFFQWGdTV09MbC05ckVKWmZ2VTk2NzNoTDFGRVNLa0N5NW45S21XV1QwRm5VTnMwWUhjTkI4TDdnd0RnWGk4YnFSd2kxTDF5azRUQ2l3V3RhQkhvRWxsT3k4blVzYmFYbTlxSzJOMFRVc05nc1JRdHJGZGFfNmZFY1N3OTduQU5kODBnaU9R?oc=5",
+   "source": "Siam Blockchain"
   }
  ]
 }
