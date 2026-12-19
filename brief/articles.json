@@ -1,35 +1,45 @@
 {
- "generated": "2026-12-19T16:59:05+07:00",
+ "generated": "2026-12-19T21:03:03+07:00",
  "articles": [
   {
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "title": "Of course AI can’t make GTA VI",
    "source": "The Verge",
-   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully…",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
    "coverage": 1,
-   "published": "2026-12-18T23:04:08+00:00",
+   "published": "2026-12-19T14:00:00+00:00",
    "china": false,
    "top": true
   },
   {
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "source": "The Verge",
-   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these…",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "source": "Wired",
+   "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
    "coverage": 1,
-   "published": "2026-12-18T22:37:33+00:00",
+   "published": "2026-12-19T13:00:00+00:00",
    "china": false,
    "top": true
   },
   {
-   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-   "source": "Ars Technica",
-   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "title": "Our favorite Installer things of 2026",
+   "source": "The Verge",
+   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers…",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
    "coverage": 1,
-   "published": "2026-12-18T21:59:31+00:00",
+   "published": "2026-12-19T13:00:00+00:00",
    "china": false,
    "top": true
+  },
+  {
+   "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
+   "source": "Bloomberg",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T11:03:54+00:00",
+   "china": true,
+   "top": false
   },
   {
    "title": "China Pushes Tech Innovation to Drive Economic Growth",
@@ -82,33 +92,23 @@
    "top": false
   },
   {
-   "title": "Work begins on mother ship for underwater ‘space station’ in South China Sea",
-   "source": "South China Morning Post",
+   "title": "China’s EV, Battery and Solar Exports Rise 63.4% in November",
+   "source": "Caixin Global",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTWlDa1k5SmNCdWdYcjVjckhOeDQxZzNtNnlqb1dnNVI2dXBPeTBsOGhISXMzNFd4c05lR01ieFR2RmJ1MkxxQ3FSNXlhY2lCQ0lCVk1CVjFOVXFLMUdoT2QzVC1LM2RwVHpJYW1VVGZ2S0RqaE5CLWNWako3ZVMwYjgyaVNZemM3ZzhMLUFXZjRscV9mZnI2MExzZVRQdmF6ZWhXcEx0TWc5QlRfdGM2NXNmQUo5TlU2d2Y0OdIBvAFBVV95cUxPLXdOMG9pbzA4bWVFYmE4ZVM2ZVJBLWYxMnl4eE5tOFF6Zk5ib3dIYjFOQXpWQkd6QU9sMUtBYU9MZ0RzYS1lODRxYy1iUzNEZ19XUWJvcHgtd0JIYjJTdUF2ZUVXbXNLRjNUdUNDNnV5UUF0MnNpVU1Fd2M3bkNQX0tMTUJUNGp0OVZOdkl6RmMwdjJoM2hoUG9tYlA4ZHNhQnkyMTFRcXlpTlo0SDduZzYwYldqaHJnS3NfYQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWk1YYTk5ejBIcW5lTnJuZ1owTkF3Qi1ic1RHVzFpWjZuOVhiNGRnWmtpdFV5U2pBSk1ZWnR5eUg5amdxd09PVDFpNUNxRmlpRjg4cUVQMmNrak5fNHg0UlREdDUwdkl3TW16RTNjZEw5STRwS1ZYOV9wZHJxT1VjbldMZkVzUy1DaGdQZTVsd05zamF3WE1yRmNOSkV5YTJtNUVaLWRkSXl6RkxVTTJjYg?oc=5",
    "coverage": 1,
-   "published": "2026-12-18T14:00:08+00:00",
+   "published": "2026-12-18T15:45:00+00:00",
    "china": true,
    "top": false
   },
   {
-   "title": "Chinese automaker tests new battery with grenades",
-   "source": "Repairer Driven News",
+   "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
+   "source": "ABC7 Bay Area",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYnhaY2NLMUF2b2FmUXRsT2FXLUZZNmhLb0xobkpwb0ZlOTAyRWlJX01uTWoySXh6YV9UaWNyWGk4dE5GTExFZnpqTTNwT0FURTRLckNyYjRHNVRHYkpYWnczT0xOQTNkSC03S01wbGVqTU9mQWtlOE1fVW1aclJzTHBKVS1HcXMwZVgwRjNiT2NPbDh1dTg2ZVVLY1k?oc=5",
-   "coverage": 1,
-   "published": "2026-12-18T13:37:47+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China-only BMW iX5 60L comes with a 145.8 kWh battery - ArenaEV",
-   "source": "ArenaEV",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjF1cWRzV2tERTR3TVAyU3pnMl8wVkhmbnh4OUpwUGlzWTlCcG9YMndLRzdXYVdnbzd6U1JFMjkwYU1XQzVUWklaZVVSdEs5TzM4NlNvUEpWU3JmdDl5S0djMDViY1FPX05GSFNEZnZRMmlldGZHUFZ1dG4wY1pnajhPWndScHJzaHJDLVl6STYwRlXSAY8BQVVfeXFMTldMQ0RlblZQZDA3ZVpTS3hEbUJpVEF0cWRoc2tBTVUtN01DX190aWFRbnA0U0hpREx3OXFPUWFucTFMRmxEbUhwZUk3SnM1dUVkaFBXTGJZUkk5MkgtU2tsbTRrZGg0VXd6aDZBRnh3OWVkSjdpblN5ZEhDUFV5WmFrZFl1czlPVzBocjRYZ00?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5",
    "coverage": 2,
-   "published": "2026-12-18T13:16:01+00:00",
-   "china": true,
+   "published": "2026-12-19T12:25:22+00:00",
+   "china": false,
    "top": false
   },
   {
@@ -116,8 +116,18 @@
    "source": "ประชาไท Prachatai.com",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FMnlZOXN5V1kwWmc5T0haME9BSlVCUmxaTEhRZ2pHRldVYkNRSU1ORjdmREptOWVyLVJCRHM4blkxYU0zX3Z6dEtGRWZ5YV9KdzlXd21Gdw?oc=5",
-   "coverage": 3,
+   "coverage": 2,
    "published": "2026-12-19T06:48:56+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
+   "source": "Reuters",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+   "coverage": 2,
+   "published": "2026-12-19T05:18:58+00:00",
    "china": false,
    "top": false
   },
@@ -126,28 +136,8 @@
    "source": "Fstoppers",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXBqUWNibnBLa2VUNGpaMk5qWWRLQm0zNUxDNU9vQ2wxZ0trWTdzbGg5MTAyUFl5RF9tRFc4Y0tIQWNTWkotX04yWXlaMGdiM3h2SW5YMXl5cFc5Q3pRRURFZFkyVTVJN1NJVE5rY1RIR0ZOWGN6VEgwTk1iVG8yNTJQeDMteXlEdm9ndnJyNTdhYUJTaWxVMEQta1VrS1JlandsZkJGYURXQklOc01kal9tVGdYVmlXSEZjMA?oc=5",
-   "coverage": 3,
-   "published": "2026-12-18T21:38:23+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Turn Off Generative AI in Photoshop and Lightroom",
-   "source": "TechRepublic",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkcwcVFXSkl5LWRnU2E0c3ctZkxtT0tzbERadkZJTGZoOUxjdGxWU2xXbUVxQlVwenl3eDZPRHJ0OWFfWFVZSGw0SXZhNGJ3bHM1SUFhRWZNeERlQVV2amFWelhGcUpWNlZlMDl3d1otWnpRNEdpam9GZmtIYy1Rdzl4eHJTNkFNZG5XcHBqbFhGYm9pMmgyNA?oc=5",
-   "coverage": 3,
-   "published": "2026-12-18T10:03:30+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Eurostat: Generative AI Adoption Surges as Nearly Half of EU Residents Use the Technology",
-   "source": "اسلام تايمز",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjg4SG0yNHJlOXpmR1k2bllpMUN2S2xQaGJRRHhpdUpLbjJCSlJjQk5sTk11WHktd0d6RlkwaEh2Q29FaHIwYnQ3bzZxSUVnWVFwdVhjazhxSzltejFZdjQ5NjIyTktESVlkbnFtd0l4YkhwdHVmam9xNU1Ebm8wYW5ZU2ZTMUNTOUVrSzNuTzJGRERXQjc3SWkxNE1rWEhQNWxPVXVvQ2VBSE1zNXU0RFZfR09nYm1lT3dWOFdTeTBJUzlGN19DYTAwdw?oc=5",
    "coverage": 2,
-   "published": "2026-12-19T04:55:12+00:00",
+   "published": "2026-12-18T21:38:23+00:00",
    "china": false,
    "top": false
   },
@@ -172,32 +162,102 @@
    "top": false
   },
   {
-   "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not …",
-   "source": "GameDev.net",
+   "title": "Rutgers’ Artificial Intelligence Collaboratory Showcases Research at Board of Governors Meeting",
+   "source": "TAPinto",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTRXRl91Sm9LQ25wUjNRRjNEVFdyOWFnTkpiUUdtcmR5QVJnc2dyYmRydzIwMFhNY0F2aXU5YWV0YTBvd3ctQTFkcnZKZ3VvbWpVQTJKM1ktOFZHSzhMNXNPTlp3NFN1ejR2V2Zia042N2s5U0MtWjgwb25zWkJDaGNYZ1REaTRvMV9GYkxucjRUNDAybDBQek1ZNTZaZjJJRk1zRlRoQ3NaQkU?oc=5",
-   "coverage": 2,
-   "published": "2026-12-18T11:30:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVFdYdUpHOUhaQWFOT0tiOHdkeEN5bjNFZ2hCWVdaVEFvMzBZN1JOV2N3R1BVci1fSnZFbDZMQ2FCWFJlaTRHWlBLZjhHdVpJeUI2aXJ2NVYxWHUyVlBfSTN1RXBxbGdYQXJhak0zSlZlU0JQOXY5cnhwQ3o5b0dxUlYwWndDNU9xRmhpWEtZWktpMWlHTUgwYjZGamY4WE8yTVF3RU0tUW16ZnpUc1ZtRUNLTXpuenc1MThpQ1d6Z211NkVST0V1cm8wem5EOFR5OVhXejg3a3JvQVgwWWZmdzRzZ1dPUk8zbkdPcjJXUVA3YVU0dXNPR2ludXg2RVU4aXR6Mw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T13:43:25+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
-   "source": "GamesIndustry.biz",
+   "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
+   "source": "Sun Sentinel",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU3Y4Vm43VFp3Q3B1MzdmY2dNTlNvMEJPM0JsV3ViemVuLXhnR3d2NVNjbkotMkxHM25LSlNjQ1J0VV9kN0dRb1VGVW5GLTRsNlhZTHpWYnByekVUU1d6WksxNC1mcUxQRkpRMFBxaFoyQ2N5clZDOENtT0ZLR3VyVzItRWFzampFS3M5NEFQVGZLMHhOLXBTNVR1ak9FZDM4OWtUd0hMdHRoblpoa3VndzVqbFh5WDdwbTE5c1QzU3h1RWhKT1N5VGV4am9FTl9sdkd4RHlQZWxtemNGOWhObHFJUlFzclBuZ0prNQ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-18T11:22:30+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXFFOFhibzYxbXl5U0NYSFdUY05mazBmNm9ybjg3QzE1bV84WUxDdElWUm5FeEdLZ0x6eUhsLVd1eC1xNnZodlljUEZxNmNEblppSTdicWVTX2JvQ2RnUnVxdDNma2QwcU44Qnl5VXl0eXJjNVYxNEItQzhiTE1yUk83TC1aZFR4eWJHVHJrOGg4czRZd0RGMXM3LWNaR1piLVVBUE11cnd4dlJzRUlqZUoyTQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T13:01:45+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Nearly half of EU population used generative AI in 2026, Eurostat says",
-   "source": "Yeni Safak English",
+   "title": "เท็กซัสเตรียมให้เหมือง Bitcoin และดาต้าเซ็นเตอร์ AI จ่ายค่าไฟอย่างน้อย 85% ของยอดใช้ไฟ",
+   "source": "Siam Blockchain",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVpWeFVpVGZVR1Jxb2lPNDMxcExCa20zcWhYVkwtTXNfRDZ5QmhiT3BoaDdtSEVIVHQ4WEFzQU1WSkhlR3BKMnZLUnkzZFlXLXU5dVo1M2V2eWxXWXNwZHVXNmlOMllZeDFMU203RVVWSTN0akZxN3o5R0lGb1h5RU8xR2kxX3NUaEUzX3l5bm1MYUtZWVZXZC1FbEtvRUh0a3gxdExKbGh3VTM2?oc=5",
-   "coverage": 2,
-   "published": "2026-12-18T10:32:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFFQWGdTV09MbC05ckVKWmZ2VTk2NzNoTDFGRVNLa0N5NW45S21XV1QwRm5VTnMwWUhjTkI4TDdnd0RnWGk4YnFSd2kxTDF5azRUQ2l3V3RhQkhvRWxsT3k4blVzYmFYbTlxSzJOMFRVc05nc1JRdHJGZGFfNmZFY1N3OTduQU5kODBnaU9R?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T12:52:03+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "แม้แต่นักพัฒนาเองก็ยังไม่รู้ว่า AI ตัดสินใจอะไรไป",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcTVaRHU4dVV5OU80eWEwa1FnRUJSZ3NSYzZCc29WaHlHWGJWeEQ4bHVVRDNja1RuQ3Frb2dQdHBnVUQ1MVZWazJYNmxrelY2aWxacld0ZDJPYk9XUnJ0UTVISUdnQjZKR1NwY2tDT1hpOFFGX1BRSzVKUm5LV1JQQ3ZxdzVhd3VHUWUxZTVQcjlIVDh4RllNZlJB?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T12:08:16+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Portugal in the New Geography of Artificial Intelligence",
+   "source": "The Portugal News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHoxZVNtVHNRRnQtLXVWRTdXdEF2NkpXQkNxZEhZUXp2WXFIeWEybG1paHlfXzlBQ3k0dFpkSl8wSWJVTFR1a3RKVk5JOHRsVFlPNnc0c2tIRF91ZkNtNXVaNEJ0d2VOTHk1QWg2Y2RPUURkVjFGYlNkaS1oeDZzSG1RYUJWUlFqQTRMV0F4WTVaVUxYWnZpR1pseWxHbWpKYVM4Yl9WVldCc19VaUIySHZ3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T11:29:24+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "companies questioning artificial intelligence spending payoff",
+   "source": "Startup Fortune",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlVfS2VqVm1odWVWZlJ3a3IxTDZLMnpGQ2lqZzlfZWJrUTg4R3E1MTlzUlZIT3pmLU5OeFRLWlJpSEg4eVlEOEJtTEVGOHRlQ2IyQ21wNDNQYUI2LWFoeVRINFBGNHBBdUgzbWFlT2NpdXZrZTNxMnZGV2tLbzBzVVlSV3JCVWRtY3JCTzcwN0ZDajdLOE1ETQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T11:23:59+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+   "source": "Wired",
+   "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "coverage": 1,
+   "published": "2026-12-19T11:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "“ไมโครซอฟท์”เจาะลึก 7 คำถามสำคัญ ชี้ทิศทาง AI ปี 70",
+   "source": "เดลินิวส์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6dnVtcktuUFc0TUNKQ214SEE1OU5fYTNtQ2VQUXVlQzRtcUlBOENmSlhuNFp1ZVp3cS10WFVqMjM5Y0tQNTFGR0swcTJkbEh0QVl3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T10:12:56+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "กรมพัฒนาฝีมือแรงงาน เปิดฝึกอบรม AI ฟรีทั่วประเทศ เช็กเงื่อนไข คุณสมบัติ",
+   "source": "thansettakij",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DYzZHQXk3QzVIU0VmN2UwNjlJSzFGdUJVTDk5ZERWbHd1Z0NpRy1ISXhOQ3ZybjJUYUUyZG5NZ2pCTjJocktSd3hMS0NEcFlHSU9OLWZTalZlcy1R?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T10:10:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "รู้จัก ‘1st Cube.AI’ แพลตฟอร์ม AI Marketing Intelligence วิเคราะห์ตลาด-ผู้บริโภคไทย-การแข่งขัน พร้อมแนะกลยุทธ์การตลาด รู้จัก 1stCube.AI แพลตฟอร์ม AI Marketing Intelligence วิเคราะห์ตลาด การแข่งขัน และอินไซต์ผู้บริโภคไทย",
+   "source": "Marketing Oops!",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFZQZXY5Uk5KR1FMNXRJWjl0bXFnVDJFVDZPUlVzXzVaZmV2cjhkZzRXMWdDZ0FTQ0RLOGZqMVVyZHhyM09wRjNya2xHQVZRZXRYcmk5aWxnQ2p6X2ZHSUhMX09ORnFCdm9PVmQtNFoxd3oxM0FtR25rY1pmTU5mM3B6b01oZGM3bGZ3M0trNFgzM0tMRGp5czRoSnMwcGZ2V2NOY0JUdmU?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T10:00:38+00:00",
    "china": false,
    "top": false
   },
@@ -208,6 +268,36 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tWGw3RWt4SGlDQWVEdEM2Yy1WNGtna216SHR6VGpPTExVaXlLWDBMMHVvSWo4VkZVUTVXT256MURjdXltSmZieEtjbXphcHRkVFkyek40RThFMHowelNNRUREQ0JNZUtuMEcxSlpwMm8tbEZST0E?oc=5",
    "coverage": 1,
    "published": "2026-12-19T09:55:41+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Liquid AI เผยรายละเอียด ParaTTT สำหรับชั้นฝึกระหว่างอนุมานแบบขนาน",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWlNXY3g4Tmo4eE4zTnhHdU41NUdNWUU3R0VreWFpb2VQSElwWmFhdWQtZmx2cjVkRnRJUmZJd3dxR1I0UEpZaG8yblhQUGV6dnFOYmMzN21MUDdMU1pBWG5fSkxaUk9fVkJPZ0ZIMjFXLWRnZnZuNVl3SEVzSnAta2N0UE9QZ2xnRkQ3WlpiVTVCM0U?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T09:50:05+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ผู้เชี่ยวชาญจาก Google, NVIDIA และ Qualcomm เข้าร่วมเครือข่าย AI เวียดนามระดับโลก",
+   "source": "VOV5.VN",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXZNb3JtVWN5N0RZNXFOOFVJT1V6QWozaUI0M29RM1l4RlVvYmpTbk9qRmQyZ1owbENqUUlndmF6b0kyUHNRNFNWSEhoTVN5ZXBpdEJ4aEh3R3R6QU9laG8yRFlQLVBqc1Qwd3VIWjVMdkJzY2xXNk0wMlUzMHBxZm1ldGVqZ2JmOGhnZnd5TmctMVZ2eDhKUnRKbzNpNURrS040NWtYWm9BYnR3eU1ua3pCUktOZm94eWJnN255R3NhRmp3aWs5UnlBU212RW8?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T09:47:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "สู้ไฟป่า–PM 2.5 ภาคเหนือ \"ยศชนัน\" ชู AI-Google ช่วยพยากรณ์",
+   "source": "Thai PBS",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fVHBNNzFNcXFSSlA2UVVwYWNRdjczNXYwR3Uwck1YSFhvd2hGa0JLcjRUMVU0eDhfSnRFZldVZVM4WVdXRmRxVkhUNTk3VDlRSjdtMThqS1E?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T09:38:50+00:00",
    "china": false,
    "top": false
   },
@@ -308,96 +398,6 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XYWt1V1djeFE4LWVIbndYZUlKMEhRX2lFQjNfcm9vYWQyMnN0NmlqVDJackk1amZXWFlxNk5kMEg4VE5pcDFaRWFxWkI0MUIzS3ow?oc=5",
    "coverage": 1,
    "published": "2026-12-19T06:10:09+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "A.I. Artificial Intelligence Is Now Available On 4k Blu-ray In SteelBook Edition",
-   "source": "HD Report",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNemJFUEdNOGNkODBJb1JtdU9NSjZIMUJ1R2xTZV85VkkxT2hDbFR0YTBsVlR5R296cGRfVzRsaU82S29vM2lMZEcyMS0tRnIxdm5MTjQ5RDBzV0o2UVgxN2UyeldsRXJRNXlnWnZVcnZHYkpPbmZfRkxwelM5MFpULXdwWXRRaXBWTG5RS3Q4cEpOYVAzbXBlQnN4bTBlcTg1MTVBVWJ5UlJobWJib2NnVXJKYw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T05:25:45+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
-   "source": "Reuters",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T05:18:58+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "หวั่น AI พัฒนาตัวเองเกินควบคุม! Anthropic จำกัดงานวิจัย Claude รุ่นใหม่",
-   "source": "RYT9",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lYTdWamI4d1JnVS1hNUVXa1h0M2FNS2JFVEs5dDN6Qlpna1UwWTJZVXJjaEdsaHpsZXk2ZU1TbWlJekx6bDNWTEV3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T05:06:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "มหิดล-ไดเอทซ์ ร่วมพัฒนา ‘เอไอนีเมีย’ AI ช่วยคัดกรอง ‘โลหิตจาง-ธาลัสซีเมีย’ จ่อดันเข้าบัตรทอง-ขยายสู่ตลาดโลก",
-   "source": "The Coverage",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zY1lWdmhkUUtZQzBLN1I4NlJObFJRTEF0TEdaV2dDZHZ0eVRmOXVaNWFpRHBjNThjVmJtazhlNklCVHNueF93Q1k3S2hSVTVsaHZUZ0NiTEp1Z2c?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T05:05:44+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "กรมพัฒนาฝีมือแรงงาน เปิดอบรม AI ฟรีทั่วปท. ครอบคลุมเขียนโค้ด-ทำการตลาดออนไลน์ ปั้นแรงงานยุคใหม่รับโลกการทำงานอนาคต",
-   "source": "มติชนออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JR18wMWZ4TGRHUXlEQlpNZWIwaC1fenRNOEg1RDdzTjZmX25JWWNzdU1hOEhZeU4zcG51NHJaVnhmZWw2ZTNlZlFGbGdLZ2RJazUySVR3TFRCOW5zUm1mSFdGMVJhb2c4RHc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T04:41:46+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes",
-   "source": "Nature",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZzNpZldlSVdUU2dhU0N1eDNTT3hFdERlZjM3RVR4TUI0Tk83b1ozNGU5T3pBTkFTTWlFOUFGM2NpUGFpYnRvSm9sVlptZF92a2d4QTJOWDlfM1Q2TzZ3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T04:38:57+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Genre Keyword: Artificial Intelligence (Uruguay)",
-   "source": "Box Office Mojo",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkx2SnFnaWxwcU1UUEUzUVRIeDVOajNBRHJFMmNrMHRDM25yZVBfX3c4UUs4X0pvSFVWaUVmbURud0VZMXpQd3J4cFpPVGx4TkFQVGJnTUs4ZkNnTFVXLVROQmZ0XzBUZnVPWTh4clJqLUdyY2l2TnprN1h5MmRtSm9GQm0?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T04:11:29+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "กลุ่ม ปตท. จัดงาน PTT Group Digital & AI Day 2026 ผนึกพลังนำ Digital & AI เสริมศักยภาพธุรกิจ ยกระดับขีดความสามารถการแข่งขัน",
-   "source": "Energy News Center",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOblVwOWw1TDBvN2EyTzJiVDcyQUNieHJQWGU0ZXNjTnNCemlCVTVqTk5tS2RXbTUzQmF2VWJSVDI0dGoyMkhpckJYVENmbUZlTHVRWG1ucDFjbUFpZVlFQzgxT2FVMUNOZ1p1SEVNVWlTdDBKemZHQkxLMmJYRmFKMUZmcG9vSXVmU3BrUDdRT1ljXzMtUnBSTFc0R1pqU2h2TkM0RGRNYl9IZXQySDRJSnRjSERmXzlRWHZvQ0FXWXgteGN2c01NcEFEZ3o0dUJRMWZwZF9xd1phNTFlb2RCSC1uZnRmeFNRWGJJUlRsMTdzMzk4RVhTTlI1ZVFfX1A0dnZkdGExTGlidlJDT1ZHTFhEaHB3a0xCSjYtT1dIT1dJUnFvRFNLUTM4b1ZuQUxTY0dFNFY4NjhwcHNxZjE5MFlR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T04:11:16+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "สกมช. เตือนตั้งการ์ดรับมือภัยไซเบอร์!! แนะปิดช่องโหว่สกัด AI เจาะระบบ-ดันแผนแม่บทรับมือภัยควอนตัม",
-   "source": "สำนักข่าวอินโฟเควสท์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Cal9MbWsyQ1hPUWsyRHdjbVVkOVZRdlNOVF9qcU11MlBoMmdlVDFJbGpTUEc1SjlHUTA1WmN0a2xSY1R1c21aMlc1QklGLTVO?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T04:02:28+00:00",
    "china": false,
    "top": false
   }
