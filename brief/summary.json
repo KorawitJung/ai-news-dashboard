@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-19T21:03:33+07:00",
+ "generated": "2026-12-20T06:41:56+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "ทำไม AI ถึงสร้าง GTA VI ไม่ได้",
-   "summary_th": "The Verge ชี้ว่า GTA VI ซึ่งเปิดตัวใหญ่ที่สุดของวงการเกมเป็นผลงานที่โดดเด่นเพราะสร้างโดยมนุษย์ ไม่ใช่ AI",
-   "title_en": "Why AI can't make GTA VI",
-   "summary_en": "The Verge argues that Grand Theft Auto VI, the biggest video game launch ever, stands out largely because it was made by people rather than AI.",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "title_th": "ทบทวนปี AI: เทคโนโลยีเก่งขึ้น แต่เสียงต่อต้านก็รุนแรงขึ้น",
+   "summary_th": "The Verge สรุปปี 2026 ว่าเป็นปีที่ AI พัฒนาขึ้น ขณะที่กระแสต่อต้านก็แรงขึ้น โดยตอบคำถามผู้อ่านเรื่อง AI และวิธีที่สำนักข่าวนำเสนอเรื่องนี้",
+   "title_en": "The year AI got better, and the backlash got worse",
+   "summary_en": "The Verge's year-end AI review says 2026 brought better AI and a stronger backlash, answering reader questions about AI and how the outlet covers it.",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
    "source": "The Verge"
   },
   {
-   "title_th": "สหรัฐฯ ขึ้นบัญชีดำ 47 บริษัทจาก 12 ประเทศ สกัดการลอบส่งต่อชิป AI ขั้นสูง พบบริษัทไทย 1 ราย",
-   "summary_th": "สหรัฐฯ ขึ้นบัญชีดำ 47 บริษัทที่ถูกระบุว่าเกี่ยวข้องกับการส่งต่อชิป AI ขั้นสูงไปยังจีน หนึ่งในนั้นเป็นบริษัทไทย",
-   "title_en": "US blacklists 47 firms from 12 countries to curb diversion of advanced AI chips, including one Thai company",
-   "summary_en": "The US added 47 companies from 12 countries to a blacklist over diverting advanced AI chips toward China; one is a Thai company.",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xLTdINmpXQ3VIc2t2VU02TC1PWkJTYzZDM3VqdXA2dmI2Q21VZlJOa1RMRXdVRjRxRU1LU3Z4aGVmUk9QemZIR2RSQ29HTVpP?oc=5",
-   "source": "สำนักข่าวอินโฟเควสท์"
+   "title_th": "จีนเปิดตัวแผนมาตรฐานอุตสาหกรรมหุ่นยนต์ฮิวมานอยด์",
+   "summary_th": "จีนประกาศแผนที่นำทางด้านมาตรฐานสำหรับอุตสาหกรรมหุ่นยนต์ฮิวมานอยด์ โดยมีสำนักข่าวหลายแห่งรายงานเรื่องนี้",
+   "title_en": "China unveils standards roadmap for humanoid robot industry",
+   "summary_en": "China announced a standards roadmap for its humanoid robot industry, reported by several outlets.",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3blptWFNtclhBS0FMTkhHdGt3TGFyZS1pTlQ4QWlpUU1hRjIwbDlPc0E5aGVoUkdBZGhVNURPRXZrQVc1UGd0SWJESC1pT2liQUYwajI4OGgxZ2hOc2RsdHB5WnQ1RFRjQUE?oc=5",
+   "source": "China.org.cn"
   },
   {
-   "title_th": "Tencent WorkBuddy นำโมเดล Qwen4-Max ของ Alibaba ขนาด 2.4 ล้านล้านพารามิเตอร์มาใช้",
-   "summary_th": "WorkBuddy ผู้ช่วย AI สำหรับงานออฟฟิศของ Tencent ผนวกโมเดล Qwen4-Max ที่รองรับภาพและบริบท 1 ล้านโทเคน โดยให้สมาชิกใช้ก่อน",
-   "title_en": "Tencent WorkBuddy integrates Alibaba's 2.4-trillion-parameter Qwen4-Max",
-   "summary_en": "Tencent's AI office agent WorkBuddy integrated Alibaba's Qwen4-Max, with native vision and a 1-million-token context window, available to subscribers first.",
-   "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
-   "source": "Pandaily"
+   "title_th": "Anthropic จำกัดงานวิจัย AI เพื่อความปลอดภัย หรือเพื่อกดคู่แข่ง?",
+   "summary_th": "TechCrunch ตั้งคำถามว่าการจำกัดงานวิจัย AI ของ Anthropic เป็นเรื่องความปลอดภัยหรือไม่ โดย Anthropic ระบุว่าคาดว่าแนวทางนี้จะไม่เป็นที่นิยม",
+   "title_en": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+   "summary_en": "TechCrunch asks whether Anthropic's AI research restrictions are about safety or hurting rivals; Anthropic said it expects the approach to be unpopular.",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "source": "TechCrunch"
   },
   {
-   "title_th": "รายงาน: เจ้าหน้าที่ FAA ผลักดันให้ AI รับหน้าที่ควบคุมการจราจรทางอากาศบางส่วน",
-   "summary_th": "Reuters อ้างรายงานของ NYT ว่าเจ้าหน้าที่ FAA กำลังผลักดันให้ใช้ AI ทำงานควบคุมการจราจรทางอากาศบางส่วน",
-   "title_en": "FAA officials push for AI to take some air traffic control duties, NYT reports",
-   "summary_en": "Reuters, citing the New York Times, reports that FAA officials are pushing for AI to take over some air traffic control duties.",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
-   "source": "Reuters"
+   "title_th": "ผู้แจ้งเบาะแส FAA: การนำ AI มาใช้ทำให้ผู้ควบคุมการจราจรทางอากาศสับสนและหงุดหงิด",
+   "summary_th": "เจ้าหน้าที่ควบคุมการจราจรทางอากาศของ FAA ระบุว่าการนำระบบ AI ชื่อ SMART มาใช้อย่างเร่งรีบทำให้เพื่อนร่วมงานสับสนและหงุดหงิด",
+   "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+   "summary_en": "An FAA air traffic controller says the hasty integration of an AI tool called SMART has left colleagues confused and frustrated.",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch"
   },
   {
-   "title_th": "เท็กซัสเตรียมให้เหมือง Bitcoin และดาต้าเซ็นเตอร์ AI จ่ายค่าไฟอย่างน้อย 85% ของยอดใช้",
-   "summary_th": "เท็กซัสเตรียมกำหนดให้เหมือง Bitcoin และดาต้าเซ็นเตอร์ AI จ่ายค่าไฟอย่างน้อย 85% ของปริมาณไฟที่ใช้",
-   "title_en": "Texas to make Bitcoin miners and AI data centers pay at least 85% of their power use",
-   "summary_en": "Texas is preparing to require Bitcoin miners and AI data centers to pay for at least 85% of their electricity use.",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFFQWGdTV09MbC05ckVKWmZ2VTk2NzNoTDFGRVNLa0N5NW45S21XV1QwRm5VTnMwWUhjTkI4TDdnd0RnWGk4YnFSd2kxTDF5azRUQ2l3V3RhQkhvRWxsT3k4blVzYmFYbTlxSzJOMFRVc05nc1JRdHJGZGFfNmZFY1N3OTduQU5kODBnaU9R?oc=5",
-   "source": "Siam Blockchain"
+   "title_th": "ข้อมูลการเดินทางที่รั่วจากระบบควบคุมชายแดน: ผู้ได้รับผลกระทบยังไม่ถูกแจ้ง",
+   "summary_th": "หลัง WIRED เปิดเผยการรั่วไหลของข้อมูลการเดินทาง หลายประเทศเริ่มสอบสวนช่องโหว่ แต่ผู้ได้รับผลกระทบยังไม่ได้รับแจ้งความเสี่ยงด้านความเป็นส่วนตัว",
+   "title_en": "Border control data exposures: affected people still not notified",
+   "summary_en": "After WIRED revealed widespread travel-data exposures, several countries opened investigations, but affected individuals haven't been told of possible privacy risks.",
+   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "source": "Wired"
   }
  ]
 }
