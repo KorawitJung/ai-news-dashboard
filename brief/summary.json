@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-20T21:04:00+07:00",
+ "generated": "2026-12-21T06:41:47+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "OpenAI อ้างแก้โจทย์คณิตศาสตร์รางวัล Millennium Prize ได้อีกข้อ",
-   "summary_th": "OpenAI ระบุว่าแก้ปัญหาคณิตศาสตร์ที่ยังไม่มีใครไขได้มานานหลายทศวรรษได้อีกหนึ่งข้อ หากได้รับการตรวจสอบยืนยันก็จะเป็นความสำเร็จของ AI อีกครั้ง",
-   "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "summary_en": "OpenAI says it has solved another long-open maths problem that has eluded top mathematicians for decades. If verified, it would add to a growing series of AI achievements.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "source": "The Verge"
-  },
-  {
-   "title_th": "Dreame ผู้ผลิตหุ่นยนต์ดูดฝุ่นจีน ถูกจับตาด้านการเงิน หลังมีรายงานถอนตัวจากงาน CES",
-   "summary_th": "Dreame Technology จากเมืองซูโจวถูกจับตาเรื่องปัญหาการเงิน หลังมีรายงานว่าถอนตัวจากงาน CES ทั้งที่เพิ่งประกาศรุกตลาดสมาร์ทโฟนและรถยนต์เมื่อปีที่แล้ว",
-   "title_en": "Chinese robot vacuum maker Dreame faces financial scrutiny amid reports of CES withdrawal",
-   "summary_en": "Suzhou-based Dreame Technology faces scrutiny over financial difficulties amid reports it is withdrawing from CES, just over a year after its push into smartphones and cars.",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal",
+   "title_th": "สภาซีเนตสหรัฐฯ ผ่านร่างกฎหมาย 3 ฉบับคุมการส่งออกชิป AI ไปจีน",
+   "summary_th": "วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมาย 3 ฉบับเพื่อเข้มงวดการควบคุมการส่งออกชิปไปจีน ท่ามกลางข้อกังวลเรื่อง Nvidia",
+   "title_en": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+   "summary_en": "The US Senate on Sunday passed three bills to tighten control over chip exports to China, in the wake of the brewing Nvidia scandal.",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
    "source": "SCMP Tech"
   },
   {
-   "title_th": "Wired ทดลองให้ Skydive ของ OpenAI ควบคุม iPhone: เร็วจนตามแทบไม่ทัน",
-   "summary_th": "ผู้เขียนของ Wired ให้เอเจนต์ของ OpenAI เล่น Candy Crush ตอบข้อความ TikTok และต่อราคารองเท้า Doc Martens จนได้ส่วนลด 20 ดอลลาร์ โดยบอกว่าทำงานเร็วจนน่ากลัว",
-   "title_en": "Wired lets OpenAI's Skydive loose on an iPhone: 'I could barely keep up'",
-   "summary_en": "Wired's writer had OpenAI's agent play Candy Crush, reply to TikTok DMs and haggle over Doc Martens, winning $20 off, and calls it scary fast.",
-   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-   "source": "Wired"
+   "title_th": "Satya Nadella เตือนภัยไซเบอร์เข้าสู่ยุคอันตรายใหม่ เพราะ AI",
+   "summary_th": "ซีอีโอ Microsoft ระบุว่าการโจมตีทางไซเบอร์กำลังเข้าสู่ยุคใหม่ที่อันตรายขึ้นจากการใช้ AI",
+   "title_en": "Microsoft's Satya Nadella says cyberattacks are entering a dangerous new era with artificial intelligence",
+   "summary_en": "The Microsoft CEO says AI is pushing cyberattacks into a more dangerous new era.",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRjI3cEhzUFpXYmg0U19nUEdvR0RDb2hqMDAweHdoMHQwOV9iLTZqR2tqbXU2UzJMTDlfcTRjMWltZ2ZmeEFmRExsNEtvWUxGVFMwTW4xdFBkNGxYR2g3Vl8ydUgwMWEtaGZpemRBdEhhSWdSRmd2OFFVcWZsMHNHXzVscm5Zc2hHZ1I5dFNiMGtGV1J3aE9DN1FZQnd6OHowUndpYnl1ZlN4RmRqZGNsbTJwVEJpRGIyRG1faFhCTTlxZWF6RDhaMUtYVHpzVHlWdmdwMmtVSjV1a2pwZ3YxTnMzNXRtaVQ4aF9FYXV2YUpPRUdENUc2VGxCdEx5VURmNXFDZ2x1S0HSAY4CQVVfeXFMTVZtUDQxTUhJYkdrb1M0YWJUZ0pISmdrWnZSWElGYW9YVkVtT2h6UXBsMmlZSkRpZmRfbUlKYUlFTlVBN29ZUEdBeG5CSHljdkgyWnlyQVdrRGtxQm1OU2ZUT2d1RV9kVmNwS3NFeVNicGo3QXJBREU1Unp3dFgwZ1N3TUw4S1JfRk1VcWxtUkRTQXYwekdpNFQ2YWJOTE1vakt4bFI5RXo4dzAxWGQxUFJDVllQbi1ZWk9ZT1VfZ2JIOXotYmdqaGJhU3hPc01MS0pTQnhWSmZZenkteWFsZndrZXFtenJKYWRVaTVBX1pSdVdxcnVKSlkwVEFyMlc2ZTlhNjRPVVBQQ25ldjFB?oc=5",
+   "source": "Hindustan Times"
   },
   {
-   "title_th": "Nvidia ออกกฎใหม่ให้ผู้ให้บริการ AI cloud ตรวจสอบว่าใครเช่า GPU จริง",
-   "summary_th": "กฎใหม่ของ Nvidia บังคับให้ผู้ให้บริการ AI cloud ติดตามผู้เช่า GPU ตัวจริง โดยมุ่งที่การเข้าถึงจากระยะไกลของจีน และอาจทำให้การส่งมอบล่าช้า",
-   "title_en": "Nvidia's new rules force AI clouds to track who really rents their GPUs",
-   "summary_en": "Per Tom's Hardware, Nvidia's new rules require AI clouds to track who actually rents their GPUs, targeting Chinese remote access and risking shipment delays.",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+   "title_th": "EFF เปิดตัวส่วนขยายเบราว์เซอร์ Just the Links บล็อก AI Overviews ของ Google",
+   "summary_th": "EFF ปล่อยส่วนขยายเบราว์เซอร์โอเพนซอร์สที่สร้างโดยมนุษย์ เพื่อซ่อนสรุปจาก AI ในผลการค้นหาของ Google",
+   "title_en": "EFF blocks Google Search AI overviews with an open-source browser extension, Just the Links",
+   "summary_en": "The EFF has released an open-source, human-made browser extension that hides AI overviews in Google Search.",
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNbThObWZIZXVtN2RnN0tWRnRBT19fbTRMZGo5Z2VaSG9SR0JVNVpHb19vWmVoeF9oUkg1LW5IV3VONVZic0wxRU52UWwtQlFzMmZpMm1PVEg5bmlzdFp1U0RmeUlCdkRFWkdBajNWNHo3cEdGOVR1czU3VHhjd1NCUldsSEZHdi0xZXM3YmFtdXJBazVBaS02SEdSN1RpdEh6QUZNSmR1MUNIMXZteWdMNDFicnJ0YXNuNUdDX3ZMYkJrSUJ2OW04QW9NcVlpd3lQSTNGbzRfV1RHZnFpcDZtaXYxTW5qWklJSk5pTDRnZlpOSzJtekdZU1U3dTFGQnB0Z2Q3aTAydTJ4UXRWemNfczlLcmdrMWp4ZkdNZmF4akdKRmRRaURFMDBHMnBYb2lMTTZrVS1wU2ZvVDRHRVc4M1FqSmlkWk9ESE9lVnVKdw?oc=5",
    "source": "Tom's Hardware"
   },
   {
-   "title_th": "Timothée Chalamet เรียกร้องให้กำกับดูแล AI ท้ายรายการ SNL",
-   "summary_th": "Timothée Chalamet พูดนอกสคริปต์ตอนปิดรายการ SNL เรียกร้องให้มีการกำกับดูแล AI โดยเตือนว่าทุกคนอาจเดือดร้อนจากเทคโนโลยีนี้",
-   "title_en": "Timothée Chalamet pleads for AI regulation in off-script 'SNL' sign-off",
-   "summary_en": "Chalamet made an off-script plea for AI regulation at the end of his SNL appearance, warning of the technology's dangers.",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbTlGdkhmeGlwVHB2V3JZc2xueHFWbkRRdFJ4Z0lHZ1JfWDNNSC1LTGlWVjY3X050NEZJc0E2SzR2UW42ekx2LVBWbG5mM1BQb2pxaFJ3dTJZRFRnc3VmbV9rdERWNk9VajYxR2w3b3VteHI1Vlo3LUFWeEVUWlJjX0J2MHNOUDhuTGFoMmZrZkprY0taTUJiSE5uTnZjYjZtcUVwQlpMNnEyYjdfcHVfTklhS1dsb3ZxeGQwRTVvbDZ6M05aczZCZzVybzFwQQ?oc=5",
-   "source": "New York Post"
+   "title_th": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานเก่ง สร้าง AI Agent เป็นผู้ช่วย",
+   "summary_th": "JPMorgan ใช้ AI ถอดวิธีคิดของพนักงานระดับหัวกะทิมาสร้าง AI Agent ผู้ช่วย หวังให้พนักงานคนอื่นทำงานได้เก่งขึ้น",
+   "title_en": "JPMorgan uses AI to capture how top performers think and builds AI agents as assistants",
+   "summary_en": "JPMorgan uses AI to distil how its top staff think into AI agent assistants, hoping others can perform at the same level.",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTm1CU2JtYm8xRldNdXFMbTZZSmxtLWVMUUJUc21YUXFZeHNaYjlibEZCS2lYRERFSDZrZ19LS1ZRR2tCM3BnTHdDTlBTNjYxVjRkaWlR?oc=5",
+   "source": "LINE TODAY"
+  },
+  {
+   "title_th": "Martin Casado แห่ง a16z สร้างโลกจำลองแบบ Westworld ของตัวเอง",
+   "summary_th": "Martin Casado นักลงทุน a16z สร้างโลกเสมือนถาวรแรงบันดาลใจจาก Westworld และเปิดบ้านให้ Grokbot ใช้งาน",
+   "title_en": "a16z's Martin Casado is building his own Westworld",
+   "summary_en": "Martin Casado is building a persistent world inspired by Westworld and has turned his house over to Grokbot.",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch"
   }
  ]
 }
