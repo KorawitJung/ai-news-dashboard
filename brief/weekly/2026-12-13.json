@@ -1,0 +1,221 @@
+{
+ "week_start": "2026-12-13",
+ "generated": "2026-12-20T09:37:55+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "title_th": "AI ยังเร่งเครื่อง แต่คนเริ่มมองหาปุ่มเบรก",
+ "title_en": "AI Keeps Accelerating, but People Are Looking for the Brake",
+ "intro_th": "สัปดาห์นี้มีสองภาพที่สวนทางกัน ฝั่งหนึ่ง Adobe ติดสวิตช์ปิดฟีเจอร์ generative AI ใน Photoshop และ Lightroom ตามเสียงเรียกร้องของผู้ใช้ อีกฝั่ง Wall Street ยังเดิมพันว่า AI จะเร่งต่อ ขณะที่ Anthropic บอกว่าอยากให้การพัฒนาช้าลง (#862)\n\nความตึงนี้โผล่หลายจุด สี่รัฐในสหรัฐฯ ยื่นฟ้องบริษัท AI ทั้งอเมริกันและจีนให้ต้องมีมาตรการความปลอดภัยก่อนปล่อยโมเดล 'เสี่ยงสูง' ขณะที่ทรัมป์ที่เวที G20 ปฏิเสธกฎควบคุม AI ระดับโลก ส่วนฝั่งการเงิน สภาพัฒน์เตือนเรื่องหนี้ธุรกิจเทคและฟองสบู่ AI และพาดหัวสัปดาห์นี้พูดถึงหนี้ที่มีชิป AI ค้ำเกิน 232,000 ล้านดอลลาร์ ขณะที่ Nvidia ระงับการส่งชิปบางรุ่นไปจีนก่อนมีสัญญาณผ่อนคลายกฎ (#31, #271, #324, #691)\n\nสำหรับธุรกิจ นักลงทุน และผู้บริโภคในไทย คำถามจึงไม่ใช่แค่ว่า AI ไปได้ไกลแค่ไหน แต่คือใครรับความเสี่ยงเมื่อมันพลาด ทั้งแรงงานที่ถูกกระทบ แฮกเกอร์ที่ใช้ AI โจมตี และมิจฉาชีพที่แนบเนียนขึ้น การมีปุ่มปิด ปุ่มเบรก และแผนสำรองจึงน่าจะเป็นเรื่องที่ผู้บริหารต้องถามเป็นข้อแรกในปี 2570",
+ "intro_en": "The week pulled in two directions. Adobe added a switch to turn off generative AI in Photoshop and Lightroom after users asked, while Wall Street kept betting on acceleration even as Anthropic said it wants development to slow (#862).\n\nThe same tension showed up elsewhere. Four US states sued American and Chinese AI firms, seeking safety measures before 'high-risk' models are released, while Trump rejected global AI rules at the G20. On the money side, Thailand's NESDC warned about tech-sector debt and an AI bubble, headlines cited more than $232 billion of debt backed by AI chips, and Nvidia paused some chip shipments to China before officials signalled softer controls (#31, #271, #324, #691).\n\nFor Thai businesses, investors and consumers the question is less how far AI can go than who bears the risk when it fails: workers, targets of AI-assisted hacking, and people facing more convincing scams. A switch, a brake and a fallback plan look like the first questions for 2027.",
+ "themes": [
+  {
+   "id": "bubble-debt",
+   "name_th": "ฟองสบู่และหนี้ AI",
+   "name_en": "AI bubble and debt",
+   "keywords": [
+    "ฟองสบู่",
+    "bubble",
+    "หนี้",
+    "debt",
+    "ipo",
+    "valuation",
+    "money loop",
+    "ค้ำประกัน"
+   ]
+  },
+  {
+   "id": "chips-export",
+   "name_th": "ชิปและการคุมส่งออก",
+   "name_en": "Chips and export controls",
+   "keywords": [
+    "ชิป",
+    "chip",
+    "nvidia",
+    "export",
+    "lutnick",
+    "huawei",
+    "ascend",
+    "hygon",
+    "micron"
+   ]
+  },
+  {
+   "id": "regulation-lawsuits",
+   "name_th": "กฎกำกับและคดีฟ้อง AI",
+   "name_en": "Regulation and lawsuits",
+   "keywords": [
+    "regulat",
+    "กำกับ",
+    "lawsuit",
+    "sues",
+    "ฟ้อง",
+    "g20",
+    "safeguard",
+    "กฎหมาย"
+   ]
+  },
+  {
+   "id": "cyber-scams",
+   "name_th": "ไซเบอร์และการหลอกลวง",
+   "name_en": "Cyber attacks and scams",
+   "keywords": [
+    "cyber",
+    "ไซเบอร์",
+    "hackers",
+    "แฮก",
+    "scam",
+    "หลอกลวง",
+    "deepfake",
+    "กลโกง",
+    "ransomware"
+   ]
+  },
+  {
+   "id": "genai-backlash",
+   "name_th": "กระแสต้าน Generative AI",
+   "name_en": "Generative AI backlash",
+   "keywords": [
+    "adobe",
+    "photoshop",
+    "lightroom",
+    "off switch",
+    "turn off",
+    "without generative ai",
+    "no generative ai",
+    "slop"
+   ]
+  },
+  {
+   "id": "agents",
+   "name_th": "เอเจนต์และผู้ช่วย AI",
+   "name_en": "Agents and assistants",
+   "keywords": [
+    "agent",
+    "เอเจนต์",
+    "skydive",
+    "muse",
+    "voice",
+    "claude",
+    "gemini"
+   ]
+  },
+  {
+   "id": "jobs",
+   "name_th": "งานและแรงงาน",
+   "name_en": "Jobs and workforce",
+   "keywords": [
+    "jobs",
+    "แรงงาน",
+    "ตกงาน",
+    "unemployment",
+    "ทักษะ",
+    "employees",
+    "workforce",
+    "จ้างงาน"
+   ]
+  }
+ ],
+ "sections": {
+  "interesting": [
+   {
+    "theme": "genai-backlash",
+    "title_th": "Adobe ติดสวิตช์ปิด AI ผู้ใช้เริ่มขอ 'ทางเลือก'",
+    "body_th": "Adobe เพิ่มตัวเลือกให้ผู้ใช้ Photoshop และ Lightroom ปิดฟีเจอร์ generative AI ได้ทั้งหมดในคราวเดียว สื่อหลายแห่งรายงานตรงกัน และ Adobe เองก็เขียนถึงการให้ 'choice, control and transparency' ใน Creative Cloud ช่วงเดียวกัน ฝั่งเกมก็มีข่าวทีมทำ KOTOR Remake และเกม Clutch ยืนยันว่าไม่ใช้ generative AI ในขณะที่มีรายงานว่า Paradox Interactive ผลักดันให้พนักงานใช้ (#530, #520, #674)\n\nภาพรวมคือ generative AI กำลังถูกตั้งคำถามจากผู้ใช้ปลายทาง ไม่ใช่แค่จากหน่วยงานกำกับ สำหรับธุรกิจไทยที่ทำงานสร้างสรรค์หรือการตลาด การบอกลูกค้าว่า 'ชิ้นนี้ทำโดยมนุษย์' หรือ 'ใช้ AI ช่วย' อาจกลายเป็นจุดขายหรือข้อกำหนดในสัญญา น่าจับตาว่าซอฟต์แวร์รายอื่นจะเพิ่มสวิตช์แบบเดียวกันหรือไม่ และบริษัทที่บังคับใช้ AI ภายในจะเจอแรงต้านจากพนักงานหรือไม่",
+    "title_en": "Adobe adds an AI off switch as users ask for choice",
+    "body_en": "Adobe added an option to turn off all generative AI features in Photoshop and Lightroom at once, as many outlets reported, and wrote about choice, control and transparency across Creative Cloud. In games, the teams behind the KOTOR Remake and Clutch said they used no generative AI, while Paradox Interactive was reported to be pushing staff to use it (#530, #520, #674).\n\nThe picture is that end users, not only regulators, are questioning generative AI. For Thai creative and marketing businesses, telling clients whether a piece was made by humans or with AI help may become a selling point or a contract term. It is worth watching whether other software makers add similar switches and whether companies that mandate AI internally meet resistance.",
+    "refs": [
+     530,
+     520,
+     674
+    ]
+   },
+   {
+    "theme": "agents",
+    "title_th": "ผู้ช่วย AI ขยับจากแชตมาสู่เสียงและการลงมือทำ",
+    "body_th": "ผู้ช่วย AI รายใหญ่ออกฟีเจอร์ที่ทำงานแทนผู้ใช้มากขึ้นในสัปดาห์เดียว Google เปิดให้ Gemini ควบคุม Mac ได้ฟรี Claude ให้สั่งงานและเขียนอีเมลด้วยเสียง และ OpenAI ขยายการควบคุมด้วยเสียงของ ChatGPT ('Skydive') มาบน Windows พร้อมเปิดให้แผนราคาถูกลง (#283, #711, #845)\n\nการแข่งขันจึงย้ายจากการตอบคำถามไปสู่การลงมือทำบนเครื่องผู้ใช้ ซึ่งมีแนวโน้มทำให้ผู้ช่วยเหล่านี้เข้าถึงข้อมูลและบัญชีมากขึ้นไปด้วย องค์กรไทยที่กำลังทดลอง agent ควรกำหนดตั้งแต่ต้นว่าผู้ช่วยแตะข้อมูลอะไรได้บ้าง เพราะสัปดาห์เดียวกันก็มีรายงานการโจมตีรูปแบบใหม่ที่เล็งไปที่ coding agent (#287) ส่วนราคาที่ถูกลงอาจทำให้ทีมเล็กและ SME เข้าถึงได้เร็วกว่าที่คิด",
+    "title_en": "AI assistants move from chat to voice and action",
+    "body_en": "Major assistants shipped more hands-on features in one week. Google made Gemini's computer control free on Mac, Claude gained voice dictation and voice-triggered tasks and emails, and OpenAI brought ChatGPT's 'Skydive' voice control to Windows and opened it to cheaper plans (#283, #711, #845).\n\nCompetition is shifting from answering to acting on the user's machine, which probably means more access to data and accounts. Thai firms testing agents should define from the start what an assistant may touch, since the same week saw reports of a new attack aimed at coding agents (#287). Lower prices may also put these tools in reach of SMEs sooner than expected.",
+    "refs": [
+     283,
+     711,
+     845
+    ]
+   }
+  ],
+  "concerning": [
+   {
+    "theme": "regulation-lawsuits",
+    "title_th": "สี่รัฐฟ้องบริษัท AI ขณะผู้นำสหรัฐฯ ปัดกฎโลก",
+    "body_th": "สี่รัฐในสหรัฐฯ ยื่นฟ้องบริษัท AI ทั้งอเมริกันและจีน ขอให้มีมาตรการความปลอดภัยและการกำกับดูแลอิสระก่อนปล่อยโมเดลที่ 'เสี่ยงสูง' โดยฟ้องเรียกการพัฒนาเหล่านี้ว่า 'ultrahazardous' (#458, #537) ก่อนหน้านั้นหนึ่งวัน ที่เวที G20 ทรัมป์ประกาศคัดค้านกฎคุม AI ระดับสากลและบอกว่าสหรัฐฯ นำด้านเทคโนโลยี (#315)\n\nภาพนี้ชี้ว่ากฎกำกับ AI มีแนวโน้มเกิดจากระดับรัฐและศาลก่อนจะมีมาตรฐานโลก ซึ่งหมายถึงกติกาที่ไม่เท่ากันและเปลี่ยนเร็ว บริษัทไทยที่ใช้บริการ AI จากสหรัฐฯ หรือจีนจึงอาจเจอเงื่อนไขการใช้งานหรือการปล่อยโมเดลที่เปลี่ยนตามผลคดี ควรจับตาว่าศาลจะสั่งอะไรจริงหรือไม่ และกฎของรัฐเหล่านี้จะกลายเป็นต้นแบบให้ภูมิภาคอื่นหรือไม่",
+    "title_en": "Four states sue AI firms as the US leader rejects global rules",
+    "body_en": "Four US states sued American and Chinese AI companies, seeking safety measures and independent oversight before 'high-risk' models are released, describing the work as 'ultrahazardous' (#458, #537). A day earlier at the G20, Trump opposed global AI rules and said the US leads in technology (#315).\n\nThis suggests AI rules may come from states and courts before any global standard, which means uneven and fast-changing conditions. Thai companies using US or Chinese AI services could face terms that shift with court outcomes. Watch whether courts order anything concrete and whether these state rules become a template elsewhere.",
+    "refs": [
+     458,
+     537,
+     315
+    ]
+   },
+   {
+    "theme": "cyber-scams",
+    "title_th": "AI เข้าสู่สมรภูมิไซเบอร์ ทั้งฝั่งบุกและฝั่งรับ",
+    "body_th": "Allstate ยอมรับว่าระบบล่มครั้งใหญ่เกิดจากการโจมตีไซเบอร์ที่ขับเคลื่อนด้วย AI ขณะที่ Bill Gates เตือนว่าการโจมตีจะเกิดรายสัปดาห์เมื่อภัยจาก AI เพิ่มขึ้น และมีรายงานการโจมตีรูปแบบใหม่ที่เล็งเป้าไปที่ coding agent (#668, #24, #287)\n\nฝั่งป้องกันก็เร่งตาม Google เปิดตัวโมเดล Titanium ที่เน้นงานไซเบอร์ และ Cyera ระดมทุน 1,000 ล้านดอลลาร์เพื่อทำความปลอดภัยของ agent (#461, #481) สำหรับไทย พาดหัวในประเทศเน้นให้องค์กรเตรียมรับมือ AI cyber attack และ NT จับมือ สกมช. ยกระดับ AI Governance (#154, #72) ข้อสังเกตคือเมื่อทั้งผู้โจมตีและผู้ป้องกันใช้ AI ความเร็วในการอุดช่องโหว่และการตรวจสอบสิทธิ์ของ agent น่าจะสำคัญกว่าเครื่องมือชิ้นใดชิ้นหนึ่ง",
+    "title_en": "AI enters the cyber battlefield on both offence and defence",
+    "body_en": "Allstate admitted that a major outage was caused by AI-driven cyberattacks, Bill Gates warned that attacks will become weekly as AI threats grow, and a new kind of attack was reported targeting coding agents (#668, #24, #287).\n\nDefence is speeding up too: Google launched Titanium, a cyber-focused model, and Cyera raised $1B for agent safety (#461, #481). In Thailand, local headlines urged firms to prepare for AI cyber attacks and NT joined the national cyber agency on AI governance (#154, #72). With both attackers and defenders using AI, speed in patching and in checking what agents may do probably matters more than any single tool.",
+    "refs": [
+     668,
+     24,
+     287
+    ]
+   },
+   {
+    "theme": "jobs",
+    "title_th": "งานถูกกดดันทั้งผู้มีงานและเด็กจบใหม่",
+    "body_th": "ผลศึกษาจากวอชิงตันระบุว่า AI อาจกระทบหนึ่งในสี่ของงาน ขณะที่ Anadolu รายงานว่า generative AI คิดเป็นกว่าครึ่งของการเพิ่มขึ้นของการว่างงานภาคเอกชนในสวิตเซอร์แลนด์ และมีงานวิจัยที่ว่าใบสมัครที่ AI เขียนทำให้เด็กจบใหม่หางานยากขึ้น (#290, #322, #947)\n\nแม้แต่ละแหล่งวัดคนละแบบ แต่ทิศทางตรงกัน คือแรงกดดันเริ่มเห็นในตัวเลขจริง ไม่ใช่แค่คำเตือน ในไทย พาดหัวหลายชิ้นเน้นทักษะที่นายจ้างมองหาและอาชีพที่เสี่ยง (#209, #392) ซึ่งมีแนวโน้มว่าผู้ที่ใช้ AI ได้ควบคู่กับทักษะการสื่อสารจะได้เปรียบ ส่วนองค์กรควรวางแผนฝึกทักษะใหม่ก่อนจะต้องลดคน",
+    "title_en": "Pressure on jobs reaches both workers and new graduates",
+    "body_en": "A Washington study said AI could affect one in four jobs, Anadolu reported that generative AI accounts for over half of the rise in Swiss private-sector unemployment, and research suggested AI-written applications make it harder for new graduates to get hired (#290, #322, #947).\n\nThe sources measure different things, but the direction matches: pressure is starting to show in real figures, not just warnings. In Thailand, several headlines focused on skills employers want and on at-risk careers (#209, #392), which suggests people who pair AI use with communication skills may have an edge. Organisations should plan reskilling before they have to cut staff.",
+    "refs": [
+     290,
+     322,
+     947
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "theme": "bubble-debt",
+    "title_th": "ฟองสบู่ AI: เงินกู้ที่มีชิปเป็นหลักประกัน",
+    "body_th": "สภาพัฒน์เตือนว่าหนี้กลุ่มธุรกิจเทคและฟองสบู่ AI เป็นความเสี่ยงต่อเศรษฐกิจไทยปี 2570 พาดหัวอีกชิ้นระบุว่าหนี้ที่มีชิป AI ค้ำประกันเกิน 232,000 ล้านดอลลาร์ และ MarketWatch ชี้ว่ารายได้ของผู้ผลิตชิป 97% เกี่ยวพันกับ 'money loop' ของวงการ AI (#31, #271, #555)\n\nฝั่งผู้เล่นยังยืนยันความแข็งแรง Oracle บอกว่า 'fully funded' ถึงปี 2030 แต่ก็มีรายงานว่ารายได้ OpenAI ชะลอลงและ Anthropic เจรจาขอเงิน 17,000 ล้านดอลลาร์เพื่อจัดหาเงินซื้อชิป Nvidia (#444, #69, #827) การที่ชิปกลายเป็นหลักประกันแปลว่าราคาและความต้องการชิปผูกกับระบบสินเชื่อโดยตรง จึงอนุมานได้ว่าหากความต้องการอ่อนลง ผลจะลามผ่านเครดิต ผู้ลงทุนไทยที่ถือหุ้นหรือกองทุนธีม AI ควรดูความเข้มข้นของการลงทุนและภาระหนี้ ไม่ใช่ดูแค่ยอดขาย",
+    "title_en": "AI bubble: loans with chips as collateral",
+    "body_en": "Thailand's NESDC flagged tech-sector debt and an AI bubble as risks for 2027, another headline cited more than $232 billion of debt backed by AI chips, and MarketWatch said 97% of chip-makers' revenue is tied to the AI 'money loop' (#31, #271, #555).\n\nPlayers insist they are sound: Oracle says it is 'fully funded' through 2030, yet OpenAI was reported to see a revenue slowdown and Anthropic to be seeking $17B to finance Nvidia chips (#444, #69, #827). Chips serving as collateral ties their price and demand directly to credit, so a drop in demand could plausibly spread through lending. Thai investors in AI-themed stocks or funds should look at capex concentration and debt, not only sales.",
+    "refs": [
+     31,
+     271,
+     555
+    ]
+   },
+   {
+    "theme": "chips-export",
+    "title_th": "ชิปไปจีน: กฎเปลี่ยนเร็วจนตลาดตามไม่ทัน",
+    "body_th": "Nvidia ระงับการส่งชิป AI ไปจีนหลายรุ่นท่ามกลางการตรวจสอบการส่งออกของสหรัฐฯ จากนั้น Lutnick บอกว่าจะให้ผู้ผลิตทำให้ชิปและ GPU ที่ลักลอบเข้าจีน 'brick' หรือใช้งานไม่ได้ ก่อนหุ้น Nvidia จะพุ่ง 12% เมื่อเจ้าหน้าที่สหรัฐฯ ส่งสัญญาณผ่อนกฎ (#376, #696, #691)\n\nความผันผวนนี้ส่งผลถึงไทยโดยตรง พาดหัวในประเทศระบุว่าการคุมส่งออกชิปทำให้หุ้นไทยเสี่ยงและหุ้น DELTA วูบ (#924) อนุมานได้ว่าบริษัทไทยในห่วงโซ่อุปทานอิเล็กทรอนิกส์และดาต้าเซ็นเตอร์ต้องเจอทั้งคำสั่งซื้อและต้นทุนที่ปรับตามนโยบาย ผู้ลงทุนควรแยกให้ออกระหว่างข่าวนโยบายกับพื้นฐานบริษัท และจับตาว่ากลไกปิดการทำงานของชิปจะถูกนำมาใช้จริงหรือไม่",
+    "title_en": "Chips to China: rules shift faster than markets can follow",
+    "body_en": "Nvidia paused shipments of several AI chip models to China amid US export scrutiny, then Lutnick said he will require tech firms to 'brick' chips and GPUs smuggled into China, before Nvidia shares jumped 12% when US officials signalled softer controls (#376, #696, #691).\n\nThe swings reach Thailand: a local headline said chip export controls put Thai stocks at risk and that DELTA dropped sharply (#924). It is a fair inference that Thai firms in electronics supply chains and data centres face orders and costs that move with policy. Investors should separate policy headlines from company fundamentals and watch whether the chip-disabling mechanism is actually adopted.",
+    "refs": [
+     376,
+     696,
+     691
+    ]
+   },
+   {
+    "theme": "cyber-scams",
+    "title_th": "มิจฉาชีพยุค AI: งานปลอม ช้อปปลอม และคลิปปลอม",
+    "body_th": "กรมประชาสัมพันธ์เตือนกลโกง 'AI-Orchestrated' ในช่วงช้อปออนไลน์ 12.12 และของขวัญปีใหม่ Techsauce รายงานว่า AI ทำให้ job scam แนบเนียนถึงขั้นสัมภาษณ์ผ่านแต่ไม่มีงานจริง และ SC Media รายงานการหลอกคนทำงานผ่านประกาศรับสมัครงาน (#371, #585, #438)\n\nจุดร่วมคือมิจฉาชีพใช้ AI ทำให้ของปลอมดูน่าเชื่อถือขึ้น ทั้งข้อความ เสียง และขั้นตอนการสัมภาษณ์ ผู้บริโภคและผู้หางานชาวไทยจึงควรตรวจสอบตัวตนบริษัทผ่านช่องทางทางการก่อนให้ข้อมูลหรือโอนเงิน และไม่เชื่อคำเชิญที่ผ่านเพียงแชตหรือวิดีโอคอล ส่วนองค์กรควรทำให้ขั้นตอนยืนยันตัวตนภายในไม่พึ่งเสียงหรือภาพเพียงอย่างเดียว",
+    "title_en": "Scams in the AI era: fake jobs, fake shops, fake clips",
+    "body_en": "Thailand's public relations department warned of 'AI-Orchestrated' scams around 12.12 online shopping and New Year gifts, Techsauce reported that AI makes job scams so convincing that people pass interviews for jobs that do not exist, and SC Media reported scams targeting professionals through job listings (#371, #585, #438).\n\nThe common thread is scammers using AI to make fakes more believable in text, voice and interview steps. Thai consumers and job seekers should verify a company through official channels before sharing data or paying, and not trust invitations that run only through chat or video calls. Organisations should make internal identity checks not depend on voice or image alone.",
+    "refs": [
+     371,
+     585,
+     438
+    ]
+   }
+  ]
+ }
+}
