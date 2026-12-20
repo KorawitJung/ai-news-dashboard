@@ -1,0 +1,107 @@
+{
+ "week_start": "2026-12-13",
+ "generated": "2026-12-20T09:39:07+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "title_th": "ควอนตัมสัปดาห์นี้: เงินและกฎส่งออกมาก่อน ความพร้อมใช้งานตามมาทีหลัง",
+ "title_en": "Quantum this week: money and export rules ran ahead of readiness",
+ "intro_th": "สัปดาห์นี้ข่าวควอนตัมมี 524 ชิ้น เพิ่มจาก 417 ชิ้นสัปดาห์ก่อน โดยหมวดธุรกิจนำด้วย 146 ชิ้น (สัปดาห์ก่อน 93) ตามด้วยหมวดฮาร์ดแวร์ 52 ชิ้น (สัปดาห์ก่อน 32) และหมวดความปลอดภัยและ PQC 59 ชิ้น (สัปดาห์ก่อน 49)\n\nเรื่องที่ดังที่สุดคือสหรัฐฯ ประกาศเงื่อนไขใบอนุญาตส่งออกเทคโนโลยีควอนตัมทั่วโลก ขณะที่เงินทุนใหม่ไหลเข้าสตาร์ตอัป และวงการคริปโตเร่งเตรียมรับมือภัยจากการเข้ารหัสที่อาจถูกถอดได้ในอนาคต ส่วนหมวดนโยบายยังเท่าเดิมคือ 13 ชิ้น (สัปดาห์ก่อน 15) (#41, #82, #389)",
+ "intro_en": "There were 524 quantum headlines this week, up from 417 last week. Business led with 146 (93 last week), followed by Security & PQC with 59 (49) and Hardware with 52 (32).\n\nThe biggest story was the US setting worldwide export-licence requirements for quantum technology, while new funding flowed to start-ups and the crypto industry hurried to prepare for encryption that could one day be broken. Policy stayed flat at 13 (15 last week) (#41, #82, #389).",
+ "sections": {
+  "progress": [
+   {
+    "title_th": "Cat qubit: ประมาณการว่าใช้ฮาร์ดแวร์น้อยลงมาก",
+    "body_th": "มีรายงานว่าสถาปัตยกรรม cat qubit (คิวบิตแบบหนึ่งที่ออกแบบให้ทนข้อผิดพลาดบางชนิด) ลดทรัพยากรที่ต้องใช้ในการคำนวณเคมีควอนตัมได้สูงสุด 39 เท่า และ Alice & Bob ประเมินว่าใช้ cat qubit ทางกายภาพ 6,808 ตัวเพื่อคำนวณพลังงานสถานะพื้นของโมเลกุล FeMoco-54 พร้อมลดจำนวน logical qubit ที่ต้องใช้ในการแยกตัวประกอบ RSA-2048 (#109, #513, #457)\n\nข้อควรระวังคือพาดหัวเป็น 'ประมาณการ' ไม่ใช่เครื่องที่รันงานนี้ได้จริง และไม่ได้บอกว่าเครื่องจริงมีความแม่นยำเท่าที่สมมติไว้หรือไม่ สำหรับนักลงทุนไทย ข่าวนี้บอกทิศทางว่าการแข่งขันเน้นลดต้นทุนของการแก้ข้อผิดพลาด แต่ยังไม่ใช่หลักฐานว่าเครื่องที่ใช้งานเชิงพาณิชย์ใกล้เสร็จ",
+    "title_en": "Cat qubits: estimates of far less hardware",
+    "body_en": "Reports said the cat-qubit architecture (a type of qubit designed to resist some kinds of error) cuts the resources for a quantum chemistry calculation by up to 39 times, and Alice & Bob estimated that 6,808 physical cat qubits could compute the ground-state energy of the FeMoco-54 molecule, while also reducing the logical qubits needed to factor RSA-2048 (#109, #513, #457).\n\nThe headlines describe estimates, not a machine that has run the job, and do not show whether real hardware reaches the assumed accuracy. For Thai investors this signals that competition is about cutting the cost of error correction, not proof that commercial machines are close.",
+    "refs": [
+     109,
+     513,
+     457
+    ]
+   },
+   {
+    "title_th": "JPMorgan ทดสอบ 30 logical qubit แต่ยังไม่เห็นว่าชนะคอมพิวเตอร์ทั่วไป",
+    "body_th": "JPMorganChase และ Infleqtion ทดสอบ 30 logical qubit กับโจทย์การรวมสินเชื่อจำนอง (mortgage pooling) ขณะที่นักวิจัยรายงานว่าทำซ้ำเกณฑ์วัด Quantum Echoes 65 คิวบิตของ Google บน CPU ธรรมดาได้ และอีกการศึกษาชี้ว่าเครื่องควอนตัมขนาดเล็กอาจยังเร็วกว่าเครื่องทั่วไป (#11, #21, #443)\n\nพาดหัวเรื่อง JPMorgan ไม่ได้บอกว่าเทียบกับวิธีคลาสสิกแล้วดีกว่าหรือไม่ และ logical qubit คือคิวบิตที่ผ่านการแก้ข้อผิดพลาดแล้ว ต่างจาก physical qubit ที่เป็นชิ้นส่วนจริง ธุรกิจการเงินไทยจึงควรอ่านข่าวนี้ว่าเป็นการสำรวจโจทย์ ไม่ใช่ข้อบ่งชี้ว่าควรเปลี่ยนระบบ และควรสังเกตว่าเมื่อคอมพิวเตอร์ทั่วไปไล่ทันเกณฑ์วัด ข้อกล่าวอ้างด้านความได้เปรียบต้องตรวจให้ละเอียดขึ้น",
+    "title_en": "JPMorgan tests 30 logical qubits, but no sign of beating ordinary computers",
+    "body_en": "JPMorganChase and Infleqtion tested 30 logical qubits on a mortgage-pooling problem, while researchers reported reproducing Google's 65-qubit Quantum Echoes benchmark on a standard CPU, and another study suggested smaller quantum computers could still outpace conventional ones (#11, #21, #443).\n\nThe JPMorgan headline does not say whether it beat classical methods. A logical qubit is an error-corrected qubit, unlike a physical qubit, the actual hardware element. Thai financial firms should read this as problem exploration, not a reason to change systems, and note that when ordinary computers catch up on a benchmark, claims of advantage need closer checking.",
+    "refs": [
+     11,
+     21,
+     443
+    ]
+   }
+  ],
+  "business": [
+   {
+    "title_th": "เงินทุนไหลเข้าสตาร์ตอัปและดีลฮาร์ดแวร์",
+    "body_th": "QuamCore ระดมทุน 34 ล้านดอลลาร์เพื่อท้าทาย IBM และ Google ด้วยสถาปัตยกรรมใหม่ ORCA Computing ปิดรอบ Series B มูลค่า 32 ล้านปอนด์ และ D-Wave ขายคอมพิวเตอร์ควอนตัมแบบ gate-model เครื่องแรกให้ QuantumCT มูลค่า 15 ล้านดอลลาร์ (#82, #353, #276)\n\nตัวเลขเหล่านี้ยังเล็กเมื่อเทียบกับราคาหุ้นกลุ่มควอนตัมที่ผันผวน และบางสำนักเตือนว่าหุ้นร่วงแม้มีดีลใหญ่ (#89) ผู้ลงทุนไทยควรแยกเงินระดมทุนซึ่งแสดงความเชื่อมั่น ออกจากรายได้จริง และไม่ควรสรุปจากข่าวดีลรายสัปดาห์ นี่ไม่ใช่คำแนะนำให้ซื้อหรือขาย",
+    "title_en": "Funding and hardware deals flow into start-ups",
+    "body_en": "QuamCore raised $34M to challenge IBM and Google with a new architecture, ORCA Computing closed a £32M Series B, and D-Wave sold its first gate-model quantum computer to QuantumCT for $15M (#82, #353, #276).\n\nThese sums are small next to the volatility of quantum stocks, and one outlet noted shares slid despite big deals (#89). Thai investors should separate fundraising, which shows confidence, from real revenue and avoid reading weekly deals as a trend. This is not investment advice.",
+    "refs": [
+     82,
+     353,
+     276
+    ]
+   },
+   {
+    "title_th": "สหรัฐฯ คุมส่งออกควอนตัมทั่วโลก จีนตอบโต้ด้วยคำประกาศ",
+    "body_th": "สหรัฐฯ ประกาศข้อกำหนดใบอนุญาตส่งออกเทคโนโลยีควอนตัมทั่วโลก ครอบคลุมถึงระบบทำความเย็นและซอฟต์แวร์ออกแบบ จีนประกาศว่าจะปกป้องผลประโยชน์ และ TipRanks เตือนว่าหุ้นกลุ่มควอนตัมเผชิญความเสี่ยงใหม่ (#41, #94, #75)\n\nพาดหัวไม่ได้ระบุผลต่อไทย แต่เป็นไปได้ว่าห้องวิจัยหรือบริษัทไทยที่นำเข้าอุปกรณ์เฉพาะทางอาจต้องตรวจเงื่อนไขใบอนุญาต ผู้ลงทุนควรติดตามว่ากฎจะกระทบรายได้ต่างประเทศของบริษัทควอนตัมอย่างไร",
+    "title_en": "US sets worldwide quantum export controls; China responds with a pledge",
+    "body_en": "The US set worldwide export-licence requirements for quantum technology, reportedly covering cooling systems and design software; China vowed to protect its interests, and TipRanks warned quantum stocks face new risks (#41, #94, #75).\n\nThe headlines do not mention Thailand, but it is possible that Thai labs or firms importing specialised equipment will need to check licence terms. Investors should watch how the rules affect quantum firms' overseas revenue.",
+    "refs": [
+     41,
+     94,
+     75
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "title_th": "คริปโตเร่งเตรียมรับ Q-Day แต่ Bloomberg ชี้ว่ายังห่างไกล",
+    "body_th": "Base ตั้งคณะทำงานด้านการเข้ารหัสหลังยุคควอนตัม ขณะที่นักพัฒนา Bitcoin เสนอ 'Waystone' เพื่อป้องกันภัยจากคอมพิวเตอร์ควอนตัม และ Bloomberg ระบุว่าคอมพิวเตอร์ควอนตัมยังห่างไกลจากการถอดรหัส (#389, #416, #96)\n\nการเตรียมตัวเร็วกับภัยที่ยังไม่มาถึงเป็นเรื่องปกติของงานความปลอดภัย เพราะการย้ายระบบใช้เวลานาน แต่ผู้อ่านควรแยกความเสี่ยงที่ใกล้ตัวออกจากความตื่นตระหนก สำหรับผู้ถือคริปโตหรือองค์กรไทย คำถามที่ควรถามคือผู้ให้บริการของตนมีแผนย้ายระบบหรือไม่ มากกว่าการเดาปีที่จะถูกถอดรหัส",
+    "title_en": "Crypto races to prepare for Q-Day, while Bloomberg says it is still far off",
+    "body_en": "Base formed a post-quantum working group, Bitcoin developers pitched 'Waystone' to guard against quantum computers, and Bloomberg said quantum computers are still far from cracking encryption (#389, #416, #96).\n\nPreparing early for a threat that has not arrived is normal in security because migration takes long, but readers should separate near-term risk from alarm. For Thai crypto holders or firms, the useful question is whether their providers have a migration plan, not what year encryption will break.",
+    "refs": [
+     389,
+     416,
+     96
+    ]
+   },
+   {
+    "title_th": "AI อาจถอดรหัสได้ก่อนควอนตัม แต่ข้อกล่าวอ้างยังต้องตรวจสอบ",
+    "body_th": "Mark Rutte ของ NATO บอกว่า AI อาจคุกคามการเข้ารหัสของพันธมิตร 'even sooner' กว่าควอนตัม มีรายงานว่า Microsoft เตือนในทำนองเดียวกัน และนักวิจัยจีนอ้างว่าถอดการเข้ารหัสของ Bitcoin ได้โดยไม่ต้องใช้คอมพิวเตอร์ควอนตัม (#24, #192, #272)\n\nพาดหัวไม่ได้แสดงวิธีการ ผลทดลอง หรือการทวนสอบจากผู้อื่น จึงควรถือเป็นข้อกล่าวอ้างที่ต้องตรวจสอบ ไม่ใช่ข้อเท็จจริง แต่ข้อสังเกตที่ใช้ได้คือภัยต่อการเข้ารหัสอาจมาจากหลายทาง องค์กรไทยจึงไม่ควรพึ่งการรอคอยเทคโนโลยีควอนตัมเป็นสัญญาณเตือน",
+    "title_en": "AI may break encryption before quantum does, but the claims need checking",
+    "body_en": "NATO's Mark Rutte said AI could threaten the alliance's encryption 'even sooner' than quantum, Microsoft was reported to have warned similarly, and a Chinese researcher claimed Bitcoin's cryptography could be broken without quantum computers (#24, #192, #272).\n\nThe headlines show no method, results or independent verification, so these are claims to check, not facts. The usable takeaway is that threats to encryption may come from several directions, so Thai organisations should not wait for quantum milestones as their warning signal.",
+    "refs": [
+     24,
+     192,
+     272
+    ]
+   }
+  ]
+ },
+ "learn": [
+  {
+   "stage": "error-correction",
+   "title_th": "Logical qubit กับ physical qubit ต่างกันอย่างไร",
+   "body_th": "ข่าว JPMorgan ที่ทดสอบ 30 logical qubit และการประมาณการของ Alice & Bob ที่นับ cat qubit ทางกายภาพ 6,808 ตัว ต้องอาศัยความเข้าใจสองคำนี้ physical qubit คือชิ้นส่วนจริงที่เกิดข้อผิดพลาดง่าย ส่วน logical qubit คือคิวบิตที่ใช้คิวบิตทางกายภาพหลายตัวช่วยกันแก้ข้อผิดพลาด ผู้อ่านสายธุรกิจควรถามเสมอว่าตัวเลขที่อ้างเป็นชนิดไหน เพราะตัวเลขสองแบบเทียบกันตรง ๆ ไม่ได้",
+   "title_en": "Logical versus physical qubits",
+   "body_en": "The JPMorgan test of 30 logical qubits and Alice & Bob's estimate of 6,808 physical cat qubits both depend on these two terms. A physical qubit is the actual, error-prone hardware element; a logical qubit uses many physical qubits working together to correct errors. A business reader should always ask which kind a claim counts, because the two numbers cannot be compared directly.",
+   "refs": [
+    11,
+    513
+   ]
+  },
+  {
+   "stage": "security",
+   "title_th": "Post-quantum cryptography และการ 'ขโมยไว้ถอดทีหลัง'",
+   "body_th": "พาดหัวสัปดาห์นี้พูดถึงการที่แฮกเกอร์ขโมยข้อมูลไว้ตอนนี้เพื่อปลดล็อกภายหลัง และ Base ตั้งคณะทำงานเรื่องการเข้ารหัสหลังยุคควอนตัม Post-quantum cryptography คือการเข้ารหัสแบบใหม่ที่ออกแบบให้ทนต่อคอมพิวเตอร์ควอนตัม ผู้อ่านควรเข้าใจว่าข้อมูลที่ต้องเก็บเป็นความลับหลายปี เช่น สัญญาและข้อมูลสุขภาพ อาจเสี่ยงแม้ภัยจริงยังมาไม่ถึง จึงเป็นเหตุผลที่ต้องเริ่มวางแผนย้ายระบบก่อน",
+   "title_en": "Post-quantum cryptography and 'steal now, decrypt later'",
+   "body_en": "This week's headlines cover hackers stealing data now to unlock it later, and Base forming a post-quantum working group. Post-quantum cryptography is newer encryption designed to resist quantum computers. Data that must stay secret for years, such as contracts and health records, may be at risk even before the threat arrives, which is why migration planning should start early.",
+   "refs": [
+    100,
+    389
+   ]
+  }
+ ]
+}
