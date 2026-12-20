@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-20T09:39:42+07:00",
+ "generated": "2026-12-20T17:03:18+07:00",
  "articles": [
   {
-   "title": "FAA officials push for AI to take over some air traffic controller duties",
-   "source": "WIS News 10",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFRYbUp4bXVWaW84ZFNvN1FxSTFqcDBmMjBNaFNjUzgyRnh4dmpLeVB0VGVrVjN0UmtLaTVSa1NWdzRMZUZCMWZRZEliY1ZzQXZPWUtGN1dVb3MxdmdpR2FITzZSZWtsTVNIdENUV3RxZFBMc2UwQkdSNy1zQm5fbEVSb25jV0tNY216MEljanVWNnNYNXIyRlhILWhrekRDNVHSAbYBQVVfeXFMTkwtVUdIbVB2bHRPYjlaV0VrSW16cmRnOHVKOEQtZTB5OC1SdEZSeGgtUG0tcEQyNmxjaUtLdmM2TGRIbURrSV9OWkRuR2h3Q0pucldVYmVLNTV5S29xYXhOTzZTZU8yT0NJeHRhRk5SajFfajRGRWZyNlF2aEdmTjY2dmthbmRZRFBjbXpOXy1qSEEwa1pzQldWcXFZWmxseVpVVHVlU2M2ZnJsREVQcjFBeGFlT2c?oc=5",
-   "coverage": 3,
-   "published": "2026-12-20T01:40:00+00:00",
-   "china": false,
+   "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+   "source": "SCMP Tech",
+   "summary": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts…",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+   "coverage": 1,
+   "published": "2026-12-20T03:00:05+00:00",
+   "china": true,
    "top": true
   },
   {
@@ -20,6 +20,46 @@
    "published": "2026-12-19T15:00:00+00:00",
    "china": false,
    "top": true
+  },
+  {
+   "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
+   "source": "South China Morning Post",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2lqNF9ES1A1SmdPTUMzbzNLQ0Njai1ITFZlWkNnQWJtSFpLUlV4VnE0N21SWkdmT1RWcTFzdUo2VDBwRXNZMlRmam04VTFyVkxFMG1qRDR6SWFoUW00SEoyT0NDVGJiYV9zZDBCV21jczZOWnJKc1A3bTRVU0hOVGVGTGplSEpBSURja1h3NUhhd1dXSXQzU1RwUU5oR09NMGo5VUxpaGF1WW5BM0NN0gGvAUFVX3lxTE5FcllBT2c2WXRhUFJzSXdhYk4tNkVwb1NQS0diYkIwWUVmeWVOakNzb1YwSjlibWZFV05VZ2tTb1cyaTE4cEV6cWNNRVExRFhlMXIzaVJIY2VMWmRKWW9mQWpuU1NaMEhCRWh4b3hoeG9mT1p1WngtZGNvaUJ2cjY2eGtLRzIxZ0w4TEp0S2lBY1ZGOS1OQkhtcWF0b1V3SVIyR0p5YVBwalFwdFg5akU?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T04:00:08+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "China assigns digital identifiers to robots.",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlJUeVBhem9rX0lFZUZRLWRxcXJRUEk0TWlpdDlJRjR5aTlFb0d1N29hUmstZ1RiUWxjSU5ENklWOHBBTFhBbGlZWHRNMUdCTWxkVFoxWm1RYTAzaXp4NUoxMGQxcEFOLUxkOW44SlFodEItaVRzTDJpRHQ0Y29tTg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T03:58:18+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Catching a glimpse of the future: China tech tours draw foreign tourists",
+   "source": "China.org.cn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UGRLSDI1bHZaN2pSNE1hSzZQVG1BTGN0OHpZdUtJM2RFRlNyLXprTVl6UXVMV2wtTnphRFlZcWNjVk1zYnVIdHl3alB5RjMtTU9peVF2QV9oVU9KMGhLdWJralE3d3FtUmc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T03:51:45+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Chinese humanoid robot amazes with a triple somersault without a run-up.",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWszckFpbmRUQzlxeFdRVi1qNGtOcC1xZjRyUGtDOXFhV2VocU12ZGFRR1VzY1BJbC1uWkRGbk1MWGdSdmRSejJPQ1lMSHdkRXZOMnlvTWxuN3JiMUVTb3ByeDZCNFNWVFBTb1dHZVdNa2FLTjJTQUQ1NjR5V0wwc1dyNDU1SUtIMU83cG5qZWk3RjdsaUN6ZE5HczJ4Rk9IakdfTzN3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T02:23:35+00:00",
+   "china": true,
+   "top": false
   },
   {
    "title": "Hutchison Telecom Hong Kong Partners With Xiaomi to Offer Three MiMo-V2.6 Models to Enterprises",
@@ -38,26 +78,6 @@
    "url": "https://pandaily.com/xiaomi-dynax-hkust-low-voltage-gan-u6g-power-amplifier-iedm",
    "coverage": 1,
    "published": "2026-12-20T01:46:22+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China wants humanoid robots to have boundaries—and an emotional-mode off switch",
-   "source": "Digg",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE96YmtEWHIxazc1UVgwR2VHMG5sMDg1aWM1NXZERWZUc25SZFNZdFhLeEVvUk05SU5ybTg3akgwS2kzMElM?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T21:27:55+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Man travels to China to try a $1 robotaxi ride in Shenzhen and shares his honest verdict on how it compares to Tesla and Waymo",
-   "source": "supercarblondie.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90UTFURjAtTjM4ZW9yVDREZDhUNG15RzE0aEdUNlRVM09xYWtNYXN1VGduUkpFa196eUVhUTl2a0JYS2ZJRENLQThyVmF1NlVZZFlXOVBPVDZDVkhMa2NtTnVYOVlPN01vTkFEdExZMXdXS0tF?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T20:03:00+00:00",
    "china": true,
    "top": false
   },
@@ -82,282 +102,12 @@
    "top": false
   },
   {
-   "title": "China Pushes Tech Innovation to Drive Economic Growth",
-   "source": "www.businesstimes-bd.com",
+   "title": "FAA officials push for AI to take over some air traffic controller duties",
+   "source": "WIS News 10",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wWjdMZXZfR3U3U0JCbkI1SUVpNmZvaE5aeTdkVnRrcUhyZk5wNHBjOFpfdERWaV80U2Q4d2ZUS0lGV3Qza1RKeWhuSzNQcFQ4OERkOXZSNm5QZlowOFE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T06:51:40+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China launches new remote sensing satellite",
-   "source": "myRepublica",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdURHbTZPTGxYU2x5Q2ZkOTlkZE1fTUgwNElla1hHZmc3RDdfWU5uZTRCMWQ3NUNSdXFMNzU2c1dnT2Y3eUJGVkt4T1g2LV9aVUhkR2pFUll2UmIxREQ1RlBFXzQxekRRTlBCcllQN0NvZ1hWRmVqTTA0ZFpRc1JJSDZlQmplVGRmOUVYeUlhTzBrX0h5RU51R00xaHZ1aGc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T06:18:16+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
-   "source": "ABC7 Bay Area",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5",
-   "coverage": 3,
-   "published": "2026-12-19T12:25:22+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "อว. สู้ไฟป่า-ฝุ่น PM2.5 ภาคเหนือ ชู AI-Google ช่วยพยากรณ์ เป้าอากาศสะอาดก่อนวิกฤต ก.พ.70",
-   "source": "มติชนออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3M3ljTWZqYTFzQVRkeEltOGVHMmVaRU1iVWltUWhRRzVIM1NzXzlfRGtLbXZfc1kzVlVPdThVN0RrVHJvdkVkelpKcHk3NWJmNG9qYkloZEROSnZG?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T02:32:54+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "สวทช. พัฒนาแพลตฟอร์ม AI เพื่อเชื่อม 5 ฐานข้อมูลสู่ Net Zero",
-   "source": "posttoday",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6YkNtYUR2VUdFUUE0QVZfdUVQdVNyazVrS0VHT04xZGpQUzlfZ29OWGMwY3djeldGb3V2ZEVaTzk4alQ0c0Q3LXdacUNkOVdOai1F?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T02:20:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AstroStakr: Astrophotography Processing Software with No Generative AI",
-   "source": "DIY Photography",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVo1X2hJVG5yTnJpQ2ZtZDNETDU2Z0JSdDYxTFE0TmpJSE9uU3VFNnQ4ZHpXbEptNDFjY3diUFNmbzB1NGRjZ05XajRia2RaM3Y2T2kwQXFDdGlrMXh4X2VhX0h3UThSOW5URXVGN1dCOHZMaHdRaHhJdkRtczZrRnk4aHIzOVpZQmVoOVVqVnN1aTdvZ2lHUkVWQ2FiMFRSQzR3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T02:00:15+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "CXMT Backs Semight's Wuhan Memory Test Equipment Project as Domestic DRAM Testing Push Grows",
-   "source": "Pandaily",
-   "summary": "CXMT is extending into domestic memory test equipment through Semight's RMB 385 million Wuhan R&D and industrialization project, with its investment arm taking a 16.67% stake.",
-   "url": "https://pandaily.com/cxmt-backs-semight-wuhan-memory-test-equipment-project",
-   "coverage": 1,
-   "published": "2026-12-20T01:46:21+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "EngineAI Releases Awaken-HI Simulation Post-Training Weights and 970,000-Frame Teleoperation Dataset",
-   "source": "Pandaily",
-   "summary": "EngineAI released simulation post-training weights for its Awaken-HI humanoid model and the Awaken-Human-Sim dataset of 1,795 teleoperated episodes across 18 tasks.",
-   "url": "https://pandaily.com/engineai-releases-awaken-hi-simulation-weights-teleoperation-dataset",
-   "coverage": 1,
-   "published": "2026-12-20T01:46:21+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "FIU uses artificial intelligence to advance medicine and research",
-   "source": "NewsNation",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN09DYmhwMVVsVE5IOFpPQlR4dVJ1SGUycUpOb1JrYW9Renk5TzdrTkZ3N0Y5QUUwb1dMRU43dzFDS0tBNEczLURtaVVqaktuWEgwb3J4b21HdGlfaVpEclVWWHhtZXZZRWZKRVJ0REZ6QVI4U21Jd3hBaFpRZEZDSFVWSVBmUFhabVlWVjlMRVIzQVVZUEtFYmFzS2pRNjloZU9LaS1pWWRZZWhvSko4TGdCcl9wTk53QlRsb1Jn0gHDAUFVX3lxTE15UWtldlJUOVQ5ZFY1c1E1anMtV3JaRUpzWVFxMXB1dnNueHh2aFY3RDkzak00ZVdQQWZSb1E1RjR0ekVOMHdBZHZiVGZhNFNkd2szOWdIblFhdHBjdm81dHZlZDV2NVNGdGsyRTJWVHFWeXNORVJSRkxUX1hXYkdOX09POHZ5YU1UQ2FuM0hIRUp4aUlyT09TbG1UNVE1d01fMm1sOEtHZldZbGY3QVo5RU5vbTdpQ25qYWliQ3Q0dVQ1aw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T01:36:57+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ผู้เชี่ยวชาญด้าน AI ระดับสูงของ Google ลาออก พร้อมเตือนถึงหายนะทางเทคโนโลยีที่เหมือนเหตุการณ์เชอร์โนบิล",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS044TFBmSHJ3c2FIaVJHTDF0aDhEMElTVGxTM3NsdWNOYUNVQ0RUdjVsMFZmSEkyckt5Nm5ZeTJfaTAtalhqUFJuT193SmwtMXpFdlNWNF9VRi11UDRnQnZQSkZiekpacHZ4N0locTFKMFQ3Vi1oZkRnTEYxMVdPR2tFUl9BcXl1bW8zM0I1dzFzU2ZwNXFndWxiTDRDbjlxZDdLOFpCS3U?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T01:13:58+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "เลอโนโว เปิดเกมรบปี 70 เจาะ 5 เทรนด์ผู้บริโภค รับเศรษฐกิจผันผวน",
-   "source": "thansettakij",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sNU5GZEgtd1MxQ0t3V0pqXzZtRG9XUEFPdTVYSGdkMVZQekFaN01Jc3l6NHhweTFVd2ZBU3pyM01XOW1BVFEzN0tCNC0tR05oR29abVVZRHNBWlpyZnc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T01:02:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Google will allow students to use its search tools without artificial intelligence features as part of a billion-dollar settlement with the Federal Trade Commission, the tech giant said Wednesday. Read More at…",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUmgxbUI0SzRVdEpNYm5EUm01NXNWU0VINEZ2NjhtTWEzZ1BKUzZtVzRSaEd4a3h0bXBUNkpGOXhadTNnOFdwV1FIa08tV3ZzTUh3OXBBQ0tZNzctMExtLUt3LVRMbFJjMlNhazRnMzZCc0lwblJxWHduWjk4dmNjS3VwaC1uRXA4bVgwNjc3T2ZjRzBod1ZackIzNUZ2RjBqbjBiV1pscTMzczR1QUlVUXBlQU9zVU9MYjZvcG5rcHhhc0tzc0Q3MFBfYlhmNzJhRVV6NmJDdUhrai1jVzBNbw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T01:00:02+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ถาม 4 AI Bitcoin ที่ 47,000 ดอลลาร์ ผ่านจุดต่ำสุดแล้วหรือยัง ตามมุม Benjamin Cowen",
-   "source": "Siam Blockchain",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQmUtVHd4V042N25qcDk0bmZBVlJnUG9GYTduUUl1NUdqeHVlRFFiMVhzeXJUZmxxQnRFSmlWWmMyM0NTR0I5SWdVajhaOEtQRjJ0cHNPNDFUQzl0Z1VibUdBTUIxdnRXSHBvLU80UmVNYnRyNTFzWjBRcEljNVRRWTh0dnQwQXZwVDJn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T00:56:32+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI แกะรายงาน บจ. ก.ล.ต.พบเอกสารยาวขึ้น คำเชิงบวกชะลอตั้งแต่ปลายปี 66",
-   "source": "thansettakij",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LV2FXLUtCTk1WaXk5cWRlOS05YlNfbE5LdWJhOVVpSjliTFJqVl9BbldnelpJeTdtOVBwOGlJczV2RGZHS2ozelVJSUs4TWJpSXFTbm9FV2ZwUTNCaFBYN19ZYWQ0Zw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-20T00:30:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
-   "source": "Coinpaper",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T22:39:53+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The US Federal Aviation Administration denies plans to replace air traffic controllers with artificial intelligence",
-   "source": "صوت الإمارات",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZnMySVFIS1Fuc1VoT24xN0RKcEZlb3llZDN1dmk4TkcwLWVHMXNSUUFuM2kyOUIyUUUzVjFqUmllZkhCd1BKM0Y2ZDRiTkpZS1FCUU9vdU91S18tckhJMkItdHRGRTlaZDRwX3huZWFURXN4bVNPX0VPOUJFd1JYbVlOUjNWWFRsYm1MbkphMmRsWXBEdTNZSDBZOXhTWGJFaDgzdUhCNHdIY0tON2tBNTlSR3ZpRnFSRXBDOWtYT1JjSUQxaTZYRU56OXI3LUtpNWVlSmo3b1NQYUhBbXhtRl9XT3ExTG1wdmJiazNVZzdqbzAxZldSZ05CMA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T21:57:09+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Citadel Securities’ Frank Flight – Leaning Bull-ai-sh",
-   "source": "The Dark Side Of The Boom",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZFJPZ1Ffc1VfVTJ6Z19wU0kxdzRkMXdiXzhESnNJSFRqUEFORlNXUEVrMXducWhQNl9qTFA2Yl9LTjdTanpJUmdmVWVBM3lPX2d0OXVNNlpBNUlud3kwWWtaa3NjeWl2bmZnMEh1cE95TGtGSEM0RXR0WW9raFdNNHZ6MWxhaVV3ZlRB?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T21:30:32+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Cancel Claude and Keep AI Research Open",
-   "source": "Hacker News",
-   "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 185 # Comments: 43",
-   "url": "https://dumpclaude.com/",
-   "coverage": 1,
-   "published": "2026-12-19T21:29:21+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The AI survival guide: What happens to our jobs, money and children?",
-   "source": "Ynetnews",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XQUh3ZXVfTmczMDYwMHdzdDJLa0NlZDlVZTJwTndHSEEteFlwdmptdU9RYkVnaFBxSzdBdnRWUEpYSmpKRVgxX0VFU3M3ZDZBV2QyQ25Pb2hwUXdjX0ZjWWNpSjZkNWlId0ZJZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T21:26:27+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "source": "TechCrunch",
-   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "coverage": 1,
-   "published": "2026-12-19T20:43:28+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "How to Turn Off Generative AI in Photoshop and Lightroom Step by Step",
-   "source": "knup.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWhxeGlKREFUenp6WllzbWcwZldHQWN1TVdxa3lWUVpJbFZnQjE3aWVoWlBIak4xMllNeFE4NzFKT0MybVZVS21mSzdiR2pvWENCU0JCTVBoOWpsS040UExCMDVlOEdDc0pINlRMdU1wbXpHb1pyUDBWaGZhaWZFRmJDR0dpdw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T20:11:05+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "source": "TechCrunch",
-   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "coverage": 1,
-   "published": "2026-12-19T20:05:57+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter",
-   "source": "Futurism",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlVvZDlDRGtqamZ2VGdDOVk1VklqYlJpSTJ6VU5CNWlEMVdSclM5NXd2T0QxS1BVZWlxdGtuTU90QTVBSGltdEY3NDBIa0JZa29jMjJkeVJPOWc4am9OYnlkVTMyQzIyZkN4UkhRaF9UQjVPcDA2eHZ3Y25aRGo5U1EyZFprVmVVZktaU08yNXU?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T19:50:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "รีวิว PixVerse: สร้างวิดีโอ AI ยาวสูงสุด 60 วินาทีจากพรอมต์เดียว",
-   "source": "Unite.AI",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtNldrOVdKN29aWlVqREJVaVJ4Ql93NFRJdTltSDRFaVpkUjd3QVNlSVhlTUpoRGU2U3Zsd3NCdjl0QUZUZHg3Y2RGU2N0eHZlLWc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T19:39:57+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Fleeing Maryland | EDITORIAL CARTOON",
-   "source": "Baltimore Sun",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBN0QxWHNMeWV6Tjk0VVFBVGhhVk1KbjJZVU52eFlETURGRXFIZ3JUNHFkeTdVa2YwcGRKaXduYTlZcDdrTmNYcE92MVFBX1FQd1BrdEowaDE5Ti1hNW1JcWI5d3h5Nl9XaTc0bTFwc3FZSjd6cFlDQmNOVEw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T19:35:13+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial Intelligence (AI) data centres are capturing much attention — here's why",
-   "source": "Niagara-on-the-Lake Local",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEh0SklfSUlDSnphZUw1ckUzMFpmWktBSEVMNEZoUzdILUJIbkxCY1Y5QUdVZUdCN1k4bXhab21qWEVzV0t6YU9ySkRYWEs0aWR4ejRvYkw0UmR6bS0xclVjRGdDQlRaZDl4LV9EMjV4cVEyS0pfZGNmQXJQM2FVUXR2NjRpdXJSdzRxSFpwNVVZT1FLT0h6SlNFZ011SVlzZ0FHT2JJM2dXVGV3dk1vYWotQWs5U3pDY09SaFNn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T19:02:01+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "หารายได้เสริมด้วย AI: ผู้ช่วย AI ช่วยคุณทำแบบสำรวจให้เสร็จสมบูรณ์",
-   "source": "Vietnam.vn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDlXTjUxeGxrWTI0QU9tNjRCS0VSNnJhNlAwLWsxUHJaWlVZbENXZTdkeGh6U1pldkhLOVNJbDh1T0l5SzBuOUJNalZNcGV3aVhSa3pEUlZUR2QzVFZqWWlXNkNCTzVnOFkxOGRXWW1LOGNJLXBnS3Z6VjhQekNpY1pEXzFkX0Z0akRLOXNfYUFQSG42enh0el9iMm5GN1E?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T18:37:58+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "#GianmarcoSoresi suggests artificial anxiety instead of artificial intelligence 🤣 #FallonTonight",
-   "source": "Finger Lakes Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMHZFYWNLenVKUWxTX1BBNXZNdDZqZVIxalJSektUTzhzeE5qSnBjXzdaNllEc1RrT3RMVTh6MkFNQUhSM3ZKWnhPdmR6Y3pXVnpnRU51Wi1sNDktQ3FUYzF1d1RoQnllMlNNVGV0cnNwNEZxaURYZXdjY3FaRGhXOGVhVXNuQ3ZUcVdKWHBDS2MzY2hhM3Y0VDRYN0d6UGFyd0lMVXJvcmlVVXQ4NG5qSFVLMVc1Rm9pQV94ZGNlUVNmMEVwaEIzbnBub3pkc0NUNFM5cGQwVXF3N3hzTjlVTnBLRkEzcnY5RkdpQVBtNkpYTWFhRlFR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T17:04:22+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFRYbUp4bXVWaW84ZFNvN1FxSTFqcDBmMjBNaFNjUzgyRnh4dmpLeVB0VGVrVjN0UmtLaTVSa1NWdzRMZUZCMWZRZEliY1ZzQXZPWUtGN1dVb3MxdmdpR2FITzZSZWtsTVNIdENUV3RxZFBMc2UwQkdSNy1zQm5fbEVSb25jV0tNY216MEljanVWNnNYNXIyRlhILWhrekRDNVHSAbYBQVVfeXFMTkwtVUdIbVB2bHRPYjlaV0VrSW16cmRnOHVKOEQtZTB5OC1SdEZSeGgtUG0tcEQyNmxjaUtLdmM2TGRIbURrSV9OWkRuR2h3Q0pucldVYmVLNTV5S29xYXhOTzZTZU8yT0NJeHRhRk5SajFfajRGRWZyNlF2aEdmTjY2dmthbmRZRFBjbXpOXy1qSEEwa1pzQldWcXFZWmxseVpVVHVlU2M2ZnJsREVQcjFBeGFlT2c?oc=5",
+   "coverage": 2,
+   "published": "2026-12-20T01:40:00+00:00",
    "china": false,
    "top": false
   },
@@ -366,38 +116,288 @@
    "source": "voz.us",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQzJ0X3hFU21vTmhrRjhwU294QnNYYXc2MGl5T2tFRV9iczZtSmlSVm9zRkp2cVpsVzRHUlNBWlJmLXBseXNzQUhpNWRreWNhR3Q1aURpckxValNLYUdqU0xrWGowQ1pmbV9nNUQwczdIank4a25jZ29Ta0VlQnJZUkFqR2RVU0xlUUZkbUVFRkZNNlhycDFZWE05R0hpZXoyblM3MDZ2blBFZ2dFa0ppLV9saVpUUnM3RWlCWFE3TkZ2ekVHOF9rc3dtRkk5cWZzbGc?oc=5",
-   "coverage": 1,
+   "coverage": 2,
    "published": "2026-12-19T17:00:30+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "AI คุกคามการดำรงอยู่ของ Bitcoin — Jim Himes ว่าที่ประธานคณะกรรมาธิการข่าวกรอง",
-   "source": "CoinMarketCap",
+   "title": "US Considers Assigning Air Traffic Control Tasks to Artificial Intelligence",
+   "source": "شبكة يافا الإخبارية",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFRPY3BNdE1DeHhtUFVjT1BvTjU0akY2NDByU0FnS1UwelVjU0xJcmlWZnhHWHFXTzlFdnVlUDZjeXJEQ0tuWElMMm9ZeThiZVJXSHg1cWhpaWxOOTcxN2FDM2xTN2lLbHduLTRVR0E5VGZhdGU1enRMc1VIdlF2YlkzVTFqejdKSGNrdUdSeUpxOFE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T17:00:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yNTQtTzBmeG82OWJhWDNRa0xhNlA1Y1N6bFdfTHlwcERpRFFsV3I3cTVYLXpXdWU0Y2VJbGRzSXl5RlQzbGY3YmUzQWVPdTNi?oc=5",
+   "coverage": 2,
+   "published": "2026-12-19T14:40:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI",
-   "source": "Anadolu Ajansı",
+   "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
+   "source": "ABC7 Bay Area",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSWdmT3RDY2dZaFVoQ2pBSEVEVzZfeEFCUFdPczQwTFRtM214Mkl4NC1PRVY1dF8xWmRNZ294eGZMcEZOWEZfSHRPN2IwRDdHRXZmLURGQXBsVFlVb0dtSVBjZEVoaDJ0b21FMThIU0Y3ZTdaYWlTNWxGczZWZllLdnZsTy13d3dJS2dPaWlvbC1rMzBOWDUwQkRRVzRyczRrVFk4R0prMU5BYl9TVktGalFyX3gzWHdtVm5IajctZ0VaSUg1YUF6UTBrdzdURDNWMjlpdnBfVVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5",
+   "coverage": 2,
+   "published": "2026-12-19T12:25:22+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ราคาทองแดงปี 2027 แรงส่งจากกระแส AI เริ่มแผ่ว ตลาดจับตาปัจจัยกดดัน",
+   "source": "thansettakij",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kdkFUdFZvTXBkUklEQzZtOWdCMTVuNHVHT0hCVWpMZ2FKMzJ0ei1GaEdfYkluWmhsZjFxSjlZOFNvLUR0elFrU3pydTA0THg5ZUdvNUpWTmJyTzhx?oc=5",
    "coverage": 1,
-   "published": "2026-12-19T16:22:02+00:00",
+   "published": "2026-12-20T10:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Kenya: Advancing Global Cooperation in Artificial Intelligence | Shanghai, China",
+   "source": "Africa.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdW1RZkwwU3ZJVUlMLWVJanhQR1Z3STBSZGNPTXNyY21vWGxTRWlBQzRnWUVpcFJQdVkyZTV2LVQ0VFQxLXY5TUwwRzBRVHFoZ2R0NjkwMkFtRTN4NThQTjJ3cVE1NG9LdlVKc0t5dHZPSGg0dFg3Nk8zTXVrTW9oUGNkUXZYSkx4STFkT0xuQWlfYmd5TkpYMjZLUmxHQkJt?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T09:49:29+00:00",
    "china": true,
    "top": false
   },
   {
-   "title": "Bitcoin ปลอดภัยหรือไม่? ความกังวลเรื่อง AI กับการเข้ารหัสมีความหมายอย่างไรต่อ BTC ของคุณ",
-   "source": "CoinMarketCap",
+   "title": "หมีหลบไป! Block Mountain 2027 เปิดเวที AI-Bitcoin ชวนคนเทคโนโลยีต่อยอดไอเดียสู่ธุรกิจจริง",
+   "source": "efinanceThai",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUg3LTIyZ2ZfZk5teW9TWFdBeGlObmNuMFVEQTkyZG04Y2I2RlN2eTRZWGZJXzVIeWFLc054S3F1Q1loNDJTaUxuVEJKTmtFSUllbUdENXBaUnhsV2diNUdwN1gzQXBnV3pfYjltSjlOQVFSZ1EtMVMxMThzNG4wZjI4OE1IRGZCd0pCTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS244c2FMLUp2ZjNLTTA4MXYwTzdYazdKWUVLcmRoMFlISnN5SVZWSlg5X3h1M3pOZ2NVZzAxUXBoQXdtTGU4T3lpZzltSDAzTGc0dTRfREVBSmpqY3E1SjVPTl9ERWRWZUVraEMwNUxBb2pCRDlOb1FNR1dpSjVIeUhzOE9Sa1dE?oc=5",
    "coverage": 1,
-   "published": "2026-12-19T16:00:00+00:00",
+   "published": "2026-12-20T09:41:38+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ผ่าเทรนด์ Green Retrofitting ชุบชีวิตตึกเก่าด้วย AI ดันค่าเช่าสวนตลาดซบ",
+   "source": "Thunhoon",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YaWxVUmJOampIVXhhcHItV2wwZFV2MURRTUpkZDZxMmdwaVFhNW1KVndfckFhZmNzTDJiU1JXRVYtS0JwMTExYmtUM3I2S1k?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T09:30:34+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ปัญญาประดิษฐ์ (AI) กำลังลดโอกาสในการทำงานสำหรับคนรุ่นใหม่ลงเรื่อยๆ",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1JHUHM2VEl6M2w3TlhYeWpSUFVUX2xGZjhwUFA2dzFXR2dsQkQyWG9YVkJHYkRpcU45eFd1LWhvNlRhQXJLeDRjNjlTekZNSEk0Z00zQkxRVGFzWThjX1ZycEJkbUVfMGdkUFNUNTZRRTFCRnU1b1lVSllaeFZNWGdLOVFjQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T09:17:11+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "สู้ไฟป่า 2570 ใช้กล้อง AI จับไฟป่า อัด 50 ล้านปั้นหมู่บ้านปลอดเผา",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBidl9IVXZsVWZHSHNQa1h5SE5pOTN6eURvOWlFVEtqbkYtVE9oVTlqSk03c1Z0TVduZ3FCSFhKVXhnTm9VYUU2Mnp0VjFta2gyYUc5SWZBdjBSNDFhSHpMMVp2dTFldw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T09:14:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI needs measured regulation, not heavy-handed rules: Zscaler CEO",
+   "source": "Business Standard",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNk9uRjdaSzhxTjcxX3hPSjZhMS03UHJkSUtDLTdaZFYzYmt0NVZHeVByLUx0aEFTdHF4RGdXXzBtZFRWWTFKTXd1U3AybGVXN0E2MFZTaHdVd1N2a2ZRSDg3cUZaMEZEMEhBSHgzU2hZS01Bd1cxc3dzYkZybTR6NEFCOXU4NGtpTzZUM1BNck96V2ZQQ1Y2R2NQTGQzdG1iWmxpdW5VYWI2TW9Ga3FyVEhGZkVsdVZ3UUlHQnplS1pObGE2ejV2Vkt5d242a1RGX0owUjdrTUFlM1ZTUFQydmw1cHdRTGfSAewBQVVfeXFMT0hvczRldEU5VEUxc3VaS1JRNEo3eUV4TXdPTDdyTU1YZDgwUHJmaFFRZHA3aTZPdnZZTEpfSkN1VXVneG5RMGpJbzlOWjk0M3VnNmwycGFvbjNDUDJQVEN6Vnh6TnZWdGtrSWxLRWFiRm94YWJLdmZXeFRiZU1uaGFyV3FlWWFVRm9iRzdoWkk0TFNSVWFQVWdqLXpQQzFWdWRMblFVMTVFdWd1TXhBTEppZVd2VU5NWTJCemJrR1JGYWJDcWJaSWJlbF81a2ZlOW1qTjNJNkEtWE1zQVpvdFhOb0pGZXBSY1hiNTg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T08:51:52+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "A 3000-year-old poem meets AI: How researchers used artificial intelligence to recover ancient hymn writt",
+   "source": "The Times of India",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQMFF1Rk8xMjVQS2dxOEc0NlNIX3pIeDhoS3ExX1FzZXAwWWw2bER2bHNKWl9aUXF4bnY2SnA2Ny1nUG1KWmJ5RVRQYkZON1Q5U09qX3JzYWtMMFJ3QnoyU2VtMVR2WmhWSE1adE5IdGdOVExwejl6ZHhzcFR6YWdHaVF1VkJWekZoUzZEZDZhRzlLRVhlSlhBQVN5SnZRbDFxSzVRYllrZll3V0o2dEYzejdPQng3NTVsMmtwU1Z0MzJSOENzVU1KbDB5eVdEOUpPbGl2ZktGRXdENUM4SHlVdnNxckYtdVFpbm5FVGFZVWtJRl83OUdMN3lqZWhoWUdsUlczckpDaFE2UFZYazhMbWJqakpTREhiQ1VNUVJfQmlSUDlJYUpTT1pqeXRRTDF10gG2AkFVX3lxTE1SYnMyUVJFR0dmOVVFSVo1cnF6M1NCNGlacEVjSTVHWWtzOG9tSi1IcUNTRjVaNUhtOTNNYUpzMkpuMU8weEl2eGhibU9GTGlwS0pEaWc2cnlFRW4weWJabzVvUEdFNU12bUY3M3VRYVN2Z012dGRUSXEyWWdfSlJWc1ljNWh1QktFWlNBZ1l2a0FyRDRvZ0FFbEM4T2pwRWJMbWdNR3UxRTRqTklpMjd6dmJxWl9obVZqWHcySlJjYlZ1Snc4YlJLLVRaVm54TTBxbTJCQ2dPTHBfSUY0YTM5S2hTSElZamtZdHhLSzZIVUZPUGYycW1BYUpaTDg1bVFfQ2dlNjdtWTg1Ny1lOG9xOVppN0t6R3RiMFI5OGlLQ3ZkMi00M0c2cFNsTHYwaUNUc0E0Ymc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T08:31:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI FOR ALL Hackathon 2026 เปลี่ยนไอเดียให้เป็นจริงได้ด้วย AI",
+   "source": "Tatler Asia",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV1BYTTVnc0VkbHZRMXhfZ1R5QWNjVG9OOEE1d1dUWXltekZrRG91WEl2R3dzMS05RGhiNy1BODBBUzFxRDBWbk5BNG5wODA3UUhraGhGb2YtMkQ0NHFicmFsNTVFRHl2aEF6MzNTOEpiZVBXekI5RjJ2TWdxUVFBUkhkUzZoWjNmTHZMNjVwZ3JrNXlyU0plM3ZkeXZ5b3czOF9qZEhsc2I?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T08:23:20+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "STORY : เมื่อ AI กลายเป็นอาวุธไซเบอร์ โลกกำลังเข้าสู่ยุคที่ทุกคนอาจตกเป็นเป้าหมาย",
+   "source": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ba3kzZm1KMUtSZ1dYWDM1YU5vV1RwMjVadmY2ektEdTJQaEJZaDZfT252NWF3LWRIN2dWQnFQNVZybHNXODFvWEdBT09YbmU0NGpYUHhUMlBRVndwcFZkV3BTMnlnLUxMVHc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T08:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ซีดาน เหตุใดหัวร้อน สื่อ ฝรั่งเศส ใช้ AI อ่านริมฝีปากได้คำตอบชัดเจน",
+   "source": "ข่าวสด",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpaWYtZVpBNFRCTUVJcEZFX1BHZFh1eTBJckxfUDFReElrOGlVZEppQWFHU2t4V09YQzlzc19rakRzcGtaN0pGNVg2SEg2ZVBEVUc3c2RLQ3RVQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T07:37:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "US bets big on artificial intelligence with powerful new supercomputer",
+   "source": "News24",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM2QwUUEwSlByV2xmRmJvb0FJaTRKaTJpWDZhR3p0S2xRQjNyaERPSmVrOFpFZnBTQU1ad1UtWE9Rcy1WejZ4SlFFcENIbUxESHdtNVJGVXU2N0tSSTliN3hrbFVOb3l0eU5HY0o4MXhaWnlKTjhvVXlQUV9qa3BicnpFbFE1M2hSbEtPTXVmSGwxb0ZzM256MWN6cjRqTkpWSTVja0h6OW9aMnNsWWdfUjduOV9UQ1hnTUtYM1NvTkxFdzFPUXJjWXNGYU45TUl1dlJMMWpDbG5ZVWNfNFBLVFZRSFRCd1RRR19z0gHwAUFVX3lxTE42TEFjbHlHVElfRXBsNldvYjFPNG50b3RJb0RzRkxJSEhWRjVjY1d4NFVCQ2luNU8xeUFDaEZ5ZWRQQzRLa0JYSlZaR2RYbzNtd21aSjF6OF9iLUVYbDY3cWp5UlVsY3JNNVZuOW9ISFpqZVpDV2VJMkNWQkNWVkd2WHMtbkdYR1J2Y2tlczgyT3FWU3Z0eVhMN2pxUlAydHVCRUV0VE11dFYtVnhSemRSQWFIRlljTzhOUjJqOVpXOVM3aXJWSXEyRm5aMHpTS2U5TXd3SGJrOUNvV0dBd1JoVG8yam5hVTJnd3ZadkhCNw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T07:20:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "เส้นทางการลงทุนของฉันกับ Moomoo AI 🚀",
+   "source": "Moomoo",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORTJxV2NadUFTLTR5OEpVczRVSVFaTU1Pd0hUSjcxSkQtb0djSGlENkRaNk1NV0xpaHd2NzJJR3ZDYndvd3NhTDNRckx0cTBSWmZxaUNYME93QXpNbnd4QzdMQ3JmMzdUSDByX0hKbmZDYXFNY1JuXzcyejV0b1VfVENJTEpSUElJdWttNGF1NVdYQm9iZjRqcQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T07:04:44+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ปชส. จังหวัดภูเก็ต. . ตำรวจท่องเที่ยวภูเก็ตจัดเต็ม “รถโมบาย AI – โดรนตรวจจับความร้อน” ยกระดับความปลอดภัยนักท่องเที่ยว รับงาน EDC Thailand 2026 ตำรวจท่องเที่ยวภูเก็ตภายใต้การบังคับบัญชาของ พลตำรวจตรี ยุทธภูมิ ปั้นลายนาค ผู้บังคับการตำรวจท่องเที่ยว 3 (ผบก.ทท.3)…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8AdBVV95cUxNVExNV29na3cwOVpZbHhUX0kyeXFxOTdyaUI1VUtvaVN3RG9WOFBnRTgxZzEzSWo5WHNfSkJYd3lVNWY3a3hvaFlHRnp4ei1jMVd6WXdmb2hDRFctUVJNbVBXWG04b2NkamtWaFVEZ0hBTENTMlpSRkZQdmZSSXdEeXI0SnVsNkhTT2pnRk5WNnYwOXhVLV9VbU9ZU2Zkckl3b0V0RGZTeFU3NmtMYXpuU2JoamRTS3EzUVdvYThWWHBxSlRibDRPRWx4Rk9QUVRWbElBZHdJRFdfMXJCT3IxczlYLWZmYUczMmxZVENNMzU4d3dSanY4cVVXN0w3c19FZFZzTllValNBNTNZbVJCRXFULUVjQlJKWHFwNXBnRVBkUmJXVktmaTloQXd1dnFmUFlkeWE5Ymw2OWZ4cXBTbkZBYWlLVWF1VHNCd2lBaDlseFltYmd5VWF4X3ZXc1R3U1pRWkN0MUVvMHYtQkhITUlaT0Y1TmhmV0pkUm5WUldiSGR5aExWeUdnTzYyOWJXeXZDZWtaVlNBNmZfejN0OHJBZnZBdFdGZ2plQmhQRHNrWU1lQjVSaTVaTTF0d1Nlb3ZXTUREMHNBeFYxRFNoNlR2UVlHNENKbF92cHl2WEJ5Z3JwTG1jM3NQUXFVb05HdmF2aS0yMmNlbjl5bERtaFVFUWxmbDZQa1pIVFFvd29NV3Rfa2lCeWRxVjMtRVdBaVREUDNxLURBRTY5SURpa3J0eDFaOVdESlhHdGZ0WWwtVkdHZU92ZlRUVlZaeG1LeENLQ21FcjZUNWdNdmJpWXhmZnFWSXRhU0dlSFdXOXFhYVlOcnpUYkxhLXg2dVZGQllRQlFDYTc1aHhfc0dXbmluNHFEUjIwQzRJdkdKbEVoNWJ2Ui1kNnY2Q2xRVXZjdFpsbUJlTTdXMGU1RmpOUTBwc1ZodDNRb3JiaGQyVTN1d00wN3VFS2tQSlhWdDlCRjRDaExJcm1ERGhZNXN3alROczJZVlhrbGg1X2p3aWVMUFl5c3REbmNINEdsd3dqV21JYUd4TFoxV0JURGtuOTV4VVhQRTRsWFcyZGoyamJycGdGRjJVUzZnRUdxUmIyQ091bzlfQTRYc2F5cHg5N2dQN0JfU2tkcTd0dkVXeFJxX19Tenh2WDFobWtMZGN5dDRXXzJYSTJOOXJJd0ZYcjBaV3pGNE1QRTZaVEx1dndjMmpkQlAxek5KclB6VXhIVjZWUXZQSlRab0NrNV9laHNlZWhwWUlEbFdiWjVNVG5pbkMzUmlYMUdmb1JQUEszZFBiLThpRE9iVTZFckVsNzYyWGk5OW9adlpENi1IbVY?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T07:01:26+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Genre Keyword: Artificial Intelligence (Paraguay)",
+   "source": "Box Office Mojo",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDBoVWlBTG1TcWEyZTUwX1FqMjdHcGVxUURRdERUbmVxcE5KXzM0TTFHNUFjY1NJNTI0Rkl5ZU1HaFNVczR3ZjFRMi1lS0lBWlpGaTQ3amZWLTR1NjlvSFFtNU50cWUwY19saHI0VEhDVlF4WlcyVjg4eVNnbU1RR2hZYzY?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T06:56:15+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "‘มาเลเซีย’ ยกระดับเตือนภัยไซเบอร์ รับมือ AI โจมตี หวั่นกระทบระบบธนาคาร-ไฟฟ้า-สื่อสาร | The Bangkok Insight",
+   "source": "LINE TODAY",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6WUFzR1VpV19WbkdYWFJFZDZnTWJOallGLVBPak13Z0ZRMHBkSDUxNWpYdmdSeFF0cFFhU3NqT2JLS1c4Zm1MOWRBNVlTUm8zSWt2d2FR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T06:46:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial intelligence and the climate challenge",
+   "source": "Jamaica Gleaner",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdnZzdUdnVHpqbG8yOF9qOUE1SV9BLVhwQkJGX1RVeEZTT25LRnROc1IwZkNpMURic0VYODVvVm4wZUIzRldCWjZzM2tJbWpQdmdoMHhOaWp3TFBRdFZvSl9hZzljMGtOSVRzR1ViTy0zcENkV0JRcC1YWDQtd0VGQW0tYmlHaUMxM2FUSlBHSkNCZTM0ajB0eVdn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T06:06:04+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Literacy and youth empowerment in the age of AI",
+   "source": "The Sentinel - of this Land, for its People",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHZhZ3N3TnBMb3hWNXJaek1Eb3Jjd2FvZDJwczh2TGhwajJmbTgxeXpMSHVuN2l1T24tU20xcTRwQWNvT1ZuWmRENEYyc1piSEhpbW9PcHRhV2daNEQzSHV2MzNSb0RPUGVuUFQxM1REb09WSGgxUDlZTGp5akZ1aVRkaUVqN25EYUNpdUstQzZ6Q3ctV2Rr0gGkAUFVX3lxTE9OanA4cENzOW5MaTVhSXF0cGNycVdSVloyVjctNzFMMnlIVmtQVGl0eDBNbXYtNE9HcU9QSFpCNFUtOVVZM2lxNC1Md0g0U3FJSnp5Ykx5OVVVbXhSZEotOGxmWnVuVmFCYUpJTkttQUtRYVJkSktTc2wxeGdVLW12R3VVdFRaMmVmblF1R2dnbjRTSEtvVkRFQUlZeHJNX3NETExL?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T06:04:14+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?",
+   "source": "The New York Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T06:00:12+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI Brain Fry ใช้ AI มากไป ระวังสมองล้า งานไม่เพิ่มแถมประสิทธิภาพลด",
+   "source": "springnews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pMXh5ZFBkcFpaWkJBVUVVSmg5Y0NoWVNLYllEbzJjMWlkeXRfMnRKZWszTWlEZ2ViX0o2ckpPZjJIZlZKQnFESWRWSFJDeEJoOE9JX2JCTVhTOHoxM0dGRTlSbndtbGI3OUlR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T05:26:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "เบื้องหลัง 'METACOPS' ผู้ช่วย AI จากโปรเจ็กต์หนีตายสู่ก้าวใหม่ ตร. ความหวังประชาชน แรงกดดันร้อยเวร",
+   "source": "มติชนออนไลน์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TckNsN0kxbU1BcUlaZjJRamNpaUtoTW1jSXJQbVNGZ1JWeEM2bXUyN1RjbHMxbU5lSk5JMWlybXlYemFLNWk2X3FtV2I0S1otakhSaGRRR0xtaUFXcWMyanB4dXdaUQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T05:20:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AMERICA AT 250: Computers, the Internet and Artificial Intelligence",
+   "source": "WFMZ.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcWo2Ykd2TzBJYUJmUTZFVXdqdGJOb0pZUHNWN0xKdFlseGhwWi1NbV9nWjA3WWhuak1VYi1FUHlyUFlhaUJZbTlNV3VqYjQ4YzEtVmkyU0o2d0ZuREVvS1hHOXhLYXpkQ1A3Q0FhUk9FOFhhRzFDWWxVVWJoYmJfdXpWaXhvUmw3b3hmNXN4ZHJvZXJ2RVhxcWJ6Q2EtX1NaXzc3bDBKaVNOTkVmN21nSjV0dmowb1hzbFU0WFR4YUhIUk80UVVDRlVGT2pzN25zMWg5YjNxMExTREo5QjU1WEhvWlZJRXU0WHJJdzNEcmhtLXduR1JR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T05:17:57+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "สหรัฐจ่อใช้ AI ควบคุมการจราจรทางอากาศ",
+   "source": "www.topnews.co.th",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40Vk1RSjJ4R2tQQnFBaTZsa1dTZjBDV2F4TFNWNU9CTXdXZHJfc0d4SGVsbVhnVDR4RHVua2tDRVo3Z1BlcHEzQjVJTzdZWXM?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T05:17:49+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Collection policies | Artificial Intelligence in Plant Science: From Understanding to Sustainable Production",
+   "source": "Nature",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wOWV2cVRXdVFLY0xfYmNUVmdTSkNic18yMjJWTWhIbmVNSlBTX3ZQTjlPVE1wUUUyY0t2OUctdWQxWDVEMFZhWmtrOGxyOWpXTEtfUFVadFJIT3ZKNXNFdjV5VlJZYkhlOTBVTmVkNy1EdUU?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T04:52:08+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "จริงหรือไม่ที่สหรัฐฯ เล็งใช้ AI ในการควบคุมการจราจรทางอากาศแทนมนุษย์บางส่วน?",
+   "source": "THE BETTER",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40bGZ6d0loOG83Qnlpa1FFMmdxYWh0YXpaZlNjRi1wTlFfWHBOZERnWktzSjMzamhTYnhmQVozV3VLWXA1UHJVWnd2MnhUajNWb0NzM2tvOA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T04:24:53+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ChatGPT Skydive บน Windows มาแล้ว สั่ง AI ควบคุมคอมด้วยเสียง สมาชิก Plus ทดลองฟรี!",
+   "source": "iT24Hrs by ปานระพี",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YdW1adndhZ2ZuSmhXcnhRVzJXeXpib3ljNDQ2bU5Bd1ZhdVNmcDcwYWExbHBFUjFNd2pmRkQySXcwdWRlbzVVVG5XR2RRU0ZLenZaZ3UwQkFaaHlKUVkwY0hpUHRLMmhzSzMzdm82LTU?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T04:19:48+00:00",
    "china": false,
    "top": false
   }
