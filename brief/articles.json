@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-20T06:42:26+07:00",
+ "generated": "2026-12-20T09:36:01+07:00",
  "articles": [
+  {
+   "title": "FAA officials push for AI to take over some air traffic controller duties",
+   "source": "WIS News 10",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFRYbUp4bXVWaW84ZFNvN1FxSTFqcDBmMjBNaFNjUzgyRnh4dmpLeVB0VGVrVjN0UmtLaTVSa1NWdzRMZUZCMWZRZEliY1ZzQXZPWUtGN1dVb3MxdmdpR2FITzZSZWtsTVNIdENUV3RxZFBMc2UwQkdSNy1zQm5fbEVSb25jV0tNY216MEljanVWNnNYNXIyRlhILWhrekRDNVHSAbYBQVVfeXFMTkwtVUdIbVB2bHRPYjlaV0VrSW16cmRnOHVKOEQtZTB5OC1SdEZSeGgtUG0tcEQyNmxjaUtLdmM2TGRIbURrSV9OWkRuR2h3Q0pucldVYmVLNTV5S29xYXhOTzZTZU8yT0NJeHRhRk5SajFfajRGRWZyNlF2aEdmTjY2dmthbmRZRFBjbXpOXy1qSEEwa1pzQldWcXFZWmxseVpVVHVlU2M2ZnJsREVQcjFBeGFlT2c?oc=5",
+   "coverage": 3,
+   "published": "2026-12-20T01:40:00+00:00",
+   "china": false,
+   "top": true
+  },
   {
    "title": "The year AI got better, and the backlash got worse",
    "source": "The Verge",
@@ -12,14 +22,34 @@
    "top": true
   },
   {
-   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-   "source": "Wired",
-   "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "title": "Hutchison Telecom Hong Kong Partners With Xiaomi to Offer Three MiMo-V2.6 Models to Enterprises",
+   "source": "Pandaily",
+   "summary": "Hutchison Telecommunications Hong Kong partnered with Xiaomi to offer three Xiaomi MiMo-V2.6 models to 3Business enterprise customers for customer service and document work.",
+   "url": "https://pandaily.com/hutchison-telecom-hong-kong-xiaomi-mimo-v2-6-enterprise-ai",
    "coverage": 1,
-   "published": "2026-12-19T13:00:00+00:00",
-   "china": false,
-   "top": true
+   "published": "2026-12-20T01:46:23+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Xiaomi, Dynax Semiconductor and HKUST Present Low-Voltage GaN U6G Power Amplifier at IEDM 2026",
+   "source": "Pandaily",
+   "summary": "Xiaomi's phone RF team, Dynax Semiconductor and HKUST presented a low-voltage GaN power amplifier covering 6.2 to 7.5 GHz at IEDM 2026, with 57% efficiency.",
+   "url": "https://pandaily.com/xiaomi-dynax-hkust-low-voltage-gan-u6g-power-amplifier-iedm",
+   "coverage": 1,
+   "published": "2026-12-20T01:46:22+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "China wants humanoid robots to have boundaries—and an emotional-mode off switch",
+   "source": "Digg",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE96YmtEWHIxazc1UVgwR2VHMG5sMDg1aWM1NXZERWZUc25SZFNZdFhLeEVvUk05SU5ybTg3akgwS2kzMElM?oc=5",
+   "coverage": 1,
+   "published": "2026-12-19T21:27:55+00:00",
+   "china": true,
+   "top": false
   },
   {
    "title": "Man travels to China to try a $1 robotaxi ride in Shenzhen and shares his honest verdict on how it compares to Tesla and Waymo",
@@ -62,16 +92,6 @@
    "top": false
   },
   {
-   "title": "Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%",
-   "source": "Pandaily",
-   "summary": "World-model startup Physis launched PhysisSilicon with United Nova Technology and SineSemi, reporting a 51.7% drop in simulated specific on-resistance for 30V SGT power devices.",
-   "url": "https://pandaily.com/physis-launches-physissilicon-world-model-power-chip-design",
-   "coverage": 1,
-   "published": "2026-12-19T06:44:01+00:00",
-   "china": true,
-   "top": false
-  },
-  {
    "title": "China launches new remote sensing satellite",
    "source": "myRepublica",
    "summary": "",
@@ -82,52 +102,112 @@
    "top": false
   },
   {
-   "title": "China unveils standards roadmap for humanoid robot industry",
-   "source": "China.org.cn",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3blptWFNtclhBS0FMTkhHdGt3TGFyZS1pTlQ4QWlpUU1hRjIwbDlPc0E5aGVoUkdBZGhVNURPRXZrQVc1UGd0SWJESC1pT2liQUYwajI4OGgxZ2hOc2RsdHB5WnQ1RFRjQUE?oc=5",
-   "coverage": 3,
-   "published": "2026-12-19T02:08:38+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "MiniMax Details Finance Last Exam Benchmark Testing AI Agents on Senior Review",
-   "source": "Pandaily",
-   "summary": "MiniMax's Finance Last Exam v1.0 tests AI agents on 28 real financial workflows and 1,346 checks, where strict red-line gates keep all eight models below 40.",
-   "url": "https://pandaily.com/minimax-finance-last-exam-benchmark-ai-agents-financial-workflows",
-   "coverage": 1,
-   "published": "2026-12-19T02:06:36+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
-   "source": "ABC7 Chicago",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
-   "coverage": 2,
-   "published": "2026-12-19T14:27:25+00:00",
-   "china": false,
-   "top": false
-  },
-  {
    "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
    "source": "ABC7 Bay Area",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5",
-   "coverage": 2,
+   "coverage": 3,
    "published": "2026-12-19T12:25:22+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Second Google Engineer Resigns Publicly Amid AI Concerns",
-   "source": "U.S. News & World Report",
+   "title": "สวทช. พัฒนาแพลตฟอร์ม AI เพื่อเชื่อม 5 ฐานข้อมูลสู่ Net Zero",
+   "source": "posttoday",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaW1fT1V5QmM1VDdxZEdTaXZ5QktHel9WcjhsU3dja1gybGNEa1VyeURwdEN6M2tJUDVXeTlncEZrX2JSQ3N4MEpfS1RocERhVkJUVkVQUkdhaTNQU1d2REJncExtS0RyR2tPNUpxNnRzUWIwMWhhMjIxU3hURmdUUnU5RWpPY0docDZHLWdYVXhNOGkwQWoyVFJNV3g5ZGhrYTM3UUtXV0szTmloQUgtYzNRMnE2UmU3LXc0TWZOYXhWS1dCelE?oc=5",
-   "coverage": 2,
-   "published": "2026-12-19T01:56:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6YkNtYUR2VUdFUUE0QVZfdUVQdVNyazVrS0VHT04xZGpQUzlfZ29OWGMwY3djeldGb3V2ZEVaTzk4alQ0c0Q3LXdacUNkOVdOai1F?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T02:20:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AstroStakr: Astrophotography Processing Software with No Generative AI",
+   "source": "DIY Photography",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVo1X2hJVG5yTnJpQ2ZtZDNETDU2Z0JSdDYxTFE0TmpJSE9uU3VFNnQ4ZHpXbEptNDFjY3diUFNmbzB1NGRjZ05XajRia2RaM3Y2T2kwQXFDdGlrMXh4X2VhX0h3UThSOW5URXVGN1dCOHZMaHdRaHhJdkRtczZrRnk4aHIzOVpZQmVoOVVqVnN1aTdvZ2lHUkVWQ2FiMFRSQzR3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T02:00:15+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "CXMT Backs Semight's Wuhan Memory Test Equipment Project as Domestic DRAM Testing Push Grows",
+   "source": "Pandaily",
+   "summary": "CXMT is extending into domestic memory test equipment through Semight's RMB 385 million Wuhan R&D and industrialization project, with its investment arm taking a 16.67% stake.",
+   "url": "https://pandaily.com/cxmt-backs-semight-wuhan-memory-test-equipment-project",
+   "coverage": 1,
+   "published": "2026-12-20T01:46:21+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "EngineAI Releases Awaken-HI Simulation Post-Training Weights and 970,000-Frame Teleoperation Dataset",
+   "source": "Pandaily",
+   "summary": "EngineAI released simulation post-training weights for its Awaken-HI humanoid model and the Awaken-Human-Sim dataset of 1,795 teleoperated episodes across 18 tasks.",
+   "url": "https://pandaily.com/engineai-releases-awaken-hi-simulation-weights-teleoperation-dataset",
+   "coverage": 1,
+   "published": "2026-12-20T01:46:21+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "FIU uses artificial intelligence to advance medicine and research",
+   "source": "NewsNation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN09DYmhwMVVsVE5IOFpPQlR4dVJ1SGUycUpOb1JrYW9Renk5TzdrTkZ3N0Y5QUUwb1dMRU43dzFDS0tBNEczLURtaVVqaktuWEgwb3J4b21HdGlfaVpEclVWWHhtZXZZRWZKRVJ0REZ6QVI4U21Jd3hBaFpRZEZDSFVWSVBmUFhabVlWVjlMRVIzQVVZUEtFYmFzS2pRNjloZU9LaS1pWWRZZWhvSko4TGdCcl9wTk53QlRsb1Jn0gHDAUFVX3lxTE15UWtldlJUOVQ5ZFY1c1E1anMtV3JaRUpzWVFxMXB1dnNueHh2aFY3RDkzak00ZVdQQWZSb1E1RjR0ekVOMHdBZHZiVGZhNFNkd2szOWdIblFhdHBjdm81dHZlZDV2NVNGdGsyRTJWVHFWeXNORVJSRkxUX1hXYkdOX09POHZ5YU1UQ2FuM0hIRUp4aUlyT09TbG1UNVE1d01fMm1sOEtHZldZbGY3QVo5RU5vbTdpQ25qYWliQ3Q0dVQ1aw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T01:36:57+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ผู้เชี่ยวชาญด้าน AI ระดับสูงของ Google ลาออก พร้อมเตือนถึงหายนะทางเทคโนโลยีที่เหมือนเหตุการณ์เชอร์โนบิล",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS044TFBmSHJ3c2FIaVJHTDF0aDhEMElTVGxTM3NsdWNOYUNVQ0RUdjVsMFZmSEkyckt5Nm5ZeTJfaTAtalhqUFJuT193SmwtMXpFdlNWNF9VRi11UDRnQnZQSkZiekpacHZ4N0locTFKMFQ3Vi1oZkRnTEYxMVdPR2tFUl9BcXl1bW8zM0I1dzFzU2ZwNXFndWxiTDRDbjlxZDdLOFpCS3U?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T01:13:58+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "เลอโนโว เปิดเกมรบปี 70 เจาะ 5 เทรนด์ผู้บริโภค รับเศรษฐกิจผันผวน",
+   "source": "thansettakij",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sNU5GZEgtd1MxQ0t3V0pqXzZtRG9XUEFPdTVYSGdkMVZQekFaN01Jc3l6NHhweTFVd2ZBU3pyM01XOW1BVFEzN0tCNC0tR05oR29abVVZRHNBWlpyZnc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T01:02:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Google will allow students to use its search tools without artificial intelligence features as part of a billion-dollar settlement with the Federal Trade Commission, the tech giant said Wednesday. Read More at…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUmgxbUI0SzRVdEpNYm5EUm01NXNWU0VINEZ2NjhtTWEzZ1BKUzZtVzRSaEd4a3h0bXBUNkpGOXhadTNnOFdwV1FIa08tV3ZzTUh3OXBBQ0tZNzctMExtLUt3LVRMbFJjMlNhazRnMzZCc0lwblJxWHduWjk4dmNjS3VwaC1uRXA4bVgwNjc3T2ZjRzBod1ZackIzNUZ2RjBqbjBiV1pscTMzczR1QUlVUXBlQU9zVU9MYjZvcG5rcHhhc0tzc0Q3MFBfYlhmNzJhRVV6NmJDdUhrai1jVzBNbw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T01:00:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ถาม 4 AI Bitcoin ที่ 47,000 ดอลลาร์ ผ่านจุดต่ำสุดแล้วหรือยัง ตามมุม Benjamin Cowen",
+   "source": "Siam Blockchain",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQmUtVHd4V042N25qcDk0bmZBVlJnUG9GYTduUUl1NUdqeHVlRFFiMVhzeXJUZmxxQnRFSmlWWmMyM0NTR0I5SWdVajhaOEtQRjJ0cHNPNDFUQzl0Z1VibUdBTUIxdnRXSHBvLU80UmVNYnRyNTFzWjBRcEljNVRRWTh0dnQwQXZwVDJn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T00:56:32+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI แกะรายงาน บจ. ก.ล.ต.พบเอกสารยาวขึ้น คำเชิงบวกชะลอตั้งแต่ปลายปี 66",
+   "source": "thansettakij",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LV2FXLUtCTk1WaXk5cWRlOS05YlNfbE5LdWJhOVVpSjliTFJqVl9BbldnelpJeTdtOVBwOGlJczV2RGZHS2ozelVJSUs4TWJpSXFTbm9FV2ZwUTNCaFBYN19ZYWQ0Zw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-20T00:30:00+00:00",
    "china": false,
    "top": false
   },
@@ -318,86 +398,6 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzJHT01pdHpidlFoeWZldGp3SDE5Z3dmbzBKRk1TZnVYMHJRaDZNd05qZUtXU1dQc3Y3TGIwSjB1OTF5enpON0EzMGxMc0U2a0lWRWdTRXFxb1JVQktqMmdZOGNwRnZxdXk4NnZVOVdySWVQN1RFNDU4dVg0YjRHMGYtcGpxT08wVVh6ZzJ3TTVXNDJod1BMbGlIbEg?oc=5",
    "coverage": 1,
    "published": "2026-12-19T15:15:18+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI โตเร็ว แต่ความเชื่อใจอาจโตไม่ทัน อดีต Google DeepMind ชวนธุรกิจพิสูจน์ว่าเทคโนโลยีช่วยคนอย่างไร",
-   "source": "Techsauce",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KZzBEb05kSWxzc1VhczBuQnVWM3ZjUm1IQnpYU05DMHRZUFdOUVh4YjRXYm4zTWVGdFNEM1VSZTNSLTdtZF82M21UeGpKeHQ4ZWVpd2dQRExTa0E5VVpYTkx3bUlZeVgxZmRzM0VrRDA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T14:36:55+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Generative AI In Music Market Projected To Triple To $1.34 Billion By 2030",
-   "source": "That Eric Alper",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOWNNQjFnaWZWYnJPMi1qMTZiRVZLQmlRR2c1MGlrTGZWOHZwVEdWc3FMWk02Tk92elgxN3poNVQtdnRTUUhNX2htMXlZU3NRVEhsT2dXLTE1MG5vWnJLRDhQR0hCTUwzZjQzM2RtbDFYNThYZjE1ZklRYTN5NG1qaW5vX0ZUYmEwV1h5UF9uajNweW5sVjAzMkp0VjZhUk9RQjdEU3N1bUU3eXlYRHREeUpIb3lfUQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T14:17:24+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ปัญญาประดิษฐ์ในงานผังเมืองปี 2027: จะทดสอบความเป็นไปได้ในการพัฒนาที่อยู่อาศัยก่อนซื้อที่ดิน",
-   "source": "Unite.AI",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbTR6MV9MQUZTUWdSZzVkcDdIejV0SFQ3R2M0QmxZdm1HTWlIUU1MQUoxMVozc1M1OU1ETmgyaW9lREdrUnRqN2daSmZjU21pRVIxU21VTjVzd0xTcG1JZm5JNjRYV2RGcUU5SHMtNVdIS1FTWE9YMFl0aUZFVjlIX2czWGZQNkttOFVhellrSGd2b1Q5R1JSMFRROTJuNGM?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T14:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Wang Yi calls for joint AI guard rails as China-led body holds first council",
-   "source": "South China Morning Post",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM1gwaHNqbnJIVk5VeHZLOFZFbkkyUkR3eHdGMW1yUldETGRjUzg3ZGRrVWhjdHVLMHNpa294T3R5OG1HQUplLXh2S3QwSU1iNVotUl9Uc2IyY1dxVUJzX3ZyZnhQWDVyYnVBV2V0aGgxSVNWSXdjelAtWGpHUGJxUm1SQm5nSUdWRFVLTWxVZ21KV2N4bzdxRmpid05LVEVQV1BmZU9QZmtkTFE5N0xQVW1ZYkgyTDNteVA3ZE5XbmltdTByYVdDV3lwSVlXZVhk0gHQAUFVX3lxTE0yaWFxQVREZHVVTnNBWFhPN3E4MkFsVWMtTXJ2U0FFdkFabmpJeXJVZXo5UHNHbkg3eW53WTBxdTdDLU5ENEFFRzkzdE5rYm1hWWhxVlZyQ3FVWXNQNDdUQ0JPQmZMMTlyWmpDVjBiQXNkODFPZ1p1dFNEM1ZKMVQ4S0dIZ0tFMEZ0b3JiRTRCZFBhRkRpYVIwOEhDLWhkbHBUaXMyb0pXclZQT1d3ZV9Dd1dld3BvTDE3ZDN6OUhnTnRwSUNGR0N6VmRQdVFuZVA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T13:49:50+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Rutgers’ Artificial Intelligence Collaboratory Showcases Research at Board of Governors Meeting",
-   "source": "TAPinto",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVFdYdUpHOUhaQWFOT0tiOHdkeEN5bjNFZ2hCWVdaVEFvMzBZN1JOV2N3R1BVci1fSnZFbDZMQ2FCWFJlaTRHWlBLZjhHdVpJeUI2aXJ2NVYxWHUyVlBfSTN1RXBxbGdYQXJhak0zSlZlU0JQOXY5cnhwQ3o5b0dxUlYwWndDNU9xRmhpWEtZWktpMWlHTUgwYjZGamY4WE8yTVF3RU0tUW16ZnpUc1ZtRUNLTXpuenc1MThpQ1d6Z211NkVST0V1cm8wem5EOFR5OVhXejg3a3JvQVgwWWZmdzRzZ1dPUk8zbkdPcjJXUVA3YVU0dXNPR2ludXg2RVU4aXR6Mw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T13:43:25+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "7 TV Shows That Explore the Possibilities and Dangers of Artificial Intelligence",
-   "source": "Roster Con",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQi1rU19pUFBsaEFjb2kxTWRZTm1CcmxpbFVCOWJkR3hYZUNHWmZRS3BPMHk2MGdabmhEM25WcjZvQXZ3RVFMMFZZYTlzbUpHYkF3dV85WGRyX1N2a3FTb0V0eDNMcmhYQ3J6ZVc5cE5UWGNnZ0VreWhXZ2E1SEJpbHpMSW5FYTJtWVZMbVNyUWpVc2tmanFoM2hTTHpXMmJieEEzTlYyWlptVmg4Y2Y4MU02Q1FUZGw3VDAtQmFzUG04SVhyXzlVeFo3VlFNdw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T13:31:30+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial intelligence is catching hidden lung cancers in South Florida",
-   "source": "Sun Sentinel",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXFFOFhibzYxbXl5U0NYSFdUY05mazBmNm9ybjg3QzE1bV84WUxDdElWUm5FeEdLZ0x6eUhsLVd1eC1xNnZodlljUEZxNmNEblppSTdicWVTX2JvQ2RnUnVxdDNma2QwcU44Qnl5VXl0eXJjNVYxNEItQzhiTE1yUk83TC1aZFR4eWJHVHJrOGg4czRZd0RGMXM3LWNaR1piLVVBUE11cnd4dlJzRUlqZUoyTQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-19T13:01:45+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Our favorite Installer things of 2026",
-   "source": "The Verge",
-   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers…",
-   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "coverage": 1,
-   "published": "2026-12-19T13:00:00+00:00",
    "china": false,
    "top": false
   }
