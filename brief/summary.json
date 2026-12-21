@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-21T06:41:47+07:00",
- "model": "claude-sonnet-5-5 (routine)",
- "items": [
-  {
-   "title_th": "สภาซีเนตสหรัฐฯ ผ่านร่างกฎหมาย 3 ฉบับคุมการส่งออกชิป AI ไปจีน",
-   "summary_th": "วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมาย 3 ฉบับเพื่อเข้มงวดการควบคุมการส่งออกชิปไปจีน ท่ามกลางข้อกังวลเรื่อง Nvidia",
-   "title_en": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-   "summary_en": "The US Senate on Sunday passed three bills to tighten control over chip exports to China, in the wake of the brewing Nvidia scandal.",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-   "source": "SCMP Tech"
-  },
-  {
-   "title_th": "Satya Nadella เตือนภัยไซเบอร์เข้าสู่ยุคอันตรายใหม่ เพราะ AI",
-   "summary_th": "ซีอีโอ Microsoft ระบุว่าการโจมตีทางไซเบอร์กำลังเข้าสู่ยุคใหม่ที่อันตรายขึ้นจากการใช้ AI",
-   "title_en": "Microsoft's Satya Nadella says cyberattacks are entering a dangerous new era with artificial intelligence",
-   "summary_en": "The Microsoft CEO says AI is pushing cyberattacks into a more dangerous new era.",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRjI3cEhzUFpXYmg0U19nUEdvR0RDb2hqMDAweHdoMHQwOV9iLTZqR2tqbXU2UzJMTDlfcTRjMWltZ2ZmeEFmRExsNEtvWUxGVFMwTW4xdFBkNGxYR2g3Vl8ydUgwMWEtaGZpemRBdEhhSWdSRmd2OFFVcWZsMHNHXzVscm5Zc2hHZ1I5dFNiMGtGV1J3aE9DN1FZQnd6OHowUndpYnl1ZlN4RmRqZGNsbTJwVEJpRGIyRG1faFhCTTlxZWF6RDhaMUtYVHpzVHlWdmdwMmtVSjV1a2pwZ3YxTnMzNXRtaVQ4aF9FYXV2YUpPRUdENUc2VGxCdEx5VURmNXFDZ2x1S0HSAY4CQVVfeXFMTVZtUDQxTUhJYkdrb1M0YWJUZ0pISmdrWnZSWElGYW9YVkVtT2h6UXBsMmlZSkRpZmRfbUlKYUlFTlVBN29ZUEdBeG5CSHljdkgyWnlyQVdrRGtxQm1OU2ZUT2d1RV9kVmNwS3NFeVNicGo3QXJBREU1Unp3dFgwZ1N3TUw4S1JfRk1VcWxtUkRTQXYwekdpNFQ2YWJOTE1vakt4bFI5RXo4dzAxWGQxUFJDVllQbi1ZWk9ZT1VfZ2JIOXotYmdqaGJhU3hPc01MS0pTQnhWSmZZenkteWFsZndrZXFtenJKYWRVaTVBX1pSdVdxcnVKSlkwVEFyMlc2ZTlhNjRPVVBQQ25ldjFB?oc=5",
-   "source": "Hindustan Times"
-  },
-  {
-   "title_th": "EFF เปิดตัวส่วนขยายเบราว์เซอร์ Just the Links บล็อก AI Overviews ของ Google",
-   "summary_th": "EFF ปล่อยส่วนขยายเบราว์เซอร์โอเพนซอร์สที่สร้างโดยมนุษย์ เพื่อซ่อนสรุปจาก AI ในผลการค้นหาของ Google",
-   "title_en": "EFF blocks Google Search AI overviews with an open-source browser extension, Just the Links",
-   "summary_en": "The EFF has released an open-source, human-made browser extension that hides AI overviews in Google Search.",
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNbThObWZIZXVtN2RnN0tWRnRBT19fbTRMZGo5Z2VaSG9SR0JVNVpHb19vWmVoeF9oUkg1LW5IV3VONVZic0wxRU52UWwtQlFzMmZpMm1PVEg5bmlzdFp1U0RmeUlCdkRFWkdBajNWNHo3cEdGOVR1czU3VHhjd1NCUldsSEZHdi0xZXM3YmFtdXJBazVBaS02SEdSN1RpdEh6QUZNSmR1MUNIMXZteWdMNDFicnJ0YXNuNUdDX3ZMYkJrSUJ2OW04QW9NcVlpd3lQSTNGbzRfV1RHZnFpcDZtaXYxTW5qWklJSk5pTDRnZlpOSzJtekdZU1U3dTFGQnB0Z2Q3aTAydTJ4UXRWemNfczlLcmdrMWp4ZkdNZmF4akdKRmRRaURFMDBHMnBYb2lMTTZrVS1wU2ZvVDRHRVc4M1FqSmlkWk9ESE9lVnVKdw?oc=5",
-   "source": "Tom's Hardware"
-  },
-  {
-   "title_th": "JPMorgan ใช้ AI ถอดวิธีคิดพนักงานเก่ง สร้าง AI Agent เป็นผู้ช่วย",
-   "summary_th": "JPMorgan ใช้ AI ถอดวิธีคิดของพนักงานระดับหัวกะทิมาสร้าง AI Agent ผู้ช่วย หวังให้พนักงานคนอื่นทำงานได้เก่งขึ้น",
-   "title_en": "JPMorgan uses AI to capture how top performers think and builds AI agents as assistants",
-   "summary_en": "JPMorgan uses AI to distil how its top staff think into AI agent assistants, hoping others can perform at the same level.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTm1CU2JtYm8xRldNdXFMbTZZSmxtLWVMUUJUc21YUXFZeHNaYjlibEZCS2lYRERFSDZrZ19LS1ZRR2tCM3BnTHdDTlBTNjYxVjRkaWlR?oc=5",
-   "source": "LINE TODAY"
-  },
-  {
-   "title_th": "Martin Casado แห่ง a16z สร้างโลกจำลองแบบ Westworld ของตัวเอง",
-   "summary_th": "Martin Casado นักลงทุน a16z สร้างโลกเสมือนถาวรแรงบันดาลใจจาก Westworld และเปิดบ้านให้ Grokbot ใช้งาน",
-   "title_en": "a16z's Martin Casado is building his own Westworld",
-   "summary_en": "Martin Casado is building a persistent world inspired by Westworld and has turned his house over to Grokbot.",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "source": "TechCrunch"
-  }
- ]
+  "generated": "2026-12-21T21:03:30+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "items": [
+    {
+      "title_th": "Instinct เป็น AI agent เจ้าแรกที่เข้าถึงรายการสินค้าบน Amazon",
+      "summary_th": "Instinct ร่วมมือกับ Amazon ให้ AI agent ใส่รายการสินค้าของ Amazon ในคำแนะนำสินค้าได้ นับเป็นผู้ช่วย AI ส่วนตัวของบริษัทอื่นรายแรกที่ทำได้",
+      "title_en": "Instinct is the first AI agent given access to Amazon listings",
+      "summary_en": "Instinct has partnered with Amazon so its AI agent can include Amazon listings in product recommendations, making it the first third-party personal AI assistant to do so.",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "source": "The Verge"
+    },
+    {
+      "title_th": "หลังชาวอเมริกันโหวตต้านศูนย์ข้อมูล อะไรจะเกิดขึ้นต่อ",
+      "summary_th": "Ars Technica ชี้ว่าเมื่อชาวอเมริกันสกัดโครงการศูนย์ข้อมูลได้ คำถามใหญ่ด้าน AI จะตามมาในปี 2027",
+      "title_en": "What comes next after Americans voted against data centers?",
+      "summary_en": "Ars Technica says big AI questions loom for 2027 after Americans beat back data centers.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica"
+    },
+    {
+      "title_th": "Huawei เปิดตัวเครื่อง AI Atlas 950 หวังไล่ตาม Nvidia",
+      "summary_th": "Wired รายงานว่า Atlas 950 คือความพยายามล่าสุดของจีนที่จะไล่ทันในการแข่งขันด้าน AI และ Huawei พัฒนาโมเดล AI เฉพาะเพื่อให้บริษัทต่าง ๆ ใช้งานเครื่องนี้",
+      "title_en": "Huawei's Atlas 950 AI machine takes aim at Nvidia",
+      "summary_en": "Wired reports the Atlas 950 is China's best attempt to catch up in the AI arms race, and Huawei built a custom AI model to help companies use it.",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "source": "Wired"
+    },
+    {
+      "title_th": "จีนขู่ใช้ “มาตรการ” ตอบโต้กฎหมายสหรัฐฯ คุมส่งออกชิป AI",
+      "summary_th": "หลังวุฒิสภาสหรัฐฯ ผ่านกฎหมายจำกัดการส่งออกชิป AI จีนระบุว่าอาจใช้มาตรการตอบโต้",
+      "title_en": "China threatens “measures” in response to US AI chip export laws",
+      "summary_en": "After the US Senate passed laws restricting AI chip exports, China says it may take measures in response.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTFHNk12RjQ5a0xJRDdvRE5xMnhFT2hSaVFvZk1Mbi1KRUZfeGV5R080dF94a203VEVxaVNXVEkwWXd2Q2xSaDltSjNfR0d6ODdNcngtTVdmUnBXQVlscmNIa3BxSVMxaFpwQkVFSEhMNXc1TkxXSlBGbHFPOXE3aEg2bGFhMVZPUWRkSkgtZkw0ZmJfVkZGSXdvUkZVWXR4NkVzOVlwQ2lsZE9rRW5TX19QT1E1UGdGR3J2UEpDYm81YWN4?oc=5",
+      "source": "www.dukagjini.com"
+    },
+    {
+      "title_th": "รีวิวของกระทรวงกลาโหมสหรัฐฯ ชี้ใช้ generative AI แต่ผลยังไม่ชัด",
+      "summary_th": "Military Times รายงานว่าเพนตากอนหันมาใช้ generative AI มากขึ้น แต่การทบทวนระบุว่าผลลัพธ์ยังไม่ชัดเจน",
+      "title_en": "Pentagon embraces generative AI but results remain unclear, review says",
+      "summary_en": "Military Times reports the Pentagon is embracing generative AI, but a review says the results remain unclear.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbndYVlQ0aEdSeFp2MHg3bDlGOFVhNV9WUXBlVjFYd2RpbTNRMmhrR2t5cEw5cUJrT19MbDUtUnhkWWhETUl3cF96dVdEdmNYb0wxNUdKa3FBUkhiLWRuM1lqX2FzdlVaVWFyNXZ2elRlN3ZoMm1xbU10dl9ReHd4MHgtdEFnTHV1Si00eWtSdXlOMWVLWlJtM3ZKTWFudTJtVHpnQmdyeVI?oc=5",
+      "source": "Military Times"
+    }
+  ]
 }
