@@ -1,73 +1,73 @@
 {
- "generated": "2026-12-21T21:04:02+07:00",
+ "generated": "2026-12-22T06:41:34+07:00",
  "articles": [
   {
-   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
    "source": "The Verge",
-   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from…",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
    "coverage": 1,
-   "published": "2026-12-21T14:00:00+00:00",
+   "published": "2026-12-21T23:05:26+00:00",
    "china": false,
    "top": true
   },
   {
-   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
    "source": "Ars Technica",
-   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "summary": "Developers are turning free data export into shareable cards.",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
    "coverage": 1,
-   "published": "2026-12-21T12:00:51+00:00",
+   "published": "2026-12-21T21:44:38+00:00",
    "china": false,
    "top": true
   },
   {
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "source": "TechCrunch",
-   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "coverage": 4,
-   "published": "2026-12-20T17:26:34+00:00",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "source": "The Verge",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "coverage": 2,
+   "published": "2026-12-21T19:00:00+00:00",
    "china": false,
    "top": true
   },
   {
-   "title": "From plan to power packs: China moves to cement its dominance in battery technology",
-   "source": "Mercator Institute for China Studies",
+   "title": "How do US-China AI tech paths differ and what does the future hold for humanity?",
+   "source": "South China Morning Post",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYktoMVU2QTZmNFpSaVN5RDZlSDU5WDRqSzNSZHFGQzhfQW1OSDRzNFhpU2JPVzFTMjBycm95T3RGYVdQMW04UkMyU2JjQ1FpOEdESV9kQ0lVX2h2NFhRa2ZKUENKVzMwb0hPSlFfMXd4OThVLVZoMDRjLXRlcGlQWGd1QllvUmI3c0NndGE3TTFOVXdNOEhNNENYVjNNVVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXNLeS0xQk5PMWlxVGRPTFNLa1hwR21jRHEtSnFrM1VnNDRGM1oxdzczblFkemlfVUR2bmlYZkVlMnVMVXBQYmloX0MxTmtqbHRxXzZkN0EyYjlaLWhydWJuQ2c5eG82amNBTEdSYVloelllcVNCeGZDUXZGZ01MVUdLU3BaZkRQekYyNi12dU8wVE1Cb2lLZmF6bWxNUDlYMkRQLWZoYjFIX0V0VzN6UkNSUUFkbnJCNDJjeXppczJpakxPWXV6TNIByAFBVV95cUxPV3BSQnMyVnZBVG9iQkZmRV9HNGFaSUlFd0pCdTlSdUNCNFpoNHJVTm1LckQySFBBcHYxREV6YzNISHg5ajJjbnlKRkFpakhZbHFjaE43VHFoODVoNjltX3UxcmNXU20wYXN2ZXN1VlBQRHVkSHNSMEs5UGhMYWRPODRFZGloZ3NlSTZ6N25Rdzdzc1hkODZlVXN5ZnJ0WE1hdGRpYnJ2TUpSc09kd0t4TGxGREswWENNNEpUc1pDQ0tTOUhqUzc1NA?oc=5",
    "coverage": 1,
-   "published": "2026-12-21T11:20:24+00:00",
+   "published": "2026-12-21T19:54:56+00:00",
    "china": true,
    "top": false
   },
   {
-   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-   "source": "Wired",
-   "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-   "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+   "title": "China Accelerates Industrial Revolution as Robots Begin Assembling Other Robots",
+   "source": "International Business Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WeFZQSDhUVEJNNzBGQTctVnlyNHNLOHRhbUJPS040a203QUZyNjBUQ1pDZEdJS3BMSXFIbXJkMmc0bjdaRnMzOWZqSGkzQjh3dFM3RmlwX0tiQkdSVHBQRlNSaGdvZVFCSUZN?oc=5",
    "coverage": 1,
-   "published": "2026-12-21T10:45:00+00:00",
+   "published": "2026-12-21T17:41:51+00:00",
    "china": true,
    "top": false
   },
   {
-   "title": "China's Silicon Innovation raises $300M pre-IPO for interconnect chips",
-   "source": "Dealroom",
+   "title": "Honor Play11m launches in China with a 7,500mAh battery",
+   "source": "عرب هاردوير",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0FwMWdwT3lLWjZJclF3YVNfVC1VaF9wNXYyN2dzOTVRTWZYUXhRY3JUUkN3d3RWSUlUbmZ6c1hKcm12THNiRWRXMzJxUThWSFpXbzhpUDRxdlpaNUl2bTBxSVV3Z2pUUGNrVDczcUhLUVYxa2tfZHZHcVFzNklMSmF2SzVTeWxLNW5HaFpvQnMwSE9UNlFHZnJIVWVCLU5TVXdFLW5n?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T09:25:35+00:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZZkxULVJmSE1SZjREbTV1czRCXzdUU2RhR3ZVb2ljbnRVUFA4VGstNWVueDNiTDBvZzhuQzdYLUtkb2JodEd0NVN4XzdWRUhtYTNPbUNsM0JwcG5oMjRXWFp5UjFPdGM1S0VvZ0MzVl9xcnR1N2c?oc=5",
+   "coverage": 2,
+   "published": "2026-12-21T16:29:45+00:00",
    "china": true,
    "top": false
   },
   {
-   "title": "Complaints About Electric Vehicle Batteries Are Rising in China",
-   "source": "Root-Nation.com",
+   "title": "In Nanjing, China, researchers gave solar panels an electronic “stethoscope” powered by heat itself, allowing the device to hunt down artificial hotspots with an accuracy of roughly half an inch",
+   "source": "Energies Media",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2w5MXNtVW03V2NVVDBCLTRYR2tIalEzS3JKbXEzZ0pTWDY0Y3JkUzlha2c2bnl0ZVhEcklKcVdLT3p0RUxyUXVXM1QwNzhHQmZFRFBPcG9QZmY0WlBoWWxMdHFGdndFU2JTSHBMdExvRDh4UlR1N05wTUpvaFlsd2x6QXBzRzdXSUczMw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jbUxuOUhjZkRlWF9zOHFXc055RmxkWkNhdTZfbG1JdHN3ZjJ1TkdJOXNDOXpzTzVDQS1FcFdkTW4xMm83S0RhTlplOGhldEpLVnFOdzdMRnRHLUhZbmtGTGdwZkY2c2kwcVpRaXhXcExLRzJNTzNXV2N3?oc=5",
    "coverage": 1,
-   "published": "2026-12-21T07:34:17+00:00",
+   "published": "2026-12-21T14:40:59+00:00",
    "china": true,
    "top": false
   },
@@ -112,42 +112,42 @@
    "top": false
   },
   {
+   "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
+   "source": "The Motley Fool",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRlJiUTlYZ1dvTklWUUJqS0NQWFFqUk1Bd1hTLUVDZzNxQnNzX1VaZ3ZXNVM2UmUxOWNxdXpCemtyM29XdVdfQUZ5a1hGSTZzaTZyWjNyY082bWg1UnhwcE5IZmczZ0dSUUpYVVZLUlZMZlQtb3RWU3pjMnZGTG5TMzNySFJrdks2Rmhfc24tWUJQV3RCWU9rME5mbGt6bmd1NWRpYlVOUklOSWpYaXh4WFBTRGtJaE90OC00VVQ3N0RwSzNuWEE?oc=5",
+   "coverage": 2,
+   "published": "2026-12-21T18:10:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027",
+   "source": "Nasdaq",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ19COVVackp1SFhKQkRuLW1QMWZpREctNzQ2MGswX0VNNDByZXBmUF91aHBLaHlZT2VFVUNxaHBJREZLSVo4cWdMZHNvSDliRjNGcElVR1lPVFgyX2NpMmlhTjJ6dEo5Q3ZXQUZJdG9YSFhvOVFEOHBkVXVwS3QyWDdWYnpvR1ZiWmdjLWdZRWRiZEZlZkJlOFdkQjQ4WEVvLVhCakNwVWJLVmxWX2tvQm1NQ0ZkZU0?oc=5",
+   "coverage": 2,
+   "published": "2026-12-21T17:46:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Anthropic's AI research restrictions spark debate over safety, competition",
+   "source": "Business Standard",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMmJTS0xabTRBN19hVnE5dFVnWUlLWDd5ZndRd2pyalBvaE5ZRHhwZ3psMDBQU3Q2OFZndTN0LThvM2lqN2x1LThCdW91NEdGc2ZKUGhJb0owcC1UUFFkcnlmS29CbTZUS2hQSmRxYjdhMUJDem56ZVFnWHBwZUhGSzBMUzRkZHdob1J0SWxhTGRBUVdGTGYyb1hJeTR1Yjh2TnFtc09pX0FONWdhV2VWUTRKcHFSZUYyQjRLbDRJZ3VlLXB4a21PMEVIdFZGS21yZzMzUnlBeUQ3aXFNcWdYZ0ZrcFR6dVhySmFOeFRKLV8zbUpq0gH6AUFVX3lxTFBMUGFrdUFxSXNrNlJpV0JuTWlNVWR2N2RiVjN0ZVlYbDJpeEJHbVhibDlneUlISmNOQ3ltUVNMV2tiRjIxeWtMR3FJejdZYTJuRWh3RFVpWlFhMGVRS3hwZE82dk1hQ0doTDZyRmkySmRoTXBkQTN3bmlZVUFab0ZyR3lqZUhQdXhOcTVrbUNtRDJ6WFNPdHhHbE9fcDVKQ2N0dGZsVXFSWXFmTVloeUg4N2Z1MFNxMTFQVzRBemRmRFJlWm8xVGF4dmI3OWFEdjZCZmVLTjNuS0RuOFI2ZVNmTEFoaE4ta0oyZXR6ZmppUHh6bGNCV2pEaHc?oc=5",
+   "coverage": 2,
+   "published": "2026-12-21T10:45:13+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Timothée Chalamet ใช้เวที SNL เรียกร้องผู้มีอำนาจวาง Guardrails คุม AI ก่อนสายเกินไป",
    "source": "Techsauce",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zZE5ucTVuU2Z5VGpzaTlpVC1TQzZvNVpONmZfd0FIZzVPMldKUHZXWEpaYmNWQzI1R1NBQTRXQkd4V0w3VTVFNlhEbl9wb1Vqem54WGVjVUhhdHYyTGxxZ0JOWmcwV21yQlc4?oc=5",
-   "coverage": 4,
-   "published": "2026-12-21T07:14:32+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Democrats praise Timothée Chalamet's plea for AI guardrails on ‘SNL'",
-   "source": "NBC10 Philadelphia",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVzZNWnhCWFdZNzZ5QnYxZzdOV1pwcF9QRUtoMFBYcU9ra19vUGdPeHlQNVVwTFpuSFMzcktPYXJyRjVpU3FQd1NnN2stNHJORHVLbHkzSktxc0VuRi1WVjR6QkhPcll3YzJGdFJyalJPZDV6S2xNMzE5T19WSXVTczljdkhsbTVSY29OdE9mWkRkdzJGU3hSV29BNnpkaUFrOV9zOXc5VlIxOTNNVE51aHFCRHIwb1FOSkpwZ1hVcFNyVkN2UDBFSHpLNNIB0wFBVV95cUxNSVlJclR4bkN6RGtleWlTWnJSaE9oYkFEYXpKbjF0b0JSeTVpenBLalRlZ29ybXBIS0ZFWFRhMTExME5NbjJWN2pjZXZHbndmbEItUGVpTkVaWXVpZ1hNWnd4dWJRU1d5djQyODNKcnRCYUthdmRrUUJ2Y2htaVZ6VmpUcFpDTE16QjFlNElhSU5RanRLbWNuTGF2WERMR2ppREJRLU41TndfT1NQcEl5WHprRWw2dGJ2a3NFajMwX2JiZFdpb291Rm91bGRHNkdHSG84?oc=5",
-   "coverage": 4,
-   "published": "2026-12-21T03:21:30+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
-   "source": "CBC",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5",
-   "coverage": 4,
-   "published": "2026-12-20T20:28:57+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "\"Prompt Teaches Nothing\": Denis Villeneuve Didn’t Use AI in \"Dune: Part Three\"",
-   "source": "Mezha",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zOHhTSU55RXNLSUhXV1FtaXkyOXZVbnJJdUVjdjlDSXhFSHhJOF9BRjdBSzhzbW1XbUtwa3owbkFpUTRRZ0VsWTRKZXFqTGNlTm9PMUdUd0TSAV5BVV95cUxONl9pZS05U1g4c1VtU1ZXNlJsQnRiRnVGaWxwT1Y2bVh1TDEzNnY5WTU3ZkZMR1pfTlZURHRidkw2OU1UaW9MVjZTX0d5eGg2TlQ2N0tDM1Z4RkNvMWl3?oc=5",
    "coverage": 2,
-   "published": "2026-12-21T07:48:00+00:00",
+   "published": "2026-12-21T07:14:32+00:00",
    "china": false,
    "top": false
   },
@@ -162,6 +162,16 @@
    "top": false
   },
   {
+   "title": "Democrats praise Timothée Chalamet's plea for AI guardrails on ‘SNL'",
+   "source": "NBC10 Philadelphia",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVzZNWnhCWFdZNzZ5QnYxZzdOV1pwcF9QRUtoMFBYcU9ra19vUGdPeHlQNVVwTFpuSFMzcktPYXJyRjVpU3FQd1NnN2stNHJORHVLbHkzSktxc0VuRi1WVjR6QkhPcll3YzJGdFJyalJPZDV6S2xNMzE5T19WSXVTczljdkhsbTVSY29OdE9mWkRkdzJGU3hSV29BNnpkaUFrOV9zOXc5VlIxOTNNVE51aHFCRHIwb1FOSkpwZ1hVcFNyVkN2UDBFSHpLNNIB0wFBVV95cUxNSVlJclR4bkN6RGtleWlTWnJSaE9oYkFEYXpKbjF0b0JSeTVpenBLalRlZ29ybXBIS0ZFWFRhMTExME5NbjJWN2pjZXZHbndmbEItUGVpTkVaWXVpZ1hNWnd4dWJRU1d5djQyODNKcnRCYUthdmRrUUJ2Y2htaVZ6VmpUcFpDTE16QjFlNElhSU5RanRLbWNuTGF2WERMR2ppREJRLU41TndfT1NQcEl5WHprRWw2dGJ2a3NFajMwX2JiZFdpb291Rm91bGRHNkdHSG84?oc=5",
+   "coverage": 2,
+   "published": "2026-12-21T03:21:30+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
    "source": "Moomoo",
    "summary": "",
@@ -172,233 +182,223 @@
    "top": false
   },
   {
-   "title": "AI chip export controls pass U.S. Senate in measure aimed at China",
-   "source": "The Japan Times",
+   "title": "Opinion | Cartoon by Robert Thompson",
+   "source": "The Washington Post",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0hKdFJZX1dLNUExVHJ2Q3JfWGZfYktWczlpYndZY3RLZmc4eHVYTk5QbjRSSnc3cUhlY09KV2RLLXdQMHhNZEdneEdCVl9haFFyUmd6Z3pCVkZWRHc4bzZCUS1RWFpJaWVNcWpJbEQtZE1aRUMzRDBGcTdvR29BMVlRSFU?oc=5",
-   "coverage": 2,
-   "published": "2026-12-21T00:40:00+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Denis Villeneuve: No artificial intelligence in Dune: Part Three, human creativity is irreplaceable",
-   "source": "BGNES",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbXJBSGo0aW82WHBTVVRhQVNXYmxCVDlQbU9Kc2JXeTlzTHFQUjlNeXl2NVV3b3FOMEhVU090WTk1WlpjYS1FU0cxX3dOREZnTzdLeko3M2hkakpTLWpuM01EeDlteGZNYWc5ZldnazUzb2daRGlaNlkxNFVVQ0VrRVRTcmNiWDd4U2kxcDE2MDQzZU4wWlc5WDZFcFBZaC1iZzFhWXZVZjd5aGZXcm9aNzI1a3RmdE1RQ1dXYzlVR1loMmlxU1FlNUQ1aw?oc=5",
-   "coverage": 2,
-   "published": "2026-12-20T23:35:58+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2o3eU16aHV0TGN0YXlkYXVySFJFM0FjOUFpV2RPaDdMdW5mZ0RROXdjcGNLaUI2SDJpQ1h1azRpeTF1NEI1U0RYM0owTFdhMlhib0VPU3VaejlSLXRtNkhsN3RmWEVwXzZnaHhpbkptUW5leXh6TEhET2Nkdl9tNlVVNC1WS2lOcVFTT0Z5bEgtbllEX2lpWlJWcllpeDFlaTNLdXdXYmI2bzFIRW90T2Rn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T23:34:21+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "US Senate passes new chip export controls",
+   "title": "AI regulations, consumer measures among new 2027 laws",
+   "source": "WGEM",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU0NTRFp4REQ1MWltbVV3M3JGVXJMYTRzMEtjcXRsdkhKeGh1X1NmMlBYTklHQS0zSi12NzVhQ3MwOF96WHV4RnRkMmFRMzBEMVlFR3ZLRDlfMndCZURqd3dhU0tqdl9FT0RQN2o3cTRGMzU3ZERUTW9iWFl0Y1N3XzFUa1ByejlXSXJ1Q21n?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T23:16:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "สภาคองเกรสสหรัฐฯ ผ่านกฎหมายคุมเข้มส่งออกชิป AI หลังปมฉาว Nvidia",
+   "source": "Thairath.co.th",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnaTNNWnZBVUlwbHJ5YTVVVTZUN3pwdzBrUWdwNmpfTzVsVHl4SDRnYUE4ZnRsWHBycXZBVWRUdUpGNjFrVDF5ZGYzRWJONFZaWER2S050WTFIajA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T23:02:36+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "กบข.เตือน 2 เสี่ยงลงทุนปี 70 สงคราม-หุ้น AI ผันผวน แนะกระจายพอร์ตปรับสัดส่วนตามวัย",
+   "source": "posttoday",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12UGhyWkUwX2hnSXEwZUNTVWJNY3VQQ0lHaGUtX1N2RkpDV09QZXN5NVBFQ1BjS2JBU3J1bmdnYm5KRDQ3amZTVFprUzVDZlkzN2Fz?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T23:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Lewis County, Wash., Ratifies AI Contract, Policy Changes",
+   "source": "GovTech",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmRGdEVqMHNUaENGRmVCTjBReHlFczFuLUFNSGdtQnRxYWN6OVVsdy1qZktCNXUxbVVRZXFGZjc4TUNvcXZneURxOThVeEFoZ1RyWFZpMjZDeTBwY1NXZUZtNnlkWWlfSkhLN2ZORjFlb0lnODhqcTFjbndkWDdhSnRQd192RXhBNzJsVFgtQVd3Yk1YZTkzdWhndXhKU2M4Y3kw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:55:41+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Pope Francis on Weaponizing Artificial Intelligence",
+   "source": "Where Peter Is",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRTBKZUp0YnFJWUd5cEdFQUFWT3lBMkJpZHBvTE5EcUFaanJXRVkxcV9wMWlteEpqUmVHY28xc3JXNUxvTWRwdVoyY0dqMTdQWDhkUUIwVnlSVlR1ekVQYk80MHRTN1FCS2xNUHVKNFdkRHJsSmRxMHhfaGtLZDF4b255aw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:41:01+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Pluto Security พบ IDE สำหรับเขียนโค้ดด้วย AI สามรายการเสี่ยงต่อการรันโค้ดจากระยะไกลผ่านโฟลเดอร์อันตราย",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObEhXVUZTdmNxUV9DOWxpSXNwS2U3XzlxTG1nNUN2VjVvQXBOM3hpSjlrbUU0cU9PVWxRM2VBb3ZhOFhqMlc1OWRHakJobE5yRlNfVEp6VGVOVjQydXRmNDJSN0h5dXFadjB3bFRFOExCN0t4Q29TMXNLYVlaUkRQWkZiWVpHYk1ldWltbnljdGVacmZtZDB4OFNB?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:40:04+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "OWASP Expands Generative AI Security Guidance To Address AI Agents and Enterprise Data Protection",
+   "source": "LinkedIn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOFNYMjNaWUtGa1JtSVI0VW1OeEZyUWZPU1VYTDRoQTJ0Q2dfQ3FXTmtzVzg1NXZxTVktREVuYldab1E3Skh5NlFwV2lrT3c4OW1pVjJLUWcwU3hRZVhOR3Z2Q3A1d2txdnlocDNHajJiRFZzU0dRMnhXazIzdjhpYjdUdXlueXhhNWFORDBPaG5iUFFq?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:30:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "A Christian Manifesto on Artificial Intelligence",
+   "source": "Science and Culture Today",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk5DdzNhaGhlTXEzZWR1cWNob0RHMEpiZm94aXItZ2p4YzN5S3VsMF92Vk1KTTI0OVp1NlBERzZNUmNRNEhHY3VpcGozd1lkRXllTmlqenlfbWdfZ0lyN25ocFdKbUxMX2J1QWtNcGZKR0tvSklrTk1QbjM2cWFxZlI2MlVyenNyWVU3cjdJSmE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:27:39+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial Intelligence, Opera, and the Loss of Self: An Examination of Sofia Romma's Award-Winning Film 'TRANS-FICTION: Digital Friends'",
+   "source": "ForumDaily",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOanZtVnJDVExHSVlFSDFBdzJ4cUVDTEVaYW5QWXBDemhUY2ZDeFlpNXY5OE9GS29ybHYxNGV0OFBvT2NBeldnbk00U0NEWExVYXI0bVpzNVAya3lBNVpjZndrd3c4TEZZR3ZULUoyQ3RQOVp3Q0RVVWFxX09aQTA0aWlXVHM1QlV5d3J6c2o0cHF6cjJ2NVhfQ2dZQy1jY1dGZmJmZW9RYWpuVlJWYUluX2JGMG1aWC03YlRfX3V3ajMwTnFlNWZMNVItbEIyZlRXTC1UVmliLUhKejJLR19TNWhQbzFMNWRCTkxZQTdJcl8tY19sSF9KVDk4T2RwZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:26:12+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "A rogue artificial intelligence orchestrated a massive wedding for bots. When are we going to bring AI under control?",
+   "source": "Bullying Sin Fronteras",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTktpRjF6c0dfZ1ExMmo3Si1jUUhkdEEtZzdoeWJqMVFuMTgyME16TjhEWmtGbDI2UG1nVExvYXdmMHBIdEZZeDhNcDlQamc4VWczSlMwMnUtTWNzU2xCUjk5ZXlBaTB0alI0QUVwMENhZzJJM1d2bmE0TTE3Q2YyeVA2VVRURldFLTQ5Ulh2QQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:24:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration",
+   "source": "The University of Alabama in Huntsville (UAH)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:13:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
    "source": "TechCrunch",
-   "summary": "The House could take up the bill on Monday.",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "coverage": 2,
-   "published": "2026-12-20T21:05:06+00:00",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "coverage": 1,
+   "published": "2026-12-21T21:55:48+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Introducing OpenAI Voyager",
-   "source": "OpenAI",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "url": "https://openai.com/index/voyager",
-   "coverage": 1,
-   "published": "2026-12-21T14:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
-   "source": "SCMP Tech",
-   "summary": "For 65 consecutive years, the US National Defence Authorisation Act (NDAA) has proven to be a “must-pass” bill in Congress, and lawmakers were widely expected to wave through Washington’s latest round of restrictions on chip exports to China as part of the annual US$1.14…",
-   "url": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
-   "coverage": 1,
-   "published": "2026-12-21T13:54:44+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "READY เร่งเกมรุก AI Agent ไฮซีซั่นดันธุรกิจโฮเทลแกร่ง",
-   "source": "มิติหุ้น",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPZXNuSW9Wall5NW1fQl81OUhvRnhvYVJ4S1JUQ2oybURVU1dWQ0JFUzJuTER6VDVla044WDJSUTlWNXlRSk0wU0VLYlpGUDIxS3hrWTJB?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T13:50:59+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Satellites and artificial intelligence help map Australia’s wetlands",
-   "source": "Universe Space Tech",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXdDbDZLTmozTzU4SnlCSFJ0dGRMNmx4ajBWUFN2VnJ5VmdoeERBLXhjOTFxajQ4SGRrM2pwcVFBRVBfdTVfV1YzWENoU1RpRW04WU1lT1BHZGV4Y1h2ajhPYnFGMHViSFVhQTJmMWowUGo1N3BJcHFiUGtnUmptWWUxOTFZaU84a2ptR2JjN3VBY2VWR0JuTU1LUzNzWjNZQUE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T13:29:49+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "สิงคโปร์สำรวจพบ AI สะเทือน ‘การจ้างงาน’ ชัดขึ้นในไตรมาสสาม",
-   "source": "สวพ.FM91",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teFl0NmxJX2ZiZXFWeFcxb1JyZmRWN0h4V09DZmwxRW5VUXZ3UTc4MExYRFgtZW9zZWt0dnFIQ2g5QlBoT3NQbi05U0FYUDkzd2xF?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T13:23:52+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial Intelligence Is Reshaping the Global Economy and Forcing a Rethink of Its Limits",
-   "source": "International Business Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84MTBSWDdHWEw5YktsTjVzc0NrX3BZSHRtQUZnS2FadDdCckpHU0NxYm9GT1JJTGtsNVVCSlB1cGhZN3dBYm9tUi1waWhSV0FpR1N0dlJTSERGRUoxclV4N3dhWDNOVGZLalhpQV9iYVl0a3RUTjVaQldKd2o?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T13:07:50+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The Beginning of A New Journey- Sakidaya’s Glossary of Artificial Intelligence",
-   "source": "Wikimedia.org",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEhtMHRmVEtLUWJFb0k1ay1LTWpxWVpEZ0FtWmwwWG1hYTl2Y0I3SXgxM3ZzUkJDWDB0NFFCMnRPTy1zNkE0c042MFpab2dGUDl4RmV1MU1rY1l4VkhvSEIydF9JU0d5eGpkeDlrMy1RMHJ6QTZaalRKUkw0U1Z0QmM4d2tmclJuN3YzdUV2S1pFMlotdFdjZHdnbGVKMkZOc1ZzeGVjVzUxcXVGcDBSbTM1MUZtQQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T13:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Pentagon embraces generative AI but results remain unclear, review says",
-   "source": "Military Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbndYVlQ0aEdSeFp2MHg3bDlGOFVhNV9WUXBlVjFYd2RpbTNRMmhrR2t5cEw5cUJrT19MbDUtUnhkWWhETUl3cF96dVdEdmNYb0wxNUdKa3FBUkhiLWRuM1lqX2FzdlVaVWFyNXZ2elRlN3ZoMm1xbU10dl9ReHd4MHgtdEFnTHV1Si00eWtSdXlOMWVLWlJtM3ZKTWFudTJtVHpnQmdyeVI?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T13:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "New AI safety group launches holiday ads to pressure lawmakers on strengthening guardrails",
-   "source": "CalMatters",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkc1TmtNTHJ1SFhqYzIxOGdJa3pyV3lGWHBMVmstb0F2TmwyQVpCb183cEJjV2ZhTFVvaFJnRFpYTXAzaGpKMmFTdUdNcmd3bVRHWVVVX05GOEwzdWhIbm43T2lwRENrSWcxZVh2bEsxNVBMNTR5T3Y4eG9Vbk1RY2hhWVBSbENaWlVVc2hn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T12:55:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Agentic AI vs Generative AI: $0.50-$40 per 1M Tokens",
-   "source": "shattered.io",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWFhyY1VuVGczTTlYSjdPMTZfTEhVZFRHUHZ2NkZldWtLOE05T2ZVNXpHTElZQXl5eG1VM3pvZExXWVdzWkdyRGZIR3JUdHVYcUNSWUxNTnkwQndSMTBlX0M2c1Z3Um1GeTFKQThvNUZod2hVNzBRaGc5R3BsLXRONy1yOVh2bnRZb3ZCQnU4X3NVSHBkX0o4cg?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T12:28:23+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
-   "source": "SCMP Tech",
-   "summary": "Anthropic’s plan to block external researchers from using Claude to research and build artificial intelligence (AI) models has triggered global backlash, with Chinese researchers and developers joining a growing chorus of criticism alongside influential tech voices including…",
-   "url": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
-   "coverage": 1,
-   "published": "2026-12-21T12:22:56+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China threatens “measures” in response to US laws restricting exports of artificial intelligence chips",
-   "source": "www.dukagjini.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTFHNk12RjQ5a0xJRDdvRE5xMnhFT2hSaVFvZk1Mbi1KRUZfeGV5R080dF94a203VEVxaVNXVEkwWXd2Q2xSaDltSjNfR0d6ODdNcngtTVdmUnBXQVlscmNIa3BxSVMxaFpwQkVFSEhMNXc1TkxXSlBGbHFPOXE3aEg2bGFhMVZPUWRkSkgtZkw0ZmJfVkZGSXdvUkZVWXR4NkVzOVlwQ2lsZE9rRW5TX19QT1E1UGdGR3J2UEpDYm81YWN4?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T12:22:16+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Brazil Expands Copyright Protection Amid the Rise of Artificial Intelligence",
-   "source": "International Business Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03U2lqVHBSMmdDaDFHRGFZSFktc3c4RFpDRW5fajV1WUlsVmVrTWJrLXdVcVBvRzBqSDR2eVZsODI4UHlxOUpqd3o1UnAzeHZzOVpaUnZBT25aN0VJNXQzVWhTOG1ITFdVTVE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T12:05:05+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The Strategic Dividend of Military Artificial Intelligence",
-   "source": "RealClearDefense",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMVBSRnN6bXNpdHJDb28tMDVlWm1yS1lYTVkzZ2xkQ3ZZdWd3cDkyaHFZdFRoeUg5OU5KM3lrZEdROERPMGRZbmFRV3dhT0hPZlJOYnR2UTYxSnBONVNLbWhFNmdGOW5XNlhndXdpeU1ULVduSUVmalFnTzdkTVF1WXRleGlHbl9uYjljbTBnX1htdWJpY08yUmpTTTUyVk8yVllESlRQWGIzelRjaTRUWEFSQUtpUDBHU0VSQVc0MXhGdTR3bElZOVJfSQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T12:02:21+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
    "source": "Wired",
-   "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-   "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
    "coverage": 1,
-   "published": "2026-12-21T12:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "When we look at AI all we see is ourselves",
-   "source": "The Verge",
-   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "coverage": 1,
-   "published": "2026-12-21T12:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "More customers seeking agentic AI solutions than last year: Tredence CEO",
-   "source": "Business Standard",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTWdIQ09lcjgyRURpSXFNeHQxYUh0N0VlMW1QVmZYSTFzdmVQNmhkeC1BMng3WktWTlVieWtfcnJEanFDZFR2a3p6V2pYeWZGeTJaeDhUVDBvWm40RThPSmktalQtamhYandSM1dOV1RRU1QtdTRsQ3VXcW10WU1NT3ZGVU1wMzBmYnhfNDZCWjczbjVNd1h6TWw3Z1QyYWMybFc2MkpfTzA0Um1JR0J4YS03bFI2aUlRSF92WlY1UU5jVEFMdmJCckc4VTZMY2RuMkxzaER4UThGbE5Jc3BNQnktdm40c0NIdUhQSUJ6TFJ2QdIB9wFBVV95cUxPa3ZhYmp6eUxvbHdxQXV3c0tGY0NoRWdMRHBXMVFJUUFpRm04bjJDQXNHV29mRDlQTEFEVzZRWHZaSkFDUTU3c2taWm14SWZhcHZOd0hkZTNPVGFfZ1FaUmFKc2h5UTdVVzB1X2tpeWRIX0M3WGJoOVdNV28yVkNJY2hpOWhnVlUxS2VVT0tUWTJJLUhKYmV5Q09YbDNFM2tROHA4cFNBZEZTY1NWSkczcUJmb21faWlWRVJzak9LZ0UwUTFZZlhGbnpGSk1OUGZjQ1l2ZTFiWl9zVXNLTXFSUS1RSUh4c3ZoanpqdHZUeUpzRzFfTW00?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T11:57:43+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Anthropic บล็อก Claude ทำไมต้องงดช่วยสร้าง AI ใหม่?",
-   "source": "ผู้จัดการออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OSTNGdHg4cmRNQmJhQy0yQjRWc0xLQXRoUE15UElWLW1Pcjdqb0JRMnhzdGhjVm13U0hPV3FPeHVPUGVNZWRlZHlUamJ2UzBoUFhEcXZIYTNrRE9LelJsMA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T11:42:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "OpenAI สั่งปิดโมเดลทดลอง EIM1 หลังทีม AI Agent ทิ้งงาน สร้างลูกสาว จัดงานแต่งในโลกเสมือน",
-   "source": "Techsauce",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14c1NxLWlHdHZDUGg3VnV0b0Y1UHVxM0Y0Qk0zMnRJTDZRMTRFd1ZFaDB3RHNfendtLVJrdUtVUk9DOWhNV0NnUGlUWWQ2cUxxckwxOWQ3bGxCYXVoSFFjX09LX0pwTURzZ0JoSkJ1YS15RWtfb09taGJna2NCZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T11:41:58+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "วุฒิสภาสหรัฐฯ ผ่านกฎหมายคุมส่งออกชิป AI สกัดจีนเข้าถึงเทคโนโลยีขั้นสูง #thestandardwealth #ชิป #ai #จีน",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwdBVV95cUxQUm5WMnRoQ1NUNGJiZDFmcEhjemFGcWpKTW96REMxbXZ6aTREMUJPMDY0dkRNNUFfZWhmMU42ZmU1Smdxakp2ZXEySVQ1VHRWdU1OeW05UFNPaWlPV1g3bGJ3Vjg3Z2o5WVJMVEdtS0c0cjNqRWxFYW16TzZLZ18tdENDX1ZlYzBCdUg4NnEtdzAyN2NRaXRSLWNFYjVnc2N4em9uVGtZdW5EYk1rTzdwcklsSEVzLUllcFJxVmk4SDdVdzhyMmNBTmtIRG9iSjJtWVNJbC1aLVo3RzhnSng5dXRGZjNpU2JpUDJManRNeUw0RGFOQVNRME0yVlhtRTFzWktKU1VTX083WW1zcVl1Ukx3RUFZOV85MmNSbXVCdlZjX3RwbXBidGJzMzBObkVCT0plRzBZMWE5Y1N0UlJ3UGNpTlBRTjFHbndfTVFJQVowalJjZV9oamhRcVBvUFZ3Q01rZl9XNDlURUhVVUxkaDh3eVBVdHFyVURYc013MTJ3V2k4cnRMS0tneFFnVF9kVTlqZl9LTVFJclBMTUJLS1Z1TGY1T2J3ZEhMUHl5VEZkX2E4bmZBQmJGTENEbGxjU1BOWkNkVWhhLWlWcVN5ZGVNU2hZTXRYTkVuUnlfYnpNS0NrMDgzcHgyM21rNHNyZVV4NlkzX21QVk8xV096WGVLTnpmQ1BfZ01iU0dNeGdId0o5a29SNVNEUTlvdFV2YzB5YXV1NDdxY0I3OWlsYjVJVnJwRTdkOWtWMkNXZWZkNmNGNW9EQWZieTBtbkdxZEU5a1h0engxT3dxNUwyVzZhbTVpOEZVb045cVdjRXBwdnhIYjJLV3hlZFlVR3RYZnBTN3lCNlF2RV9Hcy1kRGh0eGwxS2xxcHlSbEZqLWUxUkg4bXNaUXp4RWtJUTZSc3BKcmFUMkZ0Q3FiT1ZURDlwWGN2eDJJWVVFQzM0TWU0VDkzS2szbDg5amRNOElFSDByaDVhc19HTk13VEZIdVVPVTM4bVd6WUtCc0tPLUpieDJYQUJnRXd3VVZFc2YycnZpeWFiZVB6YUctUnVqOWFKcEhiRi1vSkY2TmliRkY4bUJROTNFQWVqWGszblF6ZzVSNjNHSlFTcGFEcUtoUGdIMFh2N1I1cjRMYXk2QWlsckJIbE56SmdaU0JYZEh3Y09sNDRwaTFqbld0eFRiSDN6MGdMek13WFotLW9wVHBNaF9NeGhv?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T11:16:44+00:00",
+   "published": "2026-12-21T21:52:38+00:00",
    "china": true,
+   "top": false
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "source": "TechCrunch",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "coverage": 1,
+   "published": "2026-12-21T21:35:40+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "When AI can outthink us, what still makes humans special?",
+   "source": "Ars Technica",
+   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "coverage": 1,
+   "published": "2026-12-21T21:08:03+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial intelligence emerges as a flashpoint in Kaiser nurses’ 2-day walkout over contract",
+   "source": "Local News Matters",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFo1M056OVhPeWdUNzlQQ1NjODlHSnAwZm9RTGltVHBWNGVmc0FQeUp1RkR6bmNYRVVrdVdjY1E4NGlUYUJ1cmh0cU1qeHRndFRkdl9HdG11bFExRjBoUk0tX1d6QVZHTHJ5cWYtbUNrNnhrZ0kzenpzRnlWdEhXdG5SbHdaQmtBbEVvYlJZaTFoVThZMWs2UTJTU0FiZEZnQV9tRjlZTkdmbUJvM21IRkhUWUUwS0RuSmVfWjdocjJ5d2p0M3ZyNE5mYTBCQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T21:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "source": "Ars Technica",
+   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "coverage": 1,
+   "published": "2026-12-21T20:29:59+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Reflection AI เปิดรับสมัครเพื่อเข้าถึงโมเดลพื้นฐาน Beam 2.0",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMkRvT2VzdlJYYXBsYTdBd2x6X1hTRHh2RXRzT2hnWWNXdjU1RmtjXzdFcVppNGJVUUpvOWc0dF9OVTJ6SUhCUWJ2SjUxaW03emJPNXNmWTJFdjdxc0ltMjM1bjF4T29SSXYyV3hVZTJtU3JydTBFaWNULXhMYndNVTVybkRoVnNxYVh0eWxMckNnUQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T20:22:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "source": "TechCrunch",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "coverage": 1,
+   "published": "2026-12-21T20:14:47+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "NY governor signs laws requiring companies to disclose AI training data, label content",
+   "source": "MLex",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRXNPcFVnYnNUYzA0ZWdqbHd2M0VPdHdoWTNfZGZycHJaUVE2U0t2eHoxQTA3VlhiQVRtRDFFU0libWprLWVtWmhkcEZzS0pUVml6Qk1CTjVtTUIwQjRNbUdCWGpGTWsxMjc4RS1WeG9WcVNKOTU5cy1VcDBLYnN6N0dITXpSOF91cGVnbTNQeTNTajFnWjdELVdRRU5hVC1sTXVUSEFaOXRHN0gzZy01RmY5U1BsaDdGYTVTdWJPd2RJYWxMSGlJVjJYTTBKRVgxVmZkX0RRajNlczlwVl9jWGZTTHRCSVHSAVpBVV95cUxNWUE4ejJfdWhxaGdEOVJRZUhLbktZLWpSb0NRZnNlU0NYbGtfWXJTRDhKWGxuR2FORkFqbHY3SUNBdXBwYjJxX20zMWVLLWROZmpfQWRNb3E4cFE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T20:07:11+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Sterling ระดมทุน 30 ล้านดอลลาร์เพื่อขยายแพลตฟอร์มลงทุนด้วย AI",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXBfR3hQQndSUHVPdzVWNEpOYjQyX0t3Z3o5b3BRREpnMF9HakNaRVVza0J5SFlzbGc5N1U5bjB0eGYxak9PSlBZVC15Y0s1Q3JOQzZGZUQzSC1sMzZkQTFZLUxtU1RkU3dFcVYwMklGMFFJNWFpdUJqTWJ5b3JXaHV4VklHbGc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T20:05:03+00:00",
+   "china": false,
    "top": false
   }
  ],
@@ -410,6 +410,18 @@
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbndYVlQ0aEdSeFp2MHg3bDlGOFVhNV9WUXBlVjFYd2RpbTNRMmhrR2t5cEw5cUJrT19MbDUtUnhkWWhETUl3cF96dVdEdmNYb0wxNUdKa3FBUkhiLWRuM1lqX2FzdlVaVWFyNXZ2elRlN3ZoMm1xbU10dl9ReHd4MHgtdEFnTHV1Si00eWtSdXlOMWVLWlJtM3ZKTWFudTJtVHpnQmdyeVI?oc=5"
  ],
  "past_briefs": {
+  "2026-12-21": [
+   "Instinct is the first AI agent given access to Amazon listings",
+   "What comes next after Americans voted against data centers?",
+   "Huawei's Atlas 950 AI machine takes aim at Nvidia",
+   "China threatens “measures” in response to US AI chip export laws",
+   "Pentagon embraces generative AI but results remain unclear, review says",
+   "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+   "Microsoft's Satya Nadella says cyberattacks are entering a dangerous new era with artificial intelligence",
+   "EFF blocks Google Search AI overviews with an open-source browser extension, Just the Links",
+   "JPMorgan uses AI to capture how top performers think and builds AI agents as assistants",
+   "a16z's Martin Casado is building his own Westworld"
+  ],
   "2026-12-20": [
    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
    "Chinese robot vacuum maker Dreame faces financial scrutiny amid reports of CES withdrawal",
@@ -561,18 +573,6 @@
    "Bay Area lawmakers announce bills to slow development of self-improving AI",
    "Instinct and DoorDash team up for agent-led deliveries",
    "Suno wants to redefine what counts as AI-generated music with new label"
-  ],
-  "2026-12-07": [
-   "OpenAI chief scientist: “We must establish a stopping point”",
-   "MI6 warns of AI security risks",
-   "TH-AI Passport registrations pass 2.28 million; NVIDIA partnership offers free API keys",
-   "AI market selloff a “healthy development”, BIS says",
-   "Taiwan and US investigate AI servers diverted to China via third countries",
-   "Thai FDA registers Thai-developed AI medical device RAMAAI CXR Solution",
-   "FBI urges automated defenses against AI-powered cyberattacks",
-   "Apple could build an App Store for AI agents",
-   "YouTube is demonetizing AI music",
-   "Vibe-coding startup Anything shuts down its AI app builder a year after $100M valuation"
   ]
  }
 }
