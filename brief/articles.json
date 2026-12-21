@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T06:41:34+07:00",
+ "generated": "2026-12-22T06:42:42+07:00",
  "articles": [
   {
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -302,6 +302,16 @@
    "top": false
   },
   {
+   "title": "Big Law Redefined: GT Mexico 15th Anniversary Miniseries | What Happens When AI Becomes Your Colleague? [Podcast]",
+   "source": "The National Law Review",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHBsLVBCcDRUdF8zUlJHMmVJV21URjZFR0F4R1drbElnUFY4dzNTWU9VRzBQc0lmV3pyR0cxM25hX1dkTElqcXRVVS1KbzNJRkFiejdrUS1XY1FtbU95cmpreFI3dXBTVWFudGEzYmxSU1dRemQzbDRCZU5wdUZSXzRIaWNGME52SThRbEk5bGY2RU1HSnBaT1F1WWUtMF9XaUFza1luY1cyQXNXZ1HSAbMBQVVfeXFMTmxTNHFlcW0zY3ZlTXRST1BoTS1pcF9TOFgtZlVkVjJzMDFJSS1XaFg1Z25mZ1FfTkd0SXFrd25OQkJWMGdTbm0zUnBBaFVzWlZscTUySzZlOWQ4ZnNJYXV0Z1FyLUV5aWE1VGZhUXFTYTRNUm1GMUVKaEhxdnltQzdKWHZHZUF6OUlOZ3NJTmhIMTdWS3lSTXVjTjZSUWZPc1FpX0hjZFh0ek1WOHdfUWZybHc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T22:10:47+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
    "source": "TechCrunch",
    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
@@ -390,24 +400,14 @@
    "published": "2026-12-21T20:07:11+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Sterling ระดมทุน 30 ล้านดอลลาร์เพื่อขยายแพลตฟอร์มลงทุนด้วย AI",
-   "source": "Unite.AI",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXBfR3hQQndSUHVPdzVWNEpOYjQyX0t3Z3o5b3BRREpnMF9HakNaRVVza0J5SFlzbGc5N1U5bjB0eGYxak9PSlBZVC15Y0s1Q3JOQzZGZUQzSC1sMzZkQTFZLUxtU1RkU3dFcVYwMklGMFFJNWFpdUJqTWJ5b3JXaHV4VklHbGc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T20:05:03+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-  "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-  "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTFHNk12RjQ5a0xJRDdvRE5xMnhFT2hSaVFvZk1Mbi1KRUZfeGV5R080dF94a203VEVxaVNXVEkwWXd2Q2xSaDltSjNfR0d6ODdNcngtTVdmUnBXQVlscmNIa3BxSVMxaFpwQkVFSEhMNXc1TkxXSlBGbHFPOXE3aEg2bGFhMVZPUWRkSkgtZkw0ZmJfVkZGSXdvUkZVWXR4NkVzOVlwQ2lsZE9rRW5TX19QT1E1UGdGR3J2UEpDYm81YWN4?oc=5",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbndYVlQ0aEdSeFp2MHg3bDlGOFVhNV9WUXBlVjFYd2RpbTNRMmhrR2t5cEw5cUJrT19MbDUtUnhkWWhETUl3cF96dVdEdmNYb0wxNUdKa3FBUkhiLWRuM1lqX2FzdlVaVWFyNXZ2elRlN3ZoMm1xbU10dl9ReHd4MHgtdEFnTHV1Si00eWtSdXlOMWVLWlJtM3ZKTWFudTJtVHpnQmdyeVI?oc=5"
+  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
  ],
  "past_briefs": {
   "2026-12-21": [
