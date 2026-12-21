@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:03:08+07:00",
+ "generated": "2026-12-21T21:04:02+07:00",
  "articles": [
   {
    "title": "Instinct is the first AI agent given access to Amazon listings",
@@ -202,6 +202,16 @@
    "top": false
   },
   {
+   "title": "Introducing OpenAI Voyager",
+   "source": "OpenAI",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "url": "https://openai.com/index/voyager",
+   "coverage": 1,
+   "published": "2026-12-21T14:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
    "source": "SCMP Tech",
    "summary": "For 65 consecutive years, the US National Defence Authorisation Act (NDAA) has proven to be a “must-pass” bill in Congress, and lawmakers were widely expected to wave through Washington’s latest round of restrictions on chip exports to China as part of the annual US$1.14…",
@@ -238,6 +248,16 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teFl0NmxJX2ZiZXFWeFcxb1JyZmRWN0h4V09DZmwxRW5VUXZ3UTc4MExYRFgtZW9zZWt0dnFIQ2g5QlBoT3NQbi05U0FYUDkzd2xF?oc=5",
    "coverage": 1,
    "published": "2026-12-21T13:23:52+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial Intelligence Is Reshaping the Global Economy and Forcing a Rethink of Its Limits",
+   "source": "International Business Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84MTBSWDdHWEw5YktsTjVzc0NrX3BZSHRtQUZnS2FadDdCckpHU0NxYm9GT1JJTGtsNVVCSlB1cGhZN3dBYm9tUi1waWhSV0FpR1N0dlJTSERGRUoxclV4N3dhWDNOVGZLalhpQV9iYVl0a3RUTjVaQldKd2o?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T13:07:50+00:00",
    "china": false,
    "top": false
   },
@@ -299,6 +319,16 @@
    "coverage": 1,
    "published": "2026-12-21T12:22:16+00:00",
    "china": true,
+   "top": false
+  },
+  {
+   "title": "Brazil Expands Copyright Protection Amid the Rise of Artificial Intelligence",
+   "source": "International Business Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03U2lqVHBSMmdDaDFHRGFZSFktc3c4RFpDRW5fajV1WUlsVmVrTWJrLXdVcVBvRzBqSDR2eVZsODI4UHlxOUpqd3o1UnAzeHZzOVpaUnZBT25aN0VJNXQzVWhTOG1ITFdVTVE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T12:05:05+00:00",
+   "china": false,
    "top": false
   },
   {
@@ -370,44 +400,14 @@
    "published": "2026-12-21T11:16:44+00:00",
    "china": true,
    "top": false
-  },
-  {
-   "title": "Artificial Intelligence at Bank of America – Two Use Cases",
-   "source": "Emerj Artificial Intelligence Research",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14TlhZa0d2ZnItRkRhM3dUS1lhSnQwN3dxdU9lODhRbmxTVGFLRDZSd2NZSHRPTUJFNHJ5eldkYmNidEI3TkRMYThLMFJaVWoxZk1uUzRHd3BDUU9PR0UxZlJZMlpNSmRmeHoxdFhn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T11:14:30+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI poses harder-to-predict risks for insurers in 2027",
-   "source": "Reuters",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnVCZURENUFNZV9sX1kzbGVCTlFaT05sWFlVX0pHS0VoaU9RSEV5R1Z6UExQNHVHRGRfMW5xVEQwNlFjZlAtYzBGM2txVnRyLXJIUG5rLWRCQU5SQ0VyV1hISGFheUpzMUtyMmNyRkJBdC04ckV3Nkk1Qm1jbHBfNlFjbFNlNTRhaGE5aDV6RWNJS2FyZE9MNWlEcnM4b2FM?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T11:10:07+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "เปิดโผ 2 หุ้นรับคลื่นลงทุน Data CenterและAI ดันกำไรโตข้ามปี",
-   "source": "มิติหุ้น",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVDM2WHVtYnB2MjFrbmF5Rk9XTVI5Z0tKWjhtWHJReGwzVk1YRzFjLUNjZXlyVUVMc0NoZlN1MHNkTl9DV01LbHJ0bHhMYkw4ejE1MHdn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T11:05:44+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-  "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRjI3cEhzUFpXYmg0U19nUEdvR0RDb2hqMDAweHdoMHQwOV9iLTZqR2tqbXU2UzJMTDlfcTRjMWltZ2ZmeEFmRExsNEtvWUxGVFMwTW4xdFBkNGxYR2g3Vl8ydUgwMWEtaGZpemRBdEhhSWdSRmd2OFFVcWZsMHNHXzVscm5Zc2hHZ1I5dFNiMGtGV1J3aE9DN1FZQnd6OHowUndpYnl1ZlN4RmRqZGNsbTJwVEJpRGIyRG1faFhCTTlxZWF6RDhaMUtYVHpzVHlWdmdwMmtVSjV1a2pwZ3YxTnMzNXRtaVQ4aF9FYXV2YUpPRUdENUc2VGxCdEx5VURmNXFDZ2x1S0HSAY4CQVVfeXFMTVZtUDQxTUhJYkdrb1M0YWJUZ0pISmdrWnZSWElGYW9YVkVtT2h6UXBsMmlZSkRpZmRfbUlKYUlFTlVBN29ZUEdBeG5CSHljdkgyWnlyQVdrRGtxQm1OU2ZUT2d1RV9kVmNwS3NFeVNicGo3QXJBREU1Unp3dFgwZ1N3TUw4S1JfRk1VcWxtUkRTQXYwekdpNFQ2YWJOTE1vakt4bFI5RXo4dzAxWGQxUFJDVllQbi1ZWk9ZT1VfZ2JIOXotYmdqaGJhU3hPc01MS0pTQnhWSmZZenkteWFsZndrZXFtenJKYWRVaTVBX1pSdVdxcnVKSlkwVEFyMlc2ZTlhNjRPVVBQQ25ldjFB?oc=5",
-  "https://news.google.com/rss/articles/CBMizwJBVV95cUxNbThObWZIZXVtN2RnN0tWRnRBT19fbTRMZGo5Z2VaSG9SR0JVNVpHb19vWmVoeF9oUkg1LW5IV3VONVZic0wxRU52UWwtQlFzMmZpMm1PVEg5bmlzdFp1U0RmeUlCdkRFWkdBajNWNHo3cEdGOVR1czU3VHhjd1NCUldsSEZHdi0xZXM3YmFtdXJBazVBaS02SEdSN1RpdEh6QUZNSmR1MUNIMXZteWdMNDFicnJ0YXNuNUdDX3ZMYkJrSUJ2OW04QW9NcVlpd3lQSTNGbzRfV1RHZnFpcDZtaXYxTW5qWklJSk5pTDRnZlpOSzJtekdZU1U3dTFGQnB0Z2Q3aTAydTJ4UXRWemNfczlLcmdrMWp4ZkdNZmF4akdKRmRRaURFMDBHMnBYb2lMTTZrVS1wU2ZvVDRHRVc4M1FqSmlkWk9ESE9lVnVKdw?oc=5",
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zTm1CU2JtYm8xRldNdXFMbTZZSmxtLWVMUUJUc21YUXFZeHNaYjlibEZCS2lYRERFSDZrZ19LS1ZRR2tCM3BnTHdDTlBTNjYxVjRkaWlR?oc=5",
-  "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+  "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTFHNk12RjQ5a0xJRDdvRE5xMnhFT2hSaVFvZk1Mbi1KRUZfeGV5R080dF94a203VEVxaVNXVEkwWXd2Q2xSaDltSjNfR0d6ODdNcngtTVdmUnBXQVlscmNIa3BxSVMxaFpwQkVFSEhMNXc1TkxXSlBGbHFPOXE3aEg2bGFhMVZPUWRkSkgtZkw0ZmJfVkZGSXdvUkZVWXR4NkVzOVlwQ2lsZE9rRW5TX19QT1E1UGdGR3J2UEpDYm81YWN4?oc=5",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbndYVlQ0aEdSeFp2MHg3bDlGOFVhNV9WUXBlVjFYd2RpbTNRMmhrR2t5cEw5cUJrT19MbDUtUnhkWWhETUl3cF96dVdEdmNYb0wxNUdKa3FBUkhiLWRuM1lqX2FzdlVaVWFyNXZ2elRlN3ZoMm1xbU10dl9ReHd4MHgtdEFnTHV1Si00eWtSdXlOMWVLWlJtM3ZKTWFudTJtVHpnQmdyeVI?oc=5"
  ],
  "past_briefs": {
   "2026-12-20": [
