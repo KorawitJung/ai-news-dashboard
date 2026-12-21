@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-21T21:03:30+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "Instinct เป็น AI agent เจ้าแรกที่เข้าถึงรายการสินค้าบน Amazon",
-      "summary_th": "Instinct ร่วมมือกับ Amazon ให้ AI agent ใส่รายการสินค้าของ Amazon ในคำแนะนำสินค้าได้ นับเป็นผู้ช่วย AI ส่วนตัวของบริษัทอื่นรายแรกที่ทำได้",
-      "title_en": "Instinct is the first AI agent given access to Amazon listings",
-      "summary_en": "Instinct has partnered with Amazon so its AI agent can include Amazon listings in product recommendations, making it the first third-party personal AI assistant to do so.",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "หลังชาวอเมริกันโหวตต้านศูนย์ข้อมูล อะไรจะเกิดขึ้นต่อ",
-      "summary_th": "Ars Technica ชี้ว่าเมื่อชาวอเมริกันสกัดโครงการศูนย์ข้อมูลได้ คำถามใหญ่ด้าน AI จะตามมาในปี 2027",
-      "title_en": "What comes next after Americans voted against data centers?",
-      "summary_en": "Ars Technica says big AI questions loom for 2027 after Americans beat back data centers.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source": "Ars Technica"
-    },
-    {
-      "title_th": "Huawei เปิดตัวเครื่อง AI Atlas 950 หวังไล่ตาม Nvidia",
-      "summary_th": "Wired รายงานว่า Atlas 950 คือความพยายามล่าสุดของจีนที่จะไล่ทันในการแข่งขันด้าน AI และ Huawei พัฒนาโมเดล AI เฉพาะเพื่อให้บริษัทต่าง ๆ ใช้งานเครื่องนี้",
-      "title_en": "Huawei's Atlas 950 AI machine takes aim at Nvidia",
-      "summary_en": "Wired reports the Atlas 950 is China's best attempt to catch up in the AI arms race, and Huawei built a custom AI model to help companies use it.",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "source": "Wired"
-    },
-    {
-      "title_th": "จีนขู่ใช้ “มาตรการ” ตอบโต้กฎหมายสหรัฐฯ คุมส่งออกชิป AI",
-      "summary_th": "หลังวุฒิสภาสหรัฐฯ ผ่านกฎหมายจำกัดการส่งออกชิป AI จีนระบุว่าอาจใช้มาตรการตอบโต้",
-      "title_en": "China threatens “measures” in response to US AI chip export laws",
-      "summary_en": "After the US Senate passed laws restricting AI chip exports, China says it may take measures in response.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTFHNk12RjQ5a0xJRDdvRE5xMnhFT2hSaVFvZk1Mbi1KRUZfeGV5R080dF94a203VEVxaVNXVEkwWXd2Q2xSaDltSjNfR0d6ODdNcngtTVdmUnBXQVlscmNIa3BxSVMxaFpwQkVFSEhMNXc1TkxXSlBGbHFPOXE3aEg2bGFhMVZPUWRkSkgtZkw0ZmJfVkZGSXdvUkZVWXR4NkVzOVlwQ2lsZE9rRW5TX19QT1E1UGdGR3J2UEpDYm81YWN4?oc=5",
-      "source": "www.dukagjini.com"
-    },
-    {
-      "title_th": "รีวิวของกระทรวงกลาโหมสหรัฐฯ ชี้ใช้ generative AI แต่ผลยังไม่ชัด",
-      "summary_th": "Military Times รายงานว่าเพนตากอนหันมาใช้ generative AI มากขึ้น แต่การทบทวนระบุว่าผลลัพธ์ยังไม่ชัดเจน",
-      "title_en": "Pentagon embraces generative AI but results remain unclear, review says",
-      "summary_en": "Military Times reports the Pentagon is embracing generative AI, but a review says the results remain unclear.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbndYVlQ0aEdSeFp2MHg3bDlGOFVhNV9WUXBlVjFYd2RpbTNRMmhrR2t5cEw5cUJrT19MbDUtUnhkWWhETUl3cF96dVdEdmNYb0wxNUdKa3FBUkhiLWRuM1lqX2FzdlVaVWFyNXZ2elRlN3ZoMm1xbU10dl9ReHd4MHgtdEFnTHV1Si00eWtSdXlOMWVLWlJtM3ZKTWFudTJtVHpnQmdyeVI?oc=5",
-      "source": "Military Times"
-    }
-  ]
+ "generated": "2026-12-22T06:42:10+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "สภาคองเกรสส่งร่างกฎหมายคุมส่งออกชิป 3 ฉบับถึงทรัมป์ หลังปมฉาว Nvidia",
+   "summary_th": "สภาผู้แทนราษฎรสหรัฐฯ โหวต 331-0 ส่งชุดร่างกฎหมายควบคุมการส่งออกชิป รวมถึง AI OVERWATCH Act ให้ประธานาธิบดีทรัมป์ลงนาม หลังเรื่องอื้อฉาวด้านความปลอดภัยของ Nvidia",
+   "title_en": "Congress sends three chip export control bills to Trump after Nvidia scandal",
+   "summary_en": "The House voted 331-0 to send a package of chip export control bills, including the AI OVERWATCH Act, to President Trump after a security scandal at Nvidia.",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดการใช้วิจัย AI ที่ถูกวิจารณ์",
+   "summary_th": "Anthropic เปิดตัวโมเดลใหม่สองรุ่นสำหรับงานเขียนโค้ดและงานมืออาชีพ แต่ข่าวใหญ่คือการปิดกั้นการใช้งานเพื่อวิจัย AI ซึ่งกำลังเป็นที่ถกเถียง",
+   "title_en": "Anthropic debuts Claude Opus 5.6 and Sonnet 5.6 with controversial AI research restrictions",
+   "summary_en": "Anthropic introduced two new models for coding and professional work. The bigger news is its block on using them for AI research, which is drawing debate.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "นักพัฒนา AI จีนปรับโมเดลให้เข้ากับชิปในประเทศ ขณะสหรัฐฯ คุมส่งออกเข้มขึ้น",
+   "summary_th": "นักพัฒนา AI ของจีนปรับโมเดลและซอฟต์แวร์ให้ดึงประสิทธิภาพจากชิปจีนมากขึ้น ท่ามกลางมาตรการคุมส่งออกชิปขั้นสูงของสหรัฐฯ",
+   "title_en": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+   "summary_en": "Chinese AI developers are adapting models and software to get more performance from home-grown chips as the US tightens export curbs.",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+   "source": "SCMP Tech"
+  },
+  {
+   "title_th": "OpenAI ผ่อนข้อจำกัดโมเดลสำหรับผู้เชี่ยวชาญด้านความมั่นคงไซเบอร์",
+   "summary_th": "หลังลูกค้าองค์กรร้องเรียน OpenAI ออกโมเดลด้านความมั่นคงไซเบอร์ใหม่ เพื่อให้ฝ่ายป้องกันอุดช่องโหว่ระบบได้เร็วขึ้น",
+   "title_en": "OpenAI loosens restrictions on its models for cybersecurity pros",
+   "summary_en": "Facing enterprise complaints, OpenAI released a new cybersecurity model to help defenders patch systems faster.",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "นักพัฒนาใช้ vibe coding ทำเครื่องมือหนีค่า \"Year in Sport\" 80 ดอลลาร์ของ Strava",
+   "summary_th": "นักพัฒนาใช้ข้อมูลที่ส่งออกได้ฟรีมาสร้างการ์ดสรุปปีสำหรับแชร์ แทนการจ่ายค่าบริการของ Strava",
+   "title_en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "summary_en": "Developers are turning free data export into shareable cards.",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "source": "Ars Technica"
+  }
+ ]
 }
