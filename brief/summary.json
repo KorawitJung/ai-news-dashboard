@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-22T06:42:10+07:00",
- "model": "claude-sonnet-5-5 (routine)",
- "items": [
-  {
-   "title_th": "สภาคองเกรสส่งร่างกฎหมายคุมส่งออกชิป 3 ฉบับถึงทรัมป์ หลังปมฉาว Nvidia",
-   "summary_th": "สภาผู้แทนราษฎรสหรัฐฯ โหวต 331-0 ส่งชุดร่างกฎหมายควบคุมการส่งออกชิป รวมถึง AI OVERWATCH Act ให้ประธานาธิบดีทรัมป์ลงนาม หลังเรื่องอื้อฉาวด้านความปลอดภัยของ Nvidia",
-   "title_en": "Congress sends three chip export control bills to Trump after Nvidia scandal",
-   "summary_en": "The House voted 331-0 to send a package of chip export control bills, including the AI OVERWATCH Act, to President Trump after a security scandal at Nvidia.",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "source": "The Verge"
-  },
-  {
-   "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมข้อจำกัดการใช้วิจัย AI ที่ถูกวิจารณ์",
-   "summary_th": "Anthropic เปิดตัวโมเดลใหม่สองรุ่นสำหรับงานเขียนโค้ดและงานมืออาชีพ แต่ข่าวใหญ่คือการปิดกั้นการใช้งานเพื่อวิจัย AI ซึ่งกำลังเป็นที่ถกเถียง",
-   "title_en": "Anthropic debuts Claude Opus 5.6 and Sonnet 5.6 with controversial AI research restrictions",
-   "summary_en": "Anthropic introduced two new models for coding and professional work. The bigger news is its block on using them for AI research, which is drawing debate.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "source": "The Verge"
-  },
-  {
-   "title_th": "นักพัฒนา AI จีนปรับโมเดลให้เข้ากับชิปในประเทศ ขณะสหรัฐฯ คุมส่งออกเข้มขึ้น",
-   "summary_th": "นักพัฒนา AI ของจีนปรับโมเดลและซอฟต์แวร์ให้ดึงประสิทธิภาพจากชิปจีนมากขึ้น ท่ามกลางมาตรการคุมส่งออกชิปขั้นสูงของสหรัฐฯ",
-   "title_en": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
-   "summary_en": "Chinese AI developers are adapting models and software to get more performance from home-grown chips as the US tightens export curbs.",
-   "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
-   "source": "SCMP Tech"
-  },
-  {
-   "title_th": "OpenAI ผ่อนข้อจำกัดโมเดลสำหรับผู้เชี่ยวชาญด้านความมั่นคงไซเบอร์",
-   "summary_th": "หลังลูกค้าองค์กรร้องเรียน OpenAI ออกโมเดลด้านความมั่นคงไซเบอร์ใหม่ เพื่อให้ฝ่ายป้องกันอุดช่องโหว่ระบบได้เร็วขึ้น",
-   "title_en": "OpenAI loosens restrictions on its models for cybersecurity pros",
-   "summary_en": "Facing enterprise complaints, OpenAI released a new cybersecurity model to help defenders patch systems faster.",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "source": "TechCrunch"
-  },
-  {
-   "title_th": "นักพัฒนาใช้ vibe coding ทำเครื่องมือหนีค่า \"Year in Sport\" 80 ดอลลาร์ของ Strava",
-   "summary_th": "นักพัฒนาใช้ข้อมูลที่ส่งออกได้ฟรีมาสร้างการ์ดสรุปปีสำหรับแชร์ แทนการจ่ายค่าบริการของ Strava",
-   "title_en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-   "summary_en": "Developers are turning free data export into shareable cards.",
-   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-   "source": "Ars Technica"
-  }
- ]
+  "generated": "2026-12-22T21:03:36+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "items": [
+    {
+      "title_th": "Google ยอมรับ AI Search ทำให้คนเข้าเว็บไซต์ลดลง “มาก”",
+      "summary_th": "Google ยอมรับว่าฟีเจอร์ AI search ลดทราฟฟิกที่ไปยังผู้เผยแพร่และเว็บไซต์ที่เป็นแหล่งข้อมูล ซึ่งกระทบเจ้าของเว็บที่พึ่งผู้เข้าชมจากการค้นหา",
+      "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary_en": "Google has acknowledged that its AI search features are reducing traffic to the publishers and websites that supply the information.",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge"
+    },
+    {
+      "title_th": "Meta ให้ Muse agent คุยและทำงานร่วมกันได้ผ่าน Muse Network",
+      "summary_th": "Meta เปิดตัว Muse Network ที่ให้ Muse agent สื่อสารและร่วมมือกันเพื่อเป้าหมายที่ใช้ร่วมกัน",
+      "title_en": "Meta Muses can now talk to each other",
+      "summary_en": "Meta has let its Muse agents communicate and collaborate on shared goals through the newly announced Muse Network.",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge"
+    },
+    {
+      "title_th": "OpenAI หาพันธมิตรทดสอบ GPT-Ada โมเดลทรงพลังที่ยังไม่เปิดตัว",
+      "summary_th": "OpenAI กำลังเปิดรับผู้ร่วมงานมาทดสอบโมเดล GPT-Ada ที่ยังไม่ปล่อยสู่สาธารณะ",
+      "title_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary_en": "OpenAI is soliciting collaborators to test GPT-Ada, a powerful model that has not been released.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch"
+    },
+    {
+      "title_th": "วารสารพรรคชี้ จีนต้องมีกรอบกฎหมายสำหรับหุ่นยนต์และ embodied AI",
+      "summary_th": "วารสารของพรรคระบุว่าหุ่นยนต์และ embodied AI มีความเสี่ยงเฉพาะตัว จึงต้องมีมาตรฐานความปลอดภัยและกฎความรับผิดที่เข้มงวดขึ้น",
+      "title_en": "China needs legal framework for robots, embodied AI, party journal says",
+      "summary_en": "A party journal says robotics and embodied AI pose unique risks that require stricter safety standards and liability rules.",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says",
+      "source": "SCMP Tech"
+    },
+    {
+      "title_th": "Wired: ผู้ชมไม่ต้องการ AI ฮอลลีวูดควรฟัง",
+      "summary_th": "Wired ชี้ว่าหนังทำเงินสูงสุดบางเรื่องของปี 2026 เช่น The Odyssey, Backrooms และ Dune: Part Three ดูไม่เหมือนคอนเทนต์ AI คุณภาพต่ำที่ท่วมโซเชียล",
+      "title_en": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "summary_en": "Wired notes that some of 2026’s biggest box-office films, such as The Odyssey, Backrooms and Dune: Part Three, looked nothing like the AI slop filling social feeds.",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "source": "Wired"
+    }
+  ]
 }
