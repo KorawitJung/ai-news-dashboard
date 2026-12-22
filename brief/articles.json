@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T06:41:37+07:00",
+ "generated": "2026-12-23T06:42:48+07:00",
  "articles": [
   {
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -142,6 +142,16 @@
    "top": false
   },
   {
+   "title": "AI is worse for the climate than previously known",
+   "source": "Hacker News",
+   "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 198 # Comments: 115",
+   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "coverage": 2,
+   "published": "2026-12-22T21:02:33+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Grammarly and Authors Settle Lawsuit Over A.I. Tool",
    "source": "The New York Times",
    "summary": "",
@@ -178,6 +188,16 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa25seTlITTN1b091eS13ejd6anphLWlMNzJuOEtndHg0THhLdGRJN2lWVDljUjAtV19Qd08zazBnZ2lYd0twOXdHeXhYWGVjQUZvaUFmY0Z0R0YyLVpZekZFTEtUUFFuam1hUkdqZ2pPSm9FcmIwRVRkWlF6X3FldDJGejJvTktXNndqc1Z5OG5WR21ldlZFOTlxdXQ3ZWNQUDFnVTFhYmx1YmZfMzJicE9LTQ?oc=5",
    "coverage": 2,
    "published": "2026-12-22T14:20:38+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI is worse for the climate than previously known, studies find",
+   "source": "Monthly Review",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUMyQmRtbnR5T3RkNHkzQ2hiZmRqenlsZXBKSTktXzh5dXV1V2pBUHVHMnJQUjY4MXNra0N2VDlKN0lmX045MUdmV1RPbXBYZzFULVJDNDluM3JPdmlvY2JJX2FSeENOWUNLSmNmN2prRm9wd1lQa0xGWU5hQWRReWNpWjI4TkEwZDhBVk9wREM2bmR4c2hnQkxHOA?oc=5",
+   "coverage": 2,
+   "published": "2026-12-22T12:01:23+00:00",
    "china": false,
    "top": false
   },
@@ -352,6 +372,16 @@
    "top": false
   },
   {
+   "title": "I do not consent to be governed by AI corporations",
+   "source": "Hacker News",
+   "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 263 # Comments: 71",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "coverage": 1,
+   "published": "2026-12-22T19:28:08+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "source": "OpenAI",
    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
@@ -370,44 +400,14 @@
    "published": "2026-12-22T18:48:17+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Insilico Medicine เชื่อมโยงการออกแบบเปปไทด์ด้วย AI เข้ากับการทดสอบในห้องปฏิบัติการแบบอัตโนมัติ",
-   "source": "Unite.AI",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXVuMkczak5YbEJHbkNsZWZyZ1M4cnZvclJhRzN1Q0dDRXU4NXJ2TGtkd0tBVU1hRHVIYmhIZ3FHQ2pibE9pRlBxV0N3MGtQeHFISmF5c2k0czVUaG1Lc1MwS2Z0OERyTHRscG1CaTdkbmhjbUxQaHYxSGdqRmJrUFJKZFF0djBsVGxVeC16QkhFZkpFQmVnYQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-22T18:43:07+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "artificial intelligence glasses AI glasses",
-   "source": "Florida Politics",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
-   "coverage": 1,
-   "published": "2026-12-22T18:39:45+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "From the battlefield to Capitol Hill, blind Army veteran makes the case for AI-powered independence",
-   "source": "Florida Politics",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYWE0VF9ZMnBySWpNWFRFZHlfemVrdjRsb1cyeUNhWFZUdVAtdlptR3d4R09XSTNad2hpZDFzSkI0eEpzby1fYl9BMTd1SFpqdzFUZWdPTGJMRHlKTFNZTS05N1Jtdi11bV9wTV83TlB3T1hxNGJpZ0ptRGdOX1NaLVI0MXF4T2w4aHFzWXd6YjVHcFpOb1BYamsycUU1aGQ1b1FVUVFoUTc1elJnZjZQQnUzYXlIV3pKODNmcmtEY3NTX0dGX0JGLWdHV1NJRnU2ajhmaWZoZWZZbkk?oc=5",
-   "coverage": 1,
-   "published": "2026-12-22T18:38:52+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-  "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-  "https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says",
-  "https://www.wired.com/story/expired-tired-wired-hollywood-ai/"
+  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+  "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
+  "https://openai.com/index/chatgpt-financial-services-updates"
  ],
  "past_briefs": {
   "2026-12-22": [
