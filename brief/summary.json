@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-22T21:03:36+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "Google ยอมรับ AI Search ทำให้คนเข้าเว็บไซต์ลดลง “มาก”",
-      "summary_th": "Google ยอมรับว่าฟีเจอร์ AI search ลดทราฟฟิกที่ไปยังผู้เผยแพร่และเว็บไซต์ที่เป็นแหล่งข้อมูล ซึ่งกระทบเจ้าของเว็บที่พึ่งผู้เข้าชมจากการค้นหา",
-      "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary_en": "Google has acknowledged that its AI search features are reducing traffic to the publishers and websites that supply the information.",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "Meta ให้ Muse agent คุยและทำงานร่วมกันได้ผ่าน Muse Network",
-      "summary_th": "Meta เปิดตัว Muse Network ที่ให้ Muse agent สื่อสารและร่วมมือกันเพื่อเป้าหมายที่ใช้ร่วมกัน",
-      "title_en": "Meta Muses can now talk to each other",
-      "summary_en": "Meta has let its Muse agents communicate and collaborate on shared goals through the newly announced Muse Network.",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "OpenAI หาพันธมิตรทดสอบ GPT-Ada โมเดลทรงพลังที่ยังไม่เปิดตัว",
-      "summary_th": "OpenAI กำลังเปิดรับผู้ร่วมงานมาทดสอบโมเดล GPT-Ada ที่ยังไม่ปล่อยสู่สาธารณะ",
-      "title_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary_en": "OpenAI is soliciting collaborators to test GPT-Ada, a powerful model that has not been released.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "วารสารพรรคชี้ จีนต้องมีกรอบกฎหมายสำหรับหุ่นยนต์และ embodied AI",
-      "summary_th": "วารสารของพรรคระบุว่าหุ่นยนต์และ embodied AI มีความเสี่ยงเฉพาะตัว จึงต้องมีมาตรฐานความปลอดภัยและกฎความรับผิดที่เข้มงวดขึ้น",
-      "title_en": "China needs legal framework for robots, embodied AI, party journal says",
-      "summary_en": "A party journal says robotics and embodied AI pose unique risks that require stricter safety standards and liability rules.",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says",
-      "source": "SCMP Tech"
-    },
-    {
-      "title_th": "Wired: ผู้ชมไม่ต้องการ AI ฮอลลีวูดควรฟัง",
-      "summary_th": "Wired ชี้ว่าหนังทำเงินสูงสุดบางเรื่องของปี 2026 เช่น The Odyssey, Backrooms และ Dune: Part Three ดูไม่เหมือนคอนเทนต์ AI คุณภาพต่ำที่ท่วมโซเชียล",
-      "title_en": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "summary_en": "Wired notes that some of 2026’s biggest box-office films, such as The Odyssey, Backrooms and Dune: Part Three, looked nothing like the AI slop filling social feeds.",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "source": "Wired"
-    }
-  ]
+ "generated": "2026-12-23T06:42:13+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "Grammarly ยอมความคดีนักเขียนฟ้องฟีเจอร์ AI “Expert Review” จ่าย 3–3.5 ล้านดอลลาร์",
+   "summary_th": "Superhuman บริษัทแม่ของ Grammarly ตกลงจ่าย 3–3.5 ล้านดอลลาร์เพื่อยุติคดีที่ฟ้องว่าฟีเจอร์ Expert Review ใช้ชื่อพนักงานของ The Verge และผู้เชี่ยวชาญคนอื่นโดยไม่ได้รับอนุญาต",
+   "title_en": "Grammarly settles authors' lawsuit over its AI 'Expert Review' feature for $3–3.5 million",
+   "summary_en": "Grammarly's parent Superhuman agreed to pay $3 million to $3.5 million to settle a suit over its Expert Review feature, which used the names of Verge staff and other experts.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "รายงานแพตช์โอเพนซอร์สของ Anthropic: Claude เขียนแพตช์ช่องโหว่ได้ดีขึ้น แต่ผู้ป้องกันยังรับมือไม่ไหว",
+   "summary_th": "Claude เขียนแพตช์แก้ช่องโหว่ซอฟต์แวร์ได้ดีขึ้น ไม่ได้แค่หาบั๊ก แต่ตัวเลขล่าสุดชี้ว่าทีมป้องกันยังถูกช่องโหว่ท่วมอยู่",
+   "title_en": "Anthropic's open-source patch report brings good and bad news",
+   "summary_en": "Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs, but the latest numbers show defenders are still overwhelmed by flaws.",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "source": "Wired"
+  },
+  {
+   "title_th": "นักคณิตศาสตร์ท้าให้ OpenAI และ Anthropic แสดงหลักฐานว่าแก้โจทย์คณิตศาสตร์ระดับโลกได้จริง",
+   "summary_th": "OpenAI และ Anthropic อ้างว่าแก้ปัญหาคณิตศาสตร์ใหญ่ได้ แต่ถูกวิจารณ์ว่าไม่ยอม‘แสดงวิธีทำ’ ซึ่งเป็นกฎพื้นฐานของวงการ",
+   "title_en": "Mathematicians challenge OpenAI to show its receipts",
+   "summary_en": "OpenAI and Anthropic claim to have solved some of the biggest problems in mathematics, but they seem reluctant to follow the field's cardinal rule: show your work.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "เมืองอู๋ซีเปิดคลัสเตอร์คอมพิวต์ AI แห่งแรกบนชิป Huawei Ascend 950DT",
+   "summary_th": "คลัสเตอร์คอมพิวต์อัจฉริยะที่สร้างบนชิป Huawei Ascend 950DT เริ่มใช้งานเมื่อ 21 ธ.ค. ที่เขต Liangxi Science and Technology City เพื่อให้บริการบริษัท AI ในพื้นที่",
+   "title_en": "Wuxi's first Huawei Ascend 950DT computing cluster goes live",
+   "summary_en": "An intelligent computing cluster built on Huawei Ascend 950DT chips went live on December 21 in Liangxi Science and Technology City, serving local AI firms.",
+   "url": "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
+   "source": "Pandaily"
+  },
+  {
+   "title_th": "OpenAI อัปเดต ChatGPT for Financial Services ด้วย GPT-6.3 Astra",
+   "summary_th": "เวอร์ชันใหม่เน้นการให้เหตุผลทางการเงินที่แข็งแรงขึ้น การค้นหาข้อมูลการเงินที่ดีขึ้น เครื่องมือคัดกรองบริษัท และข้อมูลการเงินที่เพิ่มขึ้น",
+   "title_en": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra",
+   "summary_en": "The new version offers stronger financial reasoning, improved financial search, company screening tools and expanded financial data.",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI"
+  }
+ ]
 }
