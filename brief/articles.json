@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T06:42:42+07:00",
+ "generated": "2026-12-22T07:05:47+07:00",
  "articles": [
   {
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -178,6 +178,16 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE9WckJHMnNsRVFFSUthU0puRHQ2NDRzcWg1YUw5ejRFQjIxbHN4TldnV1FGaFNTNWEtNmpta0oxazRPTEFIcW5tNFJtWXd0dVBUckxyRkVSQXRxWGxHYTZmaldKa0lEanpjNklHTTdpUlNyU0JNVC0tbXI0QXVjWnFZME9uYUNoa2VvcXk1YkROVEpBSEN6U3JBOGNvRTlkUElQMGl6bzZ2cVUtMnlfQUxzbE9DcHl1VHc?oc=5",
    "coverage": 2,
    "published": "2026-12-21T02:11:20+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Adobe update allows users to disable generative AI",
+   "source": "Capture Magazine",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVJZWHQ2R0lPRjY2dHYxRVlteWZfaTk0ZWJrcWEtVnM0MVBPZDdjSWFYVEhKa2JxQTA3UldacWN5SUxpeHZJUkpweHA1UWwwcUxQQUktb1FMUkxnSm1jTUdTbld0X3hnN2lua1VYcVZGR3BBQWx0anF0bUhLVG5vZk0zenJfXzQ3bnRvS3hR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-21T23:50:45+00:00",
    "china": false,
    "top": false
   },
@@ -388,16 +398,6 @@
    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
    "coverage": 1,
    "published": "2026-12-21T20:14:47+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "NY governor signs laws requiring companies to disclose AI training data, label content",
-   "source": "MLex",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRXNPcFVnYnNUYzA0ZWdqbHd2M0VPdHdoWTNfZGZycHJaUVE2U0t2eHoxQTA3VlhiQVRtRDFFU0libWprLWVtWmhkcEZzS0pUVml6Qk1CTjVtTUIwQjRNbUdCWGpGTWsxMjc4RS1WeG9WcVNKOTU5cy1VcDBLYnN6N0dITXpSOF91cGVnbTNQeTNTajFnWjdELVdRRU5hVC1sTXVUSEFaOXRHN0gzZy01RmY5U1BsaDdGYTVTdWJPd2RJYWxMSGlJVjJYTTBKRVgxVmZkX0RRajNlczlwVl9jWGZTTHRCSVHSAVpBVV95cUxNWUE4ejJfdWhxaGdEOVJRZUhLbktZLWpSb0NRZnNlU0NYbGtfWXJTRDhKWGxuR2FORkFqbHY3SUNBdXBwYjJxX20zMWVLLWROZmpfQWRNb3E4cFE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-21T20:07:11+00:00",
    "china": false,
    "top": false
   }
