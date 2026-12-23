@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:03:22+07:00",
+ "generated": "2026-12-23T21:04:52+07:00",
  "articles": [
   {
    "title": "Meta is glasslighting me on smart glasses privacy",
@@ -252,6 +252,16 @@
    "top": false
   },
   {
+   "title": "Energy, EESC: EU should adopt a robust framework on artificial intelligence",
+   "source": "Eunews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUkZvZExwNnhWX1hpc2JqTTd1NTVJcHZqUTN3c3dfRzhXMHFrem1OSnEteXRyOXRzRWZfOGoyUHRmRWRKajNEalZuM0NEUHhraFFidTViVVZSTG13N29CYzhzYUROS3Zjcjl1LWFOYzE4TTN6Ny1FTDFHeDJ2MmV1Y1ctd2ZEaEJWa3pMbVJ3UXAtTDd6dmNuek1DTm1YdnJzc2ZtNk5PMWtHblVma0c0TF81Tl9TdkNxMjVTa3NJMXc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T11:54:59+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "เปิด 4 เทรนด์ 'Industrial AI' ปี 2570 พลิกเกมการผลิต-แรงงาน",
    "source": "bangkokbiznews",
    "summary": "",
@@ -390,24 +400,14 @@
    "published": "2026-12-23T10:39:56+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
-   "source": "Nature",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40Wk5mejNuWklJWVFVMmE4cWJzQmNTMkVTZGR3UlhXRFFYSGR4VnAxWkxoUVllR2dpZ1FhQ19JdlhGQWd5WDE5MktVblU3c2hWWWc1YTlZTHItTXNjVTY0?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T10:37:43+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
+  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
   "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-  "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-  "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-  "https://pandaily.com/wuxi-first-huawei-ascend-950dt-computing-cluster-liangxi-science-technology-city",
-  "https://openai.com/index/chatgpt-financial-services-updates"
+  "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
+  "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
  ],
  "past_briefs": {
   "2026-12-22": [
