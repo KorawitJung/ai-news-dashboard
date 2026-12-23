@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-23T21:03:59+07:00",
+ "generated": "2026-12-24T06:42:10+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "Meta แจ้งผู้สื่อข่าว The Verge ว่าแว่นสมาร์ตกลาสมีฟีเจอร์ความเป็นส่วนตัวมาหลายปี",
-   "summary_th": "The Verge รายงานว่า Meta ส่งอีเมลมาแจ้งว่าแว่นสมาร์ตกลาสของบริษัทมีฟีเจอร์ด้านความเป็นส่วนตัวมาหลายปีแล้ว ซึ่งควรช่วยลดความกังวลของผู้บริโภคและนักเคลื่อนไหวด้านความเป็นส่วนตัว แต่ผู้เขียนตั้งข้อสงสัยต่อคำอ้างนี้",
-   "title_en": "Meta tells The Verge its smart glasses have had a privacy feature for years",
-   "summary_en": "The Verge reports Meta emailed to say its smart glasses have long had a privacy feature that should ease concerns of privacy advocates and consumers, but the writer questions the claim.",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "source": "The Verge"
+   "title_th": "ชิปขาดแคลนจะหนักขึ้นในปี 2027 ขณะทรัมป์เตือนสงครามการค้าครั้งใหญ่",
+   "summary_th": "คาดว่าภาวะชิปตึงตัวจะรุนแรงขึ้นในปี 2027 โดยความกังวลว่าจีนอาจคุมเข้มแร่หายากอาจทำให้การผลิตชิปทั่วโลกช้าลง",
+   "title_en": "Chip crunch expected to worsen in 2027 as Trump warns of 'large-scale trade war'",
+   "summary_en": "The chip crunch is expected to worsen in 2027. Fears of a Chinese crackdown on rare earths could slow chip production globally.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "source": "Ars Technica"
   },
   {
-   "title_th": "Grammarly ยอมความคดีนักเขียนฟ้องฟีเจอร์ AI “Expert Review” จ่าย 3–3.5 ล้านดอลลาร์",
-   "summary_th": "Superhuman บริษัทแม่ของ Grammarly ตกลงจ่าย 3–3.5 ล้านดอลลาร์เพื่อยุติคดีเกี่ยวกับฟีเจอร์ Expert Review ซึ่งนิวยอร์กไทมส์ก็รายงานเรื่องนี้เช่นกัน",
-   "title_en": "Grammarly settles authors' lawsuit over its AI 'Expert Review' feature for $3–3.5 million",
-   "summary_en": "Grammarly's parent Superhuman agreed to pay $3 million to $3.5 million to settle a lawsuit over its Expert Review AI feature; The New York Times also covered it.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-   "source": "The Verge"
-  },
-  {
-   "title_th": "ยาทดลองรักษาพาร์กินสันที่ใช้โมเดล AI ของ Alibaba ได้รับไฟเขียวทดลองทางคลินิกในสหรัฐฯ",
-   "summary_th": "ยา ALC01 ที่นักวิจัยของ West Lake University และ Damo Academy ของ Alibaba พัฒนาร่วมกัน ได้รับอนุมัติจาก FDA ให้ทดลองในมนุษย์เป็นครั้งแรก",
-   "title_en": "Experimental Parkinson's therapy built with Alibaba AI model cleared for US clinical trials",
-   "summary_en": "The drug ALC01, co-developed by West Lake University and Alibaba's Damo Academy researchers, won US FDA approval for first-in-human clinical trials.",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
+   "title_th": "5 เทรนด์ที่กำหนดอุตสาหกรรม AI ของจีนในปี 2026 และสิ่งที่ต้องจับตาปีหน้า",
+   "summary_th": "AI ในปี 2026 ทำให้การแข่งขัน AI ระหว่างสหรัฐฯ และจีนเข้มข้นขึ้น โดยนักพัฒนาจีนลดช่องว่างทางเทคโนโลยีลงได้",
+   "title_en": "5 trends defining China's AI industry in 2026, and what to expect next year",
+   "summary_en": "Rapid AI advances in 2026 intensified the US-China AI race, with Chinese developers narrowing the technological gap.",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
    "source": "SCMP Tech"
   },
   {
-   "title_th": "คดีลิขสิทธิ์ AI จะเข้าสู่ช่วงชี้ขาดในปี 2027 ศาลสหรัฐฯ เตรียมมีคำตัดสินสำคัญ",
-   "summary_th": "Reuters รายงานว่าข้อพิพาทด้านลิขสิทธิ์เกี่ยวกับ AI จะเดินหน้าเข้าสู่ปี 2027 โดยมีคำตัดสินสำคัญของศาลรออยู่ ซึ่ง SCMP ก็รายงานเรื่องเดียวกัน",
-   "title_en": "AI copyright battles head into 2027 with key court rulings looming",
-   "summary_en": "Reuters reports AI copyright disputes head into 2027 with key court rulings pending; SCMP ran a similar story.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
-   "source": "Reuters"
+   "title_th": "แซม ออลต์แมนเสนอตั้งหน่วยงานรัฐบาลกลางใหม่ ชี้ความปลอดภัยของ AI ต้องได้รับความสนใจจากรัฐบาลกลาง",
+   "summary_th": "ออลต์แมนโพสต์บน X ว่าโมเดลตอนนี้ฉลาดกว่ามนุษย์ในบางด้านที่สำคัญ และเสนอให้ตั้งหน่วยงานรัฐบาลกลางดูแลความปลอดภัยของ AI",
+   "title_en": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+   "summary_en": "Altman wrote on X that models are now smarter than people in some important ways, and proposed a new federal agency for AI safety.",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "source": "TechCrunch"
   },
   {
-   "title_th": "อดีตนักศึกษาหลอกนักเขียน Wired ในข่าว AI ของ New York Times แต่พลาดประเด็นสำคัญ",
-   "summary_th": "Wired ระบุว่าการถกเถียงเรื่อง AI กับอุดมศึกษาไม่ควรมีแค่เรื่องการโกง",
-   "title_en": "A former student tricked a Wired writer for a New York Times AI story, but missed the point",
-   "summary_en": "Wired argues the debate over AI and higher education should not be only about cheating.",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "source": "Wired"
+   "title_th": "ผู้พิพากษาอังกฤษแนะวิธีเขียนพรอมป์ต์ที่ดีขึ้น หลังเจอคำร้องที่เขียนด้วย AI ท่วมศาล",
+   "summary_th": "ผู้พิพากษาในสหราชอาณาจักรชี้ว่า หากพรอมป์ต์ไม่ดี AI จะเขียนยาวเกินไปและเร็วเกินไป จึงแนะให้เลี่ยงสำนวนแบบอเมริกัน",
+   "title_en": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "summary_en": "A UK judge says that without good prompts, AI writes too many words too quickly, and suggests avoiding Americanisms.",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "source": "Ars Technica"
+  },
+  {
+   "title_th": "วิดีโอกล้องวงจรปิดของรัฐบาลกลางอาจเผยความจริงเรื่องผู้เสียชีวิตที่ชายแดน แต่ผู้ตรวจสอบท้องถิ่นไม่เห็น",
+   "summary_th": "MIT Tech Review ระบุว่าวิดีโอเฝ้าระวังของรัฐบาลกลางอาจอธิบายสาเหตุการเสียชีวิตของผู้อพยพใกล้ชายแดนสหรัฐฯ ได้ แต่ผู้ตรวจสอบท้องถิ่นเข้าไม่ถึง",
+   "title_en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don't see it.",
+   "summary_en": "MIT Tech Review reports that federal surveillance video could explain how migrants die near the US border, but local investigators never see it.",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Tech Review"
   }
  ]
 }
