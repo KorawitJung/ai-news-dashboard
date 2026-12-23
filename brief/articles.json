@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:41:46+07:00",
+ "generated": "2026-12-24T06:42:46+07:00",
  "articles": [
   {
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -302,6 +302,16 @@
    "top": false
   },
   {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "source": "Hacker News",
+   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 303 # Comments: 150",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "coverage": 1,
+   "published": "2026-12-23T17:46:50+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "2027 Issue Preview: Artificial Intelligence",
    "source": "Conduit Street Blog",
    "summary": "",
@@ -390,24 +400,14 @@
    "published": "2026-12-23T16:33:03+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "NECC launching new Center for Applied Artificial Intelligence",
-   "source": "SuperTalk 92.9",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZGhpU0FZMnJlX0dOYzNEREJrUk5TNjdKcXpFOC1DSG1hNGZjTVVwb2k3clVULTdLUEhnWkdlYm5RcFdtVHpYbVpFM1NTWnBLUmx5ZzhJM09pMUZwYjV1QkNHR3NjdXBKN3BhemIxOVRxTURnUGQzYm42VGFRMWk1eUwzdEpxc0g0WWtYcXJCSGlXdnpKUnZWdk5yTDR2UndlZUNCWA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T16:25:11+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-  "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
-  "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+  "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
  ],
  "past_briefs": {
   "2026-12-23": [
