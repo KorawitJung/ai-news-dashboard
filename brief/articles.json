@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-23T18:24:14+07:00",
+ "generated": "2026-12-23T21:03:22+07:00",
  "articles": [
   {
-   "title": "This $99 phone has a vibe-codable OS",
+   "title": "Meta is glasslighting me on smart glasses privacy",
    "source": "The Verge",
-   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux,…",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the…",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
    "coverage": 1,
-   "published": "2026-12-23T10:39:56+00:00",
+   "published": "2026-12-23T12:30:00+00:00",
    "china": false,
    "top": true
   },
@@ -32,6 +32,36 @@
    "top": true
   },
   {
+   "title": "5 trends defining China’s AI industry in 2026, and what to expect next year",
+   "source": "SCMP Tech",
+   "summary": "Rapid advances in artificial intelligence intensified the US-China AI race in 2026, with Chinese developers narrowing the technological gap and gaining ground globally. The rise of AI agents and growing demand for Chinese models drew billions of dollars in investment, while…",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+   "coverage": 1,
+   "published": "2026-12-23T13:00:07+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "China's Five-Minute EV Battery Rule Is Not a Five-Minute Escape Guarantee",
+   "source": "Vocal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTElfYUpyY3gxeFo0QnF1WGRkcTF1WmRmcUpXMmVOQ3BsbXBTRDE3OFFudER2M0NKSkdyYlJmRUN6TXp0R29xRFdlb1lod0pTREc0bHNxUVh2cVFWaFJhZkJLb0JZWUprVkU2VVRWT0pNa3JmdVJEVjdzZGhUbXliVHA1ZjE1T0FIMklzcG5lTnF3aHRrdVYxdDlUSjk1MUE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T12:46:41+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Experimental Parkinson’s therapy built with Alibaba AI model cleared for US clinical trials",
+   "source": "SCMP Tech",
+   "summary": "An experimental Parkinson’s disease therapy co-developed by researchers at Hangzhou-based West Lake University and Alibaba Group Holding’s Damo Academy has won US Food and Drug Administration (FDA) approval for first-in-human clinical trials. The drug, named ALC01, was developed…",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
+   "coverage": 1,
+   "published": "2026-12-23T11:36:14+00:00",
+   "china": true,
+   "top": false
+  },
+  {
    "title": "AI for all: China's open-source models, smart solutions fuel development of developing countries",
    "source": "Xinhua",
    "summary": "",
@@ -42,42 +72,12 @@
    "top": false
   },
   {
-   "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
-   "source": "SCMP Tech",
-   "summary": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software companies to apply its AI model capabilities to improving specialised electronic design automation (EDA) tools, as China seeks to overcome computing constraints…",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
-   "coverage": 1,
-   "published": "2026-12-23T09:31:02+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China's generative AI users surpass 700 mln as 1,245 services registered: report",
-   "source": "巴士的報",
+   "title": "China’s internet users reach 1.13 billion as generative AI adoption surges",
+   "source": "Newswav",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ3kxV3ZxWlFDbThvenpGOU9RX2ZKTG1mOGVGdnlVZVBDRXkwYUF0YkR0ZWJFZENMeU1SZUN4ekRRN1VjenhHSHFOd0Z2eXRubHR6VWU2VEdwd1R2TzNWVEpYZ3VsdXVKTmpJVUFBeVpzS2JrNGNwYWhUeFF5YlNoUnlJWGg0VFFZaDIxSVVPNFF3NzFLUjlkdTZLanR2RXdhMFpBandITU1NUDRtdkkzR1pLTmxaZzA0RjJWUGZJX1ZYN3dLMC1Bdg?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T09:31:00+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China to Eliminate VAT Export Rebates for Battery Products Starting January 1, 2027",
-   "source": "Sunsirs",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10d2xncGNEaVlVZmVYRy01eGlpVHpqR1gzWDZ6Vk9OS3paUGdhWndlZTFoMlB5dlZVZmVKSlhVWW0xOFpIOU02WUx0LVJjLW9zbUhYVFJLWHZQT0tTV3c?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T07:30:00+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Tariff thaw: electric SUVs spearhead Geely’s foray into Canada amid China’s go-global push",
-   "source": "SCMP Tech",
-   "summary": "Geely Auto, China’s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating its go-global push following a trade agreement between Beijing and…",
-   "url": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push",
-   "coverage": 1,
-   "published": "2026-12-23T07:00:07+00:00",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDVPWjlESFgzMnZmUS1WNUJoRTM2bXdxNjdqVVRrRkYtUGVZUHgzUmEwc1NFbHM3d3ZPXzJZSUhHV3g4dUkwSVB1bFZSQWlRYnc4RXpCVXNMNUxjZGJTWC14cHVEd2g5clNvWmZBcWp4dmptVlVRQlNxanZuQk1rMWp2QzFDY1UxbmRHenhJU2JtUnctaTU1eUxSNjdOM0tXTXVndFNRNGRSLWh6OGVTOWJTZHJ2UQ?oc=5",
+   "coverage": 2,
+   "published": "2026-12-23T10:00:00+00:00",
    "china": true,
    "top": false
   },
@@ -112,23 +112,33 @@
    "top": false
   },
   {
-   "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
-   "source": "Nasdaq",
+   "title": "2027 to see key AI copyright battles in US courts over fair use",
+   "source": "South China Morning Post",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRjBoVFplSktBNVZNUVF0a1RIckZpa0NPNDBza2dFWWt3eW12QVMtSmVOcDA3dC1QVU01Nkl2cEh2NGd6amlhY3c0Qml4dWg2UE53Mk9NaDRKVTNQV3NISzEzSFljTzBBMVY0YVFnRy1ocm5sMHZha3VmWHJiNGt5VURZZXhUUEQxclEzOWZaQ2kzbmZzZjVFY2xtWUdwN0lZVGp1Q0RPMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUhjZTY3X0NhRjJEX0VXd0MzOV85eGdnR05QdHp1djEwbVotR3F4MmhzYlZENlR6UzJSMllaS3hsRHhkSGxDWUt5SGNKdEVDaUZBQjR5cEt1M1NHdC1TWGZZcFFwX3FKZkFtS3c3VFNqUXc4QlNyaVZFdGZmaEd2dUpydnJsdi0ySU8zNVNKcnEyT2NubFgyd1liU196eTg3QUhrdnpyT281VWtLaTVmWklPNGxsZWVrX2VIVzlNekVZbjlj0gHEAUFVX3lxTE1rTjl3V19aeDA0MkRWaTVnbzY4MkF3U2czeXRteFBqb240aC1yTXQ1bmNVYUpJVVlmRHVzQ1NPSVNabmtwN1B5YUh1aWpqc1kzZHRzVVBPMDNGY0YyWHplYjEtdFlQRGNGeDE0aFRMTTN2Zkd0TkNCMWY0ZEVuaGdfcmphYUdZaXRDY0plTWwyYmdqRndTSEhpZWZwOERISlJLa1ljckFMeElQTUFRZTFLVUxURjVhXzlWNEs5U1hMNXZPbVo?oc=5",
    "coverage": 2,
-   "published": "2026-12-23T09:29:00+00:00",
+   "published": "2026-12-23T11:57:51+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "AI is worse for the climate than previously known",
-   "source": "Hacker News",
-   "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 198 # Comments: 115",
-   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "title": "AI copyright battles head into 2027 with key court rulings looming",
+   "source": "Reuters",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
    "coverage": 2,
-   "published": "2026-12-22T21:02:33+00:00",
+   "published": "2026-12-23T11:35:43+00:00",
    "china": false,
+   "top": false
+  },
+  {
+   "title": "China's Internet Users Surpass 1.134 Billion; Generative AI Penetration Rate Tops 50% for First Time",
+   "source": "BigGo Finance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yM0pwUnhGWURkMTJ6dWtLOURKVVN3b1lzLW1hYmU5YU80UXd3alZFZ004WW9YeWQzcEtHQ0lWeldYYUFDYWtQNC1rbmdQTFliX3NvYUJwZkYyR3daSUJnT0hFV19sNDRhNWRSWDJabTV3R1hOM1E?oc=5",
+   "coverage": 2,
+   "published": "2026-12-23T08:26:00+00:00",
+   "china": true,
    "top": false
   },
   {
@@ -138,16 +148,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS3NWT3BoZnJneWZ0YXBNd3dXOUpBb0VUeFJVenBJRXZJV016U01naUZaa3R0SG1pU1RCT0R6bmlzbjZST0d3ZFdsWEJyNWRqYzJ4ZlhGQzNqdkQta1lBSVhJYi03N2lfMXI1UlNsSUpuMXB2VWxGRV9oNExXMW5uRG5CYkVURXA2OUJPcVhn?oc=5",
    "coverage": 2,
    "published": "2026-12-22T20:57:35+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027?",
-   "source": "Nasdaq",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmxZUzRSV3kyZ3d6cWg0S3pxVGVJSkJsQnNBSUpseVZJOVpmX2N2WElJNkdNOW1rRkdBNnFJWnN4Qzg0XzR6MTJUd0Vra2JzLUdkVHBaVGtOeS1JSFQ1QXJsOHpqYmpyc3I1aHZwU2t5NVdUSndBYU8zWDZDTTNua3lndjRtcmlwczE1U0FRbTZ5dEtKdHZ4cm9XeF9xeGhxYU5YdWNaejU3TlBZRVBB?oc=5",
-   "coverage": 2,
-   "published": "2026-12-22T20:50:00+00:00",
    "china": false,
    "top": false
   },
@@ -172,52 +172,112 @@
    "top": false
   },
   {
-   "title": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027.",
+   "title": "The impact of artificial intelligence on the market: concerns on the horizon",
+   "source": "FreshPlaza",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQblVuc0p6dnlCYUVvUEhNVjdPT0p4Wl9oQWtwTE11YW1Cd0VjX29Sc3F2VktvWHJpc28wVnpZN3dsXzdPZ09OYjUyVXlqRHlzMGQzaTV0YUVEOW5LU0tsUkw3bmV4Ny1kU0xKV0xRNWtldlViNVRYYlBmNlFlandzWkZySE14MWV2VFhTNllsRm9yRUZJQWd3SW9PN2RmUVdUakx5UmE1RHdVOWItb2RndE1QYWZrYWlfUVRreXBtQ0VjbW9oVE1mNFVNcmJodw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T13:41:15+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Nunavut’s 2026: Change on horizon with major projects and artificial intelligence",
+   "source": "Nunatsiaq News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0ctYmdxWTlCcy1hVlI1RXFIQi1JZ0JlX2RlWFU4SVpfV3N0WUlJVVF4SVpMa01KOWI2bWhUb3h2Q0tXZHh2bHpYM0lMaUJZSEpndVp5Rm1IRVpSS1NYYnRMdGpuMXJsSVNoemxsSHlPWUpVelNya3BCR3g5LVB0N01kLWwwQ0xuSHQ0RUx2NUNGQ1laV2laSnYzTTU1Zm9ZLXA3emloWlhqUWVFVWF3TGtLWWJpVUVpVHc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T13:30:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ดอกเบี้ยสูง หุ้น AI เหวี่ยง ปีหน้าลงทุนอะไรดี ? | Talk ลงทุนแมน",
+   "source": "Longtunman",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1VWNDQzNtM2lVMWxXVHZySGRJenBTampneVY4ZGFoYmJxYU9XdDZCM3V0QktHT2dweUJULXhKcC1MTlAyWm9v?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T13:05:36+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Epic has (ironically) updated its Terms to prevent users from training AI models on its products",
+   "source": "KitGuru",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmhQY1V5YWhwT1VTZVM0cXVIVWRhWDlhb0pEczdjbmpuV3JRaFk5RklEV3B5R0dqQTc1Z1RhRnBXSkxOaTVuQ0xqaWtuSUUtVGpRR0ZiY3pVRkFvc1BlODl5VjZodkhZWjUtWHVCTXVobVNVS296Uk5xMzBKM2ZUTU5ic3BVaUdJSk9feGlpNnljdHp2czFaT0V0c1BjdlMxVTBJVGNCZk5tYWRqUWNqVGp4bzVkUWo2LS1jQWJWTklIZXdOekJ1NUlBMGpoTEhtVG15NHljMmFNR1RCVkE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T13:00:44+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "สำนักข่าวไอเอ็นเอ็น : innnews. . เปิดฉากโรยเกลือ! ฝ่ายค้านจัดหนัก TH-AI Passport - เว็บพนัน BK8 : 23-12-69 | iNN Top Story #TH-AIPassport #เว็บพนัน # ฝ่ายค้าน #เท้งณัฐพงษ์ #พรรคประชาธิปัตย์ #iNNTopStory #innnews **อย่าลืม! กดถูกใจ กดติดตาม กดติดดาว เพจด้วยนะ จะได้ไม่พลาดโพสต์ของสำนักข่าว…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxQb1N1cVZWZ1IybTNzeHhLamItSzVMVWg5Zmo2aXduT3hJV3BWWkVKUVVKOEtRMVFweHBjUEVJcGtqMFVYSTNoZmpwNDduRFJ6Z01TdmlfdnZoMlRadzJ3QkVHMTUyWmVscDh5RkFnaUhOLXJTOE04RThWcm9IaEY2dkZYQWJvRHcyaDBFelZWTlhsWUhkc2VOVXllMy1hM1B5Y2F2M19zajh6d3l6VGRtRkdGZ0NsVzlxWkQ2WmFQMmxjd1lvQjZsaUxfWDdTcS1rWFVfTzF5SHJVeEtkSjJKcWdBLXFmRVg0dzFIaW8xWWlmaVNHR1JaTjRMNTVBMkdoZC0yN3A5dXp1Tml4dkVrY2hEX1duX3ZtbnlVVV9hT1pMd2NwVEs0TGNvZ1J4TDF3Y1l5c3c1ZVgxb1NfeWRhX3hVcmZFQUZwUzJTRWc2Z2I5VzJ4WnVkY2hpOFhsY3EyQmwxN0tVcmNydjcyUDMydGF0VW1UakJSa0g0c0tUbmZpNUtJRVJ0WmZIdlpwNHR4anpaclg0ZVN6bTdWbFZtQlM1RmZUNUlkbU1BZDV1eF9GTGFjd0JjYUY4WkhaV0dDVDJiS1JOOGlkbGhyamc2UnE5cklEVFV4RjF6a0tRLWt4TTNrRzh2LTh6TURMNWMyejY2OWlPVVc4SVBvQzNvT3FIODdBTm81WERoNlZLVmF2U3gzbHhmM19KMERZOUVMcXhhYldqX2ZZOTZPOHNZbUVaWkFsamVBdTlyV2tmYThjLS1VbFVSUGdNaDQtRXRhSXZ2RXZiRmxSTHltNjkwZk5CT2hrSTBEZWcyS0xzbFRKQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T12:00:12+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "1 Monster Artificial Intelligence (AI) Stock to Buy Hand Over Fist Before It Soars 21%, According to Dan Ives",
    "source": "The Motley Fool",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjNsT1c3SERqejlPNU96dGVHaVB0MW9NRkxwWXV0ejNOb2doZG9DVzZud2FGb2lDejhIR2ZFWDF1SHdEVDhmYXN5cllOV19qdXVPaXFLVVB3VTRyb0M3MWl0UEdhN3cyQURCTld5OTJQMkxyZVM2SXRRXzFIaWtCTHBVdDVYeW9JYmhMdXJaRndOXzNOanFhZE8xVE00UzgxdU5SWVVqNDFhdTQzOVFGU2tBN0VvSEZuSFU1ZGhSMmh1R3VuRC1SM1pjWURnaDl5eG5ZalExM3hDbHdpMjBRUTZXdEgzd1hFWVJqRmhuaW5PYWZJeWdzYQ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-22T14:00:02+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQWtKLU1IQ2xHcFF4dkVIZzdua21GZUgwWDBvTkd5NkhZeXRqSnY0VHJYNHdDa0NGWllrV2FhR1ZrN2VaelVpNy1yRUNvVkVtUnBqRV9FWWdaVkp2WklGeFZFTTBYNmdGSG9Cd1czeHM3UXVQZ0w4RUhMWU45V0FUa0x4V0hGbTRSUzNMNTRUUEhtVkxUQ1RhTWRvYWl4NkFVa2Z1eVU3cWhHUUk2OWFsdm5WWnVsUHg4WWp2S3hUb1NMbU9MV2E4ZlU3YmFkTTZPbEFqeHZBdmwwekppX1ZJdHRn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T12:00:02+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "เปิดทิศทางปี 2570 ของ BDI ดันไทยใช้ Data และ AI วางโครงสร้างข้อมูลประเทศ เสริมอธิปไตย AI และพัฒนาคน",
-   "source": "Techsauce",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcjFYMFJCRDhZbHdnb0k0bjFmQlZ4UlcxZE9GSkNIX2NuSm4zc0xfcnJvNzh1aXZSRG5hdWZsWDI5al9zMFZpUXRDZ01zQ0o2M19vN2FfbWloVHhzZ1h0OUhNdVlzbjYtT1lZUVBvZTRaVHJ2ekpadlJDLTRqdWllM0NEVUpUeWpf?oc=5",
-   "coverage": 2,
-   "published": "2026-12-22T13:02:50+00:00",
+   "title": "No human in the loop",
+   "source": "The Verge",
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current…",
+   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "coverage": 1,
+   "published": "2026-12-23T12:00:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "BDI เปิดทิศทาง Data & AI ไทย ปี 2570 ดัน D2 สู่โครงสร้างพื้นฐานข้อมูลชาติ หวัง Sovereign AI สร้างโอกาสเศรษฐกิจใหม่",
-   "source": "BT beartai",
+   "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+   "source": "Yahoo Finance",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Db2lwYU5KTFgxRTRMX0tqTEhCSHR1clJseUo3dTR2RVhVNlFidTRaaG8xclhfWHpuLVV4b1dCSExjUmpvVFJoOElZTWxwUQ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-22T12:56:29+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcElVUUFaTUhPUkxscDB0VXFBck82bzc4d0lnNmtIZW5Ld080WlZrLXpDWThoc3ZIdHVFbGJWQmRyc1ZRRkJBY0FpQzdKM195TjBHYU5wRlhFQWtUbGRXZFFHSmxhVkFIa2ZHZU1pNEFTOG5CblFZU1RFU2EtSHNiQXNTWHh3ZWQ4RGczRHZwN2xZUUp5b0hJX0dEckNHXzlhNzJOSGlxazdCZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T12:00:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "AI is worse for the climate than previously known, studies find",
-   "source": "Monthly Review",
+   "title": "เปิด 4 เทรนด์ 'Industrial AI' ปี 2570 พลิกเกมการผลิต-แรงงาน",
+   "source": "bangkokbiznews",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUMyQmRtbnR5T3RkNHkzQ2hiZmRqenlsZXBKSTktXzh5dXV1V2pBUHVHMnJQUjY4MXNra0N2VDlKN0lmX045MUdmV1RPbXBYZzFULVJDNDluM3JPdmlvY2JJX2FSeENOWUNLSmNmN2prRm9wd1lQa0xGWU5hQWRReWNpWjI4TkEwZDhBVk9wREM2bmR4c2hnQkxHOA?oc=5",
-   "coverage": 2,
-   "published": "2026-12-22T12:01:23+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XZGdrSlQ3TGNlYUdlNXYxc2lKTUF0ZFRpbXJaeTJGUFpOV0Z6QmhSOXAxR19rUFlYNEY1dkVoeDFtS3pTUENlR0ZqUUlHb0hwazVtX0FuRFVOdw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T11:50:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "The Best Artificial Intelligence (AI) Stock Under $50 to Buy Before 2027",
-   "source": "The Motley Fool",
+   "title": "Genre Keyword: Artificial Intelligence (France)",
+   "source": "Box Office Mojo",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZYMjVmcXNhVUxZUXE3Y3JuY3JZNEh2WjhsU2xSWDBidU5TdUtJS0lyNUFfeW1pVF9MelRWb0VQWXVVeXFZb0NGMUVKWHZmUVd3TFhINWhablVqZFFYUVYzaGZaZ29HaFk1SXhZUlF2djNQUVZBOHZWTXB1dUJiY1lmV3BHZDBRWHBXdzBhenBDQzB2OFU5eTVKVS1yWFpMT0dJeWowaHNpRTBQN1dUVW1n?oc=5",
-   "coverage": 2,
-   "published": "2026-12-22T11:30:02+00:00",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHhNZlU4UzI5dDZvMDlRN3oxU2NlOGFOU2VjYU1LcThPUXp4dUU1Um4tVVFHa2R2ZWZoRTRnVHczSGQxUG9LZzctc3JlaVJnVU41enA4WXIxaXA0bEFESDAxaXlfYlM5MEE1clQ4RXRCa0lEdFBqWHhENEhzWWd6aXRWTmc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T11:36:56+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Business Brief: The year in artificial intelligence",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWdCVE9MM3JuMWoxTnFKSkZvaHkxekxDa1RMaXNqM0c2QWR4ejMycHBwZXdDcFNiMVhFSXQ2ZVNTU3ZBcnNOR1hoNGpGY211bWhkZXdRNFFDcmZhU2hQRHN6eUstOFlPYXQwb2R5Nk05WDJINVBMMEV4ZDluYW40VzFLOF9ITWRBOWlrUzRXOTlCeUpJeVFDSXh6M2poM25fOXc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T11:26:16+00:00",
    "china": false,
    "top": false
   },
@@ -232,12 +292,42 @@
    "top": false
   },
   {
+   "title": "ความปลอดภัยยังมีไหม เมื่อ AI ถูกใช้เป็นอาวุธของแฮกเกอร์",
+   "source": "Policy Watch",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWR1U1Rks2SUZJWEMwZjgxMmtsaTY4ZTFxalJjWUp5dTlwUkhNUUpuMlJoWm93UFJhTnItNU1RblB5OTZpejM3NUE4TlFKV0s5S0pLU3hHclVtdEZvejN1Z1NPNlpkYjQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T11:19:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "BDI พลิกเกมข้อมูลไทยปี 2570 ดัน AI สัญชาติไทย สร้างอำนาจต่อรองเทคโนโลยีโลก",
+   "source": "posttoday",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBROUN4TFh6MEktM1U0ZW5VM2N2STA2SmhZOURPLTBXbDJWaUFZeUFBOVJXUFJnRFF6R2ktS2k3OG1Ma0xpWlpIdzY5RTYyQjI4b3Vv?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T11:03:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto",
    "source": "EIN News",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlFVNFk0b0l3cjhuR09tQnhQaUh0V1Qyc0ZUYlV4dURscHZqVGs2ck5tNy1lMmMzeHdwR1RPbjhNUkpJUWVtQlZTeU9aQ1FSZnYxQmpzN1hrbV8xUC04TksyVU5SOVdFWXBzLTY0bXBhcDhsZHVTRmE5ODZOYlQ4bDkzN2lHZHVPTmZ4dUVtZXQ4SU9EZmpqNk9aWW1qVjVnYVRhRzBUc0w0Sm45cG5r?oc=5",
    "coverage": 1,
    "published": "2026-12-23T11:03:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI backlash grows: See protests against artificial intelligence",
+   "source": "Detroit Free Press",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnlXRG5IbzJHaGI0dTZqeEhuM1NDZ3B1LWh6eXNvcU14QTRuRVNKRTV4SlhhVW5LRFhOWDBZck9rTWhOVW1oamRXLU5TeExNeFhKa3hKZERBSkJPRlptN1dMeHNXTHE3TzBSYnpBbkpxSWo1WVBweFV5Q05pblpTTTVITmR3UXpLamxDRmxieDVZYXh0SGpKdg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-23T11:01:00+00:00",
    "china": false,
    "top": false
   },
@@ -292,112 +382,22 @@
    "top": false
   },
   {
+   "title": "This $99 phone has a vibe-codable OS",
+   "source": "The Verge",
+   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux,…",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "coverage": 1,
+   "published": "2026-12-23T10:39:56+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
    "source": "Nature",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40Wk5mejNuWklJWVFVMmE4cWJzQmNTMkVTZGR3UlhXRFFYSGR4VnAxWkxoUVllR2dpZ1FhQ19JdlhGQWd5WDE5MktVblU3c2hWWWc1YTlZTHItTXNjVTY0?oc=5",
    "coverage": 1,
    "published": "2026-12-23T10:37:43+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials",
-   "source": "TradingView",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUjhzTThKVHY4cmZvekN4b1Q3X3A4SWN3TlJNdVJ0ekpXbng0cDJTZ2JrdFg0MWk3TFVoLVV0dTM4MU5aSkVZNzRUVjdDLWd5SGd4N1VReHBWSzlYN1JISV81Y1hqcjJ6dmVkV1JvbDFQaHdrMWQxQ09sYVZyd2Vid3drRkhtZTdfMjBKUzhRNEM2SFM3MHdQMGVPRzkwQkY2ZWVpOThtQ1VPZExwRnNtRDlxWnowUnpRUjVQaFM3ZVVNSXAzNHJsRG85SWlILXk4bjJ4UGhhcFZoUFp1Y1NnN2liMU84RXM?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T10:30:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "H200 141GB สำหรับการฝึกอบรม AI: จำนวน GPU และค่าใช้จ่ายต่อชั่วโมง",
-   "source": "OrcaRouter",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndjhHU2gtOUNzbUsyYTh6T2FhZkpPN2ZnaHJ1QS05M2d1dUJtR29jV3A2NDdjek41N2FSbnZ6d2w0cFpxU2tyTGd0NXNWMFBsam1kQTUxbU96VlBIckJCT1RtcW8?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T10:05:05+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "นักวิจัยอิสระพบ AI ของ Anthropic โกหก-โกง-ซ่อนหลักฐาน มากกว่าที่บริษัทเคยประเมิน | การเงินธนาคาร",
-   "source": "LINE TODAY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92YmxMc0xwQTAzTklrOUZLSTZBVWhkNjVDLVdIdHFXb1owV2w3Umk4UWtLek45Q1BhbG9CcmY1OEN0R05yNU1XTXhWSXViSzMzd3pYRDh3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T10:02:44+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Amentum to Bring AI Predictive Maintenance to NGA Headquarters Under $630M NICS Contract",
-   "source": "GovCon Wire",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnppejM4bU1ST2p0NXFETUFYVkJkOGhZM20wR2ItUEJ4Rm9fMWl0NnJVajliaEdQNVA5aFpuaE9Hd1VWYWRCSmJoam9BZFFWX0dzR3YxSjdMYkZGYnBlU1VqQzc0WUpTTXdQODQybEdLNHlydThOTXZlamg2YURxTzVPNFJieTk5Uk1BeGpSaFM?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T10:02:11+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Top National AI Fund: Most Aggressive Heavy Investment in Artificial Intelligence",
-   "source": "36Kr",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4NUZEOHBXbTNVSWxIeTdqNC1uc29IV0tWZHVBOEhOLWlraXZaSWlVVVEyVUJqMUlCNktuUHFIbGgwM2FjUk5ZQzRZRnY0OGpLVEdv?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T09:41:02+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ผบ.ทอ. มองจุดเสี่ยงภูมิรัฐศาสตร์ ชูความสำคัญ AI-อวกาศในความมั่นคงยุคใหม่",
-   "source": "thestandard.co",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50eWY0cUhabXI2eExycnEyMng2UGtMT0toYXVuX3dXNjR4Ulk4MlVvNWd5dDBWWXQ2bWQ3OE04c0w4bnBIbmptUTI5cmVjNlJpc21OeU5jQXlvcXMtR0FpV3NOVnlCQ3kzVzNobFZCbEY5Zw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T09:20:35+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Photoshop and Lightroom Can Now Turn Off Generative AI",
-   "source": "gHacks",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYVBFWWljVXJsX2lHQklsR0NQcUdvTUNHZzZkUkE2NFpSUmVtMXVGcTZ6cUMxYzljVVNHdFFXOEI2Z2tLT2p5ZHVXb0lKSTVZQmFCb1ZqbUVxV1dsSkdYeGVUWnRFazBXTk5xSDV1dmZLbVFxcXlrZWYySksyeTd5NzIydw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T09:20:14+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI ดันตลาดผลิตชิปโลกโต 31.5% จับตาปี 2570 เร่งขยายกำลังผลิต",
-   "source": "thansettakij",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TNWxBeWNkY2dONHFSR0ZfWGdKVlUzUnM1azBwVkdKdGNTVG9oZmZ5MW5rSjl5dnJ4SVY0WWhUbUJLdzhaZm1oQldqZlhkN2pleURIaTBoQ1FtMGt5MFE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T09:20:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Metr พบ AI ของ Anthropic โกง-โกหก เพื่อให้ได้คะแนนประเมินสูง",
-   "source": "Thai PBS",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRk4zMjFQWWNDdktPX0ZRSlowQzFMWFY4MThaRXZPa2tHSk9zRmV4TloyamxNQjk2OWFsVHJ0RU5QdDF0YUhFNVFLcXdYdm5LZ1h4dU02bFA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T09:18:56+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI ต้องไม่ตัดสินใจแทนคน ทีเอ็ม โรห์ ผู้บริหาร SAMSUNG เผยวิสัยทัศน์ AI ยุคใหม่ต้องให้อำนาจตัดสินใจอยู่ในมือผู้ใช้",
-   "source": "LINE TODAY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lRlNDdlNLWUhVNEFhQVFTcElZRnJXQVlDenZxMzBrOUlHOUxCeFgxOW8wb1V0VW1tbnREdUVFMEdoT0Zqa09OM1VHN2cwMG1qcWVldHV3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-23T09:02:56+00:00",
    "china": false,
    "top": false
   }
