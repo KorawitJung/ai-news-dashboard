@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:03:18+07:00",
+ "generated": "2026-12-24T21:04:40+07:00",
  "articles": [
   {
    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -158,6 +158,16 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zTVRQZVpTSldlT0NBbGhSaHNNbXZqamVzR0hqVjBEZFlGQ0ZEVmw5Q2RFSnhJXzZXeGRldWRseHQ1NkIwZy1oaFplN09fYzl1QlkyOXJYNTV1dw?oc=5",
    "coverage": 1,
    "published": "2026-12-24T12:35:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "HelloFresh hacked by AI: customer data exposed",
+   "source": "French Breaches",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QOGFNOFI2TXJqMHNSREYzMzN4UW5fRzVfcWxsdDN0UXNnbERRdFJkcW9ObEd4cHQxaHNaUzBsOUEwZEtQLUpRSXhNdllOQmo5MkZzMGN2aFNpS0tmVlR5NGo4SnlEcjNFY0NNVDFGVHNnMFFC?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T12:23:00+00:00",
    "china": false,
    "top": false
   },
@@ -390,24 +400,14 @@
    "published": "2026-12-24T08:15:01+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Rahmon proposes declaring 2027 the Year of Artificial Intelligence in Tajikistan",
-   "source": "Азия-Плюс",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDAwbE5PN3dlbkcxbVBTSFBIMmRzWUhIdHZESlUweG0wdDlWN3hZWmtrU2Z1M1lvUS1NcHQ1WDB2Yjh4QTd1eGZkb216U2Q0RlBUR2p4NTVtNGFCQ1JDdkk5MGVkaVBkVW85R2Q2aGdROHQzMnJxMVVCQjhMVGdIZHc0bHBhN0RQU2I1SHBZcVVObTB3R0p4dWdXUWxMSWhMMWZFalhvMHA1Q1VLT0xlcUpaMUUtYnJQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T08:13:08+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-  "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
-  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-  "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-  "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+  "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "https://www.wired.com/story/expired-tired-wired-ai-religion/"
  ],
  "past_briefs": {
   "2026-12-23": [
