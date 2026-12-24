@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-24T18:24:30+07:00",
+ "generated": "2026-12-24T21:03:18+07:00",
  "articles": [
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "source": "The Verge",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "coverage": 1,
+   "published": "2026-12-24T13:08:03+00:00",
+   "china": false,
+   "top": true
+  },
+  {
+   "title": "The night sky is not your server farm",
+   "source": "The Verge",
+   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what…",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "coverage": 1,
+   "published": "2026-12-24T12:00:00+00:00",
+   "china": false,
+   "top": true
+  },
   {
    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
    "source": "Wired",
@@ -12,32 +32,42 @@
    "top": true
   },
   {
-   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-   "source": "Wired",
-   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-   "coverage": 1,
-   "published": "2026-12-24T11:00:00+00:00",
-   "china": false,
-   "top": true
-  },
-  {
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "source": "The Verge",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "coverage": 1,
-   "published": "2026-12-24T10:50:37+00:00",
-   "china": false,
-   "top": true
-  },
-  {
-   "title": "Stronger U.S. Tax Credits, China's Export Rebate Repeal Reshape Battery Pricing Landscape",
-   "source": "BigGo Finance",
+   "title": "China Ruyi Holdings Limited Enters Artificial Intelligence-Assisted Film And Television Production Technical Service Agreement With Tencent Technology Company Limited",
+   "source": "www.marketscreener.com",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nV2FsVDVqbmVpSjZ0LUR1LXFKbHdUanRpakk1U3cxX1JBWkJWYTlhbmZoSTV1Q2c3ODBvMS1GM0FLQ1ZPVXRLUXlJZ19yNG9JT29NMkdyQXU1ZkVBUG5jUFV5NW5XQWxqeTRIM2pzM2VUYncyN2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR2ViMWFBUjh4VTNHTkJreTZIRDR0Mm9xRjNrQ3JKY3ZKaGhZNkFfYWpRbWZCMUVycWlQYktKdEtlSi1tVVZwZDJLbzNCeFltQXoySjJxemZ3bHpmcDlTZlFaS2pKRkpTTWRCNFl1LUNrYmxiZ3Y2MzlFN29zZzB1b3d3MWhMX0tTZllEdksxTzBsdW0zZ2M3a1hEUTAyT1o3ZmQwQ3hDQThOMjdQU0kyWENZX2lVaF9wN3ZPQXBLZUM0cmFkU1dzMjNNNEN1OEZrT3RLU211ajRqRFVVLXhBREYxejM4WlRY?oc=5",
    "coverage": 1,
-   "published": "2026-12-24T08:35:00+00:00",
+   "published": "2026-12-24T13:05:34+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+   "source": "SCMP Tech",
+   "summary": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to car manufacturing. The Hangzhou-based company said its dual-arm G1-D humanoids were being used for…",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+   "coverage": 1,
+   "published": "2026-12-24T13:00:08+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Fastmarkets corrects publication date of China black mass, scrap battery assessments",
+   "source": "Fastmarkets",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbm9GNm90SGhDU19wU3kzMmc4R3lGV19VNjRQQlhqVkZ0RFRMUk9qRlFDWV84OTBDNE40TmhBX3phWWFZVXBsTXpzVVF1bjZyQ1M1cjVWa09SS0p6MHAzeXdpRUpGQzFuWTlWcGpTR1d5X1E2YnBwNGpDUWxhYkgxSFo3M0t5RTk3ODdvalRUb0QwVGhZOFB5Ml9TN1RYdVFUdzlZNEZYSDFISWV6ZmNSS2dUa215cGMwUEJXdzNn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T12:33:39+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Tom Cotton sounds a new warning about China and the future of American AI",
+   "source": "Fox News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVkzX0JfX29RWVJEYUxNNmZMWmdoQlpXZG5CeHFaSTNNOEc5Vi1XZkZOQnF4SU5nMThYMTJGdmxaZlZvQ3lpYm5LMm4zXzIxMjQ4VS1Hc2FKakpsMDRuQmpudkYyUkNlTHBHbGQ1dk9MOU1HdHRwYUxsOThjdnkwQmJKeWx0YVpZNWFUU2Rn0gGTAUFVX3lxTE9rRUtZV2M0UWtNbnIzZ0FPZmNwQjJZVUIwZmRseHdHd05HUDBua1JQcm1QU2I2d2tQQVJBSzkxV2E0ckFJRjRiYTlWcUpXcmJ4TTlrQmh1WlV2ZmphR3BvTnlHbkI3dndYNlFNd0ZEcTJzSWo2My1XZ3p3aTBUXzlpamE3eHNMWEZwXzBFVzhMNmxUOA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T10:00:03+00:00",
    "china": true,
    "top": false
   },
@@ -48,26 +78,6 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oUnhmMFVLWGo5eERqMHNSSlIxTkcxZVZqV3hEczYwVHdmSjRBZVJmQlk3bVIycXVGazZjeUxuY3pVamxxU1EtTWJaV1RfZWFGdVJEcjk4c1FPNndXUHQ4SlAyQnl0Zlh1RGlCdERCU3RVbnphTVE?oc=5",
    "coverage": 1,
    "published": "2026-12-24T07:55:00+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "More than half of China’s population now uses generative AI",
-   "source": "TechNode",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDV3b29MR0wtRXpDbzMwdDhTb2FRNEZTVGZOLVg5MFdiSlc1eUF1TVBGUHNmSHNlU1BZdUlTejdER0RBRmxBWThXdWtTVzIyZmlGcVJ2WlBDQUs1c3pvckMxN0lMaEx3ZnpEQUJHOW9BQ3lqbkpaMWY2MDBLUFpuWktMaC1KZEVUV1lBeEtRVTFlaWZTamc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T07:43:10+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China's AI | From Robotaxis to Humanoids",
-   "source": "Xinhua",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwV3RqUVcxRjBCdGp4RVMwNFUtcjVzNWVMRElxenVtc0R1SjNmT0Mtb3pEU0tQLXAtYU9pcG5HcHNDOGNrSWd3b2FsRlNtdm9JcjJZTnZ2ZG95SWt5ZVMyZlZTLXluNUQ4dXhSbjVoa3JsbHdBeGxQeEE1VWE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T07:26:37+00:00",
    "china": true,
    "top": false
   },
@@ -92,16 +102,6 @@
    "top": false
   },
   {
-   "title": "China's Generative AI Users Top 700 Million, Report Says",
-   "source": "Yicai Global",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYk5Kc3BoZ01TWjZhNFl0Y2hLeWZKaUdXNmRNRWVyS0tTaFg1ejRMUU1JWFgyeHl4eURzdnlEem9Zc1lJQUpkNmJmbmVaTkJqcU9QZDNXTW1JeS1CV0V5NHhwX1BueWxJMFRjUGpFaTJCWVF3LW93azVHZC1QQ0N1Y3piUlFQOVpwSEJnWWppd1o?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T06:08:06+00:00",
-   "china": true,
-   "top": false
-  },
-  {
    "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
    "source": "SCMP Tech",
    "summary": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate the wheat from the chaff when it comes to video training footage.…",
@@ -112,12 +112,82 @@
    "top": false
   },
   {
-   "title": "2027 to see key AI copyright battles in US courts over fair use",
-   "source": "South China Morning Post",
+   "title": "ILINK โกยทรัพย์รับกระแส AI ปักธงรายได้โต20% - มิติหุ้น | ชี้ชัดทุกการลงทุน",
+   "source": "มิติหุ้น",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUhjZTY3X0NhRjJEX0VXd0MzOV85eGdnR05QdHp1djEwbVotR3F4MmhzYlZENlR6UzJSMllaS3hsRHhkSGxDWUt5SGNKdEVDaUZBQjR5cEt1M1NHdC1TWGZZcFFwX3FKZkFtS3c3VFNqUXc4QlNyaVZFdGZmaEd2dUpydnJsdi0ySU8zNVNKcnEyT2NubFgyd1liU196eTg3QUhrdnpyT281VWtLaTVmWklPNGxsZWVrX2VIVzlNekVZbjlj0gHEAUFVX3lxTE1rTjl3V19aeDA0MkRWaTVnbzY4MkF3U2czeXRteFBqb240aC1yTXQ1bmNVYUpJVVlmRHVzQ1NPSVNabmtwN1B5YUh1aWpqc1kzZHRzVVBPMDNGY0YyWHplYjEtdFlQRGNGeDE0aFRMTTN2Zkd0TkNCMWY0ZEVuaGdfcmphYUdZaXRDY0plTWwyYmdqRndTSEhpZWZwOERISlJLa1ljckFMeElQTUFRZTFLVUxURjVhXzlWNEs5U1hMNXZPbVo?oc=5",
-   "coverage": 2,
-   "published": "2026-12-23T11:57:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yc0pkbENhVDc3RnlzVUNMdnJMdUdDOEZHdURib1hxNG1wRl9MUWJmX0VOR1pWblJWbHNvZXYzY1pxSkJXVWt3eFlTeFBjWFRMVl91YnBB?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T13:42:54+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial intelligence is changing the way we live",
+   "source": "Lockhart Post-Register",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3RIZFJOVDJBaHRJZko5MGxnak1uSTRQSUhITW9yR21UOXd6QzFkRmtuSnBaWFdwSTQtNE5ING80Ulg1dklWZGc1NmdfN1VVbTk0Q25yQWpVOEVEMEVSd2c0VXp1dHlpblJxMUFQNGlsakVzQ2RZdElzM003TlhFakgwSEI?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T13:39:33+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI is paying off for New Mexico’s sovereign wealth fund. It’s also a growing risk",
+   "source": "Albuquerque Journal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVFLM3g4RUFTZW54Wld3QzM5cVpqUU9EVWFXc1llTnBpclV2d0tRd2N3cTJTOFoxZWVOcE1ZMGFpYTQ5SGhQb3RBWjRZRDJLRnllWUZxYWVaQ1lTaGtEdi1MMmI4OE90a2FvMkJfTWwwVWVMMzVuczFMQ3Noa3kxOWozVEF1UjVadUxGU1hQZFk3bndsOGFoYmFjcWQ2dkFFM2tWS1poZ0pIS2F1cGlkeXFFSTRmYzY4cVlBdXhjYw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T13:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Win A.I. Artificial Intelligence on 4K Uhd",
+   "source": "IMDb",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14bHpHNHQ4aEhiUHFhWk9TbnRPRFFzN1E2cnhwVVU5Vzdhcy13al9aeWttSVoxQWI5NUlEZnhTcFh5VUE5cG5sX1Foc1ktaU1SdUlENGZTd1NXM2FrZHA3NE9n?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T12:45:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "เมื่อความฉลาดซื้อได้ SAP ชี้ 'วิจารณญาณ' แต้มต่อธุรกิจยุค AI",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zTVRQZVpTSldlT0NBbGhSaHNNbXZqamVzR0hqVjBEZFlGQ0ZEVmw5Q2RFSnhJXzZXeGRldWRseHQ1NkIwZy1oaFplN09fYzl1QlkyOXJYNTV1dw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T12:35:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "‘ธปท.’กำชับ‘สถาบันการเงิน-SFIs’เพิ่มความเข้มงวดรับมือใช้เทคโนโลยี‘AI’โจมตีทางไซเบอร์",
+   "source": "สำนักข่าวอิศรา",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdi1GNTZVZEpRcVZBUWl2ajNaVTRmeUlqLUhHZGtwLWl2SktnakxPYUljMWV5MFlGQjg4ODFscklhUkk1WEZ3akdPM2tFc1hpVUVZSjUtREhNb0RsNWl2dTJGVHNwVmdiQWVDZ3Vrb0x5N0J6bEFGWGctOFBsc3RBUDgyX1JYZ014M2hySE5MWEd5Y2xjU0pWYm1yTTZ0SHNjdXo0RVlzbFRJVWd4LUZaQVlRVGxPOWEyMEs4NzRYZmhIbEFyWEpKRlM3bEtWU2hmd0JSbk9icF9TLWhsUWdN?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T12:15:56+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Maryland board issues guidance on classroom technology and AI use",
+   "source": "NottinghamMD.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlFxMXNoOUNXSEhZRUFtTzExcWZEOHhYVnZXaWZJLUdibDdlMFVnZ0pmcFNiS2dRdHZ5WURMTXZJVjE0MEE1X2w1Z3QtX2xXYkRBOGxJZ015UEM4WFFoSndmWjQ5MnY0eEQyOTdfU182UEVobXdaQWtZNXRuam9RYmVJMGozLTlrdFJRVnVid3dGN1Z6cDV6WEtVbXBfcHhoM3dFaw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T12:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Researcher weighs in on how to stay ahead in your career amid the rise of generative AI",
+   "source": "WTOP News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYVpWaHNMVTdKcGZzdDFKb1FxQS1OdWZEZkxMNzR3UmdxYlVVUllEdnZmZ1NpQUdUMk51SWY3eUZyZkdnUEFoVGV3S2JNcHhsb0M3UDl5OUlfdVpCMXlzdGhzUFRyVmYzVFVzeXRFWVhqQ0xaSTg5Z3pyWTNzX1pPVmJHRFYtOHNiVEwwN2lESVVDdzktdzY2VVJkdUZFZHlpb25JRUtBTkZzQUM3V3ZQSmRGWU5nNzVHUUtVckRheFROd3B5UDMw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T11:22:25+00:00",
    "china": false,
    "top": false
   },
@@ -132,12 +202,42 @@
    "top": false
   },
   {
+   "title": "News1. . จุดสนใจปราบโกง TH-AI Passport | คนเคาะข่าว . เพราะพรรคไทยภักดี มี ส.ส. คนเดียวสื่อไม่ให้ความสนใจ ทำให้หมอวรงค์เดินหน้าสืบ โครงการ TH-AI Passport จนเป็นที่มาของการฟ้อง “รัฐมนตรีลูกเทพ” ไชยชนก ชิดชอบ รัฐมนตรีว่าการกระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม พร้อมพวกรวม 10 คน…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4AZBVV95cUxONmx1R0ZqcGdZbll0bnFweDNQNGU2aUtPUmZDTTFTLTIyYXY3T1JRMHpzUmZiaXhYcjFOTGlBNHlwZTRZb2NHMjMxWXZDN0ZtR04tclhHMkFpaldFXzBhVzBVOVdrclNpN01MRDBneDh3LU1naWNOS0Z0VmtpU09VUFVJWHZNbF9CUElXTWxkaHhkQWVYSXNIQTVEcXJySHF3NHFZUTItdkpVV3FOeVFwMUtXZURFU3Z0eDJBOXdydFJpbUJXN1FWXzZCd3RTWWFyMTRxVEl0NUpxemJuVG9ieG1pNFotOU9PbGozU3E2dlNWTVJ2VjlPYm50b1VvTDR6bTlOYXpiTkVEdmdlaTNGTE9MakhZNmxySTR1VkpyY2xxUDN3NnVuNnZ0Qi1BeFdrbVpJOVRNRUJ1ckVWSUl2ODU5MGFUZ3Fwc0piZGZzZkFLZUNDaEE1a1F4a2Y1NEZBNEtOUG1MYXl6dXFCSklLNkxvcElrNHBVVjQ5eFQxeW1rZ0hZSF9NeTAyUFNTUks1ZnpvbElyeWJPcXFyMDZYbWptX2hmeFZ5VWZQbF9Kd1FQd1puZk1VVG5yMFJKOTlWVFc1VGZad0JyQTRkSEZ4RkNIQlZwbU9fdDFQeTItX0lkZ0VvOEVlS2l6Ym9yVUl2LVNLbS1JTzNfS19fWXJ2ZkxRSmhmaEE1WlE2RlVhM25aakttOEhZWERrZ0JJTkVLOGpLTmVZcVBZLVFNRzRTNzlGM3RJenhkNE4zMW55aXJjaEJtMWpUYmE0MXpVVkZsUHFjR2hrVTdEMnNGcXFKOWxNOGdIaExCbUN4UndGUVpNd09uRXVsOG94MWtHOTN6NFdEYk95LXpsN0d2Zjk2cGJQQUdBSnJoOUQ0WXRKamVpLXBUd0dLaDZxcGpDTzBxSF9fVmlhcWZHbUF0cTQxV2ZiSThXNkR0TVZMc0pmbEJRQ2lUNkxkY3R5QXhvM29TOUtTYlpMQXlTQ2Z6QXoyWThUenU4dko5OURzTngyaHlVWnV5SkRLZ0VpNmdqbTRIX2M2TWx5Sk1qbzhvOUdjWlh2OHFaMmZEblI0LUdEWXJESlFTS08wRkFnanF0U0M4VHpfQVgzeFVmTkpDNGROdndzOENjeXpMNVdrVVZwWjY?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T11:17:31+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "เสียงสะท้อนปี 2569 เมื่อคนใช้ AI ประจำ เริ่มโหยหาความเป็นมนุษย์",
    "source": "สมาคมนักข่าวนักหนังสือพิมพ์แห่งประเทศไทย",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03ZUl3ejN0dGl5SWRuSHJLcUpfRVFuMGxmOHBPaF9IVkNNNHNONlZCcS04cHBWeTQ4VEd6QVd0eXlZZVAzT2VPQWlUaw?oc=5",
    "coverage": 1,
    "published": "2026-12-24T11:04:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+   "source": "Wired",
+   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+   "coverage": 1,
+   "published": "2026-12-24T11:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "source": "The Verge",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "coverage": 1,
+   "published": "2026-12-24T10:50:37+00:00",
    "china": false,
    "top": false
   },
@@ -222,6 +322,16 @@
    "top": false
   },
   {
+   "title": "AI ที่ลูกค้าไม่เห็น แต่สัมผัสได้ Game Changer ของ “ทรู” จากเทคโนโลยีสู่แบรนด์ที่ลูกค้าไว้วางใจ",
+   "source": "Marketing Oops!",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1dxRnBYakltTXlXRGpLMzZSbHBKbGVGd2VnYkowdXRXM3FnX3N5cnNJYTF0SXE5YnFybGZnVFJYNEFQOHQ0QUswal9hY1JucU5STHE2d25kb0xFcHRhY2VXUTlEaXpoN096UkFXU2ppVlJWeXdWSHFIU2pkeHN6TEZLeFpRQnBGdDVldjZUeEF4SEdf?oc=5",
+   "coverage": 1,
+   "published": "2026-12-24T09:18:36+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Component shortages stall China’s top DUV toolmaker as it lags far behind ASML: report",
    "source": "SCMP Tech",
    "summary": "China’s domestic efforts to build deep ultraviolet (DUV) lithography machines – key systems used to manufacture semiconductor chips – still face serious production challenges, according to research firm SemiAnalysis, after the US Congress passed sweeping new restrictions…",
@@ -288,116 +398,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDAwbE5PN3dlbkcxbVBTSFBIMmRzWUhIdHZESlUweG0wdDlWN3hZWmtrU2Z1M1lvUS1NcHQ1WDB2Yjh4QTd1eGZkb216U2Q0RlBUR2p4NTVtNGFCQ1JDdkk5MGVkaVBkVW85R2Q2aGdROHQzMnJxMVVCQjhMVGdIZHc0bHBhN0RQU2I1SHBZcVVObTB3R0p4dWdXUWxMSWhMMWZFalhvMHA1Q1VLT0xlcUpaMUUtYnJQ?oc=5",
    "coverage": 1,
    "published": "2026-12-24T08:13:08+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ให้ AI ช่วยงาน แต่ทำไมสมองล้ากว่าเดิม รู้จัก ‘แบตเตอรี่สมอง’ ที่คนทำงานกับ AI ต้องรักษาไว้ และ 6 เรื่องที่องค์กรควรปรับ",
-   "source": "Techsauce",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PTGNyTWZuMlRKa2JRbkI0RmNpX0sxbEZpOFVYSVRMQzMxMVJhWDJfZkVCQUoxRC0zRmtzSXVVbUlfUy1EU0R4Vmw4WEdub1QtMzYyLXpjSUktWThFNGt1UndFR2pES2FDVExrWFRXczNCNWt3d3dkU0Zzdno?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T08:06:55+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "แบงก์ชาติสั่งสถาบันการเงินทุกแห่งคุมเข้ม รับมือแฮกเกอร์ใช้ AI โจมตี เฝ้าระวังตลอด 24 ชั่วโมง",
-   "source": "Techsauce",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BTjU3bk0xbmZGU1ZDeW1GSlNhVU1YOFBqZl9IYmkwYmxZVGhFLXZKYnh4MnZzSVR5cHl2bGNMeWt1Tm5taTZ6MEN1WmROay1Tb3R0MF9kNkh1aTcxcFZ0WG9uYVFjRWRuRnBWUE5wakNMMEZpT00w?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T07:51:05+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The Cat and the Bridge: Could artificial intelligence be a portal?",
-   "source": "The Times of Israel",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUU2T3lqREZ6b3VSZ0pBS3NpQ0preHgzV2ZTQ3g2YlZ6bDd0MXVVcnJnNlBnQldDMXdWNGg2MTEzckR1cFBZTzFkM1lJbkE1bTFudVc0T0U2ZWswOUpvVEltbzhJZ2d4bVhBUkstdV82UnRuck9aREVWaThpUkRCb3BEUjFnUi1JTHF4dTIxeTFJWGFVenJhcWc3NkNwdw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T07:45:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ซีอีโอ OpenAI เสนอสหรัฐฯ ตั้งหน่วยงานเฉพาะกำกับดูแล AI ขั้นสูง",
-   "source": "สำนักข่าวอินโฟเควสท์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtbEE5WEJKdzREbXBGRzBKdkZkb2V6bTFOVWotZkFVdzZhd3k2dXJvT2JobmhmSVJIc0tiSXdPc01JZUpPNHR0dUtsT2h6Ukti?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T07:41:58+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The Hackers Have Discovered Productivity Gains",
-   "source": "The Dark Side Of The Boom",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa1JqSXN1c2dLSXhzcGI3eVA1b25zMi1FTkdMeHVpdkJ5ZENLRFdDNDRBeHhnMy1xZWRSWVQ1RXNrVzRRdE11MFNnSmlfYks5ODh4RGtkc0RZZmhLNFZfQVdzT0xqR0d0ZTZodFhaeGtWYWVlYUtuNkZVZ2h2SkoxaTl3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T07:30:50+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ธปท. สั่งแบงก์-SFIs ยกระดับรับมือภัยไซเบอร์ AI เฝ้าเข้ม 24 ชม. พร้อมกู้คืนข้อมูล",
-   "source": "ข่าวหุ้นธุรกิจออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84S1htaUowbFY2dncydlowNVZBUVlCd1hjUm02RzU5REFtYS1Rand4eXBnODBjUi1Ec3R1RlFtZHJLcUtMS3JtLXdSbjdTTTFSUzlj?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T07:27:27+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ต่างชาติเทขาย 'หุ้นเวียดนาม' ทุบสถิติ โยกเงินเข้า AI ฉุด VN Index ดิ่ง 11%",
-   "source": "bangkokbiznews",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tRG5HUXQ3TXBTbVZQeFlYWEZJX1N0cFhvbGloNmhWSHYxb1ZjS0VPZmRDME1SdnR4S0kycEU0bEVuRXI1d08tR2lyWXhKZS1MdkVLZmdBVmVHWjhocFhMNTdDcHU?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T07:23:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ModelBest Unveils MiniCPM-o 5.5, a Native Full-Duplex Omnimodal Agent With Mid-Conversation Tool Use",
-   "source": "Pandaily",
-   "summary": "ModelBest unveiled MiniCPM-o 5.5, a 35B-A3B native full-duplex omnimodal agent that can call tools during live conversation. Its API and online demo are open, with weights to be released later.",
-   "url": "https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent",
-   "coverage": 1,
-   "published": "2026-12-24T07:12:23+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Ant Group's inclusionAI Open-Sources Ling-Harness, a Terminal Coding Agent for Long-Horizon Tasks",
-   "source": "Pandaily",
-   "summary": "Ant Group's inclusionAI open-sourced Ling-Harness, an MIT-licensed terminal coding agent that builds recovery, compaction and verification logic into the harness for hours-long coding jobs.",
-   "url": "https://pandaily.com/ant-group-inclusionai-ling-harness-terminal-coding-agent-long-horizon-open-source",
-   "coverage": 1,
-   "published": "2026-12-24T07:12:21+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-   "source": "SCMP Tech",
-   "summary": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said…",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-   "coverage": 1,
-   "published": "2026-12-24T07:00:17+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "ยุคที่ AI ครองเมือง ทักษะ ‘ความเป็นมนุษย์’ ยิ่งมีค่า เพราะเป็นจุดแข็งที่ AI ทำแทนไม่ได้ อินไซต์จาก Future of Jobs Report 2027",
-   "source": "Positioningmag",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GSk1yU3pKQ3BvSlFiNm5MdnM0UHphMVZqazBWMUJkTGs3ZW5nY2QyY05UVVpJVE5aLVBEXzNhRG1xWk45TU1QTkFxSmtQbDBrOVl3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-24T06:55:36+00:00",
    "china": false,
    "top": false
   }
