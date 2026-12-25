@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-25T21:03:55+07:00",
- "model": "claude-sonnet-5-5 (routine)",
- "items": [
-  {
-   "title_th": "สมเด็จพระสันตะปาปาลีโอเตือนความเสี่ยงของ AI ในพิธีมิสซาคริสต์มาส",
-   "summary_th": "สมเด็จพระสันตะปาปาลีโอทรงเตือนถึงความเสี่ยงของปัญญาประดิษฐ์ในพระธรรมเทศนาวันคริสต์มาส สื่อหลายแห่งรายงานตรงกัน",
-   "title_en": "Pope Leo warns of AI risks in Christmas sermon",
-   "summary_en": "Pope Leo warned of the risks of artificial intelligence in his Christmas sermon, as reported by several outlets.",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkpCd2dDbDNCRlo4TmQ0NmY0RnZ5WW5ja3RRM1JhYnpHNGFkZll5eDlNcjI5aDFZVUVyd1lTZWJURHpOQWdmcWtpbkxXYXJuU1ZwQnlxdXZSblZYN2lib1dSU1dhRlJKWUtiYWZnSFhRb0NiMXZEM0ZpZnh1MEJvVG9Gd3Y5Z2E1RnVNTDZva3lud1U?oc=5",
-   "source": "Arise News"
-  },
-  {
-   "title_th": "สงครามเทคโนโลยีสหรัฐฯ-จีนลามถึงข้อมูลฝึก AI ผู้ให้บริการสหรัฐฯ ถอนตัวจากตลาดจีน",
-   "summary_th": "ผู้ให้บริการข้อมูลฝึก AI จากสหรัฐฯ ถอนตัวจากจีนมากขึ้นภายใต้แรงกดดันทางการเมือง การแข่งขันระหว่างวอชิงตันกับปักกิ่งขยายจากชิประดับสูงไปถึงผู้เชี่ยวชาญที่ใช้ฝึกโมเดล",
-   "title_en": "US-China AI rivalry spreads to training data as American suppliers exit market",
-   "summary_en": "A growing number of US AI data suppliers are leaving China under political pressure, as the rivalry moves beyond advanced chips to the human expertise needed to train models.",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
-   "source": "SCMP Tech"
-  },
-  {
-   "title_th": "The Verge วิพากษ์ตำนานผู้ก่อตั้ง หลัง Jensen Huang กลับมานำ Nvidia",
-   "summary_th": "บทวิเคราะห์ของ The Verge ระบุว่าการให้ Jensen Huang กลับมาคุม Nvidia เป็นความคิดที่ไม่ดี แม้บอร์ดเห็นด้วยและตัวเขาเองต้องการกลับมา",
-   "title_en": "Jensen Huang and the dark side of the founder myth",
-   "summary_en": "The Verge argues that putting Jensen Huang back in charge of Nvidia was a bad idea, though the board agreed and Huang himself wanted it.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "source": "The Verge"
-  },
-  {
-   "title_th": "LINE Plus เปิดตัว ActEngine AI แพลตฟอร์ม AI Agent ที่ลงมือทำงานได้จริง",
-   "summary_th": "LINE Plus เปิดตัว ActEngine AI แพลตฟอร์ม AI Agent ที่ระบุว่าทำได้มากกว่าแชทบอท เพื่อช่วยธุรกิจเพิ่มประสิทธิภาพและรายได้",
-   "title_en": "LINE Plus launches ActEngine AI, an AI agent platform",
-   "summary_en": "LINE Plus launched ActEngine AI, an AI agent platform it says does more than a chatbot, aimed at helping businesses improve efficiency and revenue.",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41WGZtWkRPb19hUjdqZGpFNjhxMTA2TC0zNTJqSDYwLUpHREx4ZDc3NENDV0JLa1dUdXpJUEhsdU5rbXdmYjJGcDBVVG9Zc3At?oc=5",
-   "source": "ThaiPR.NET"
-  },
-  {
-   "title_th": "Musk คาดซูเปอร์อินเทลลิเจนซ์ดิจิทัลจะเหนือกว่ามนุษย์เกือบทุกด้านในปี 2027",
-   "summary_th": "Elon Musk คาดว่าซูเปอร์อินเทลลิเจนซ์ดิจิทัลจะเก่งกว่ามนุษย์เกือบทุกคนในทุกด้านภายในปี 2027",
-   "title_en": "Musk predicts digital superintelligence will outperform almost all humans at everything in 2027",
-   "summary_en": "Elon Musk predicts digital superintelligence will outperform almost all humans at everything in 2027.",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOVJpRlpqQVFIN29iQjRPN1dkaGg1b0tXQ1pmVk5iemxWNlJOY3JkU19lQjFrSDl4eXVFY1BnQkVCVHZ2NVFkLTJNRW0tVjBEVGFPZ29wc1gxSlF3V0R3cGpmcmZoQlBmZUg3TU9LVDB6akZRdHBWYllvdE00N2RWNVQzc01xZXBiZDF0QnlOSTdGNHB2SU00LUdBS0RSZzdDc29OU2pvN2doRTVuakxCV1VEQ0JxN1JYMWZLVnl5aWZrTlVSZlhBcGVzTW1zT0JlR2lhV3BrMERyZkhCUkFERUdRZE9NY00?oc=5",
-   "source": "Anadolu Ajansı"
-  }
- ]
+  "generated": "2026-12-26T06:42:11+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "items": [
+    {
+      "title_th": "SpaceX รายงานซื้อชิป AI จาก Nvidia มูลค่า 2.5 แสนล้านดอลลาร์",
+      "summary_th": "มีรายงานว่า SpaceX จะซื้อชิป AI จาก Nvidia มูลค่าราว 250,000 ล้านดอลลาร์ ซึ่งสะท้อนการลงทุนโครงสร้างพื้นฐาน AI ที่ยังขยายตัวต่อเนื่อง",
+      "title_en": "SpaceX reportedly buying $250 billion of AI chips from Nvidia",
+      "summary_en": "SpaceX is reportedly buying about $250 billion worth of AI chips from Nvidia, a sign that AI infrastructure spending keeps growing.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTNwSWU5Mi1Gb2h2Y1EwMjBrQ3MxWDRjdGxUME5tbGlCd3Zrc0dqZzNvQW5ZRGE2STNHaHRQd3JnRFVwcTVwaFZPR3dwSFRGZ0pWUE1Fc0RmX2xWMmJvSUprY0FCMDBfOHV2UnlhM2RlWkNtTDlxcGVQWEZPZ1RRRGV0UldqU1RYSFJ3Mk1NSWN4Yy1qUk56TWUzcXVnSnB4RDBnSHF3LXNtQmJTRm40c3JmSXVuai1LUjhFVg?oc=5",
+      "source": "Nasdaq"
+    },
+    {
+      "title_th": "อิหร่านขู่ทำลายโครงสร้างพื้นฐาน AI ของสหรัฐฯ หากสงครามกลับมา",
+      "summary_th": "อิหร่านประกาศว่าจะทำลายโครงสร้างพื้นฐานด้าน AI ของสหรัฐฯ หากความขัดแย้งปะทุขึ้นอีก ชี้ว่าศูนย์ข้อมูลและชิปกลายเป็นประเด็นความมั่นคง",
+      "title_en": "Iran vows to destroy US AI infrastructure if war resumes",
+      "summary_en": "Iran says it will destroy US AI infrastructure if war resumes, showing how AI infrastructure is becoming a security issue.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
+      "source": "Fox News"
+    },
+    {
+      "title_th": "ปี 2026 นักวิจัย AI ลาออกเพราะกังวลความปลอดภัยเพิ่มขึ้น",
+      "summary_th": "TechCrunch ระบุว่านักวิจัย AI จำนวนหนึ่งลาออกเพราะกลัวว่าการพัฒนาแซงหน้าด้านความปลอดภัย และกระตุ้นแรงผลักดันให้มีการกำกับดูแล",
+      "title_en": "2026 was the year AI researchers began 'pace-quitting'",
+      "summary_en": "TechCrunch reports AI researchers quitting over fears that development is outstripping safety, fueling a push for regulation.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch"
+    },
+    {
+      "title_th": "อดีตหัวหน้า AI ของ ByteDance ออกจากบริษัทและอยู่สหรัฐฯ",
+      "summary_th": "SCMP รายงานจากแหล่งข่าวว่า Wu Yonghui อดีตหัวหน้าด้าน AI ของ ByteDance ลาออกแล้วและอยู่ในสหรัฐฯ",
+      "title_en": "ByteDance's former AI chief Wu Yonghui has left, now in the US",
+      "summary_en": "SCMP reports, citing a source, that Wu Yonghui, ByteDance's former AI chief, has left the company and is now in the United States.",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+      "source": "SCMP Tech"
+    },
+    {
+      "title_th": "สามในสี่ของเงินทุนสตาร์ทอัปยุโรปไหลเข้า AI",
+      "summary_th": "Digital Journal รายงานว่าเงินทุนสตาร์ทอัปในยุโรปราวสามในสี่ไปที่ธุรกิจ AI",
+      "title_en": "Three-quarters of European startup funding is going to AI",
+      "summary_en": "Digital Journal reports that about three-quarters of startup funding in Europe is going to AI.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5",
+      "source": "Digital Journal"
+    }
+  ]
 }
