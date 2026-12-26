@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-26T06:42:11+07:00",
+  "generated": "2026-12-26T21:03:28+07:00",
   "model": "claude-sonnet-5-5 (routine)",
   "items": [
     {
-      "title_th": "SpaceX รายงานซื้อชิป AI จาก Nvidia มูลค่า 2.5 แสนล้านดอลลาร์",
-      "summary_th": "มีรายงานว่า SpaceX จะซื้อชิป AI จาก Nvidia มูลค่าราว 250,000 ล้านดอลลาร์ ซึ่งสะท้อนการลงทุนโครงสร้างพื้นฐาน AI ที่ยังขยายตัวต่อเนื่อง",
-      "title_en": "SpaceX reportedly buying $250 billion of AI chips from Nvidia",
-      "summary_en": "SpaceX is reportedly buying about $250 billion worth of AI chips from Nvidia, a sign that AI infrastructure spending keeps growing.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTNwSWU5Mi1Gb2h2Y1EwMjBrQ3MxWDRjdGxUME5tbGlCd3Zrc0dqZzNvQW5ZRGE2STNHaHRQd3JnRFVwcTVwaFZPR3dwSFRGZ0pWUE1Fc0RmX2xWMmJvSUprY0FCMDBfOHV2UnlhM2RlWkNtTDlxcGVQWEZPZ1RRRGV0UldqU1RYSFJ3Mk1NSWN4Yy1qUk56TWUzcXVnSnB4RDBnSHF3LXNtQmJTRm40c3JmSXVuai1LUjhFVg?oc=5",
-      "source": "Nasdaq"
+      "title_th": "Gemini เปิดให้ทุกคนใช้ Gems แบบ Skills ฟรี",
+      "summary_th": "Gems ของ Google Gemini กำลังเปลี่ยนเป็น Skills และผู้ใช้ทุกคนใช้ได้ฟรี รวมถึงผู้ที่ไม่ได้สมัครแพ็กเกจเสียเงิน",
+      "title_en": "Google Gemini Gems are becoming Skills, free for everyone",
+      "summary_en": "Gemini Gems are turning into Skills and anyone can use them free, including people without a paid Gemini plan.",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "Wired"
     },
     {
-      "title_th": "อิหร่านขู่ทำลายโครงสร้างพื้นฐาน AI ของสหรัฐฯ หากสงครามกลับมา",
-      "summary_th": "อิหร่านประกาศว่าจะทำลายโครงสร้างพื้นฐานด้าน AI ของสหรัฐฯ หากความขัดแย้งปะทุขึ้นอีก ชี้ว่าศูนย์ข้อมูลและชิปกลายเป็นประเด็นความมั่นคง",
-      "title_en": "Iran vows to destroy US AI infrastructure if war resumes",
-      "summary_en": "Iran says it will destroy US AI infrastructure if war resumes, showing how AI infrastructure is becoming a security issue.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
-      "source": "Fox News"
+      "title_th": "AI ช่วยค้นพบช่องโหว่เร็วขึ้น ผู้ผลิตมือถือจะอัปเดตระบบถี่ขึ้น",
+      "summary_th": "เครื่องมือ AI ทำให้พบช่องโหว่ซอฟต์แวร์เร็วขึ้น Apple, Google และผู้ผลิตระบบปฏิบัติการมือถืออื่นจึงปรับรูปแบบการอัปเดต ผู้ใช้อาจต้องอัปเดตบ่อยขึ้นและรู้สึกรำคาญ",
+      "title_en": "You'll need to update your phone more often now",
+      "summary_en": "AI tools are speeding up the discovery of software flaws, so Apple, Google and other mobile OS makers are changing how they update. Users may have to update more often, which may be annoying.",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired"
     },
     {
-      "title_th": "ปี 2026 นักวิจัย AI ลาออกเพราะกังวลความปลอดภัยเพิ่มขึ้น",
-      "summary_th": "TechCrunch ระบุว่านักวิจัย AI จำนวนหนึ่งลาออกเพราะกลัวว่าการพัฒนาแซงหน้าด้านความปลอดภัย และกระตุ้นแรงผลักดันให้มีการกำกับดูแล",
-      "title_en": "2026 was the year AI researchers began 'pace-quitting'",
-      "summary_en": "TechCrunch reports AI researchers quitting over fears that development is outstripping safety, fueling a push for regulation.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch"
+      "title_th": "ธนาคารเผชิญการโจมตีทางไซเบอร์ด้วย AI เพิ่มขึ้นมาก",
+      "summary_th": "รายงานระบุว่าธนาคารเผชิญการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์เพิ่มขึ้นอย่างรวดเร็ว",
+      "title_en": "Banks face surge in cyberattacks powered by AI",
+      "summary_en": "A report says banks face a rapid rise in cyberattacks that use artificial intelligence.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5",
+      "source": "A News"
     },
     {
-      "title_th": "อดีตหัวหน้า AI ของ ByteDance ออกจากบริษัทและอยู่สหรัฐฯ",
-      "summary_th": "SCMP รายงานจากแหล่งข่าวว่า Wu Yonghui อดีตหัวหน้าด้าน AI ของ ByteDance ลาออกแล้วและอยู่ในสหรัฐฯ",
-      "title_en": "ByteDance's former AI chief Wu Yonghui has left, now in the US",
-      "summary_en": "SCMP reports, citing a source, that Wu Yonghui, ByteDance's former AI chief, has left the company and is now in the United States.",
-      "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
-      "source": "SCMP Tech"
+      "title_th": "China Mobile ตั้งบริษัทลูกด้าน AI computing ทุน 5.3 หมื่นล้านหยวน",
+      "summary_th": "China Mobile เปิดตัวบริษัทลูกด้านการประมวลผล AI ด้วยทุนจดทะเบียน 53,000 ล้านหยวน",
+      "title_en": "China Mobile launches AI computing subsidiary with CNY 53 billion capital",
+      "summary_en": "China Mobile has launched an AI computing subsidiary with CNY 53 billion in capital.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWlfNUUwNlJ4ZXhraExaemxPVDhIazJsOFFzWUVPcDFKd2hHVDhUbWRSOFhZNWxJVjVwNXItZUZIWGdTWFZPdHhHQndhQ0V0bmxXMDNkdXIyMTRvQ05SN3JtS2tKd3I1VkpIRFgxekxwM0stX2czaEpPN0k2LWEtaFc5Z09DZEZwNXdUcU9XUUw3ZGZtQ3ZjOEhlNElvemdJTmNKYzNtVnRUZ3RUSWtGS0FnX1dJdGc?oc=5",
+      "source": "Telecompaper"
     },
     {
-      "title_th": "สามในสี่ของเงินทุนสตาร์ทอัปยุโรปไหลเข้า AI",
-      "summary_th": "Digital Journal รายงานว่าเงินทุนสตาร์ทอัปในยุโรปราวสามในสี่ไปที่ธุรกิจ AI",
-      "title_en": "Three-quarters of European startup funding is going to AI",
-      "summary_en": "Digital Journal reports that about three-quarters of startup funding in Europe is going to AI.",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5",
-      "source": "Digital Journal"
+      "title_th": "Sam Altman เตือน AI ถึงจุดเปลี่ยนสำคัญ",
+      "summary_th": "Sam Altman แห่ง OpenAI เตือนว่า AI เดินทางมาถึงจุดเปลี่ยนแล้ว",
+      "title_en": "OpenAI's Sam Altman warns AI has reached turning point",
+      "summary_en": "OpenAI's Sam Altman warns that AI has reached a turning point.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
+      "source": "1News"
     }
   ]
 }
