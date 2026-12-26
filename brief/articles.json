@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-26T21:04:00+07:00",
+ "generated": "2026-12-27T06:41:40+07:00",
  "articles": [
   {
-   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-   "source": "Wired",
-   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-   "coverage": 1,
-   "published": "2026-12-26T10:30:00+00:00",
-   "china": false,
-   "top": true
-  },
-  {
-   "title": "You’ll Need to Update Your Phone More Often Now",
-   "source": "Wired",
-   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-   "coverage": 1,
-   "published": "2026-12-26T10:00:00+00:00",
-   "china": false,
-   "top": true
-  },
-  {
-   "title": "Pope Leo warns about artificial intelligence in Christmas message",
-   "source": "11Alive.com",
+   "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
+   "source": "13newsnow.com",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmh3SGxyNWtvVG1kY1J1R0h2Yzd0Tm4tWlZrOVRhWHRMSmNNZWFMa2FHMEFTS1hUN1JtYTloWXRzVDBTY2xPSDZSTU0ySTZUTWVOaEJUNVZZRmM0ZHlzT0N2VUNPMkxXMTQyZm05eEQ1dkJXMzZsQWt6dnk4SE5MeEptSUV1Tll0MG9YOWJuUTlWVWNDdzZ2VjRuTnBBdW5qVmtnMFhWNkpoWEZUN1hDaHAxcnowR1dDbUsxUVA5bC1jNHhUVVRSSkRDV3h6RU1kbkNCcHhjOVV5TzZKdWZDYzBOejFzQzE4VzZBMjBCck81b1BNLU1iUjlYSQ?oc=5",
-   "coverage": 7,
-   "published": "2026-12-26T09:20:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5",
+   "coverage": 3,
+   "published": "2026-12-26T23:32:00+00:00",
    "china": false,
    "top": true
+  },
+  {
+   "title": "China’s humanoid robot output expected to top 100,000 units in 2026",
+   "source": "TV5 Kapatid Network",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdE9peTM0NGIxTUNnNmVBcnBYcUc4LV8xVF9ocWVBYV9KWWZjdW85d0VObGdRYkVoUjBrX0JJRnIyWXRZSC1hSFBnUHNWTnB5LS1FYVQ1U3RDa0drTVlfNXNBVW5TVTc1UUtYc3h4N2RJbGpFX0hqQmFIaDJuay1oYkRNR0Nub0p6bF9CZGcwQ2JFYU11Zk1pS0pvSWxtUVhVS1ZhQ2pB?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T23:31:35+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "China launches new remote sensing satellite group",
+   "source": "Xinhua",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RWUt1SlNqSUlWUTlZZjcwVTJQbU9aX3dIUEtnSWpLUE5tXzVXVVlxTjFqSzJzNWVWNEpjNklfY19zWElzVGVDQlM0OFFLcnNqX2piZ1k2eXR2N2ZWQl9PSTlOQldiUFBYMUVtR3BsdFVTTl9xRS1hWk9XTzA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T15:00:16+00:00",
+   "china": true,
+   "top": false
   },
   {
    "title": "Chinese robot lab raises hope of faster cancer drug tests using patients’ cells",
@@ -42,22 +42,12 @@
    "top": false
   },
   {
-   "title": "China Mobile launches AI computing subsidiary with CNY 53 billion capital",
-   "source": "Telecompaper",
+   "title": "XPENG Opens YOYO Level 4 Robotaxi Service to the Public in Guangzhou",
+   "source": "Electric Cars Report",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWlfNUUwNlJ4ZXhraExaemxPVDhIazJsOFFzWUVPcDFKd2hHVDhUbWRSOFhZNWxJVjVwNXItZUZIWGdTWFZPdHhHQndhQ0V0bmxXMDNkdXIyMTRvQ05SN3JtS2tKd3I1VkpIRFgxekxwM0stX2czaEpPN0k2LWEtaFc5Z09DZEZwNXdUcU9XUUw3ZGZtQ3ZjOEhlNElvemdJTmNKYzNtVnRUZ3RUSWtGS0FnX1dJdGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhLSnN2RjltX1B6ZHE4TlhvRVRUYTRscU9Qck9ZZjNWLUQ1MHVRNDBwRlhZWTNwMHdoMnRZWndKRnBzOGd0cnBLRWw4N3l4ZTJCMExpS1NBdEM5MDcyOENUX2ZORXN4Z190MVY5S0xmS2Q5OFZ5WVRXM2ZUaFpaM29EVjA0dUx4RTBaYVBOcElHUGM3a3NJNFhpamRsSnlsYkFnU1VTdnBGVEEw?oc=5",
    "coverage": 1,
-   "published": "2026-12-26T08:31:06+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Foreign EV marques are gaining ground in China. Can their costly comeback last?",
-   "source": "South China Morning Post",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeklEWWhoUWF1V1NuWU1FSGZYOUstaE5hMVhoU0JnMms3TEFzSmNNRk1PNG1yS1U5eUxWVndpMl9oS0JoTzBkWFBSNWlSendyaDhnVU1RUFl1Z0Nfak50SzBlM1lYczFDUUtjUjZBaUF0V2ZCSHlNemlTcE92LWgyUV9VaFZ2bm56dExyaGN4Yk5yc2dxaFdjdXRPbUJabkU2N2NVbGxOUmJXbTAwOHdFNjZBMXlLNTJkTHFrNVpDQTgtUE9wZ3dnaNIByAFBVV95cUxOeklEWWhoUWF1V1NuWU1FSGZYOUstaE5hMVhoU0JnMms3TEFzSmNNRk1PNG1yS1U5eUxWVndpMl9oS0JoTzBkWFBSNWlSendyaDhnVU1RUFl1Z0Nfak50SzBlM1lYczFDUUtjUjZBaUF0V2ZCSHlNemlTcE92LWgyUV9VaFZ2bm56dExyaGN4Yk5yc2dxaFdjdXRPbUJabkU2N2NVbGxOUmJXbTAwOHdFNjZBMXlLNTJkTHFrNVpDQTgtUE9wZ3dnaA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T08:00:07+00:00",
+   "published": "2026-12-26T08:11:58+00:00",
    "china": true,
    "top": false
   },
@@ -92,16 +82,6 @@
    "top": false
   },
   {
-   "title": "China ships 50K humanoid robots, but nearly 30 makers have closed",
-   "source": "Dealroom",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3NxcWVQWldjR0JqRE16Y2xiZXhBd3FKeTRMNVFZaTB2T3dqcmgwSElUUTdiWkRCV3BBY1VKR21lRml5UUlHNk9uWnBBc3lxM2RMTTREYXlhdjhMWm9ZclFua2NVWXB5T1BVX0dBR2ljamJHcDhDb29zOUJvQ3RPdktBMnc1b21DSWN4T0ZnVzdheVZyT0xiaGpJbnV2QWc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T05:28:25+00:00",
-   "china": true,
-   "top": false
-  },
-  {
    "title": "China To Curb Solar And Battery Production Capacity In 2027",
    "source": "BusinessToday Malaysia",
    "summary": "",
@@ -112,52 +92,22 @@
    "top": false
   },
   {
-   "title": "Pope Leo XIV warns of AI risks in Christmas Day message",
-   "source": "Mashable",
+   "title": "Pope Leo warns about artificial intelligence in Christmas message",
+   "source": "11Alive.com",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
-   "coverage": 6,
-   "published": "2026-12-25T19:52:55+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmh3SGxyNWtvVG1kY1J1R0h2Yzd0Tm4tWlZrOVRhWHRMSmNNZWFMa2FHMEFTS1hUN1JtYTloWXRzVDBTY2xPSDZSTU0ySTZUTWVOaEJUNVZZRmM0ZHlzT0N2VUNPMkxXMTQyZm05eEQ1dkJXMzZsQWt6dnk4SE5MeEptSUV1Tll0MG9YOWJuUTlWVWNDdzZ2VjRuTnBBdW5qVmtnMFhWNkpoWEZUN1hDaHAxcnowR1dDbUsxUVA5bC1jNHhUVVRSSkRDV3h6RU1kbkNCcHhjOVV5TzZKdWZDYzBOejFzQzE4VzZBMjBCck81b1BNLU1iUjlYSQ?oc=5",
+   "coverage": 3,
+   "published": "2026-12-26T09:20:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
-   "source": "Mashable SEA",
+   "title": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon",
+   "source": "Fox News",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZThHNkNscG1OOGRYU0x0TVpuUEUyWEdwakhaMHR1ZFNQWEZwSmRvYWlGQVhFYnQ0NVZUXzJZWEVicTdqR3puYWcyd3VoMUNFOXVQSjdjTUJnS3JVLVhKa2tkeWExRmtWbE9KVFVnYjFXcS0yWEQ0emx1aExXSlpHajEwOWtqX2wtQXp3RTV0ZUVpMHct?oc=5",
-   "coverage": 6,
-   "published": "2026-12-25T19:39:03+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Pope Leo XIV is sounding the alarm on artificial intelligence in his Christmas message",
-   "source": "WUSA9",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5",
-   "coverage": 5,
-   "published": "2026-12-25T23:26:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Pope Leo warns of growing artificial intelligence risks in Christmas sermon",
-   "source": "HESPRESS English - Morocco News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWVZeGRMMEZHQ3ZKNGk4VFJNN3ZkWUpidF9OTmJabU03UmR3b3B0Y0JNWjBsZ1Bzc21PTGRBYmE1bk1va3Y1OFNrVTd2RVROR0dlamhFRl9wa1RqMHByVUEtemJnblNMYU52b0JRdWVScTJBZ2Jxdl82cDN4VExfR2h5SE1xZ3A3ODNyVVNXNnRJT0NLRGpRb1B1dlBGTzFjQ3lBWDh5eUMxenMzd3pBNA?oc=5",
-   "coverage": 4,
-   "published": "2026-12-25T21:11:44+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "On Christmas Day, Pope Leo says birth of Jesus is a ‘wake-up call’ amid Artificial Intelligence threats",
-   "source": "America Magazine",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeU9PeFl2dkx3aDhuUDJJdHZwVkRZNUo4dDAwYU1RR3hqUWxIbE9oUldyVnZFV3Fxakp1Ql9Ud25BUzh1SklhZjN0LUJyYlVpWjI4MVhmR29LVGZTenNQVUVqTTlOczZ1UEZoYWNFNWU1bUR0U1hma1ozNUhObGNFc1FrazJORC1EZ2M3NXFrX0lsMUFhWS1WWjVjTkR0STJQQnlBdFVOM3V6VDlTcXpn?oc=5",
-   "coverage": 4,
-   "published": "2026-12-25T14:27:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdTlad19EdFhLY0pHYno4RWRvaEIzWS1MX0x3aWxOcXk2SlRDXzhqWlFfSnhSSTdVYjNpMnJiMWw4U29aUVlPMGoyQ21jOE1rc0xTTzVR?oc=5",
+   "coverage": 2,
+   "published": "2026-12-26T21:16:07+00:00",
    "china": false,
    "top": false
   },
@@ -166,48 +116,8 @@
    "source": "WUSA9",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5",
-   "coverage": 3,
-   "published": "2026-12-26T04:20:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Pope Leo XIV Calls for Global Wake-Up Call on Artificial Intelligence and Misuse of Power",
-   "source": "NBC Palm Springs",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUFZhUklQVnNEYkhHNTRFR1FxT3ZRLTRYWHozTnA1Ym9DWklrSmpuejVEQXVud3hyMG5TckJJMl9hUGhvYUoyZjVDc0JZVkwyMURfaXFmTk9yM0xpVXE1YlhGWFJWal80SW42V1FZRm9DYXJjV2ZXLTAtR2xPQWRPZEtvQ0FQT0JsVnpTMXJGSWdrdkpvdGpweENTNmhoYWxvbHFQa2J6MVRWdmFYRmtzc1NPNU1NbldNdHBscHhuM3hTamlUdDBfeWRPNUkzVm9sUVQ0N0ZFZUMzdnZWYmdN?oc=5",
-   "coverage": 3,
-   "published": "2026-12-26T03:00:31+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Misuse of technology and power, risks of artificial intelligence flagged in Pope Leo's Christmas mes",
-   "source": "Ecumenical News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSWRJN0ZHeVY4T0xGWlFUOW1GdEMzZnQ1SkF2Y1RaVEtWRHJJZXMxWm82bTFhXzA3a3BncGE5QkpvS1F2OFhYWVNGcFJOdWllVmZVd0FsWUNSWkZKdE5zMGNxZjdRM2lyNThfTGo5enliUDVrcmE5N2FIM2xlWGlwTW12OTl5dm9uaVIweUdVeXVZNWJ4TnhpbElNek9zNXVoV0hiZUVudXVPOS1yMzBpRS02TkMwTjVnWVMyOGJxQkVzWnVxRUY5NFgxUTE4WVRmejZSY1Y5ZkxTb25yOUxTV0xqT0Fad9IB3wFBVV95cUxNOEk3MnRLcnVUYmhfYmJNbkxCRDdxd0dQWW9QQnhYYTZLdGY2b255d1pQZEhvakpPMXZZcW1vYXhNSUM2UWlpZkRzMzM0SnFNdHB0OTNXaHB5OURzVU4yQUkwY3BVbGo2MUR6VW8ySmRkY09WV21LY0VteVlNd1NzTC1HeWZORURJWEctMXZHbWdTY2ZwU1NmTkwxazBQclRkemxBTDBDS1lLRHBIaVgtYWhBNDJ5RWVkZml4TWdmTXU2WWNJZnRleFMxQzZYcGdCY1ZoRjFtbi1pVVllYVFN?oc=5",
-   "coverage": 3,
-   "published": "2026-12-25T16:25:18+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "WATCH: Pope Leo Sounds Alarm Over Artificial Intelligence in Christmas Day Address",
-   "source": "Yahoo",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2JkTVVpRGF0Z282Sm9lOHFCUmNkMTh3d2NxTzR3QXZlWjhKRWtXVzR4bXJCLWFzYzFOdkgydkhORUZUbHBNOW10aUZDWXc3ZHJQc0huQnZjRmh4U3RLbFFMNEx4b0VCV0VXSV9jSW1vWjJwUFBZSGhWYlZSVkZjU2l6NlduYXNz?oc=5",
-   "coverage": 3,
-   "published": "2026-12-25T15:03:38+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Banks face surge in cyberattacks powered by artificial intelligence",
-   "source": "A News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5",
    "coverage": 2,
-   "published": "2026-12-26T03:00:14+00:00",
+   "published": "2026-12-26T04:20:00+00:00",
    "china": false,
    "top": false
   },
@@ -218,6 +128,146 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
    "coverage": 2,
    "published": "2026-12-26T00:39:15+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ไม่ต้องเรียนกันแล้ว!'อีลอน มัสก์'คาดการณ์ความก้าวล้ำของAI ทำให้การศึกษาไม่จำเป็นอีกต่อไปในอนาคต",
+   "source": "ผู้จัดการออนไลน์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UdW9KUEktcVRiNk5fdTIxR1VBai1SemNya1Q4cHlHT3BySVZkcGhZWDgxcC1MY1l1dDltMVpkSGRtWUFuLXRlR0kwOGtqNTFSVzJibmVRSy1Ic3poR1E?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T22:17:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Red Line blues | EDITORIAL CARTOON",
+   "source": "Baltimore Sun",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTUzJoZ0wtaVhEZTd4M19TMU43NzhDYVdmamliNWYtZUJtYmpYUko4RWpVX2ZqOGMyak82MmVzRW14RGpPZE5RQ3dwZmdENlo1dXlINmY3RzNQYjVEMUgxYl9UREFfeE9OWTdVbEp1clA4M0do?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T22:11:53+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Drones and artificial intelligence: a new tool to restore Patagonian forests after fires",
+   "source": "Noticias Ambientales",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFNfYW5iTHBCQ0ZrQ2NoVTFsVnRJUDRRNjhReGhjbktranhPOFZ6S3Rkbk9Zbm9iUXROTk1iNllQX1lLZW9aUjYzX2RMR2htTFZlN1hITXNLMGQ5ZVJXOHNfb2EzZDB3TF92bUY1YVRCZGlHYTdQZllGbnA2aER1SUY5NFQtRXR2M0paVVd5NWs0bUF0Z2lKR1VKQWxUcmRpTUhBQ2l1ZlFBYnN5Z3JieUZiYUVaREVJeGdfQTZZUlFPeExURVg40gHMAUFVX3lxTE44Q2dZamlxNklFNXNQVkg2bDVYVzEzY2VWaTRuTUE1ZTBrN3ZudzVXM01kRzAyelRTaV9yX2xzS1Uzbkc1d08tb29CdUEtcWNZZVpENDV1MkxuazM4aUttdmxrdmJ4dWUzbWdiaC0ycFpYamptRnAyZTFRd2R3LWxhTlVWX1MwTE5sNjh5T1B2TjJfS3VkdmYtd2ZpeVB2c1RaTEZjZUdPNnpxcVRtS3JLdmNxR2k1TGpoNlV4S0FXQ0dsZHZTSlRjX0RCUA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T22:04:51+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "coverage": 1,
+   "published": "2026-12-26T21:30:32+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "coverage": 1,
+   "published": "2026-12-26T18:25:12+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "เทคโนโลยี'AI'กับ'วันสิ้นโลก'!!!",
+   "source": "Thaipost.net",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tNTdydHpJQS1mYmZUaS03eGZfVWo0YnVOWlVTY3BocXhaZ3Z0NTNTUlpTLTR6VnBaUDNVNW5lTncta1dZTFJ1NlhfTmpMMGhvVkIzYnFEdGJRUXd1QlRn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T17:04:41+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "พลิกห้องเรียนยุค AI ปั้นเด็กไทยคิดเป็น",
+   "source": "ช่อง 7",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83ZExmREFlRGJ6eHNBN2xVNzFDQk9kYVpST1BpZ1VITy1fMnFHbllPazFXdWZCRF8zS2JaMkxDdlFOV28ycXNiOVhhUQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T17:04:30+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI",
+   "source": "Cisco Blogs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPMFVsenlZUGVxNHBKcG9KWE44TGxOUVRaeTF2T0lVRU8xNkNpb3UtNXBLbjA5cldHLS15dGluaGFfREZmMWFYWDhPbk9yQWJha3YzQzFMSnppRDNPUnowM1RHaGZROGxrQk5GNnhjZWw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T16:30:24+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Jump manga platform awards serialization to generative AI-art “indie” series, prompting backlash",
+   "source": "SoraNews24",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDFFV2lOU1pqdHlVdTVqTmUzeS03N3BzZTdMYXlaX2YwN3poclRHMU4xcXZwWUpKc3plSXN1LWVWc29zaldZRkF4eUs0dE0wU1g1LS1mMHhtOUdoTFhBTzZjYVZUUmlTeHJNUlJDVGdmek9FWjFFdFY5NWJpT09vdWgwS2FwWl9VMWZCSk0yanpWRXprbWhaYlE0Y0tZUFdmVXY0TTN0MkhhQmRFd1VqZkw0aDVCcW1nTkpwQm5FcjRCOERfWXZV0gHMAUFVX3lxTE91TmhxeHVvNFNmN20yUHJRMUtFWjh0NkRIRklZdEdQTk4zTVdabkRUVEtWNGJNbFptTVFHRW9JUFlETjJsX2NWLUJVdGNLUzJVdEJLWEtidzZ1dVlHd0dnYlZWemxWY192TUxCZFpQY0pOak1UaDFzV3hsQ2syYjZQMmE2bms5RTByUEtFdVNYZnh2M3pyalJHcXJ3Q3ljRkZHdnozdk84cUtQNU94Z1F5V0hDcDNDSWxPMDNIUWZ2T0hwX0pDVWNPcmxkXw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T16:00:26+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends",
+   "source": "Polygon.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjFHVG10N3JETTJQaWlMS0l6c3diQ0NubDBrR2FzZldIRDY0LTBDaEFCbFB4S1JiZkVPVTRXTTNKalJuTHpvdURFN204UDNhZ2h5eVVQSUNNaGpldU5ET1VnVG5IbDBYOTJyOGxJeTE0RldiUkxYaU5fbEh0aVctOUFKRUF2YzktMnBlWg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T15:18:54+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
+   "source": "The Motley Fool",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T15:15:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial Intelligence, Real Consequences",
+   "source": "MillenniumPost",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXNOVDU0LW9DLUZzRlppemhVYXRaS0tNWHVlOWhIS0NIampZX1FGVFR3dDU4TmtzYkhEN2JVSHp6eE01N3JPRzZWMlVqVE1PM3hjN25hSjdCbmE4a0tCOFoyNUYwc1BOaEc3NllEMGhZZVZvb0NLWnVLWTZlV2Itb0w0NkZhUFc5OFh0bWRtSWdid3FhaHpCcnQ2RDVlQdIBowFBVV95cUxQUGZzV0N5RDI4WUdUSlQybkwyZWdUcWlSeEh2LWdaREJKSnZzQ3lmMmJCVHZMaWg2WnV4REFNaTNnQ1BSWlN6YXJoYjkyaXlUZUFyZm5QVXQxRG94Zm0wNS1EeHRtbUZrWXNmWWFlc0s5Qk5reGs0V3JVb05qRnpualdiY0pNWG1TN2JuQTFSRXdWSVAzMVdqaHZFNzR1RUlROW1z?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T14:39:32+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "What to expect from artificial intelligence in 2027",
+   "source": "Pasquale Pillitteri",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmEtdWNRckZ0MDBUR2oxRGYtZElVaXExQXI1Szhib2U0NDd0UDNsUzlOcmYxWVRYMC1FN0I2S1dudC1pUW9NN1FKR0JDZGpnd0xVNk5XZlhERzd4RnlfaFd1UmJCd1NNQzY3cU9wcUNidU9zUDJjNXVPa3FJelF1NWUtdGFqcllVc1lCUEp0Rm5XN3hZSEJpbThpYw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T14:29:05+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Build Practical AI Skills for Your Business With a $14.99 Lifetime E-Degree",
+   "source": "Entrepreneur",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVVfakpEWUVZQVpOSnVwZy1BdVJKYWg5MG5JejVNWG5GVVNkcUxzWjQtWVQyLV8xclBlMW1uUmdMb1dvQ1NVbjlhNlotZkNSVkYxb3ZFbWtxNTUtZU1VMGRKV1g3dGdvZWJmdnhpMUpWNTBCT0FJaGRLM0VPREFtSzBEWktubEQxR1VyYTZfRndRR1NjVC1kejd2b0lpMVp1QlZZRVVVaGV6Rk12YVVueDB1TWV5dE9IN2JEdmpZNA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T14:00:00+00:00",
    "china": false,
    "top": false
   },
@@ -258,16 +308,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUFpaWEx4Zlg0bFFUalNsemFsN0NBRUlucXBjYjhfLVBVZ1FHTTREcTVUTC1hTjM2MWx5YUhINTB6ZGlObEViRzYxUUhrRHhTWk9ZWXNXelNkaWxHRVpsSlZQdmtNdTVMQ0EwVGJUVVlrTEoxVWVKa1FpaTYzNnNNcnB1TTkwaDh6aE5VZGVtMmtWc0JQUml5dVVpM2l1TzRzNmc2QnFlUi02TUwwUmpSeFktMV92RXBhRXpmb3VMejVzWEpaeVZxNV92OUFJNldfWGpz?oc=5",
    "coverage": 1,
    "published": "2026-12-26T12:15:35+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "OpenAI's Sam Altman warns AI has reached turning point",
-   "source": "1News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T12:11:10+00:00",
    "china": false,
    "top": false
   },
@@ -360,46 +400,6 @@
    "published": "2026-12-26T10:00:06+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Charles III, Christmas and artificial intelligence: “Let us not lose our soul”",
-   "source": "Silere Non Possum",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeV9GOTIzamJvT2xvcldUOFZpNUtfeTlvNmllSE50VklHOXdJdUw5SVNFSTAwTzd4UWJBOHM0ZnMwYWlieWswc0hfVkpwVXROcU5FZWdqdEtXUnVRczM4R2s2YkxjQUN2VjA4ajh2OUM1dFNJTldSSXFZRDBjRnYxQ2JoQQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T09:37:44+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI คลอดเบาะแส ภาพยาน Apollo 8 อาจติดแสงทดสอบนิวเคลียร์จีนปี 1968",
-   "source": "TNN Thailand",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02VDlwOHZHZV95VkowQllyb0IxMF9laWFEamFvLVVyUjAtWENKUUEzeURaWExNRWpPQmdrOWpkbGh1YlBzM2lfbWQ5c3B5eXZjcWc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T09:34:01+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Scott Franklin push for AI forecasting included in Weather Act passed by Congress",
-   "source": "Florida Politics",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2xaOHNFZVotcDNnQTlHWklNZGlVeTlJOWhXUU1KSDIwOGJ4Z01pZmlqN1lYOS00T05mbnlLRXZnSWdxeVpQcUZRZnZWVGNBdnY1RHpGYjFzV0Z5UVc5R19YQWNyc2JFV2V2NV9WQXhWQnc2STk1VXotN0ZzcGJ4ZS1YdGRfcGI4enFBX3EwcEllVVV5ZXlXdWowNzdKYVhfQXVvLXFGWkNmYUFCS2RBTjVadk5EZTY2cTIzejRhU3hVZEts?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T09:33:45+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Iran Threatens To Target US Artificial Intelligence Facilities Across The Region",
-   "source": "Arise News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMThVemdlX0ViVHFfaDdWc2hSOUZYcE9ROUhVWnhrQTlpUm1DUUhndDVVMF85blRXZktTZE51Q1BNdXdzS1FmQUsyNnU2UmdOYm1CcWYtamVic3lSdlpOQXd6b09yNjZUNFR4OUg2NGdZX0Joc1o0aHFfbXpMaGQ1TDlfUEtDSl9GSlpBYVlqTWIzM1RHcTNxWXdURmVLdUUyN2FnWQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T09:33:16+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
@@ -410,6 +410,18 @@
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5"
  ],
  "past_briefs": {
+  "2026-12-26": [
+   "Google Gemini Gems are becoming Skills, free for everyone",
+   "You'll need to update your phone more often now",
+   "Banks face surge in cyberattacks powered by AI",
+   "China Mobile launches AI computing subsidiary with CNY 53 billion capital",
+   "OpenAI's Sam Altman warns AI has reached turning point",
+   "SpaceX reportedly buying $250 billion of AI chips from Nvidia",
+   "Iran vows to destroy US AI infrastructure if war resumes",
+   "2026 was the year AI researchers began 'pace-quitting'",
+   "ByteDance's former AI chief Wu Yonghui has left, now in the US",
+   "Three-quarters of European startup funding is going to AI"
+  ],
   "2026-12-25": [
    "Pope Leo warns of AI risks in Christmas sermon",
    "US-China AI rivalry spreads to training data as American suppliers exit market",
@@ -561,18 +573,6 @@
    "OpenAI reportedly sees major revenue slowdown",
    "OpenAI's new water and power figures criticized as missing the bigger picture",
    "Trump signs memorandum to bolster cybersecurity with AI"
-  ],
-  "2026-12-12": [
-   "Dell shares fall 7% as AI customers hit funding problems and pause data center projects",
-   "Flood of AI borrowing unsettles the bond market and raises financing costs",
-   "Microsoft warns AI agents are starting to communicate in “Neuralese”, though it may be less alarming than it sounds",
-   "Eight big tech firms warn AI has found cracks in encryption systems",
-   "WhatsApp launches a scam alert tool that runs AI on the device",
-   "OpenAI launches GPT-6.3 Astra, a flagship model with native video and audio understanding",
-   "Google's SynthID Detector now checks C2PA metadata",
-   "AWS introduces Claude Managed Agents for Amazon Bedrock (preview)",
-   "Anthropic surveys people in 180 countries on what they want from AI",
-   "US officials explore 'soft nationalization' of AI, with clearance hurdles"
   ]
  }
 }
