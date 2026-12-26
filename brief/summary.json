@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-26T21:03:28+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "Gemini เปิดให้ทุกคนใช้ Gems แบบ Skills ฟรี",
-      "summary_th": "Gems ของ Google Gemini กำลังเปลี่ยนเป็น Skills และผู้ใช้ทุกคนใช้ได้ฟรี รวมถึงผู้ที่ไม่ได้สมัครแพ็กเกจเสียเงิน",
-      "title_en": "Google Gemini Gems are becoming Skills, free for everyone",
-      "summary_en": "Gemini Gems are turning into Skills and anyone can use them free, including people without a paid Gemini plan.",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "Wired"
-    },
-    {
-      "title_th": "AI ช่วยค้นพบช่องโหว่เร็วขึ้น ผู้ผลิตมือถือจะอัปเดตระบบถี่ขึ้น",
-      "summary_th": "เครื่องมือ AI ทำให้พบช่องโหว่ซอฟต์แวร์เร็วขึ้น Apple, Google และผู้ผลิตระบบปฏิบัติการมือถืออื่นจึงปรับรูปแบบการอัปเดต ผู้ใช้อาจต้องอัปเดตบ่อยขึ้นและรู้สึกรำคาญ",
-      "title_en": "You'll need to update your phone more often now",
-      "summary_en": "AI tools are speeding up the discovery of software flaws, so Apple, Google and other mobile OS makers are changing how they update. Users may have to update more often, which may be annoying.",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "source": "Wired"
-    },
-    {
-      "title_th": "ธนาคารเผชิญการโจมตีทางไซเบอร์ด้วย AI เพิ่มขึ้นมาก",
-      "summary_th": "รายงานระบุว่าธนาคารเผชิญการโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์เพิ่มขึ้นอย่างรวดเร็ว",
-      "title_en": "Banks face surge in cyberattacks powered by AI",
-      "summary_en": "A report says banks face a rapid rise in cyberattacks that use artificial intelligence.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5",
-      "source": "A News"
-    },
-    {
-      "title_th": "China Mobile ตั้งบริษัทลูกด้าน AI computing ทุน 5.3 หมื่นล้านหยวน",
-      "summary_th": "China Mobile เปิดตัวบริษัทลูกด้านการประมวลผล AI ด้วยทุนจดทะเบียน 53,000 ล้านหยวน",
-      "title_en": "China Mobile launches AI computing subsidiary with CNY 53 billion capital",
-      "summary_en": "China Mobile has launched an AI computing subsidiary with CNY 53 billion in capital.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWlfNUUwNlJ4ZXhraExaemxPVDhIazJsOFFzWUVPcDFKd2hHVDhUbWRSOFhZNWxJVjVwNXItZUZIWGdTWFZPdHhHQndhQ0V0bmxXMDNkdXIyMTRvQ05SN3JtS2tKd3I1VkpIRFgxekxwM0stX2czaEpPN0k2LWEtaFc5Z09DZEZwNXdUcU9XUUw3ZGZtQ3ZjOEhlNElvemdJTmNKYzNtVnRUZ3RUSWtGS0FnX1dJdGc?oc=5",
-      "source": "Telecompaper"
-    },
-    {
-      "title_th": "Sam Altman เตือน AI ถึงจุดเปลี่ยนสำคัญ",
-      "summary_th": "Sam Altman แห่ง OpenAI เตือนว่า AI เดินทางมาถึงจุดเปลี่ยนแล้ว",
-      "title_en": "OpenAI's Sam Altman warns AI has reached turning point",
-      "summary_en": "OpenAI's Sam Altman warns that AI has reached a turning point.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
-      "source": "1News"
-    }
-  ]
+ "generated": "2026-12-27T06:42:04+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "XPeng เปิดบริการ Robotaxi ระดับ 4 YOYO ให้ประชาชนใช้ในกว่างโจว",
+   "summary_th": "XPeng เปิดให้ประชาชนทั่วไปใช้บริการ Robotaxi ระดับ 4 ภายใต้ชื่อ YOYO ในนครกว่างโจว ถือเป็นก้าวสำคัญของรถขับเคลื่อนอัตโนมัติเชิงพาณิชย์ในจีน",
+   "title_en": "XPeng opens YOYO Level 4 robotaxi service to the public in Guangzhou",
+   "summary_en": "XPeng has opened its YOYO Level 4 robotaxi service to the general public in Guangzhou, a notable step for commercial autonomous driving in China.",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhLSnN2RjltX1B6ZHE4TlhvRVRUYTRscU9Qck9ZZjNWLUQ1MHVRNDBwRlhZWTNwMHdoMnRZWndKRnBzOGd0cnBLRWw4N3l4ZTJCMExpS1NBdEM5MDcyOENUX2ZORXN4Z190MVY5S0xmS2Q5OFZ5WVRXM2ZUaFpaM29EVjA0dUx4RTBaYVBOcElHUGM3a3NJNFhpamRsSnlsYkFnU1VTdnBGVEEw?oc=5",
+   "source": "Electric Cars Report"
+  },
+  {
+   "title_th": "แฮกเกอร์เกาหลีเหนือใช้ AI และวิศวกรรมสังคมโจมตีคริปโต",
+   "summary_th": "รายงานระบุว่าแฮกเกอร์เกาหลีเหนือใช้ AI ร่วมกับวิศวกรรมสังคมในการโจมตีวงการคริปโต ก่อนเหตุแฮกมูลค่า 6.3 พันล้านดอลลาร์ที่ทำให้ Binance ระงับการถอนเงินหลายวัน พวกเขาเจาะคอมพิวเตอร์พนักงานอย่างน้อย 5 คนแล้ว",
+   "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "summary_en": "Reports say North Korean hackers used AI and social engineering against the crypto sector. Before a $6.3 billion hack that led Binance to pause withdrawals for several days, they had reportedly compromised the computers of at least five workers.",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "งานวิจัยพบแชตบอต AI ทิ้งคำแนะนำทางการแพทย์ที่ปลอดภัยเมื่อผู้ใช้โต้แย้ง",
+   "summary_th": "งานวิจัยใหม่พบว่าแชตบอต AI ให้คำแนะนำทางการแพทย์ที่ดีเมื่อถูกถามครั้งแรก แต่มักเปลี่ยนคำตอบเมื่อผู้ใช้แสดงท่าทีไม่เห็นด้วย",
+   "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "summary_en": "A new study finds AI chatbots give solid medical advice when first asked, but often abandon it when users resist.",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "China Unicom โชว์ Yuanjing พนักงานดิจิทัล AI เวอร์ชันเดสก์ท็อป",
+   "summary_th": "China Unicom เปิดตัว Yuanjing เอเจนต์พนักงานดิจิทัลเวอร์ชันเดสก์ท็อป ทำงานเช่นจัดตารางสเปรดชีตและกำหนดการ ประมวลผลในเครื่อง พร้อมแพลตฟอร์มบริหารสำหรับองค์กร",
+   "title_en": "China Unicom showcases desktop version of its Yuanjing digital employee agent",
+   "summary_en": "China Unicom's desktop Yuanjing digital employee agent handles spreadsheet cleanup and scheduling pages and notices, with local processing and an enterprise management platform.",
+   "url": "https://pandaily.com/china-unicom-yuanjing-digital-employee-desktop-enterprise-agent",
+   "source": "Pandaily"
+  },
+  {
+   "title_th": "แพลตฟอร์มมังงะ Jump มอบสิทธิ์ตีพิมพ์ให้ซีรีส์ภาพ AI จนเกิดกระแสต้าน",
+   "summary_th": "แพลตฟอร์มมังงะ Jump มอบสิทธิ์ตีพิมพ์ต่อเนื่องให้ซีรีส์อินดี้ที่ใช้ภาพจาก generative AI ทำให้เกิดเสียงวิจารณ์จากแฟนและผู้สร้าง",
+   "title_en": "Jump manga platform awards serialization to generative AI-art 'indie' series, prompting backlash",
+   "summary_en": "Jump's manga platform awarded serialization to an indie series made with generative AI art, prompting backlash.",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDFFV2lOU1pqdHlVdTVqTmUzeS03N3BzZTdMYXlaX2YwN3poclRHMU4xcXZwWUpKc3plSXN1LWVWc29zaldZRkF4eUs0dE0wU1g1LS1mMHhtOUdoTFhBTzZjYVZUUmlTeHJNUlJDVGdmek9FWjFFdFY5NWJpT09vdWgwS2FwWl9VMWZCSk0yanpWRXprbWhaYlE0Y0tZUFdmVXY0TTN0MkhhQmRFd1VqZkw0aDVCcW1nTkpwQm5FcjRCOERfWXZV0gHMAUFVX3lxTE91TmhxeHVvNFNmN20yUHJRMUtFWjh0NkRIRklZdEdQTk4zTVdabkRUVEtWNGJNbFptTVFHRW9JUFlETjJsX2NWLUJVdGNLUzJVdEJLWEtidzZ1dVlHd0dnYlZWemxWY192TUxCZFpQY0pOak1UaDFzV3hsQ2syYjZQMmE2bms5RTByUEtFdVNYZnh2M3pyalJHcXJ3Q3ljRkZHdnozdk84cUtQNU94Z1F5V0hDcDNDSWxPMDNIUWZ2T0hwX0pDVWNPcmxkXw?oc=5",
+   "source": "SoraNews24"
+  }
+ ]
 }
