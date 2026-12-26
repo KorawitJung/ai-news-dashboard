@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T06:41:40+07:00",
+ "generated": "2026-12-27T06:42:38+07:00",
  "articles": [
   {
    "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
@@ -182,6 +182,16 @@
    "top": false
   },
   {
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "source": "Hacker News",
+   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 159 #…",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "coverage": 1,
+   "published": "2026-12-26T17:23:59+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "เทคโนโลยี'AI'กับ'วันสิ้นโลก'!!!",
    "source": "Thaipost.net",
    "summary": "",
@@ -208,6 +218,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPMFVsenlZUGVxNHBKcG9KWE44TGxOUVRaeTF2T0lVRU8xNkNpb3UtNXBLbjA5cldHLS15dGluaGFfREZmMWFYWDhPbk9yQWJha3YzQzFMSnppRDNPUnowM1RHaGZROGxrQk5GNnhjZWw?oc=5",
    "coverage": 1,
    "published": "2026-12-26T16:30:24+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "source": "Hacker News",
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 694 # Comments: 295",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "coverage": 1,
+   "published": "2026-12-26T16:19:19+00:00",
    "china": false,
    "top": false
   },
@@ -380,34 +400,14 @@
    "published": "2026-12-26T10:42:01+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "KPMG Artificial Intelligence Audits: 2027 Rollout",
-   "source": "Bitcoin Foundation",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZl9NSmdfcklYNnM3clVVbmY3VkVqV0c3aURlX1dESlJtanlMd2pjMkxXWEl4YkNRVGhRUDhnbUo5VEVLZ2otVWtSVmdyN3dxTlNramVtdGN0Tk13X19aLUxWLWt2U01uR0lxRGZpanNtMDdiWnJWVHlXR2hydEFfOC16SDlCdDdpd18yM1dsSmk5NlVaRHdlZQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T10:33:57+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ภาพจริงหรือ AI สังเกตยังไงนะ ? | จับผิดมิจ TEST EP.02",
-   "source": "Thai PBS",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yeFJ1WHVlYU9aSGtma19Ja09kanNIaTZOMjhJM1lGM1NLM2I2Rl9sOXVaNkJ0UF91X2N6c3VxUDhsaUJGQkdUUmhxa21fdU52TWZLaF9rd2E?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T10:00:06+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-  "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWlfNUUwNlJ4ZXhraExaemxPVDhIazJsOFFzWUVPcDFKd2hHVDhUbWRSOFhZNWxJVjVwNXItZUZIWGdTWFZPdHhHQndhQ0V0bmxXMDNkdXIyMTRvQ05SN3JtS2tKd3I1VkpIRFgxekxwM0stX2czaEpPN0k2LWEtaFc5Z09DZEZwNXdUcU9XUUw3ZGZtQ3ZjOEhlNElvemdJTmNKYzNtVnRUZ3RUSWtGS0FnX1dJdGc?oc=5",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5"
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhLSnN2RjltX1B6ZHE4TlhvRVRUYTRscU9Qck9ZZjNWLUQ1MHVRNDBwRlhZWTNwMHdoMnRZWndKRnBzOGd0cnBLRWw4N3l4ZTJCMExpS1NBdEM5MDcyOENUX2ZORXN4Z190MVY5S0xmS2Q5OFZ5WVRXM2ZUaFpaM29EVjA0dUx4RTBaYVBOcElHUGM3a3NJNFhpamRsSnlsYkFnU1VTdnBGVEEw?oc=5",
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "https://pandaily.com/china-unicom-yuanjing-digital-employee-desktop-enterprise-agent",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDFFV2lOU1pqdHlVdTVqTmUzeS03N3BzZTdMYXlaX2YwN3poclRHMU4xcXZwWUpKc3plSXN1LWVWc29zaldZRkF4eUs0dE0wU1g1LS1mMHhtOUdoTFhBTzZjYVZUUmlTeHJNUlJDVGdmek9FWjFFdFY5NWJpT09vdWgwS2FwWl9VMWZCSk0yanpWRXprbWhaYlE0Y0tZUFdmVXY0TTN0MkhhQmRFd1VqZkw0aDVCcW1nTkpwQm5FcjRCOERfWXZV0gHMAUFVX3lxTE91TmhxeHVvNFNmN20yUHJRMUtFWjh0NkRIRklZdEdQTk4zTVdabkRUVEtWNGJNbFptTVFHRW9JUFlETjJsX2NWLUJVdGNLUzJVdEJLWEtidzZ1dVlHd0dnYlZWemxWY192TUxCZFpQY0pOak1UaDFzV3hsQ2syYjZQMmE2bms5RTByUEtFdVNYZnh2M3pyalJHcXJ3Q3ljRkZHdnozdk84cUtQNU94Z1F5V0hDcDNDSWxPMDNIUWZ2T0hwX0pDVWNPcmxkXw?oc=5"
  ],
  "past_briefs": {
   "2026-12-26": [
