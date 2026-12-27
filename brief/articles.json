@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:03:44+07:00",
+ "generated": "2026-12-27T21:04:57+07:00",
  "articles": [
   {
    "title": "Vibe Printing Is the Future of Manufacturing",
@@ -372,6 +372,16 @@
    "top": false
   },
   {
+   "title": "SK Hynix เริ่มผลิต HBM4E สำหรับระบบ AI จำนวนมากในระยะแรก",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcS0tTFR6cThSVllNeUN3ckluMWl2TW9hS1NrckZIb1otY1RualMzRFZGZzB0emNLYTlyeU5KNlhKSzJCUzV3NmxlUm9nUjZ0U19VT2ljMW9tU0tjMlI3QTZOamRhNk5SN2hSWkdma0FCUzJqNTlmdS1kZUd6VzA0NUlDcm5oc1Ztd0I3YjR4S3otclpIdlE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T09:30:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Star Trek or Hunger Games: Who Will Benefit From the AI Revolution?",
    "source": "RealClearMarkets",
    "summary": "",
@@ -390,24 +400,14 @@
    "published": "2026-12-27T09:18:00+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Artificial intelligence and the limits of machine wisdom",
-   "source": "Meer | English edition",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOelUwNThZLWxYVlA5cEVEQXljNmNuYkp4Wi14bVZHTThGVUl3RXU3YWlCZGM1WDJfS004eGphb0JVTmVrZFFZLTF0Z3lFNHV4R2lmcWhFQ3QwdEF4eWdYN214NlBGZlVydlp3YXdLVEhxNUVlYlpDdENBdW1NU3NGUG5kUmZpR0t0WDVkcGtMX0Q?oc=5",
-   "coverage": 1,
-   "published": "2026-12-27T09:04:42+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhLSnN2RjltX1B6ZHE4TlhvRVRUYTRscU9Qck9ZZjNWLUQ1MHVRNDBwRlhZWTNwMHdoMnRZWndKRnBzOGd0cnBLRWw4N3l4ZTJCMExpS1NBdEM5MDcyOENUX2ZORXN4Z190MVY5S0xmS2Q5OFZ5WVRXM2ZUaFpaM29EVjA0dUx4RTBaYVBOcElHUGM3a3NJNFhpamRsSnlsYkFnU1VTdnBGVEEw?oc=5",
-  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-  "https://pandaily.com/china-unicom-yuanjing-digital-employee-desktop-enterprise-agent",
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDFFV2lOU1pqdHlVdTVqTmUzeS03N3BzZTdMYXlaX2YwN3poclRHMU4xcXZwWUpKc3plSXN1LWVWc29zaldZRkF4eUs0dE0wU1g1LS1mMHhtOUdoTFhBTzZjYVZUUmlTeHJNUlJDVGdmek9FWjFFdFY5NWJpT09vdWgwS2FwWl9VMWZCSk0yanpWRXprbWhaYlE0Y0tZUFdmVXY0TTN0MkhhQmRFd1VqZkw0aDVCcW1nTkpwQm5FcjRCOERfWXZV0gHMAUFVX3lxTE91TmhxeHVvNFNmN20yUHJRMUtFWjh0NkRIRklZdEdQTk4zTVdabkRUVEtWNGJNbFptTVFHRW9JUFlETjJsX2NWLUJVdGNLUzJVdEJLWEtidzZ1dVlHd0dnYlZWemxWY192TUxCZFpQY0pOak1UaDFzV3hsQ2syYjZQMmE2bms5RTByUEtFdVNYZnh2M3pyalJHcXJ3Q3ljRkZHdnozdk84cUtQNU94Z1F5V0hDcDNDSWxPMDNIUWZ2T0hwX0pDVWNPcmxkXw?oc=5"
+  "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+  "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0dwZUhFVmtHaWZXYVIyMkhCVER5cVJHaVZEN0RRS0lKZVQ2UlRWdG03b252Z3ZoaDNJZnJIeVFJSkxHRlU5X1NWMjh5VnZPbnRvaEZsME84eHJiQUJKd3hoSmtQTWNVZThLR1hqNnZhU0JKbEdqYnZWSUNkc0NvUHFNckV2N2hmMjlNYjdXWEY2S2FjcFZxWHF2RE1nZG9UWmRMbW13VFJld2tSZk14Rzk2dWIxYWRjWkNLNV9PVQ?oc=5",
+  "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDN2WTBVWDBkS2w4MjZGSTJsZEVmREtlUzBlR3pmTm56OTlXbmY5TmFBM1ExeGJPTk9qYWlZUVA0b2c5c2NqMzRIamN1RzNfa0U5dEh1cTFraW5sUTJxTmNCRUhVWEI5S2FfVjIzTEdNTGJHSTNNMjB3aVZOMFIwMGs3RU5RVXAtYXY1cVE5RHdhN0lDbXpBc0M3TlB4ZUdfd0tTUFM4eGJDWXRZMTBMRC13OUYxUnBQM2c?oc=5"
  ],
  "past_briefs": {
   "2026-12-26": [
