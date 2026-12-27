@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T06:41:47+07:00",
+ "generated": "2026-12-28T06:43:04+07:00",
  "articles": [
   {
    "title": "China’s humanoid robot output expected to top 100,000 units",
@@ -108,6 +108,16 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0RQRTJQdmdoVTA5Q0hPZGNmYnRLNjNBVkhmbGx1cWpCQlVaNUJjY29lZzNlaXBIOHpxRURuR1VPcUNhR1liSE5jNkxIWjdpR3hkTU9aVFlIdHVhZHA2OVFmam5SUDdaa2FmLTV5cjJkc3hFMVQteDE0U2tvYU5ZeTZBNE1vTnRVQnVhNFo2RGJSbHdpQUVSTnI3YnFBeXd6aEhTLWF6UQ?oc=5",
    "coverage": 2,
    "published": "2026-12-27T02:28:29+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ถอดรหัสผล‘G20’ โอกาสไทยยุคพลังงาน-AI",
+   "source": "แนวหน้า",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LNG1PR0t1d3FiV1RtWTBGa1EyZzZqRk5hbWtqaDM1Z3FqNzQxMFBOQWM3ZncwbWxSeDBxZFhtYWJlTGtXTWFkcFA3SEhWbmY1ZWVkRVNJUHRQSDg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T23:41:06+00:00",
    "china": false,
    "top": false
   },
@@ -228,6 +238,16 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yUzJFRVU4YWljcGxwLTlWbEdnRlQwaXRyRkRGeFBwcHY1alV4cjRqLTNPbWZNT0FVTUoyQTFuWFNISnRyaE1Vc28taVVORWxUeUFz?oc=5",
    "coverage": 1,
    "published": "2026-12-27T17:46:49+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could lead to total catastrophe",
+   "source": "ProtoThema English",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVBYdkdGX0V2czNCMFZLajBwVDAzTE5HLXVPd2NheGxxbThBMVVhNEZZbWFFODVIN3hUVTB1Mk9qYllqNDhiWGxFWlhtSWVGSXpBNENwZnZWYnpqZzU3QTZDS1VwaUdVS2xnZ1FIVWlIQk1YV3hHdFI3TzFIQkxtWmhseWNRYURGZnJFV09mSk1JclptYXRNcWFoUUg4ZXZwS0tRVUZwRVcwNm1aazRuMExUdnFMalE5cXR4WU9kRk9PeDAweDVzenlMTUludzQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T17:37:03+00:00",
    "china": false,
    "top": false
   },
@@ -380,34 +400,14 @@
    "published": "2026-12-27T13:53:34+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "(มิติหุ้น-หุ้นเจาะ) BBIK AI-ไซเบอร์หนุนงานล้นมือ ปี 70 รายได้ทะยาน 20% - มิติหุ้น | ชี้ชัดทุกการลงทุน",
-   "source": "มิติหุ้น",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nakVudmxLMHFZbjNXTldweEo1dlZlSGlydU1HRU5jZVBBMktHZEJYbmoyTjFBR1JUSkduYWltdm56Tno4WjNNdGZ2NDFSOFN4VVAyWHFB?oc=5",
-   "coverage": 1,
-   "published": "2026-12-27T13:52:30+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "HANA เร่งอัพกำลังผลิตเกาะ AI บูม ทุ่มงบเฉียด 4 หมื่นล.",
-   "source": "มิติหุ้น",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EdkpFQmMzSDU3VWU1ZF9laVZYQ1FmQkIzSE04TkVSOVZGam9fN2VnQjAzVkxiYlNRaTZXS2FfNG9QQVRySnJUN25GLXh6UVN4eXpBVFdB?oc=5",
-   "coverage": 1,
-   "published": "2026-12-27T13:45:14+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-  "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0dwZUhFVmtHaWZXYVIyMkhCVER5cVJHaVZEN0RRS0lKZVQ2UlRWdG03b252Z3ZoaDNJZnJIeVFJSkxHRlU5X1NWMjh5VnZPbnRvaEZsME84eHJiQUJKd3hoSmtQTWNVZThLR1hqNnZhU0JKbEdqYnZWSUNkc0NvUHFNckV2N2hmMjlNYjdXWEY2S2FjcFZxWHF2RE1nZG9UWmRMbW13VFJld2tSZk14Rzk2dWIxYWRjWkNLNV9PVQ?oc=5",
-  "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDN2WTBVWDBkS2w4MjZGSTJsZEVmREtlUzBlR3pmTm56OTlXbmY5TmFBM1ExeGJPTk9qYWlZUVA0b2c5c2NqMzRIamN1RzNfa0U5dEh1cTFraW5sUTJxTmNCRUhVWEI5S2FfVjIzTEdNTGJHSTNNMjB3aVZOMFIwMGs3RU5RVXAtYXY1cVE5RHdhN0lDbXpBc0M3TlB4ZUdfd0tTUFM4eGJDWXRZMTBMRC13OUYxUnBQM2c?oc=5"
+  "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhyX1ZPclg2Q3ItcVFmaTRrckM1S3pzbzdRQVNxN2d5Qmp5VGNRSTJJRHVyUmlZOEtsZ2hfNE15WENkZVlVakNQQmdhelExYnVPa3JDU3BqaGZrakFGamVXWnZNck80VTh1bVRuSVFOaGQ0eWlrVW9BRjJ1dHE0WUN3b2ktaUc5aml2YkxwaDE4cUhuZnZSWkFoNk5pRllzZ0ltcnMtMXJOUGZWbFV1Wl9FZ9IBuAFBVV95cUxPRGsxX2J4emlrdmRiOGo4dnpCTEtIUmNHQTFyOHFCVVhWSm5fVzk1YXotY2l6TE9uY0NRMU56SGJ1Nm4yN0dSZFh0dVNNX1J1QUZmRjJXcklaS0FwTzRHTk5BMFd3bUdVdTdOcDZIZE1MbTMzOGFYWVpLcnNwWkZPZS1Fb01HTmJEUHhYNWh1VXJPU09jWEdSMnIxb3dHel9XSFJpM3BJVjBJU283UnVENVJGYURtNjNr?oc=5",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xdjNoemFZSnppcVRjcDJHZEw0ZlJLRmxnY2NnYmJ5MmUyMnNtYk9aR3laQjA4RGlYc0NnRV9mNjh5bVNNQW81Smx0OEh3M2RFRjJYMnpn?oc=5"
  ],
  "past_briefs": {
   "2026-12-27": [
