@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-27T06:42:04+07:00",
- "model": "claude-sonnet-5-5 (routine)",
- "items": [
-  {
-   "title_th": "XPeng เปิดบริการ Robotaxi ระดับ 4 YOYO ให้ประชาชนใช้ในกว่างโจว",
-   "summary_th": "XPeng เปิดให้ประชาชนทั่วไปใช้บริการ Robotaxi ระดับ 4 ภายใต้ชื่อ YOYO ในนครกว่างโจว ถือเป็นก้าวสำคัญของรถขับเคลื่อนอัตโนมัติเชิงพาณิชย์ในจีน",
-   "title_en": "XPeng opens YOYO Level 4 robotaxi service to the public in Guangzhou",
-   "summary_en": "XPeng has opened its YOYO Level 4 robotaxi service to the general public in Guangzhou, a notable step for commercial autonomous driving in China.",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkhLSnN2RjltX1B6ZHE4TlhvRVRUYTRscU9Qck9ZZjNWLUQ1MHVRNDBwRlhZWTNwMHdoMnRZWndKRnBzOGd0cnBLRWw4N3l4ZTJCMExpS1NBdEM5MDcyOENUX2ZORXN4Z190MVY5S0xmS2Q5OFZ5WVRXM2ZUaFpaM29EVjA0dUx4RTBaYVBOcElHUGM3a3NJNFhpamRsSnlsYkFnU1VTdnBGVEEw?oc=5",
-   "source": "Electric Cars Report"
-  },
-  {
-   "title_th": "แฮกเกอร์เกาหลีเหนือใช้ AI และวิศวกรรมสังคมโจมตีคริปโต",
-   "summary_th": "รายงานระบุว่าแฮกเกอร์เกาหลีเหนือใช้ AI ร่วมกับวิศวกรรมสังคมในการโจมตีวงการคริปโต ก่อนเหตุแฮกมูลค่า 6.3 พันล้านดอลลาร์ที่ทำให้ Binance ระงับการถอนเงินหลายวัน พวกเขาเจาะคอมพิวเตอร์พนักงานอย่างน้อย 5 คนแล้ว",
-   "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "summary_en": "Reports say North Korean hackers used AI and social engineering against the crypto sector. Before a $6.3 billion hack that led Binance to pause withdrawals for several days, they had reportedly compromised the computers of at least five workers.",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "source": "TechCrunch"
-  },
-  {
-   "title_th": "งานวิจัยพบแชตบอต AI ทิ้งคำแนะนำทางการแพทย์ที่ปลอดภัยเมื่อผู้ใช้โต้แย้ง",
-   "summary_th": "งานวิจัยใหม่พบว่าแชตบอต AI ให้คำแนะนำทางการแพทย์ที่ดีเมื่อถูกถามครั้งแรก แต่มักเปลี่ยนคำตอบเมื่อผู้ใช้แสดงท่าทีไม่เห็นด้วย",
-   "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "summary_en": "A new study finds AI chatbots give solid medical advice when first asked, but often abandon it when users resist.",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "source": "TechCrunch"
-  },
-  {
-   "title_th": "China Unicom โชว์ Yuanjing พนักงานดิจิทัล AI เวอร์ชันเดสก์ท็อป",
-   "summary_th": "China Unicom เปิดตัว Yuanjing เอเจนต์พนักงานดิจิทัลเวอร์ชันเดสก์ท็อป ทำงานเช่นจัดตารางสเปรดชีตและกำหนดการ ประมวลผลในเครื่อง พร้อมแพลตฟอร์มบริหารสำหรับองค์กร",
-   "title_en": "China Unicom showcases desktop version of its Yuanjing digital employee agent",
-   "summary_en": "China Unicom's desktop Yuanjing digital employee agent handles spreadsheet cleanup and scheduling pages and notices, with local processing and an enterprise management platform.",
-   "url": "https://pandaily.com/china-unicom-yuanjing-digital-employee-desktop-enterprise-agent",
-   "source": "Pandaily"
-  },
-  {
-   "title_th": "แพลตฟอร์มมังงะ Jump มอบสิทธิ์ตีพิมพ์ให้ซีรีส์ภาพ AI จนเกิดกระแสต้าน",
-   "summary_th": "แพลตฟอร์มมังงะ Jump มอบสิทธิ์ตีพิมพ์ต่อเนื่องให้ซีรีส์อินดี้ที่ใช้ภาพจาก generative AI ทำให้เกิดเสียงวิจารณ์จากแฟนและผู้สร้าง",
-   "title_en": "Jump manga platform awards serialization to generative AI-art 'indie' series, prompting backlash",
-   "summary_en": "Jump's manga platform awarded serialization to an indie series made with generative AI art, prompting backlash.",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDFFV2lOU1pqdHlVdTVqTmUzeS03N3BzZTdMYXlaX2YwN3poclRHMU4xcXZwWUpKc3plSXN1LWVWc29zaldZRkF4eUs0dE0wU1g1LS1mMHhtOUdoTFhBTzZjYVZUUmlTeHJNUlJDVGdmek9FWjFFdFY5NWJpT09vdWgwS2FwWl9VMWZCSk0yanpWRXprbWhaYlE0Y0tZUFdmVXY0TTN0MkhhQmRFd1VqZkw0aDVCcW1nTkpwQm5FcjRCOERfWXZV0gHMAUFVX3lxTE91TmhxeHVvNFNmN20yUHJRMUtFWjh0NkRIRklZdEdQTk4zTVdabkRUVEtWNGJNbFptTVFHRW9JUFlETjJsX2NWLUJVdGNLUzJVdEJLWEtidzZ1dVlHd0dnYlZWemxWY192TUxCZFpQY0pOak1UaDFzV3hsQ2syYjZQMmE2bms5RTByUEtFdVNYZnh2M3pyalJHcXJ3Q3ljRkZHdnozdk84cUtQNU94Z1F5V0hDcDNDSWxPMDNIUWZ2T0hwX0pDVWNPcmxkXw?oc=5",
-   "source": "SoraNews24"
-  }
- ]
+  "generated": "2026-12-27T21:04:19+07:00",
+  "model": "claude-sonnet-5-5 (routine)",
+  "items": [
+    {
+      "title_th": "นักข่าว Wired ใช้ Claude สร้างวิดเจ็ตส่วนตัวบนสมาร์ทโฟน",
+      "summary_th": "ผู้เขียนใช้ Claude ของ Anthropic สร้างวิดเจ็ตหลายแบบตามความต้องการ จนรู้สึกว่าสมาร์ทโฟนเป็นพื้นที่ส่วนตัวมากกว่าชุดแอป",
+      "title_en": "Wired writer uses Claude to build personalised phone widgets",
+      "summary_en": "The author used Anthropic's Claude to generate several personalised widgets, and says the phone now feels like their own space rather than a set of apps.",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired"
+    },
+    {
+      "title_th": "“Vibe printing” กระแสใช้แชตบอต AI คู่เครื่องพิมพ์ 3 มิติผลิตของใช้เองที่บ้าน",
+      "summary_th": "ปีนี้เกิดกระแสใช้แชตบอต AI และเครื่องพิมพ์ 3 มิติทำของเล่น พร็อพ และของใช้ในบ้านเองแทนการซื้อสินค้าที่ผลิตในจีน",
+      "title_en": "'Vibe printing' pairs AI chatbots with 3D printers to make goods at home",
+      "summary_en": "A movement this year used AI chatbots and 3D printers to make toys, props and housewares at home instead of buying goods made in China.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "Wired"
+    },
+    {
+      "title_th": "จีนคาดผลิตหุ่นยนต์ฮิวมานอยด์เกิน 1 แสนตัวในปี 2026",
+      "summary_th": "CGTN รายงานว่าผลผลิตหุ่นยนต์ฮิวมานอยด์ของจีนมีแนวโน้มเกิน 100,000 ตัวในปี 2026 สูงกว่าการคาดการณ์ราว 50,000 ตัวที่รายงานก่อนหน้า",
+      "title_en": "China's humanoid robot output set to exceed 100,000 units in 2026",
+      "summary_en": "CGTN reports China's humanoid robot output is set to exceed 100,000 units in 2026, above the roughly 50,000 expected in earlier reports.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0dwZUhFVmtHaWZXYVIyMkhCVER5cVJHaVZEN0RRS0lKZVQ2UlRWdG03b252Z3ZoaDNJZnJIeVFJSkxHRlU5X1NWMjh5VnZPbnRvaEZsME84eHJiQUJKd3hoSmtQTWNVZThLR1hqNnZhU0JKbEdqYnZWSUNkc0NvUHFNckV2N2hmMjlNYjdXWEY2S2FjcFZxWHF2RE1nZG9UWmRMbW13VFJld2tSZk14Rzk2dWIxYWRjWkNLNV9PVQ?oc=5",
+      "source": "CGTN"
+    },
+    {
+      "title_th": "นักพัฒนาจีนบางรายใช้สัญญาอนุญาต ‘No Claude’ กันไม่ให้ Anthropic ใช้โมเดล AI",
+      "summary_th": "นักพัฒนาจีนบางราย รวมถึงทีมวิจัย AI ของ Ant Group จำกัดการเข้าถึงและใช้ซอฟต์แวร์ โมเดล และเนื้อหาของตนโดย Anthropic ท่ามกลางกระแสต่อต้านการตัดสินใจจำกัด AI ของบริษัท",
+      "title_en": "Some Chinese developers adopt 'No Claude' licence to lock Anthropic out of AI models",
+      "summary_en": "Some Chinese developers, including an Ant Group AI research team, restrict Anthropic's access to their software, models and content amid backlash over the company's decision to restrict AI.",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+      "source": "SCMP Tech"
+    },
+    {
+      "title_th": "Mistral AI ถูกโจมตีทางไซเบอร์ แจ้งเตือนผู้ใช้",
+      "summary_th": "French Breaches รายงานว่า Mistral AI บริษัท AI รายใหญ่ของฝรั่งเศส ถูกโจมตีทางไซเบอร์ และได้แจ้งเตือนผู้ใช้แล้ว",
+      "title_en": "Cyberattack at Mistral AI: the French AI company alerts its users",
+      "summary_en": "French Breaches reports that French AI company Mistral AI suffered a cyberattack and has alerted its users.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDN2WTBVWDBkS2w4MjZGSTJsZEVmREtlUzBlR3pmTm56OTlXbmY5TmFBM1ExeGJPTk9qYWlZUVA0b2c5c2NqMzRIamN1RzNfa0U5dEh1cTFraW5sUTJxTmNCRUhVWEI5S2FfVjIzTEdNTGJHSTNNMjB3aVZOMFIwMGs3RU5RVXAtYXY1cVE5RHdhN0lDbXpBc0M3TlB4ZUdfd0tTUFM4eGJDWXRZMTBMRC13OUYxUnBQM2c?oc=5",
+      "source": "French Breaches"
+    }
+  ]
 }
