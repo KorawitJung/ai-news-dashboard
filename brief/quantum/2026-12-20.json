@@ -1,0 +1,107 @@
+{
+ "week_start": "2026-12-20",
+ "generated": "2026-12-27T09:39:43+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "title_th": "ควอนตัมสัปดาห์นี้: เงินยังไหล แต่ความกลัวเรื่องรหัสลับเขย่าตลาดก่อนเครื่องจะพร้อม",
+ "title_en": "Quantum this week: money keeps flowing, but fear over encryption moves markets before the machines are ready",
+ "intro_th": "สัปดาห์นี้มีข่าวควอนตัม 423 รายการ ลดจาก 527 รายการสัปดาห์ก่อน โดยหมวดธุรกิจลดจาก 148 เหลือ 101 และงานวิจัยลดจาก 45 เหลือ 21 ซึ่งเป็นไปได้ว่าเป็นผลของช่วงวันหยุดปลายปี\n\nสวนทางกันคือหมวดความมั่นคงและการเข้ารหัสหลังยุคควอนตัมที่เพิ่มจาก 59 เป็น 80 รายการ เพราะข่าวบิตคอยน์ งานวิจัยของ Anthropic และการที่ Microsoft กับ HKMA เร่งเตรียมตัว ขณะที่ด้านฮาร์ดแวร์มีข่าวใหญ่คือ Pasqal ขายเครื่องให้เวียดนาม",
+ "intro_en": "This week had 423 quantum headlines, down from 527 last week. Business fell from 148 to 101 and research from 45 to 21, which may reflect the year-end holidays.\n\nSecurity and post-quantum encryption went the other way, rising from 59 to 80 headlines, driven by Bitcoin stories, Anthropic research, and Microsoft and the Hong Kong regulator speeding preparations. On hardware, the big story was Pasqal selling a machine to Vietnam.",
+ "sections": {
+  "progress": [
+   {
+    "title_th": "ควอนตัมเริ่มเชื่อมเครื่องเข้าด้วยกันด้วยแสง — ทางเลือกในการขยายขนาด",
+    "body_th": "มีรายงานว่านักวิจัยเชื่อมอะตอมมากกว่า 100 อะตอมเข้ากับใยแก้วนำแสงเส้นเดียว เป็นก้าวสู่อินเทอร์เน็ตควอนตัม ส่วน QphoX ระบุว่าการเชื่อมด้วยแสงที่ยังไม่สมบูรณ์ก็อาจช่วยให้คอมพิวเตอร์ควอนตัมขยายขนาดได้แล้ว และมีข่าวเครื่องที่เชื่อมต่อกันได้ดีขึ้นเมื่ออยู่ในอุณหภูมิต่ำจัด\n\nแนวคิดคือแทนที่จะสร้างชิปเดียวขนาดใหญ่มาก ก็ต่อเครื่องเล็กหลายเครื่องเข้าด้วยกัน อย่างไรก็ตามหัวข้อข่าวยังไม่ได้บอกว่าการเชื่อมนี้เร็วหรือแม่นยำพอสำหรับงานจริงหรือไม่ จึงควรอ่านเป็นความคืบหน้าของงานวิจัยมากกว่าสินค้าที่ใช้ได้ ธุรกิจไทยยังไม่จำเป็นต้องตัดสินใจอะไรจากข่าวนี้ แต่ควรรู้ว่าทิศทางการขยายขนาดของอุตสาหกรรมอาจพึ่งการเชื่อมต่อด้วยแสง",
+    "title_en": "Quantum machines start to link up with light as a way to scale",
+    "body_en": "Researchers reportedly connected more than 100 atoms to a single optical fiber, a step toward a quantum internet. QphoX says even imperfect optical links could already help quantum computers scale, and another report says extreme cold helps interconnected machines.\n\nThe idea is to link many small machines instead of building one huge chip. The headlines do not show whether the links are fast or accurate enough for real work, so read this as research progress, not a product. Thai firms need no decision yet, but should know the industry's scaling path may depend on optical links.",
+    "refs": [
+     274,
+     170,
+     253
+    ]
+   },
+   {
+    "title_th": "ผลจำลองบนเครื่องควอนตัมยังต้องอ่านอย่างระวัง — บางงานล้มเมื่อรันบนเครื่องจริง",
+    "body_th": "Quantum Zeitgeist รายงานว่าตัวอ่านยีนแบบควอนตัมผ่านการจำลองได้ดี แต่ล้มเหลวเมื่อรันบนคอมพิวเตอร์ควอนตัมจริง อีกงานพบว่าการจำลองหลุมหนอนบนเครื่องควอนตัมมีต้นทุนพุ่งเร็ว และชิปของ IBM ประเมินพลังงานแม่เหล็กโดยอาศัยคอมพิวเตอร์ธรรมดาช่วย\n\nสามข่าวนี้ชี้ไปทางเดียวกันว่าช่องว่างระหว่างผลบนกระดาษกับผลบนเครื่องจริงยังกว้าง และหลายครั้งต้องพึ่งคอมพิวเตอร์ธรรมดาควบคู่ไป เมื่อเห็นข่าวว่าเครื่องควอนตัมทำได้ดีกว่า ควรถามว่ารันบนเครื่องจริงหรือเป็นการจำลอง และเทียบกับคอมพิวเตอร์ธรรมดาแล้วหรือไม่ ซึ่งหัวข้อข่าวเหล่านี้ไม่ได้ตอบ",
+    "title_en": "Quantum results need careful reading: some tasks fail on real hardware",
+    "body_en": "Quantum Zeitgeist reports a quantum gene reader aced a simulation but failed on a real quantum computer. Another study found simulating a wormhole gets costly fast, and an IBM chip estimates magnet energies with help from an ordinary computer.\n\nAll three point to a wide gap between results on paper and on real machines, often needing classical computers alongside. When a story says a quantum machine did better, ask whether it ran on hardware or in simulation, and whether it was compared with a classical computer. These headlines do not answer that.",
+    "refs": [
+     262,
+     213,
+     307
+    ]
+   }
+  ],
+  "business": [
+   {
+    "title_th": "Pasqal ขายเครื่องควอนตัมให้ FPT ของเวียดนาม — สัญญาณว่าอาเซียนเริ่มซื้อเครื่องจริง",
+    "body_th": "Pasqal ของฝรั่งเศสลงนามสัญญา 7 ปีกับ FPT ของเวียดนามเพื่อติดตั้งคอมพิวเตอร์ควอนตัมขนาด 140 คิวบิต โดยหลายสำนักข่าวระบุว่าเป็นการขายเครื่องควอนตัมครั้งแรกในเอเชียของ Pasqal และเป็นเครื่องกว่า 100 คิวบิตเครื่องแรกของเวียดนาม\n\nสำหรับไทย นี่เป็นเรื่องใกล้ตัวเพราะประเทศเพื่อนบ้านเลือกลงทุนในฮาร์ดแวร์จริง ขณะที่ Quantum Club Thailand ประกาศความร่วมมือกับญี่ปุ่นด้านการวิจัย อย่างไรก็ตามหัวข้อข่าวไม่ได้ระบุว่าเป็นคิวบิตทางกายภาพหรือเชิงตรรกะ และไม่ได้บอกว่าจะรันงานอะไรหรือเร็วกว่าคอมพิวเตอร์ธรรมดาหรือไม่ จึงควรมองเป็นการลงทุนสร้างความพร้อมมากกว่าผลลัพธ์ทางธุรกิจที่พิสูจน์แล้ว",
+    "title_en": "Pasqal sells a quantum computer to Vietnam's FPT: ASEAN starts buying real machines",
+    "body_en": "France's Pasqal signed a seven-year deal with Vietnam's FPT to deploy a 140-qubit quantum computer, which several outlets describe as Pasqal's first Asian sale and Vietnam's first 100-plus-qubit machine.\n\nThis is close to home for Thailand, as a neighbour is investing in real hardware, while Quantum Club Thailand announced a research partnership with Japan. The headlines do not say whether the qubits are physical or logical, what workloads will run, or how it compares with classical computers, so read it as capacity building, not proven business value.",
+    "refs": [
+     138,
+     156,
+     373
+    ]
+   },
+   {
+    "title_th": "รัฐบาลทั่วโลกเติมเงินควอนตัม ขณะที่หุ้นกลุ่มนี้ผันผวนหนัก",
+    "body_th": "แคนาดาเสนอเงินเพิ่มอีก 200 ล้านดอลลาร์แคนาดาเพื่อรักษาบริษัทควอนตัมไว้ในประเทศ อิสราเอลตั้งศูนย์ควอนตัมแห่งชาติด้วยเงิน 75 ล้านดอลลาร์ และโซลลงทุน 14.3 พันล้านวอนในปี 2027 ในด้านตลาด TIKR ระบุว่า Quantum Computing Inc. ร่วงลง 57% จากจุดสูงสุดเดือนพฤษภาคม ส่วน 24/7 Wall St. ระบุว่า IonQ ลดลง 32% ปีนี้\n\nภาพคือเงินภาครัฐไหลเข้าต่อเนื่องแม้ราคาหุ้นผันผวน ซึ่งบ่งชี้ว่าความสนใจเชิงนโยบายไม่ได้ผูกกับราคาหุ้นระยะสั้น นักลงทุนไทยที่สนใจกลุ่มนี้ควรแยกให้ออกระหว่างข่าวเงินสนับสนุนกับรายได้จริงของบริษัท นี่ไม่ใช่คำแนะนำซื้อหรือขาย",
+    "title_en": "Governments pour money into quantum while the stocks swing hard",
+    "body_en": "Canada proposed another C$200 million to keep quantum firms at home, Israel is setting up a $75 million national quantum centre, and Seoul committed 14.3 billion won for 2027. On the market side, TIKR says Quantum Computing Inc. is down 57% from its May high and 24/7 Wall St. says IonQ is down 32% this year.\n\nPublic money keeps flowing despite volatile share prices, which suggests policy interest is not tied to short-term prices. Thai investors following the sector should separate funding news from company revenue. This is not advice to buy or sell.",
+    "refs": [
+     153,
+     259,
+     4
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "title_th": "ข่าวควอนตัมกับบิตคอยน์ทำราคาแกว่ง — ความกังวลถูกลดลงด้วยงานวิจัย AI ไม่ใช่เครื่องควอนตัม",
+    "body_th": "CNBC รายงานว่าบิตคอยน์ดีดขึ้นหลังงานวิจัยของ Anthropic ดูเหมือนจะลดความกังวลเรื่องควอนตัม ส่วนหัวข้อของ Crypto News ระบุว่า 'ความพังของคริปโตจากควอนตัมไม่ต้องใช้คอมพิวเตอร์ควอนตัมเลย' ซึ่งสะท้อนว่าความกลัวเพียงอย่างเดียวก็ขยับราคาได้ ขณะที่ ForkLog ระบุว่าสัดส่วนบิตคอยน์ที่เสี่ยงต่อควอนตัมลดเหลือ 27.2%\n\nข้อควรระวังคือยังไม่มีเครื่องควอนตัมที่เจาะเหรียญได้จริงในข่าวสัปดาห์นี้ และ Fireblocks ชี้ว่าการแฮกด้วย AI เป็นภัยใกล้ตัวกว่า นักลงทุนไทยจึงควรแยกข่าวลือออกจากความเสี่ยงที่ตรวจสอบได้ เช่น กระเป๋าที่เปิดเผยกุญแจสาธารณะแล้ว และติดตามว่าแผนอัปเกรดของ Bitcoin และ Ethereum คืบหน้าจริงหรือไม่ สิ่งที่หัวข้อข่าวไม่แสดงคือกรอบเวลาที่เครื่องควอนตัมจะทำได้จริง",
+    "title_en": "Quantum headlines move Bitcoin: fear was eased by AI research, not by a quantum machine",
+    "body_en": "CNBC reports Bitcoin rallied after Anthropic research appeared to temper quantum jitters, and a Crypto News headline says the crypto 'quantum crash' did not need a quantum computer, which shows fear alone can move prices. ForkLog says the share of Bitcoin vulnerable to quantum computers fell to 27.2%.\n\nNo quantum machine that breaks coins appears in this week's news, and Fireblocks says AI-assisted hacks are the more immediate threat. Thai investors should separate rumour from verifiable exposure, such as wallets with exposed public keys, and check whether Bitcoin and Ethereum upgrade plans actually progress. The headlines do not show any timeline for when a machine could do it.",
+    "refs": [
+     221,
+     226,
+     348
+    ]
+   },
+   {
+    "title_th": "ธนาคารและบริษัทใหญ่เร่งย้ายสู่การเข้ารหัสหลังยุคควอนตัม — ธุรกิจไทยควรเริ่มสำรวจ",
+    "body_th": "Microsoft เร่งแผนย้ายสู่การเข้ารหัสหลังยุคควอนตัมให้เสร็จภายในสิ้นปี 2027 โดยอ้างความเสี่ยงที่ AI ทำให้เร็วขึ้น ส่วนสำนักงานการเงินฮ่องกง (HKMA) ตั้งกลุ่มผู้เชี่ยวชาญเตรียมธนาคารรับมือ และ WhatsApp เริ่มใช้การเข้ารหัสแบบผสมที่ทนควอนตัมในแชตตัวต่อตัว\n\nมีข้อสังเกตว่าหลายข่าวผูกความเร่งด่วนกับ AI เช่น Intel เตือนว่า AI อาจคุกคามการเข้ารหัสเร็วกว่าควอนตัม ธุรกิจไทยโดยเฉพาะธนาคารและผู้ถือข้อมูลระยะยาวควรเริ่มทำรายการระบบที่ใช้การเข้ารหัสและวางลำดับการย้าย เพราะการย้ายใช้เวลานาน แม้ข่าวไม่ได้บอกว่าเครื่องควอนตัมที่เจาะได้จะมาเมื่อใด",
+    "title_en": "Banks and big firms rush toward post-quantum encryption: Thai firms should start surveying",
+    "body_en": "Microsoft accelerated its move to post-quantum encryption to the end of 2027, citing AI-driven risk. Hong Kong's monetary authority formed an expert group to prepare banks, and WhatsApp began rolling out hybrid quantum-resistant encryption for one-on-one chats.\n\nSeveral stories tie the urgency to AI, and Intel warns AI may threaten encryption sooner than quantum computers. Thai firms, especially banks and holders of long-lived data, should list systems that use encryption and plan the order of migration, since moving takes time. The headlines do not say when a machine able to break today's encryption will arrive.",
+    "refs": [
+     7,
+     86,
+     377
+    ]
+   }
+  ]
+ },
+ "learn": [
+  {
+   "title_th": "'เก็บไว้ก่อน ถอดรหัสทีหลัง' (harvest now, decrypt later)",
+   "body_th": "ข่าว CEO เตือนผ่าน CBC ว่าข้อมูลที่ถูกขโมยวันนี้อาจถูกอ่านได้โดยคอมพิวเตอร์ควอนตัมในอนาคต เป็นเหตุผลที่ WhatsApp เริ่มเพิ่มการเข้ารหัสต้านควอนตัมทั้งที่เครื่องที่เจาะได้ยังไม่มี ผู้บริหารควรเข้าใจว่าข้อมูลที่ต้องเป็นความลับนานหลายปี เช่น สัญญาและข้อมูลลูกค้า เสี่ยงตั้งแต่วันนี้ ไม่ใช่เมื่อเครื่องควอนตัมมาถึง",
+   "title_en": "'Harvest now, decrypt later'",
+   "body_en": "A CEO warned on CBC that data stolen today could be read by quantum computers later, which is why WhatsApp is adding quantum-resistant encryption even though no machine can break it yet. Executives should understand that data needing secrecy for years, such as contracts and customer records, is exposed from today, not from the day quantum machines arrive.",
+   "refs": [
+    292,
+    377
+   ],
+   "stage": "security"
+  },
+  {
+   "title_th": "คิวบิตทางกายภาพกับคิวบิตเชิงตรรกะ",
+   "body_th": "ข่าวสัปดาห์นี้เต็มไปด้วยจำนวนคิวบิต เช่น เครื่อง 140 คิวบิตของ Pasqal และทีมซิลิคอนของ IBM ที่ทดสอบรหัสแก้ไขข้อผิดพลาด คิวบิตทางกายภาพคือชิ้นส่วนจริงที่ผิดพลาดได้ง่าย ส่วนคิวบิตเชิงตรรกะเกิดจากการรวมหลายตัวเพื่อแก้ข้อผิดพลาด ผู้อ่านเชิงธุรกิจจึงควรถามเสมอว่าตัวเลขที่ได้ยินเป็นแบบไหน",
+   "title_en": "Physical versus logical qubits",
+   "body_en": "This week's news is full of qubit counts, such as Pasqal's 140-qubit machine and IBM's silicon team testing error-correcting codes. Physical qubits are the real, error-prone parts; logical qubits combine many of them to correct errors. A business reader should always ask which kind a quoted number refers to.",
+   "refs": [
+    138,
+    147
+   ],
+   "stage": "error-correction"
+  }
+ ]
+}
