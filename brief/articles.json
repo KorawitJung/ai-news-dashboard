@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T06:42:38+07:00",
+ "generated": "2026-12-27T09:36:41+07:00",
  "articles": [
   {
    "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
@@ -122,12 +122,102 @@
    "top": false
   },
   {
-   "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report",
-   "source": "Anadolu Ajansı",
+   "title": "ใช้ AI ทำงาน ระวังผิดกฎหมายไม่รู้ตัว! | การเงินดีชีวิตดี",
+   "source": "Thairath.co.th",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
-   "coverage": 2,
-   "published": "2026-12-26T00:39:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IbkpHTWFFRTNVRTJ6UkpyblVlQl9jMzRHczc2TVRSUmVncm9jUUo5NDBTLTNnanBhQjRCTlpGV3ZicFpKV2x3anJoT0prMG90RHoyR2xfVXhrT3lfeTVSSXJRMmQ5b1dBTksxbXA3VDZJNHp0V0sw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T02:11:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Iran warns it will target US artificial intelligence infrastructure and disrupt regional supply chains if conflict erupts.",
+   "source": "Erithazhal News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FcnNkSjVxQVhheTFJV3V3T3lOOEFqWmtidFVOTmFLaHBzSi0wRGNTaWY5eFBHQU9pUF9DVjRxcjBTaGk4T1NYZnYzUF9mTERzdjhj?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T02:05:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "DeepSeek-V4.1-Flash-1214 เด่นเขียนโค้ดและ Agentic ใกล้ AI เรือธง",
+   "source": "posttoday",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rTzE4eV80cDZyRmdZU01OOHRpY1lWSmMyN2Z4STVLVmpGaDRLNGZ5TjFIdkpSc2NYTmlBX0d2YlZNMHRiLU40bDcwTGNSVVlxenU0?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T02:02:00+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "AI จะแทนหมอนวดได้ไหม? รู้จัก Therma คลับสุขภาพในปารีสที่ผสาน Robotic Massage และ Biohacking ไว้ในที่เดียว",
+   "source": "thestandard.co",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JLXM2NUw5RlZ3VnlDRmRkTzF6NlMzX21lRkZkYUpXUnVDdHpKbnVvaXdmbnBOb3lhSEhZOFRRc0lFRzhyTldJODRWNFhkUzFlYzB2cGVBZjZPbExLRmR6cnBkOWtoNXNvenJsMS16TnB2MGRJRk9z?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T01:00:15+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "“ได้โปรดตั้งระบบป้องกันหรืออะไรสักอย่างบ้างเถอะ” Timothée Chalamet พูดถึงภัยคุกคามของ AI",
+   "source": "thestandard.co",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NOHNOQkNYVHprUGtEUm5KY19raEc4bkpGN3RDems1bDF3R3Jxb0NTbzJzVHo2OC03WFMxR2NrcXdfTkJGUWNEd3lNT0wzN21FS3k2dDJ3bzZFeXRoTzFKbk53dHlWVFdnbkRHVk4zMA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T00:37:14+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "China to speed up AI data rules and build national data market",
+   "source": "efin.finance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yZEQycFhtdmw3cUxuTUVXX0JTUk9DMDJ3czhfSzV5YVNIMlRvX3VKQUpDTnUzNGdrUVJQcjcyNlo3OGd4M0h4Zkg1VEk3cWxtamF4Y2lMenZfRUsyalNnVHN3?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T00:17:37+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "บิล เกตส์ เตือนว่าปัญญาประดิษฐ์ (AI) จะทำให้พนักงานออฟฟิศตกงานภายในอีกสี่ปีข้างหน้า",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcFZkLXNRaDU0V0VaVkFQWFJJZGZJamJ3b0c5aDFOQTA4STFmSklmYVl2aHRraC1vQk9rS3gwSE9KLWczMGJqQXVMejNEVzB4TzloYlBfNncxT1UxUlJPeWtXS00zUHlNOENHaEIySlpZLWhsY000R1VrTTI1aWJmc2g5Z3VhanRSbmdiX3B4ODNqalZ5b3pmTkt1TmJhWk5nX0h2RQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-27T00:05:16+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Watch David Kennedy reveals the real threats posed by artificial intelligence - The Big Weekend Show",
+   "source": "FOX One",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXdHc2Fya0hLd3FxRk5FSGFnblNVd3JRQXVkWFZBZnRYYnBpRU0yRzlWbXFZLUp4RjV4cldQeEVlRFZZWUI2WXptTGowRy15aGpCNldRRmtlclNaWTZrakR2V09wOWIxT25vZVBhMU4yekxlenZ5WTFGUWlDbENhMDIwaXNvbzN6RTZQanRRNEtvTi1XMWpaTW9kQ185U2xNajlER3pGTXJNby1jM2F1cDZFaTByUld4QWFmcGcxb2c?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T23:48:33+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "สกู๊ปพิเศษ : ผ่าแผนพลิกโฉม ‘อพวช.’ ยุคใหม่ ดัน ‘AI-VR’ ย่อโลกวิทย์ จุดประกายฝันนอกห้องเรียน",
+   "source": "แนวหน้า",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iNzZidEpNbzJnU3FXd2M5dEV3UTdHVnVtaVpMd3V5elFRMWpzd2ljLWJTZjhzb0tMa0JoQ05OaERTbzBHNERmbmRLTzBPSVk?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T23:08:13+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "มหาเศรษฐี AI: ทรัพย์สินมหาศาลของพวกเขาเป็นของจริงหรือเป็นเพียงตัวเลขบนกระดาษ?",
+   "source": "Vietnam.vn",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObDlibXFGNXQ5LUJuSDF3SXNoZWdNUkl4LW5VVEw3VGFiVGdvNVZEWGtsbHd3YTBacERRcmdnSUhUMFBFeldocFFaS09qTVFVQzRSOVgwcGxRb3daWVoxY3R4WlBrcTlOYkxtd0w0U3lsQTZaMWswWlZrSldYMlBqVFAxdkRmZEo0dkE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T22:42:17+00:00",
    "china": false,
    "top": false
   },
@@ -178,6 +268,16 @@
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "coverage": 1,
    "published": "2026-12-26T18:25:12+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "QUICK ชู 3 กลยุทธ์ปี 70 รุก ERP เจาะกลุ่มสุขภาพ ต่อยอด AI ดันรายได้ประจำ | ข่าวหุ้นธุรกิจ",
+   "source": "LINE TODAY",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMODJVYk9MQnkyR0VXOGdLdDVZMV9QQWk5bzV0YmhCV3BfbUhLV3NfSjB1RnVuSWFoelZlZ0VUZ0w4czJzelJrVm0yN2NJbXRPTGdOdmhn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-26T17:33:39+00:00",
    "china": false,
    "top": false
   },
@@ -298,106 +398,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkEwakpWc1NlM1lodXVOMk9YVWRuWTdBR3BxdnBLQTF3UEJUVEdPSFZScXdNRWZhUWVIbUpXakZhVDlpZzA1TXdxWXQ0clRoLXQ5VWc3UTlld3YxZ2J4Vmp1OWtDVkxlMjJWa0hUc1g0SVdNMWhKejhyeHVVdGhpSnFnd2ZzMjgzZ0IyUEg2RFAyVURzcThsMjJB0gGYAUFVX3lxTE80T1NfY1owb3BuNEhDeHd4OFN0djlnLVVmSkEwc0dkSEExMHktZE0tWEVaWjhwWElnVEp6U0xQYlRMZnNFSklLVlpacFFtMzF4Zm1kQjlvZUVpVFNvYWpGRFRNcmJhU05QVUs0S2FTU2N4VWEwVUQxbGo3cllVMjZWalRBRElzUjF4YVkycW51UUNveEdCQ3lK?oc=5",
    "coverage": 1,
    "published": "2026-12-26T13:17:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "source": "The Guardian",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T13:02:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
-   "source": "Dispatch Argus",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTlVZWhic1R2SG9BYXMxZVlic19sMUstbG44amRqYUgxMjJGRThzTW9SU3k4d1NabWF5NjUwajVXX3RpVjlldFhKVTJrZHRGWlRPNVc3blVGeEtHZWEyMWpCOC12c1N5QVp5SWFlT21JTExHS0dGUDMwX2QzXzJDRmdlU2xPcC1XY01yTUt6X0FfMHdRVWQxaGsyV2dONmQtaFJz?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T12:30:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "From Imagination to Reality: How Artificial Intelligence Is Changing Digital Storytelling",
-   "source": "Morocco World News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUFpaWEx4Zlg0bFFUalNsemFsN0NBRUlucXBjYjhfLVBVZ1FHTTREcTVUTC1hTjM2MWx5YUhINTB6ZGlObEViRzYxUUhrRHhTWk9ZWXNXelNkaWxHRVpsSlZQdmtNdTVMQ0EwVGJUVVlrTEoxVWVKa1FpaTYzNnNNcnB1TTkwaDh6aE5VZGVtMmtWc0JQUml5dVVpM2l1TzRzNmc2QnFlUi02TUwwUmpSeFktMV92RXBhRXpmb3VMejVzWEpaeVZxNV92OUFJNldfWGpz?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T12:15:35+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy",
-   "source": "New Castle News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdW50Z0t3TE9KVWhOOHhHRXJ3UGVIS2xtREF4aTYzSEliRTd1LURyZHlDOGRkdjBTWEkweGp0dk9DNWpod01paDhzc3VYSWpPYXBhTVZvakVFaVZyanJseWZ4Rl9KWmV6WFVCVUR2ZU9ncXJfbDRTS3lXMVA1dWFWWUJzUkNyM0VseWQ2Sk9lTUJ5anp1QXREN3MxOTktYTJ6d2U1bDlxajR4djdVdFREX21HWFEwWWRLd2xPaE9pS1ZycExXUVE5NFhLdFBtbHRyNDNiYmIyY0RZU0NOVWd6SWIzU2c0enVQekpJTW4xTWh1VEhZTlNBNw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T12:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ยกเครื่องหลักสูตร ปั้นแรงงาน 3.5 หมื่นคน รับอุตสาหกรรม AI-EV-เซมิคอนดักเตอร์",
-   "source": "posttoday",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TakdqZWdHREE1eXBEZU9JVjZOQ2szbmJoSkkwOWRWMWphRXBaanNKb1NONHk5Y1ZfWWJBMmZRV2lVTnZOeF9ZM00yaVlQbUlNMDdfc3JB?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T11:11:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI In 2026 Wasn't All Bad: How Artificial Intelligence Is Transforming Agriculture, Healthcare And Startups In India",
-   "source": "NDTV Profit",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOG5XM0w4WUJWaXd2REFpNGZldGZLbXpBd0UwbUpjWldsXzZrRGJUY1FDZUlKaHY4LWtjUi1RUFlobl9OTXN5YmN1dHc2dU05X0llTTg2N2ZyZXlnUVdOdUZuQUlNUHRZdVczU2Rrc3NDZElLZEc1T2lmXzZVREUtRXhIalQyMDJraUlNdHV3emFiaDVIaGtWTnVvLW0yRzZ2OVM5SzhwVkxmTV96QUQtUkd3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T11:04:08+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "การโจมตีทางไซเบอร์ด้วย AI คุกคามอุปทานอาหาร 5 ประเทศขอให้ประชาชนเตรียมพร้อม",
-   "source": "IDNFinancials",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAdBVV95cUxOa3ZlUnJmX244WnU5V3c4Wm01SXVNWWVUTVJ1aG50R29lUFY1eXF3blFNaXk3LUZWeG5EamVIWUJLRlpXVk9mbEhPdEpzdDRtZm43VTFTaWNWQ2lZRll2aUp3OXRyTlNVS1hyVGpiREtsREMxMUI1YWlrVU5BY2dSVGZySS1xeHVnSTBGaHNfNEwwMGFfdHRoSWxHUndQMy14TFVMdXlfajlfaXlvRVlWeWRNbVROUzQxc3h6Z0pGSGlXbXdlSHhyUkM3VVBXZ3JKMFgydEVHYVZvUFVBcW9BZjlfemFjYWZWSllVNUlaMnA2TGxNOGFuanp2SEZCWXhLZHpIMEVfUGFjaVFUSk9ocHRUWTJBS2hHTkFzdVV4dzlJamVmcTl5ZGZacjNSVmpWaUgwcDVKVU9BX29RcmFLRFlLVy1nQmR4MndRUEpoWTBTY1AyNUxrU05KSzBHRG5YTGNoOXhzd3MyRVVEVVhpUU5JQm9RazRIMG5XbXlzNzJNNklYR2ppdU1yN3paNUNJU0VGN3F5Q3AxWEdqQjZBQ0dhd1JRY2VWdExBQmVGSGtfeklMVVpBU2xFZkpKSkJjZEdVeDRBWWNRblowblV2YzYyeTZQc1ZzcVUtejAySnhfbVJTZllfdndERHNnWkxoT0N1MjU5UE9CaGhvQWZvYmc4RU5XdWZlM3ViS1JYZlF4bXNUaWJhOWliSjJBZVJVVk9PalNCeHdEQVBkN2lIZDZLT0ZtZXZRRFhwSUp5dDRQR3plSS1OajBWcmZlRi1fZXRCWEJRZFEzTWFMWXp1OFdQRUUwMW5pbm4yN0dCbDF3ZVlhdXRlRjJZRkVja3hsMzFDRkNia2ZzTFA2WHFjLXBOVTkyWWxFbGhsQTR0R3Jsc19rOE56VlNpeU9pVEVRUTA2OEtqalRRVXlLSmpTMmxScTBCU2pMS3JzQmVLTUQ1X1loQWtWVVZzQjA1UzFTUzhBSjdUM2g0YTIxS3BvTUZKZ3BKYVFUWHoxaUpQUVNvQlpVSnRrSWVmdHlJdTN1Y0tjQ3A0dV9sODJrajlXZ2hCNEliWUFCVHplczZ0MFk0VUt6SkY4aDd0ZVdWeHNDUDEtYWlSWkpuWV9CRE5QQ1R6X2lONU1TdHJYbGJRRXItUUZGZWx3SHpDaEFGME1SMXZPWkhuc2c2WS1zcDNzbkc3Q0toRmg3SFBUZjdpbGg?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T11:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "OpenAI เปิดภาพงานแต่ง AI และผลสอบเหตุ EIM-1",
-   "source": "Thisisgame Thailand",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WV1puREZ5TVhIQmpjaTc0ODNlcXJaR3JyeERrYlNicjNsSnpMbkszUGR0Z08xMGllTktVaUQ0N1RwSTQ3cUVhOUVSd2JBZGR5VlpVcU1DLXJvdDB1emZCbDUyUHBKV05OS0szRWFMZ01SRkM4a3FRMkhVWGd1QQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T11:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial intelligence history, definitions and uses",
-   "source": "Enidnews.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeTcyYkJuUGxpZmpaVnFTcWEzYVJEM1lmbUJJMEZfMUhnelFoRnBOS3lDa1gwdnhhRGdIYlk2SmYwVld4TUNTMWdkQk4yWmhqcFhjM3RBZmQ3bUtaLUQzUWpsNVNpeDNzcm1PakNiVzJ0MDdneDJhMVlrSHptZENmOXV6TE16Q0hCV1lSakhyWExJVlNsZkxzc2dzWHl5UXdaR3hicXBIaVpObkhGd0hlXzc0LVduUkV6RURNajhqYVlCTnJyVW1HeVc0U20?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T11:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "\"My Hero Academia\" Exhibition Organizer Apologizes for Using Generative AI to Alter Official Artwork: \"This Should Never Have Happened\"",
-   "source": "玩具人 TOY PEOPLE",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeEZMc1FLYmZOeHppODBkTzlCM3JfUHJVakRrZmxXME1xdG9vWmF0OE01TGpSdFZpZTVYOXZVZzlGUTZaaGRIR1NpZzhCTGdo?oc=5",
-   "coverage": 1,
-   "published": "2026-12-26T10:42:01+00:00",
    "china": false,
    "top": false
   }
