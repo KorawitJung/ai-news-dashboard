@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-28T21:03:59+07:00",
+ "generated": "2026-12-29T06:42:12+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "จีนเปิดร่างกฎหมายปัญญาประดิษฐ์ฉบับแรก ชูสมดุลระหว่างพัฒนาการและความปลอดภัย",
-   "summary_th": "จีนพิจารณาร่างกฎหมายว่าด้วยปัญญาประดิษฐ์ฉบับแรก โดยมุ่งสร้างสมดุลระหว่างการส่งเสริมการพัฒนาและการดูแลความปลอดภัย",
-   "title_en": "China reviews its first draft AI law, seeking to balance development and safety",
-   "summary_en": "China is reviewing its first draft law on artificial intelligence, aiming to balance development with safety.",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzV3eVdQbF9DalJsMVJubTl4dzZZY3RfRlRYX09oSDE0bFluQnh1a3paRWVnWkZ3WkhIRHRXTjc2MnlRaS0xYXRheUpRZVlRRlIxX2ZkTDZ5X05HOHJRalBpZFc3aWxfVktacnZsWUpSdXVuZUJvTUlacHByVHdkUTdKOWRKUlVJcnh3cTJmRmpiX2RYeThfekxhcVhvdmROLVY5dDBObEpTYUwtbUtmQXAyQmMxX2I3VHpEbXBnU1RMZ19ycFpfcWJOaXMwb1HSAVpBVV95cUxOSXRZRHZORlhuWUxNcGRlNkU5YVF1amNCOTlfSm01Y3Nlc2MzWE5vSkRqSjI3SjNqeW1rT19BdFJ4UXhGcFYzOHd0dHFmNDJDLUZGcVFKUE5fOHc?oc=5",
-   "source": "MLex"
-  },
-  {
-   "title_th": "ปี 2026 คือปีที่ AI เปลี่ยนวงการความปลอดภัยไซเบอร์ไปตลอดกาล",
-   "summary_th": "Ars Technica ทบทวนทั้งด้านดี ด้านร้าย และกระแสเกินจริงของบทบาท AI ในระบบรักษาความปลอดภัยปัจจุบัน",
-   "title_en": "2026 was the year that AI changed security forever",
-   "summary_en": "Ars Technica reviews the good, the bad and the hype of AI's role in today's security regimens.",
-   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "source": "Ars Technica"
-  },
-  {
-   "title_th": "นักเขียน The Verge พร้อมยกกล่องอีเมลให้ AI จัดการ",
-   "summary_th": "ผู้เขียนระบุว่าไม่อยากเปิดดูกล่องอีเมลอีกต่อไป เพราะลบแล้วอีเมลก็กลับมาทุกวัน จึงพร้อมให้ AI ช่วยจัดการกล่องจดหมาย",
-   "title_en": "The Verge writer is ready to hand the inbox over to AI",
-   "summary_en": "The writer says they never want to look at their inbox again, since deleted emails return daily, and is ready to let AI handle it.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "title_th": "ทรัมป์ไม่ลงนามร่างกฎหมายคุมส่งออกชิป AI แต่จะปล่อยให้มีผลบังคับใช้",
+   "summary_th": "ประธานาธิบดีทรัมป์ประกาศผ่าน Truth Social ว่าจะไม่ลงนามร่างกฎหมายจำกัดการเข้าถึงชิป AI ขั้นสูงของจีน แต่จะไม่ขัดขวางให้กฎหมายมีผลบังคับใช้ โดยเรียกร่างนี้ว่า \"misguided\"",
+   "title_en": "Trump refuses to sign tougher AI export control bill but will let it become law",
+   "summary_en": "President Trump said in a Truth Social post that he won't sign a bill limiting China's access to advanced AI chips, but will let it become law, calling it \"misguided\".",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
    "source": "The Verge"
   },
   {
-   "title_th": "Baidu, Tencent, Alibaba และ ByteDance ลดบทบาทแพลตฟอร์ม AI Agent แบบแยกเดี่ยว",
-   "summary_th": "ทั้งสี่บริษัทปิดหรือลดขนาดแพลตฟอร์ม Agent แบบแยกเดี่ยว แล้วย้ายความสามารถไปไว้ในซอฟต์แวร์สำนักงานและบริการคลาวด์",
-   "title_en": "Baidu, Tencent, Alibaba and ByteDance pull back standalone AI agent platforms",
-   "summary_en": "The four firms are shutting or narrowing standalone agent platforms, moving agent features into office software and cloud products.",
-   "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms",
+   "title_th": "Tencent ซื้อชิปและบริการจาก Enflame 322 ล้านดอลลาร์ และคาดสั่งเพิ่มถึงปี 2028",
+   "summary_th": "Tencent ซื้อชิปและบริการจาก Enflame Technology มูลค่า 2.16 พันล้านหยวน (ราว 322 ล้านดอลลาร์) ในช่วง 11 เดือนแรกของปี และคาดว่าคำสั่งซื้อจะเพิ่มในปี 2027 ขณะที่บริษัทจีนหันไปใช้ซัพพลายเออร์ในประเทศมากขึ้น",
+   "title_en": "Tencent buys US$322m of Enflame chips and services, eyes more through 2028 amid US curbs",
+   "summary_en": "Tencent bought 2.16 billion yuan (US$322.1 million) of chips and services from Enflame Technology in the first 11 months of the year, with orders expected to rise in 2027, as Chinese firms pivot to domestic suppliers.",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
+   "source": "SCMP Tech"
+  },
+  {
+   "title_th": "Dexmal เปิดโอเพนซอร์ส DM1-Flash โมเดลพื้นฐานสำหรับหุ่นยนต์ขนาด 5 พันล้านพารามิเตอร์",
+   "summary_th": "Dexmal เปิดโอเพนซอร์สโมเดลหุ่นยนต์ DM1-Flash ขนาด 5 พันล้านพารามิเตอร์ บริษัทรายงานอัตราสำเร็จแบบ zero-shot 62.92% จากงานหุ่นยนต์จริง 178 งาน",
+   "title_en": "Dexmal open-sources DM1-Flash, a 5B embodied foundation model for robot tasks",
+   "summary_en": "Dexmal open-sourced DM1-Flash, a 5-billion-parameter robot foundation model, reporting a 62.92% zero-shot success rate across 178 real-robot tasks.",
+   "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
    "source": "Pandaily"
   },
   {
-   "title_th": "ปี 2026 AI รุกเข้าวงการคณิตศาสตร์ จนนักคณิตศาสตร์ตั้งคำถามว่าใครปลอดภัย",
-   "summary_th": "Wired ระบุว่าในปี 2026 AI เข้ามาท้าทายนักคณิตศาสตร์ และทำให้เกิดคำถามว่าไม่มีใครปลอดภัยแล้วหรือไม่",
-   "title_en": "Math drama: in 2026 AI came for the mathematicians",
-   "summary_en": "Wired says AI came for mathematicians in 2026, raising the question of whether anyone is safe.",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-   "source": "Wired"
+   "title_th": "Perplexity เสนอวิธีวัดขีดความสามารถของโมเดล AI ระดับแนวหน้า แต่นักวิจัยเห็นจุดบอด",
+   "summary_th": "บทความของ TechCrunch ระบุว่า Perplexity เป็นวิธีที่ใช้วัดความสามารถของโมเดล AI ระดับแนวหน้าได้อย่างแม่นยำ แต่ไม่ง่ายอย่างที่คิด",
+   "title_en": "Can a word-guessing game keep AI under control?",
+   "summary_en": "TechCrunch reports that Perplexity offers a way to accurately measure the capabilities of frontier AI models, but it is not as simple as it sounds.",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch"
+  },
+  {
+   "title_th": "AI ยังไม่ทำให้ตลาดงานล่มสลาย แต่กดดันโปรแกรมเมอร์รุ่นจูเนียร์ และอาจเพิ่มความต้องการด้านความปลอดภัยไซเบอร์",
+   "summary_th": "TechCrunch ระบุว่า AI ยังไม่ก่อให้เกิดวิกฤตตำแหน่งงาน แต่กำลังบีบโปรแกรมเมอร์ระดับจูเนียร์ ขณะที่สร้างงานก่อสร้าง และอาจเพิ่มความต้องการคนป้องกันภัยคุกคามทางไซเบอร์",
+   "title_en": "AI's gift to workers in 2027 could be more security holes to patch",
+   "summary_en": "TechCrunch says AI hasn't brought a job apocalypse yet, but it is squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch"
   }
  ]
 }
