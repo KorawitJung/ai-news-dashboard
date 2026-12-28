@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-28T06:42:20+07:00",
+ "generated": "2026-12-28T21:03:59+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "แฮกเกอร์ใช้ AI เจาะระบบเชื่อมต่อการชำระเงินองค์กรของจีน บริษัทหนึ่งเสียหายหลายล้านหยวน",
-   "summary_th": "รายงานระบุว่าแฮกเกอร์ใช้เครื่องมือ AI โจมตีระบบชำระเงินที่เชื่อมธุรกิจกับธนาคารจีนโดยตรง อย่างน้อยหนึ่งบริษัทสูญเงินหลายล้านหยวน สะท้อนความเสี่ยงด้านความปลอดภัยของระบบการเงินที่เพิ่มขึ้น",
-   "title_en": "AI-powered hacks target Chinese corporate payment links to banks, with losses in the millions of yuan",
-   "summary_en": "A report says hackers used AI tools to attack payment systems linking businesses directly with Chinese banks, and at least one company lost millions of yuan, raising new concerns about financial system security.",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
-   "source": "SCMP Tech"
+   "title_th": "จีนเปิดร่างกฎหมายปัญญาประดิษฐ์ฉบับแรก ชูสมดุลระหว่างพัฒนาการและความปลอดภัย",
+   "summary_th": "จีนพิจารณาร่างกฎหมายว่าด้วยปัญญาประดิษฐ์ฉบับแรก โดยมุ่งสร้างสมดุลระหว่างการส่งเสริมการพัฒนาและการดูแลความปลอดภัย",
+   "title_en": "China reviews its first draft AI law, seeking to balance development and safety",
+   "summary_en": "China is reviewing its first draft law on artificial intelligence, aiming to balance development with safety.",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzV3eVdQbF9DalJsMVJubTl4dzZZY3RfRlRYX09oSDE0bFluQnh1a3paRWVnWkZ3WkhIRHRXTjc2MnlRaS0xYXRheUpRZVlRRlIxX2ZkTDZ5X05HOHJRalBpZFc3aWxfVktacnZsWUpSdXVuZUJvTUlacHByVHdkUTdKOWRKUlVJcnh3cTJmRmpiX2RYeThfekxhcVhvdmROLVY5dDBObEpTYUwtbUtmQXAyQmMxX2I3VHpEbXBnU1RMZ19ycFpfcWJOaXMwb1HSAVpBVV95cUxOSXRZRHZORlhuWUxNcGRlNkU5YVF1amNCOTlfSm01Y3Nlc2MzWE5vSkRqSjI3SjNqeW1rT19BdFJ4UXhGcFYzOHd0dHFmNDJDLUZGcVFKUE5fOHc?oc=5",
+   "source": "MLex"
   },
   {
-   "title_th": "ทรัมป์เตือนพรรครีพับลิกัน ร่างกฎหมายคุมส่งออกชิปอาจทำให้จีนโจมตีไต้หวันได้",
-   "summary_th": "มีรายงานว่าข้อความที่ส่งในนามประธานาธิบดีทรัมป์เตือนสมาชิกสภาคองเกรสพรรครีพับลิกันว่ามาตรการคุมส่งออกชิปฉบับใหม่ \"อาจนำไปสู่สงครามโลกครั้งที่ 3\" ซึ่งเป็นความเคลื่อนไหวล่าสุดของประเด็นควบคุมชิป AI",
-   "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
-   "summary_en": "A message sent on behalf of President Trump reportedly warned congressional Republicans that new chip export controls \"could end up, literally, in World War III\", the latest turn in the chip export control debate.",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "source": "TechCrunch"
+   "title_th": "ปี 2026 คือปีที่ AI เปลี่ยนวงการความปลอดภัยไซเบอร์ไปตลอดกาล",
+   "summary_th": "Ars Technica ทบทวนทั้งด้านดี ด้านร้าย และกระแสเกินจริงของบทบาท AI ในระบบรักษาความปลอดภัยปัจจุบัน",
+   "title_en": "2026 was the year that AI changed security forever",
+   "summary_en": "Ars Technica reviews the good, the bad and the hype of AI's role in today's security regimens.",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica"
   },
   {
-   "title_th": "Google เพิ่มระบบป้องกันไม่ให้ Gemini ช่วยทำให้การเข้ารหัสอ่อนแอลง",
-   "summary_th": "Google ระบุว่ากำลังเพิ่มกลไกป้องกันเพื่อไม่ให้ Gemini ถูกใช้บ่อนทำลายระบบเข้ารหัส ซึ่งเป็นการจำกัดความสามารถของโมเดล AI เพื่อความปลอดภัย",
-   "title_en": "Google says it is adding guardrails to prevent Gemini from weakening cryptography",
-   "summary_en": "Google says it is adding guardrails so that Gemini cannot be used to weaken cryptography, a restriction of AI model capabilities in the name of safety.",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "source": "TechCrunch"
+   "title_th": "นักเขียน The Verge พร้อมยกกล่องอีเมลให้ AI จัดการ",
+   "summary_th": "ผู้เขียนระบุว่าไม่อยากเปิดดูกล่องอีเมลอีกต่อไป เพราะลบแล้วอีเมลก็กลับมาทุกวัน จึงพร้อมให้ AI ช่วยจัดการกล่องจดหมาย",
+   "title_en": "The Verge writer is ready to hand the inbox over to AI",
+   "summary_en": "The writer says they never want to look at their inbox again, since deleted emails return daily, and is ready to let AI handle it.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge"
   },
   {
-   "title_th": "Orlando Health ยืนยันการโจมตีทางไซเบอร์ผ่านระบบ Artex AI ทำให้ไอทีโรงพยาบาลขัดข้อง",
-   "summary_th": "Orlando Health ยืนยันว่าเหตุไอทีขัดข้องของโรงพยาบาลมีสาเหตุจากการโจมตีทางไซเบอร์ที่เกี่ยวข้องกับ Artex AI",
-   "title_en": "Orlando Health confirms Artex AI cyberattack behind hospital IT outage",
-   "summary_en": "Orlando Health confirmed that a cyberattack involving Artex AI was behind the IT outage at its hospitals.",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhyX1ZPclg2Q3ItcVFmaTRrckM1S3pzbzdRQVNxN2d5Qmp5VGNRSTJJRHVyUmlZOEtsZ2hfNE15WENkZVlVakNQQmdhelExYnVPa3JDU3BqaGZrakFGamVXWnZNck80VTh1bVRuSVFOaGQ0eWlrVW9BRjJ1dHE0WUN3b2ktaUc5aml2YkxwaDE4cUhuZnZSWkFoNk5pRllzZ0ltcnMtMXJOUGZWbFV1Wl9FZ9IBuAFBVV95cUxPRGsxX2J4emlrdmRiOGo4dnpCTEtIUmNHQTFyOHFCVVhWSm5fVzk1YXotY2l6TE9uY0NRMU56SGJ1Nm4yN0dSZFh0dVNNX1J1QUZmRjJXcklaS0FwTzRHTk5BMFd3bUdVdTdOcDZIZE1MbTMzOGFYWVpLcnNwWkZPZS1Fb01HTmJEUHhYNWh1VXJPU09jWEdSMnIxb3dHel9XSFJpM3BJVjBJU283UnVENVJGYURtNjNr?oc=5",
-   "source": "Security Affairs"
+   "title_th": "Baidu, Tencent, Alibaba และ ByteDance ลดบทบาทแพลตฟอร์ม AI Agent แบบแยกเดี่ยว",
+   "summary_th": "ทั้งสี่บริษัทปิดหรือลดขนาดแพลตฟอร์ม Agent แบบแยกเดี่ยว แล้วย้ายความสามารถไปไว้ในซอฟต์แวร์สำนักงานและบริการคลาวด์",
+   "title_en": "Baidu, Tencent, Alibaba and ByteDance pull back standalone AI agent platforms",
+   "summary_en": "The four firms are shutting or narrowing standalone agent platforms, moving agent features into office software and cloud products.",
+   "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms",
+   "source": "Pandaily"
   },
   {
-   "title_th": "ส่งออกไทยโตสูงสุดรอบ 65 เดือน ที่ 29.7% ได้อานิสงส์การลงทุน AI ดันอิเล็กทรอนิกส์",
-   "summary_th": "การส่งออกของไทยเติบโต 29.7% สูงสุดในรอบ 65 เดือน โดยได้แรงหนุนจากกระแสการลงทุนด้าน AI ที่ดันสินค้าอิเล็กทรอนิกส์",
-   "title_en": "Thai exports grow 29.7%, the fastest in 65 months, as AI investment lifts electronics",
-   "summary_en": "Thailand's exports grew 29.7%, the fastest in 65 months, helped by the wave of AI investment that boosted electronics.",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xdjNoemFZSnppcVRjcDJHZEw0ZlJLRmxnY2NnYmJ5MmUyMnNtYk9aR3laQjA4RGlYc0NnRV9mNjh5bVNNQW81Smx0OEh3M2RFRjJYMnpn?oc=5",
-   "source": "LINE TODAY"
+   "title_th": "ปี 2026 AI รุกเข้าวงการคณิตศาสตร์ จนนักคณิตศาสตร์ตั้งคำถามว่าใครปลอดภัย",
+   "summary_th": "Wired ระบุว่าในปี 2026 AI เข้ามาท้าทายนักคณิตศาสตร์ และทำให้เกิดคำถามว่าไม่มีใครปลอดภัยแล้วหรือไม่",
+   "title_en": "Math drama: in 2026 AI came for the mathematicians",
+   "summary_en": "Wired says AI came for mathematicians in 2026, raising the question of whether anyone is safe.",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "source": "Wired"
   }
  ]
 }
