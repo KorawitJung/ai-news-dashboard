@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-28T19:58:03+07:00",
+ "generated": "2026-12-28T21:03:28+07:00",
  "articles": [
   {
-   "title": "The year AI broke our faith in the written world",
-   "source": "The Verge",
-   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being…",
-   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "title": "2026 was the year that AI changed security forever",
+   "source": "Ars Technica",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
    "coverage": 1,
-   "published": "2026-12-28T12:30:00+00:00",
+   "published": "2026-12-28T13:00:38+00:00",
    "china": false,
    "top": true
   },
   {
-   "title": "The AI race to where?",
+   "title": "I’m ready to hand my inbox over to AI",
    "source": "The Verge",
-   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
    "coverage": 1,
-   "published": "2026-12-28T12:00:00+00:00",
+   "published": "2026-12-28T13:00:00+00:00",
    "china": false,
    "top": true
   },
@@ -30,6 +30,16 @@
    "published": "2026-12-28T10:54:31+00:00",
    "china": true,
    "top": true
+  },
+  {
+   "title": "Mass Bankruptcies of Humanoid Robot Makers Forecast in China Amid the Industry Boom",
+   "source": "Mezha",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HUkJEcEphcHBHdF9jOExiakotZDlpLS12b1Q5NDRqcFowcng5WDlOSTVyQll6ZnhCdVhEWGw1R01mWV9jXzk3T21Sc3hoTEJFZmNRcE0wTGxYZnZPcV9tRFdvS3ljRk05TzBlNGFiazVkYUZVcjBFMFN4cDZwd2fSAYQBQVVfeXFMTU1FTzU5YlZRUGd1aXZVSEVDTmdVS0I1VDdjcm9sOGpmQWFqQ2JjaHl4MDVBOVBBVC1BUjdpcHEyb3NWc3NYVDd0TktYRVREak0wYkctUHRhbUNLTXFFdkdlNllMS1dNazVxUkw5V25NZjB3WW9vZS1lSXFwN2V1dmhVVUJD?oc=5",
+   "coverage": 1,
+   "published": "2026-12-28T11:35:00+00:00",
+   "china": true,
+   "top": false
   },
   {
    "title": "China Plans Solar and Battery Manufacturing Capacity Controls from 2027",
@@ -68,16 +78,6 @@
    "url": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
    "coverage": 1,
    "published": "2026-12-28T09:56:43+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Chinese firm mulls battery factory in PH",
-   "source": "Manila Standard",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSDBMcUtpeFhHS2FoQjhQQjFVTUpiRHg2b1VIM0RtNWR3SUpFbXJ5aW5ZTnVGd08xOW4xbWkwQk5Dd2dnMGpkN3pQSDZsam9LTGxvUEd5Q1Zlc0NacHFWcHdzZkRSZFhocmpMUHJFMjF1UHBNd1p5TXVEcjBFcERMU1Rn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T09:55:12+00:00",
    "china": true,
    "top": false
   },
@@ -132,6 +132,56 @@
    "top": false
   },
   {
+   "title": "AI: The Apocalyptic ‘Pale Horse’ Has Become More Dangerous",
+   "source": "Impakter",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wNU8wQnlndGRKaWVDanBVRTVYUjB1R2J3QlpvY3lUVkhqRFVKb0ZGLVBJVUtyRHNFbnhMektrSjZxU2VmWWoyQmgwcmZjUExDdXBfYUdkdDZLMnc1enZlaQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-28T13:49:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Can AI grow without draining the limited water supply in the United States?",
+   "source": "Baltimore Sun",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSV9nLWlfNzBqN2ZrMElKYXRJZmw5cTByMGJHaE1iMXprVTNyWFJ6QTg0ZDRDcHdHZmxjcUZxYlowTUJuQVhVZzItSDA3c0tkZFNuUFkySmtSZzRpX09Pd19iWExxbFI1Yl9hYURRSEtjallSQzR6VE1wNFBtdG9HdXdfTkFnQW9jTzluaHNUMF9mcTZSNEQyLUdmSkZYNmIyTHNubkxjMjlZLVpXYTF2NTU3WDBDUQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-28T13:43:13+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Canva Magic Studio and Integration of Generative AI into Design Workflows",
+   "source": "MarkHub24",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDZHUWdGNXN3bV9wV1pSRjhoS2pnNFdZTHFjNzEyUjFYbHc3VlhNWXJrc2loVFllZVYzVURXbXg1NUE0clI4SUJNSFhCWkJzNTdkN2hfbnIzZVhGS0JJUklVMldZNjFtb1A1UDY5aTRRZ2RjYW44WnBsVFdROTE1ZUxGWmxyMVBDNGpZaGxCeC1VNzFsbTU2UHZfQVVQTUVIZVBjY1ZOdw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-28T13:31:01+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "The US chip bill’s real danger for China? A little-known maintenance ban",
+   "source": "SCMP Tech",
+   "summary": "While Washington’s latest chip legislation has drawn widespread attention for barring China from buying new lithography machines, a less-noticed provision targeting the maintenance of existing tools could pose a more immediate threat to Chinese foundries and global equipment…",
+   "url": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban",
+   "coverage": 1,
+   "published": "2026-12-28T13:30:06+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "AIMN: AimwellBio Targets Emerging Opportunities in Artificial Intelligence and Healthcare as Company Positions for Strategic Growth in 2027",
+   "source": "TradingView",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONjVaM3VSeFR3NnRVRFNEcEdYVlBOTGhBdlJHX3lyUi1xTDV2a0pWOGdTQnRMWDU4aUhnRjVpMHhubEtxdFMzOUdObDI5SzFYOHBpUXBvOXhsaTFySERlNWxWZmRQQWpaeU1fTUFQV0xteWhrZUx3RVdJT1dRaUpkeVBSeldpZTg4WDI3NzViUTRQbVp0VXNRMFhZcnR3VEFUemducjdiS0VZTndwVDhyZGxDZ0otaGRjcjN0U0l0OGVSYk4zNDlXUnVzbVY5aGtKRWlWNjhGeHlxeU1ITkNjVktVcHJ5dkpDdUx5M1JSeXc3QVVBa185X0hJZVVrU0ZIY3p5VExJdXNZZ1YyT1M5Vk5uR0UxMTZSSFBqSDRqNmtObjVR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-28T13:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "สนธิ ชี้ เรียนจบ 20 สาขานี้ เสี่ยงถูก AI ล้างบาง ใน 2 ปีข้างหน้า (28/12/69) #news1 #ข่าววันนี้ #ข่าวดัง #AI # 20 สาขาที่AIจะแทนที่",
    "source": "Facebook",
    "summary": "",
@@ -158,6 +208,16 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EczFXVVNVSENEV1ZWUW1PRm4wZnFmdWlRUkNpeVhfeUpka3JPclpLX2tLM1JRT2tMZjVidkNHT1d2OG54VnFPOUUta2lJS251OXNSVkhlQ1BYTDRWc3h6UVZlcGxDMHJXeGZoaUNnTUctTHhj?oc=5",
    "coverage": 1,
    "published": "2026-12-28T12:32:48+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "The year AI broke our faith in the written world",
+   "source": "The Verge",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being…",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "coverage": 1,
+   "published": "2026-12-28T12:30:00+00:00",
    "china": false,
    "top": false
   },
@@ -202,12 +262,32 @@
    "top": false
   },
   {
+   "title": "The AI race to where?",
+   "source": "The Verge",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "coverage": 1,
+   "published": "2026-12-28T12:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "The rapid rise of artificial intelligence",
    "source": "eurotopics.net",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalpOZEZKdHZhTmlJNFJPMWhZbWdmem16UC1CUWNMY1ctR1ZzRXJGOUg1ZHh0Z3lVeHJuYXZyd1F6eDlzRDNLVzJELUVyVERtX1pKaEdoWFBVTlJGZWpyX2plMmpraVlfVDRBcWFtSEFJXzRla3dSYkxfU09GUUQyTUk3dFc?oc=5",
    "coverage": 1,
    "published": "2026-12-28T11:55:28+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Iran to seek parliamentary approval for WAICO membership",
+   "source": "Tehran Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3lRbDduUUlmMEtKY3VicUdzRktTM0VaVS1JbDNLQnJiQmRmNHVBdE5kYmlQOWpnRGphV3RDSHZib242TExqV2xsTkpaY2tZa3ZsVU1NWHpqZ2dFTDY2SVlkVEZRRGhQLVZZV3U3YWkzX1RmVHh0RDhGc3BnN09MclJSVldrWG9XUzZVbmdMS1BhWWtxZkxVR1FtTkQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-28T11:52:09+00:00",
    "china": false,
    "top": false
   },
@@ -292,6 +372,16 @@
    "top": false
   },
   {
+   "title": "Mallorca to use artificial intelligence to predict and prevent forest fires",
+   "source": "Majorca Daily Bulletin",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZkNnVHc4c2JEY2xZRjk5eDl1UXBhRlJrTmtncl83aHFWWTZ2b3BkTDJPNjltdU9IUTRwa01jczViQVZON3FWVUEyaGg4U3FhR00xYUdfSGk2Ni1OVHVrMkwyTXNPaVZ1am5oNDI1M1I5aUVzN3FhaDJNODlkQ1J4dWZ0ZnZRV2RpeWZlVnVzMTFsWmRpcFNFeDdpajFWNlRTbFNsaWt4cGtuTDlrWU5kMUl1RWQxcmZiUU1Vd2hVT2NmQVcwZzZhMERqcVp4RGUxMTA0SzhaSdIB1wFBVV95cUxQTGJ5RWd1MFJSZXNvOXhlZTE3cndfWnVacEc2YXQyUXdKVDZROEJ6M3RDXzlaSlliVWgtSHJWbDhaamtwOVNQN0JQTDQ2OFcxeWRhXzZZVTBlRzhQRnRyWnpaRTNmZzVkWVZwQ3VZSnNicW1kZTl5YjNtbUgzYmRqUFFvajRtelFva2VyckNSU3g1RTlXWjJwUG1nWmViUUNNa3hyb1RkclJBNFJoT2lSNVZaV3Nabms4cGloTEJxRC1maWx0ZVNETUFBcHVtVnpXM21WQ25VWQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-28T10:25:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "'Am I Doing The Right Thing Here?' Anthropic CEO Asks His Own AI",
    "source": "NDTV",
    "summary": "",
@@ -309,96 +399,6 @@
    "coverage": 1,
    "published": "2026-12-28T10:07:02+00:00",
    "china": true,
-   "top": false
-  },
-  {
-   "title": "ลองใช้ AI แล้ว แต่ทีมยังทำงานเหมือนเดิม ต้องเปลี่ยนอะไร? | Ingram Micro × Microsoft Cloud",
-   "source": "Techsauce",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ldjRTenVQSmhXeXB4aEJMTDVxdWxRajl3UU03N0NkeUVZeGJIeE8za1JLMjFSUGZwdU14R0hZQ2VhLXM5WlBTbHdUbW9WaU1wX3dsV0c1bm4taGRPdVJLWWVzOG9YZkpxUjU0Nl9kMW9TY3FW?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T10:03:23+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The Most Dangerous People on the Internet in 2026",
-   "source": "Wired",
-   "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-   "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-   "coverage": 1,
-   "published": "2026-12-28T10:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Must Hospitals Collapse Before Congress Regulates Artificial Intelligence? -By Fransiscus Nanga Roka",
-   "source": "Opinion Nigeria",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHoxUVRwSmk0c2ZxOElQNmtCeGowdm4yRXJnQlI3b1JyekVFbDJGNVBQWWtKNE5fb3l6ck5oVnhwVVUyY2dkaTk1aU00cGFFTVduQmpEM1BPMUNNQkx4UU96c2taQVEzUlRuYVhQcnM5T1BQV0l6a0xsanlBblV4U3RKWHVvbE9feVpFcVdWOE9vRnV4azF0LUoydE1ienpvZlQ0QjVZU1lQbloyck82WDA5NkpRcHFDMktxVHBqVzNBRlFTMnBVNXh3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T09:47:12+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial Intelligence Accelerates Military Cyber Operations | Defense Innovation Review",
-   "source": "Howl.Link",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vVVZLSXk5ZlZfR0FVUTlkaTgtSER5ZnY5Y1E1OGh2dEJSTVpqYWNkT3gteVY1XzBMUTdv?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T09:47:04+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial intelligence opens a new era in aquaculture breeding",
-   "source": "misPeces",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObW5wLVB4QS0yZkJncXRROGt6RVZnOFp0M28tWHd0M0t5UGcwOFgycjIwaU9yOElyb29jWTFVOGVQVzRKd3hiR1Q1TW5fcWF6QV9LOFAxby1iQWh3bHBVcllTN1VIdC1CZWRLSkZCajRSRWpPWUxyVnNMeVY4aEJEUlo5UFIwcWV3b1FsTnFPRHl2MGNRaTFNZG80aXYwSFZ3UC04?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T09:38:57+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "คลิปอ้างเป็นเหตุการณ์ในฉนวนกาซา พบสร้างจาก AI: Fact-Check ให้ชัวร์ กับ Thai PBS Verify",
-   "source": "Thai PBS",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JUDhJWHZ2dGN2Tnk0ZXVCN2VuQklGMWFDcGZSNG02d1pPY0VSLVJNdC1YZVhaNllMNjB0ZVFfRmgxdlZBRDFJRDBIcm1DSE43RmtaOU01MHk?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T09:37:19+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Only 7.7% of Japanese Use Paid Generative AI for Personal Purposes; One in Five Men in Their 20s Pay — NTT Docomo Survey",
-   "source": "BigGo Finance",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XUUJLdkhEaVVLWXNxVkZuTTd5blBiM1YzWUZsNnptLWwwSW9ldFJqQkJEaG1PejhvelFWVDBQUnlLdDRiVjdMd1NLUF9LaEJrWEk0d1Y4UzBmblRscExzR1I5eko5Ty1qQ0U3SEYzSzRZSVZ3eFE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T09:35:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "แจก Prompt AI สร้างปฎิทินปีใหม่ 2570 สายมู 5 สไตล์ สุดปัง",
-   "source": "TrueID InTrend",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQSkpNa2tiZWtxZncxdVd6cVdiaW82c1lTZE9PcExkUzVtZkNsM29SdHRuMFJjd0VtZWd1M2hKY2Z6N1pxaFAwT0ZnTWtnOVNCVVJlcjFDMUlzeHpwOTF6NElNd2czeU5IeHBCdXVFSVpVMTlHQ1RlMm1zSzExV1RWNlMxSXRnekdkS2NZOXdQYkdSNnBqY3g3UHp2LUFqSU1LMjRPRXlURkVuRmppanVBOGZ5ZzZMdnNWMWJEdjZ1SU9fdzR6NjUydUduSFJ3bXZVZFNrYmRwSlFOc0NsNjNXMHN6b3hhOFJJckxZb2Vsd0k0NjBodTVmWmw4bXVEakF4c2Z1VGdjSzluM043VkttYXlpbnJkRGZRejJ4Z2EwamVKZ05makdWdDR4ampuempVNjNNMlVna2x2Q1J6OWJaWG9ZTEt6SU84bG9vTERibWpabzFGQnRIQ3I3OXVBcjN2dV9BWVpNdzZqbWw5eU9NcnRQcFRITHd1Zk5sNDMzUnl1TVRvbzlkcVdLUXdUVmpZQVJWTllFTEhFUVRjOUZ4M1RYZUJDMEhkTnNXOUhRaFktVXJYTTFEWWNzUVdKWGFsZFc5dExzNFZsYV81T3k3UFhRdlMxc0ZjWk1JbzZqbUtuUnU0NHh1OG8taHZvbFNGOGdmaHhfZW1UZUFhQ0tHeDNaTmxxMU5nSENSVDgwcU1WZktHN1pUaVNjcmRhT1RzMEFCajV4RFE2WGpHLTU2ZzNrTQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T09:27:59+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "India Precisely Targeted by AI: Advanced Artificial Intelligence Precision Targeting Solutions & Applications",
-   "source": "36Kr",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mRHhpaGRrbENfa0o5blBFOUtGbXFtYjl2N0FYSEVkT2RlcVBjdzgtemVVTFJqLURFZE1aZ0V6NzN1WG9ma1V0cHBzY3h3WTh6UXlj?oc=5",
-   "coverage": 1,
-   "published": "2026-12-28T09:02:16+00:00",
-   "china": false,
    "top": false
   }
  ],
