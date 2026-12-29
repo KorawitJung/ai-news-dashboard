@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-29T19:23:50+07:00",
+ "generated": "2026-12-29T21:03:28+07:00",
  "articles": [
   {
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "title": "PlayStation has been training AI on your personal data for months",
    "source": "The Verge",
-   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to PlayStation owners (including Verge editor Tom…",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
    "coverage": 1,
-   "published": "2026-12-29T11:11:29+00:00",
+   "published": "2026-12-29T13:57:14+00:00",
    "china": false,
    "top": true
   },
   {
-   "title": "Get Ready for AI in Your Brain",
-   "source": "Wired",
-   "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-   "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "source": "The Verge",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
    "coverage": 1,
-   "published": "2026-12-29T11:00:00+00:00",
+   "published": "2026-12-29T13:00:00+00:00",
    "china": false,
    "top": true
   },
@@ -32,12 +32,22 @@
    "top": true
   },
   {
-   "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+   "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
    "source": "SCMP Tech",
-   "summary": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing’s push to develop domestic alternatives to Nvidia…",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+   "summary": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s reach can extend. US President Donald…",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
    "coverage": 1,
-   "published": "2026-12-29T11:30:25+00:00",
+   "published": "2026-12-29T12:30:11+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "China Telecom, ZTE complete the world's first 40-km 6G front-haul transmission trial using 50Gbps optical modules",
+   "source": "Global Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HR1hobFp5X0ZKZm00c3poUUhOZENITDBnRUNac2lPTzlteDN3WjdWVm1BTzJGYXgxWUVkcEF1bkNHaU9FdnBaYUdzV3Q0MTVJRGd4N0stWkhlTUFaNFRXc3Zn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T12:07:00+00:00",
    "china": true,
    "top": false
   },
@@ -58,16 +68,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYTVJVU5zUUdlOURRZzVhWFZmNnV6eF9TbUtndGJjQm5FV3gySGoxdHNCbEFkWk4xX1pLRVd0S3BHaUtfX0h0aGwzS3pXeGE5cE1XR0EyejFBQ0FBX1RIQ201Mzc5ZEpTZzEtT0xYdWJ2bjh0bzFPZjZpbEtuQ1NFSVl1UnZSb0wxUEtkRTlISVZpcEV1ODdiMGZhdGdTRVpJSWZVckhQYjRUUWFwQVVmNEhLNmhCT2dCTFRHME9fR3paR0RLM3g0SlB6NWsyMmJfdkE?oc=5",
    "coverage": 1,
    "published": "2026-12-29T10:01:43+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China Scrap Lead-Acid Battery Recycling Disrupted by New Year Holidays",
-   "source": "Shanghai Metals Market",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR2hTUFJHX0hLYlFUM2stUUpWRVBjeVNtREJWVkl6dlNTQVdJQWdFZHJLUGhEeXY3dm1HQWhXN3hQaGVCNmxMRUFnYVZWeEd3TzZOY3d5OHJyUjdCaC1zdERoUUxYcVVWUVdjb25ac3ljNTNadGVBdmZlQzVmSUo5Y1JpalZxRDFGdkRVVy1pbXllaUlIUV96UGNQZFFTbU43WnQ4bGRXbEtMQTRieTZKZVE1aGxacEVsNFBFc0pmd1V2UlprRFo0TU5FMkhMcjZqeDZoUy0wY3Fid21ibUE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T09:47:00+00:00",
    "china": true,
    "top": false
   },
@@ -132,16 +132,6 @@
    "top": false
   },
   {
-   "title": "1 in 3 Koreans seeking health information uses generative AI, including 33% in their 60s",
-   "source": "Korea Biomedical Review",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5NndkOHlwdlFqQ2oxOVI2RXJPbm14QlN0NTVfNm96MFVKWWZ1QTBIVFlYb2F4aml0aVUxU1FFUEptYUI4YVVNYjBSckZVYTRTVUU5Vl9aeHdGcjU5dkVrYU8xR3p0bl9ubUpmNDNR0gFyQVVfeXFMT2ltU2l4NVYwTmhoOUp3Znd1T3RURF8tMlpLOHM2WUUwYTNlSWVxSm1KT1ZPVU1rekhVclpEaldfUjBjdUlxTkllWWduVXV4NmFYUzBERXUxb3htWnhSNWl1cTZmSzh2U1ZnWlRuVFlwQkNn?oc=5",
-   "coverage": 2,
-   "published": "2026-12-29T02:06:41+00:00",
-   "china": false,
-   "top": false
-  },
-  {
    "title": "Review: Steven Spielberg’s ‘A.I. Artificial Intelligence’ on Paramount 4K Uhd Blu-ray",
    "source": "IMDb",
    "summary": "",
@@ -162,12 +152,82 @@
    "top": false
   },
   {
-   "title": "1 in 3 South Koreans Seeking Health Information Uses Generative AI",
-   "source": "Businesskorea",
+   "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+   "source": "SCMP Tech",
+   "summary": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company said on Monday. In a post on WeChat, the Shanghai-based company said its…",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+   "coverage": 1,
+   "published": "2026-12-29T13:30:10+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Russian propaganda can remain in artificial intelligence training data for years – CPD",
+   "source": "Українські Національні Новини (УНН)",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EczFXVVNVSENEV1ZWUW1PRm4wZnFmdWlRUkNpeVhfeUpka3JPclpLX2tLM1JRT2tMZjVidkNHT1d2OG54VnFPOUUta2lJS251OXNSVkhlQ1BYTDRWc3h6UVZlcGxDMHJXeGZoaUNnTUctTHhj?oc=5",
-   "coverage": 2,
-   "published": "2026-12-28T12:32:48+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQXpFVzQ5N2NRdF9ENlNBaURQMkU2clJqTVpmNkpucHNzX3pocF9Bc2FMMzNKOWNSRVhhR2NBcFJfRExFQ1JtbXo1RlV3cVBIMERjZjVQRVRkLTY4YnJPZ09VRnlUd1RVeDhSdzVXd0xMYkd6NVpONC1xUzh3OFFyZzR2UXBnbUxuT0dHczFfbVJaWGRBWmxEYmRBYUFvMjI0WFRWaXk3RWVLTWfSAaoBQVVfeXFMUFh0OTZXc21kRm54Q18xX2VmUlI1VmdLWjNlZGdMUThlRjBKS0hrUWY3Q3doQW9RVnFsY3NFVC1yVGtoMmNKWXBaVXp2X0xPMy1SMm5xbTl4eWVJVEJlcFFZOUtjazlNOTEwZk4yZlhtWER6cWNqQk9VWHRtNTNmbEdxZVRnTGRLVnZpamUzRzVzamUxc2luRHFCakhPaHpIbmx1NnlnNEQtOFE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T13:00:56+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI-ดาวเทียม เฝ้าระวังทรัพยากรทะเลอันดามัน เชื่อมข้อมูลเตือนภัยล่วงหน้า",
+   "source": "thansettakij",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6cGs5REk0M1VMT1NlYlZhRkdQb2R6RnBhTnVYUVBVbUFYR3BVTE5JaWFFZjZBeHR4V3ljdER5cTRiWXFldGF1VG9rVVRXNGVMa2ZPU1pVOEhPekt0cFIzQVUwSnFjOHFlbnUw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T13:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "source": "The Verge",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "coverage": 1,
+   "published": "2026-12-29T13:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "This is how companies in the Balearic Islands have doubled their use of artificial intelligence by 2026",
+   "source": "Forbes España",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcWpjeks0elNlRURLbjhrd0Z5MExIdmdCWkhPTVZGZlVsM2FWRHFRT09NbFFEb244bFpuUnZRaGFQM0plSHNNMGZ1dmZXZWFKTFZCNGJ2LUFfWW9nTlJaRE1pYnM3enhJOC1XU2hEVkdVUy1kYlZ1bG44MUdjZWRPU1FBZi1Cek53M1BscWFHR21uWWN6VmJsSUJNMmgtWW5NemJaQnEwS0ZOLUNKS0d6aVVLSFNBM3NhWGZseGQ4RTE2M1J1MWtqU1ozbWRxOHZmcGNtOElNTGdIZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T13:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
+   "source": "Fierce Pharma",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T13:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "5 new laws change how California will regulate artificial intelligence in 2027",
+   "source": "NewsBreak: Local News & Alerts",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVFNTTWZxNHJ3emdaTER3Q3lrOV9oRk9ka0lPUGtpSTUybnE0NGJLRVZoMzFFUnV0R1c3YnVtUm9jRTV3Qlo0OGh5Vml6akNCR0xpd0VfTjdBaGZEVzlOWUVjY3hZbDl0Z0tfSEJ0VWx0WEFSZHVuT0E4OV9WRTJwT0hEY1hLdVgtdFBWX2NZUnE1dUs1S0xrWnNjZFVSWkJhUldIY1ZwTi13U0dRYWFBT015cWtiZjFFc3lGS3ZuWjdqSjVXUnNBZWJoY3NBMzhtcUpiV1QySzZmVkxIeGc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T12:39:22+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "**อนาคตมนุษยชาติ! อ.ทนงเตือน AI ส่อเป็นพระเจ้าองค์ใหม่ มนุษย์เหลือเพียงผู้รับคำสั่ง!** อ.ทนง ขันทอง ผู้เชี่ยวชาญข่าวต่างประเทศ ให้สัมภาษณ์ในรายการ “คนเคาะข่าว” ทางสถานีข่าว NEWS1 เมื่อวันที่ 28 ธันวาคม 2569 ดำเนินรายการโดย นงวดี ถนิมมาลย์ วิเคราะห์อนาคตของมนุษยชาติ…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi6gdBVV95cUxPaWNyLWoxQ1p0cVhCeXNtdzhEaTcxVEZuQ3BfZXY2ekxhNS1mWUFxMkhob1dvYlBnbzEwREZzcDVWM2N0UDRNQkZlRDJsdnBGUjBkaGQ1aWVvY0h4MFlhUXlXOG42aFBydndLVkNpc0JDQzNoUmRFLVd4T3JPNVh6X1NzN0xwc3VJOTRnZmN1LXpvenNqRTFVSUZ4ajU1RWZlRUkxbVdkSkhlSGgzcUhVTXdnZDNrdWw5N1hQWklCTVBVM2x4T0ItdFdqQjBBcUYzRXUtWDBMRGJlYktIak5FUklydUJmTVNndVZOeElZNC1FQ09abUlaay1NaG45VVBFZW5jZGJvVG1abVVqU3FybTZTLVlLNVdIcjU0N2lXN0Y1TENRSGQzTHNFYVZJaTlBTEFiRV9EWVBpNlUxT2JZdnlZYjJSZHdLWFpmWlNQU3dkZHlzRC1ldy05MV9tQ3IzRERRU1dmc1JsTW1Fdl8xc2xfZVJXQVJaTjdSb04td3ljMVAyNXFMT3NrSlBaR09lS2VTb0N3aURTTDNEbHUzTXQwMWl0R000Z0R0Y091TlFiVTg2NzVuWDVDQUE4U2JKZ19PTTJaWVFkY3FKM0FrSjFPZ3lWR3JYTzBsT1B2dVU3dUUzSTJmQ0p3d1NNR3dBWlp2dlVJQ1M3S2JRQV9kenFQRkRVNFB3eTFCLWcxWXY1bnBXNEpPaGdjSEVoU3Y0Rl8xZ25YU2hBRlZuRTRCd1RMLS1lVXVkRHhET05RUmFud09HNU4wMkMzMmEwcV8tSS1hRVpBZ3NMaDl1NnB6X2IwR2ZFRlhPOHVYVG1zcGNfWUZDeG1BVUNpUnlXbEdoYXA3am9zNTQ1N1FQRk95WmFlYmo5ZUhvdmFmV1J4ZDUyRmI0c25ySlhzX0FHdzdiQlY3LVl3N2pVcTYtRkVGMHM2WWhpVW14YzMydkJULUx6NGxNd2xOR1RWcE9wOVN6MzZrcjlUdURIMlA2eFhyVmNSalhNWXZiRURETXAteU52dFRKM0hjb2ZERlJOYjBxc0FTdXY3LVRHT2JGOGUwOXhvM1d6aTU3c3pNSUxwaklFRjl2MEpkMThYV0pHVEw2V0JROVVBdkZuUWt4bThlclZxRFRraXFuY3plbVpMd3VfMzg1Q1R4WVQtTTVCTG9mYlhWWmRyUEx4UExaYnoySFFMWUVRM2FKUzBuaVE5c1FwNDVDNGRZTzg1ZVlOblByVEtnM0haSy05X3JOM19DZ25keXR1cmIzSnFPUGgtYkxlRDhvWlNEeFNGV2JrZ2VGYjZhNENDc0hFTUg0UVRzZTNNVnJQRXpjZkE?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T12:30:02+00:00",
    "china": false,
    "top": false
   },
@@ -202,12 +262,62 @@
    "top": false
   },
   {
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "source": "Hacker News",
+   "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 271 # Comments: 158",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "coverage": 1,
+   "published": "2026-12-29T11:37:46+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP",
+   "source": "The Detroit News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMVBfR1NpaWUwZTUtS3V1TnprZTI3Wmg1Ry10OWhHdWtDUm1KRE9SYy0wUGZCczJ4RzM1OHZaNVZ5NmNkdVpNNHd1Y0tWcnJ2U244bEp6TDVGZmJyYVlSclhEaWlPa0hpdmN1RXowQ1ZvVHZocnZZbmdOaGtlcGFpNndjZmpwN0s2NUd4Y0JmbmxDMWtXMTNtWVVhMm9idkNrTVlVV1VlZkVrdEJKdUgyNUVEYWNGal9XUjBpSmhRRHVaMkJKSUxYdWo4U3E?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T11:37:03+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+   "source": "SCMP Tech",
+   "summary": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing’s push to develop domestic alternatives to Nvidia…",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+   "coverage": 1,
+   "published": "2026-12-29T11:30:25+00:00",
+   "china": true,
+   "top": false
+  },
+  {
    "title": "AI เขย่าตลาดแรงงาน เปิด 5 อาชีพดาวรุ่ง 5 อาชีพเสี่ยงถูกแทนที่",
    "source": "TNN Thailand",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QR1RyUk4wRGpiTndvdnZ2S3pzUEMyUWxhUWhQRUhuZTc2US1VcFQtamhfemNuVHlkMk9wMGo5anI2dGpadmVkUG9BT2VrSXlLR1FUMzVsMDhseVdq?oc=5",
    "coverage": 1,
    "published": "2026-12-29T11:18:55+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "source": "The Verge",
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "coverage": 1,
+   "published": "2026-12-29T11:11:29+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Get Ready for AI in Your Brain",
+   "source": "Wired",
+   "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+   "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+   "coverage": 1,
+   "published": "2026-12-29T11:00:00+00:00",
    "china": false,
    "top": false
   },
@@ -288,116 +398,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxZldPNl80cmloVE4xUVhoQUIxbjMxOVhyLWpCVURSOHJuTnhtNmVUTE9aOVMwbmVNRHdLeGVuRXpFUV9UWFlkc0ZIeFJmMlhBYkRVZnBFakhGX3pJTzJkM1VmRXprUjZ1N3JBZTlGaw?oc=5",
    "coverage": 1,
    "published": "2026-12-29T10:15:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI และ หุ่นยนต์ จะทำให้ ระบบทุนนิยม จะจบสิ้น #thestandardwealth #ai #หุ่นยนต์ #ทุนนิยม",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9wVBVV95cUxQaUhUa0hTUTBLRFRpYTRnLVN1UjFPb2tBajQ2c2ZzWGVLOHU5WHdkYWt1dHFFeUpjYU9NblNfRDZDWE5hcWFlVGFBeG9lcXdSWEx3RWlCN0NqT3RNNkY2eGJ0Z1QzR1pCdG9pYThmUG1aMVNha1hsY0VVc3o0QmZ2RTRkTVkzQktUMlZUYVlOeW9fbEJ4S2NTMFNoQVRNNmlnMTFVR2lJNUJZdFhlQ1NXa0dZSERkTVVvNE9ZNGhmXzh2N0ZLc0hQQ25kNnhzSnBSM1E1dUpyRnFFRUZZWWhhdjg3Uy1jX2ZleFp6V0h0alJTZ3lLMk9BSDZmZnp1TUVSZjR1OGlVcUdrNHhXdXlHQVJsQWlJVzQ3M1lXY0lMczloNld5UVd6dGo4WHJITm5nZkpPb1VtQmt4THc2cUpBZWVZUlI0V3c5TDBHanp5NXR5c0x5Q1NwNTNHWk5oLXZIYXBCbzJqTmlBM0RLNk8ySi1BMGdhN0VYeGR4VlBpVGlpOXkycjVraWpVaXZ2V3dQdjNJN29pUnhBVU9CRWNlYnlsQlJXeDlfWmtveG5KYVJYSmZNTDFfcGV6S0Q2TVFtWWlHZ1dQdEVhM2JkRGZNQnRqNXhRMGhLczlDVVlVUVdvbm5jYy1DbzlSS2VCLXJzdk91UnJGUUZCX1ZUSm1RR2JycDRKZVBaMV9tOXpMZzhraGdQTmNQOG1Oc1cySDFUU3N0ZnVPelQ0MEJRTlVfakU0QzVmbkVFb0c4VTRQTUEycDFiZ2Mxb256Z2thV01LSTFkc0c3V0EyOHhGVURpWkdfX2daT0x0SlRNUGF5RGdDU3hCZWdvemt2Zkw2dVZhd01Mdk5oRUhLVFZ1NVE1Vk91LXg0MWdjcjlDZnpEUG9La3ByelVheXpEVnMtNnZlZ2JmZzdlZkJjeXg2Xzk5TWMwVF9QWmhBUjBSYUlBb3BUSElnaDRJR21FNHB4bXgtb2dieUJ3aWhTWjlNZ2RIUXhUS0puT1E?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T10:06:13+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Aleix Prat։ Reflection on the Challenges Artificial Intelligence Poses to Organizations",
-   "source": "Oncodaily",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmaU5Nbml5bW0tcWpVWmxLWFNyTTRadFBUNmh1Rk1oNlJSOFcwSTNtbVdsdkxBbGQtNTVlbFJHdHJSVU9idEJrenFTTjdaMFVmbTYzMXNGbk5IMXB3R216SEh3WEdLWjVyNU5GVkpjU3M1eGp1SEgtS2p3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T10:06:08+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "8 of mainland China’s top 10 billionaires lost wealth this year. Who defied the trend?",
-   "source": "SCMP Tech",
-   "summary": "Eight of mainland China’s 10 richest people have seen their fortunes shrink this year amid global artificial intelligence stock volatility and geopolitical tensions, while two have bucked the trend. Worries over soaring AI spending could further shift investor sentiment towards…",
-   "url": "https://www.scmp.com/business/money/article/3379500/8-chinas-top-10-billionaires-lost-wealth-year-who-defied-trend",
-   "coverage": 1,
-   "published": "2026-12-29T10:00:17+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "The Worst Hacks of 2026",
-   "source": "Wired",
-   "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-   "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-   "coverage": 1,
-   "published": "2026-12-29T10:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "นักนิติศาสตร์ชี้ ไทยเร่งพัฒนากฎหมายกำกับ AI คุ้มครองสิทธิประชาชน รับความท้าทายสังคมดิจิทัลปี 2570",
-   "source": "มติชนออนไลน์",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50Q0xXQW93SUllTTRhcXhwWFQtREN1eVMwV2hCLXZIdGhVQnhxVTltYkM5S1habHVOU3o1WjFpYU5oOGxpM05jZUY3Sk5ubmIySDA0by1fb1VBQWNTTkE?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T09:41:11+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ปลดล็อก 'ข้อมูลสุขภาพ' ดัน AI ยกระดับการรักษารับสังคมสูงวัย",
-   "source": "bangkokbiznews",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoZ0N5azE5b2lhQXIxWm1LbExfcHhkSEpCSnpIYm02aXkxWEdnblcxSDRQSVNyRWpPV3AtWWR1TGlUeUZoZWNQYzk5Ynd1czNlc2NfZXZYUGdDZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T09:36:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Economic Commission for Africa",
-   "source": "United Nations Economic Commission for Africa",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZFpKWVV6OUJQTjRZWEY3emdSZFFZS05DNkd5d1gzQU55OVhldzJGbzlSU1FWaUp5bVRqTzRQX2hxYzN2N2o1aHB5c2R5WHBYT0l4d1ZnSTUzX0tFOW5kTmJoNVNxRjdoYXV1eVB6NGhmbS15dHJ3Uy1uSjJMei1OQlBEZjBBWGNyOUo4TnVJRmhmR0N3RlhXNDdKQzY0cmhoYTZmanY2OTYzV3NJa0pXZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T09:19:43+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "UPDATE: ธปท. ชี้ส่งออก AI-ท่องเที่ยว พยุงเศรษฐกิจปลายปี 69 เตือนปี 70 รับมือปัจจัยเสี่ยง การค้าสหรัฐฯ-เอลนีโญและว่างงานพุ่ง โฆษก ธปท. เผยส่งออก AI - ท่องเที่ยวยังช่วยพยุงเศรษฐกิจโค้งสุดท้ายปี 69 แต่เตือนปี 2570 จับตานโยบายการค้าสหรัฐฯ เดือนมีนาคม เอลนีโญ และยอดคนตกงานที่เริ่มขยับขึ้น ชญาวดี…",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxPTGxGTmI3Z21lYkRUSGRBeEVHcVhjN1VDRDM0Tzl4b2tGMTdwSzJQd21XbXF3bl94QW85V3g0WkhXMDZoemxBVmVVNFNuclpjdGI2UVZZaXAtYjZOT25IQmYwa3dtNUxCVzRkTHRyQ0NwdGdrY0hicnZQTmJ2aWdpRUVXVUJjS3NUUlowQUNQblRRclU4NE9QYWNhcUxldEJVM0Q2SW9BQVRNYU9Tdy1JdjJUUXZQdi0xbFV5Q2N4REFHTjVmNlR2Z0xFRUphN3Y2MFJBMlBaZ1hLU0czQ3BMbmhza1RWRFl5ODdLRlFfWjR3a1ZoTFhnNmNOQjByWU9kbnprQjBkS21IazRGMFIxQVV6QzlqVHU1OFd4SFBWV0pOdWdLRjY4MzJUam01Y1BOc242OHg1MmNfV0NURmlhOHpyWXFTbTIzb3VTczEyXzA1TC1WeGhsNWhkZC1ZN0t3cnJBUFE5eHVTRE15QmtEODlIODN3dXF4VWxGOFJKaG9tVlJtZjI0UWx0OVZzODdTOXZxRE9BUkw5QzZxR1I5a2gtQlF1THRPWm5IaWZxQjhWczFmaDVPblYxMnZxaGxzVHp4N0tPeWRsYlJqbi1PY0tpRW9oc3c2TnV5ckJtTmpRN0dCdTRYWndlLXJFNmhfZWJZVzM5aGRLaXZqVTd1RTRCbzN3czRHSVFTV1UxblNPTnQ5RHZ0bmJoMjhwZW9QclFuTnB0TkJFUEpkMXNJWDZzeVZBT0RGYUN4NGR3M2QzclppRzVNY3ZaV250WkZ4bEhHS040TThjdzBzVkw3Rkp1UHpXVDlSNlJXbkNwWHVyTEczQjMxbU91SWdCZTVxVWJJeVJwaGt4VHJMY3Qzd25WU3VVTTY0cWlKX1F0OGFVWUtSaWVvX0hpQ0hkdHJ1ay1kUm1QSUVPbjl1REp6aWRuX2hoSDh3YmFvaWMyMmpjUlBkVEcyYW9aQUoxMnNwWi1TSzVqdmQ3OUlIYWNPVGFTWEd6R0o4ZzRhX3dLX0JVbTNiOEVDRmRyMFZ6WllXbWRaVGM2dWhKME01Z2s0TERhWFhxTVVTM3BtTG8tZV9YLXQ0TU5mQ1RWb09WOVNSa0pNa3FfZklCNGhtZGxGTXp2STdPdw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T09:09:05+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "แฮ็ก AI ของศุลกากรเกาหลี: นักเดินทาง 860,000 คน ไม่มีหลักฐานรองรับที่ระบุไว้",
-   "source": "OrcaRouter",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzBVY2VURTk2U1E0M1VLMzVZNzRDNmVLSXBlek9TUVZUdUxSa3dPdDYtcFpMVjdLMldLVjQ4c01uVmcxb19LMmp5NjJwRnBwYXNPT0U2TTlkeXBSbDZyTmR0SlBYajdqMEc1SVF2VDlLZFVIdm1OSk5uV0Yyc0lIamY2cWlHTE5fWUxj?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T09:04:49+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "South Korea assures beefed-up cyber defenses for holiday season",
-   "source": "MLex",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaGhRbjBoa2N5X3hWSkdCWTlDODg2VUVRWHpQWmtNTW05bnlkUkhDUlpkbmhhR0hSR3ZUM09Wa25WOHBDTGRrMlhFRVNtY29GRWpxQUxVOTNZT1pZVDlUYzVLXzFJSGJ1ZGtTM01uVE1mcUY1UnhuQU5jVi15N1ZzekN3cHRUOVJCTDNqakZWS3dXMmJPVFdqNG5ScENUZnVSaktmak5nREJPeHc2aGNtdWNTa2xJM3drbUpfTk9LWXN2S2MzMTRkMHVR0gFaQVVfeXFMUGdYeE50aEVCd09vNjM3THRoaDdnVktqNElHOGhLNmNrSW9OMWNGT29WbzQzX3RkRXBuUEl6MnNLbFFMZ0pWNmxvTERxUGVYdk1JYU5xSk5QUXVn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T08:51:45+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial Intelligence: Rethinking Human-Centric Benchmarks and Cognition",
-   "source": "orfonline.org",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1dSa254eXp5cmNwYlNJdXlQYzFwbFZ4ZHdpOTF2T2piZDV6NUxyZFVOUGJBNXBLUUxNaEhkU0NRSEZua05pUkJ6YjVaMVJxeDF4MzlQeDZVQkNDY1FNWHRrYnRDMHVoZEdBY0c2cFhQajd6THZrbHE2dXJkSHRjeGpWTlNaekpxWDVYcGgxREZ1bU94b1F4QW9rZDY0M3U2REVkSGxUUldiSVJmOTBMMXB3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T08:48:45+00:00",
    "china": false,
    "top": false
   }
