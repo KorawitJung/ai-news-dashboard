@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-29T06:42:12+07:00",
+ "generated": "2026-12-29T21:03:59+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "ทรัมป์ไม่ลงนามร่างกฎหมายคุมส่งออกชิป AI แต่จะปล่อยให้มีผลบังคับใช้",
-   "summary_th": "ประธานาธิบดีทรัมป์ประกาศผ่าน Truth Social ว่าจะไม่ลงนามร่างกฎหมายจำกัดการเข้าถึงชิป AI ขั้นสูงของจีน แต่จะไม่ขัดขวางให้กฎหมายมีผลบังคับใช้ โดยเรียกร่างนี้ว่า \"misguided\"",
-   "title_en": "Trump refuses to sign tougher AI export control bill but will let it become law",
-   "summary_en": "President Trump said in a Truth Social post that he won't sign a bill limiting China's access to advanced AI chips, but will let it become law, calling it \"misguided\".",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "title_th": "Sony อาจใช้ข้อมูลส่วนตัวบัญชี PlayStation เทรน AI มาหลายเดือนแล้ว",
+   "summary_th": "ข้อความที่ส่งถึงผู้ใช้ระบุว่า Sony อาจนำข้อมูลที่เก็บอัตโนมัติจากบัญชี PlayStation ไปเทรนระบบ AI มาหลายเดือน ทั้งที่เพิ่งแจ้งผู้ใช้เมื่อสัปดาห์ที่แล้ว",
+   "title_en": "Sony may have trained AI on PlayStation account data for months",
+   "summary_en": "A notice to PlayStation owners says Sony may have used personal data automatically collected from accounts to train its AI systems for several months, though users were only told last week.",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
    "source": "The Verge"
   },
   {
-   "title_th": "Tencent ซื้อชิปและบริการจาก Enflame 322 ล้านดอลลาร์ และคาดสั่งเพิ่มถึงปี 2028",
-   "summary_th": "Tencent ซื้อชิปและบริการจาก Enflame Technology มูลค่า 2.16 พันล้านหยวน (ราว 322 ล้านดอลลาร์) ในช่วง 11 เดือนแรกของปี และคาดว่าคำสั่งซื้อจะเพิ่มในปี 2027 ขณะที่บริษัทจีนหันไปใช้ซัพพลายเออร์ในประเทศมากขึ้น",
-   "title_en": "Tencent buys US$322m of Enflame chips and services, eyes more through 2028 amid US curbs",
-   "summary_en": "Tencent bought 2.16 billion yuan (US$322.1 million) of chips and services from Enflame Technology in the first 11 months of the year, with orders expected to rise in 2027, as Chinese firms pivot to domestic suppliers.",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
+   "title_th": "Anthropic ถอดโมดูลใน Claude Desktop ที่แอบเก็บข้อมูลอุปกรณ์ผู้ใช้",
+   "summary_th": "Anthropic ถอดโมดูล \"Umber Finch\" ที่ไม่เคยเปิดเผย หลังถูกวิจารณ์ว่าเป็น spyware เพราะแอบรวบรวมข้อมูลอุปกรณ์ของผู้ใช้บางราย",
+   "title_en": "Anthropic removes Claude Desktop module that silently scanned devices",
+   "summary_en": "Anthropic removed the undisclosed \"Umber Finch\" module, which silently gathered information about some users' devices, after backlash calling it spyware.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "Tianqi Lithium ขยายเพดานขายให้ Albemarle ขณะจีนเตรียมคุมกำลังผลิตแบตเตอรี่",
+   "summary_th": "Tianqi ผู้ผลิตลิเธียมจากหินแข็งรายใหญ่สุดของโลก ขยายเพดานปริมาณขายให้ Albemarle Germany อีก 3 ปี ขณะที่ปักกิ่งเตรียมเข้มงวดกำลังการผลิตในอุตสาหกรรมแบตเตอรี่ที่ล้นตลาด",
+   "title_en": "Tianqi Lithium raises Albemarle supply cap as China battles battery overcapacity",
+   "summary_en": "China's Tianqi Lithium raised its annual sales volume cap for Albemarle Germany for three years as Beijing prepares to tighten capacity controls in the battery industry.",
+   "url": "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
    "source": "SCMP Tech"
   },
   {
-   "title_th": "Dexmal เปิดโอเพนซอร์ส DM1-Flash โมเดลพื้นฐานสำหรับหุ่นยนต์ขนาด 5 พันล้านพารามิเตอร์",
-   "summary_th": "Dexmal เปิดโอเพนซอร์สโมเดลหุ่นยนต์ DM1-Flash ขนาด 5 พันล้านพารามิเตอร์ บริษัทรายงานอัตราสำเร็จแบบ zero-shot 62.92% จากงานหุ่นยนต์จริง 178 งาน",
-   "title_en": "Dexmal open-sources DM1-Flash, a 5B embodied foundation model for robot tasks",
-   "summary_en": "Dexmal open-sourced DM1-Flash, a 5-billion-parameter robot foundation model, reporting a 62.92% zero-shot success rate across 178 real-robot tasks.",
-   "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
-   "source": "Pandaily"
+   "title_th": "Robbyant หน่วย embodied AI ของ Ant Group ระดมทุนรอบแรก 896 ล้านดอลลาร์",
+   "summary_th": "Robbyant บริษัท embodied AI ที่แยกจาก Ant Group ปิดรอบระดมทุนแรก 6 พันล้านหยวน (ราว 896.2 ล้านดอลลาร์) สะท้อนความสนใจของนักลงทุนต่อซอฟต์แวร์สำหรับหุ่นยนต์ของจีน",
+   "title_en": "Ant Group's embodied AI spin-off Robbyant raises US$896.2 million",
+   "summary_en": "Robbyant, spun out of Ant Group, closed a 6 billion yuan (US$896.2 million) first funding round amid strong investor appetite for software powering China's robotics sector.",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+   "source": "SCMP Tech"
   },
   {
-   "title_th": "Perplexity เสนอวิธีวัดขีดความสามารถของโมเดล AI ระดับแนวหน้า แต่นักวิจัยเห็นจุดบอด",
-   "summary_th": "บทความของ TechCrunch ระบุว่า Perplexity เป็นวิธีที่ใช้วัดความสามารถของโมเดล AI ระดับแนวหน้าได้อย่างแม่นยำ แต่ไม่ง่ายอย่างที่คิด",
-   "title_en": "Can a word-guessing game keep AI under control?",
-   "summary_en": "TechCrunch reports that Perplexity offers a way to accurately measure the capabilities of frontier AI models, but it is not as simple as it sounds.",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch"
-  },
-  {
-   "title_th": "AI ยังไม่ทำให้ตลาดงานล่มสลาย แต่กดดันโปรแกรมเมอร์รุ่นจูเนียร์ และอาจเพิ่มความต้องการด้านความปลอดภัยไซเบอร์",
-   "summary_th": "TechCrunch ระบุว่า AI ยังไม่ก่อให้เกิดวิกฤตตำแหน่งงาน แต่กำลังบีบโปรแกรมเมอร์ระดับจูเนียร์ ขณะที่สร้างงานก่อสร้าง และอาจเพิ่มความต้องการคนป้องกันภัยคุกคามทางไซเบอร์",
-   "title_en": "AI's gift to workers in 2027 could be more security holes to patch",
-   "summary_en": "TechCrunch says AI hasn't brought a job apocalypse yet, but it is squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "source": "TechCrunch"
+   "title_th": "สภาคองเกรสสหรัฐเตรียมผลักดันกฎคุม Big Tech และ AI หลัง 3 ม.ค.",
+   "summary_th": "เดโมแครตหาเสียงเรื่องกำกับ Big Tech และ AI ในการเลือกตั้งกลางเทอม 2026 และจะมีโอกาสลงมือจริงเมื่อสภาชุดใหม่เริ่มงานวันที่ 3 มกราคม",
+   "title_en": "US Congress to take up Big Tech and AI regulation plans from January 3rd",
+   "summary_en": "Democrats campaigned on Big Tech and AI regulation in the 2026 midterms and get a chance to act on those plans from January 3rd.",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge"
   }
  ]
 }
