@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:03:28+07:00",
+ "generated": "2026-12-29T21:04:32+07:00",
  "articles": [
   {
    "title": "PlayStation has been training AI on your personal data for months",
@@ -232,6 +232,16 @@
    "top": false
   },
   {
+   "title": "ประสบการณ์ของฉันกับ Moomoo AI",
+   "source": "Moomoo",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ3dCX0hnQVVBVFpUeTBWMnUyTGRtUk9jdXVjMGhSQVF3WUFfYTdReV9XSVBhYkhycDVZcnVPbHA1alY3MktOWG13QTUyR080ckJRYkQxX0NIWld2aHBsTzcxQkRKZVMwTWpXZFNVZVFuc29vUnNyeFlsZmh0N19VRWRfSUtUQnc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-29T12:29:38+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Why LYNOOK Put a Small Town on Your Desk",
    "source": "Pandaily",
    "summary": "Jingmin Luo, founder of LYNOOK, wanted AI to stop living in a chat box. So he built it a house, then stacked the houses into a town.",
@@ -390,24 +400,14 @@
    "published": "2026-12-29T10:17:00+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "A Cure for Artificial Intelligence Overload: Try These Mid-Cap Stocks and ETFs",
-   "source": "Barron's",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxZldPNl80cmloVE4xUVhoQUIxbjMxOVhyLWpCVURSOHJuTnhtNmVUTE9aOVMwbmVNRHdLeGVuRXpFUV9UWFlkc0ZIeFJmMlhBYkRVZnBFakhGX3pJTzJkM1VmRXprUjZ1N3JBZTlGaw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-29T10:15:00+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-  "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
-  "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
-  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
+  "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
  ],
  "past_briefs": {
   "2026-12-28": [
