@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-30T06:42:02+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "หัวหน้า AI ของ Meta ชี้ AI จะเหนือกว่ามนุษย์ และสังคมหลัง AI อาจไม่ต้องทำงาน",
-      "summary_th": "Alexandr Wang หัวหน้า AI วัย 29 ปีของ Meta บอกผู้ก่อตั้งสตาร์ทอัพในงานส่วนตัวว่า AI ที่ Meta และบริษัทอื่นพัฒนาอยู่จะแซงความสามารถของมนุษย์อย่างแน่นอน และคาดการณ์สังคมที่มนุษย์ไม่ต้องทำงาน",
-      "title_en": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
-      "summary_en": "Alexandr Wang, Meta's 29-year-old AI chief, told startup founders at a private event that the AI his company and others are building will obviously outrun human abilities, and predicted a society where humans don't work.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge"
-    },
-    {
-      "title_th": "ซีอีโอ XPeng คาดหุ่นยนต์ฮิวมานอยด์จะทำกำไรได้มากกว่ารถยนต์",
-      "summary_th": "He Xiaopeng ซีอีโอ XPeng บอก TechCrunch ว่าคาดว่าธุรกิจหุ่นยนต์ฮิวมานอยด์จะทำกำไรได้มากกว่าธุรกิจรถยนต์ภายใน 3-4 ปี",
-      "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary_en": "XPeng CEO He Xiaopeng told TechCrunch he expects the humanoid robotics business to earn more profit than the car business within three to four years.",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "ผู้นำบริษัท AI 5 คนจะขึ้นให้การต่อสภาคองเกรสสหรัฐฯ วันที่ 9 ก.พ.",
-      "summary_th": "ผู้นำบริษัท AI ชั้นนำ 5 คนจะให้การต่อคณะกรรมาธิการของสภาในวันที่ 9 กุมภาพันธ์ ท่ามกลางความกังวลด้านความมั่นคง โดยรายงานระบุว่ามี Elon Musk, Mark Zuckerberg และ Sam Altman ร่วมด้วย",
-      "title_en": "5 leaders in AI to testify before congressional committee Feb. 9",
-      "summary_en": "Five leaders of top AI companies will testify before a House committee on Feb. 9 amid security fears; reports name Elon Musk, Mark Zuckerberg and Sam Altman among them.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGVmMmlRY19naUpNVzRTMmQ1TUZxdW9PUzB1VW1qd2F2Rm9FejVISlpZelJUSXd2TTJvSE4zRUhnM0pQRk84YzQ3eTVTbllpQmpqWk5DOGFZUkN5OFhFamVOY1ZoWHp5X3pFMVJnbzNnQUVkZGNFREhaTWNBVmhqcGZiQjIxZ2drd2x4bzBWRlLSAZYBQVVfeXFMTUtNWGRlR3QwUmFrVjhlOHBhekg1TndCU21uTktjVlFyeE9kX2dreDVEYk9PN054X1BQQUJQVzZPSXBiekl3bXdPVkhKVENmNEQ5ckZNOFYwRy1oNFhIYlN5TE8yM2swendTRVBwT2U2cnc5cy10UXJDcWtpZDJMMGloX0hMcFZ6TTJlcVUxS1lSaXpRLTBR?oc=5",
-      "source": "upi"
-    },
-    {
-      "title_th": "Tencent Hunyuan เปิดตัว Hypa ให้ coding agent สั่งงานหุ่นยนต์ได้",
-      "summary_th": "Tencent Hunyuan ออก Hypa เฟรมเวิร์กที่ให้ coding agent ควบคุมหุ่นยนต์ผ่านอินเทอร์เฟซ 5 แบบ และระบุว่า Hy4-Hypa ทำให้อัตราสำเร็จของหุ่นยนต์สองแขนในการจำลองเพิ่มจาก 34.0% เป็น 64.7%",
-      "title_en": "Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
-      "summary_en": "Tencent Hunyuan released Hypa, a framework that lets coding agents control robots via five interfaces; it says Hy4-Hypa raised dual-arm simulation success from 34.0% to 64.7%.",
-      "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
-      "source": "Pandaily"
-    },
-    {
-      "title_th": "ม.มหิดลพัฒนา AI ช่วยแพทย์คัดกรองอัลไซเมอร์",
-      "summary_th": "มหาวิทยาลัยมหิดลพัฒนา AI ช่วยแพทย์คัดกรองโรคอัลไซเมอร์ หวังลดค่าตรวจและเพิ่มโอกาสเข้าถึงยา",
-      "title_en": "Mahidol University develops AI to help doctors screen for Alzheimer's",
-      "summary_en": "Mahidol University has developed an AI tool to help doctors screen for Alzheimer's, aiming to cut testing costs and widen access to treatment.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DTFRlTDkzY0JEVGJveUg5eWdobmVoZ1k1S2pQdzhWLUVuN0R0Y2ozUUgzeG1zOEpzWWRzSkJUQWZoQmNwZXRMbGVZemJld1JheU01M3l0M3ZNLWRnLU9pSg?oc=5",
-      "source": "แนวหน้า"
-    }
-  ]
+ "generated": "2026-12-30T21:03:47+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "Nvidia หนุนบริษัท neocloud จนเติบโต แต่ปี 2027 อาจไม่ราบรื่น",
+   "summary_th": "neocloud คือบริษัทที่ซื้อชิป Nvidia มาให้เช่าพลังประมวลผลแก่ผู้พัฒนา AI โดย Nvidia เคยลงทุนสนับสนุนหลายราย เช่น CoreWeave แต่คาดว่าปี 2027 ธุรกิจนี้จะผันผวนหนัก",
+   "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "summary_en": "Neoclouds, which buy Nvidia chips and rent out compute to AI developers, were built with Nvidia's backing, including investment in CoreWeave. The industry is poised for a tumultuous 2027.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "ฮ่องกงเตรียมทดสอบ AI สู้ AI ป้องกันภัยไซเบอร์ภาคการเงิน",
+   "summary_th": "สำนักงานการเงินฮ่องกง (HKMA) วางแผนทดสอบเครื่องมือ AI เพื่อรับมือภัยคุกคามออนไลน์ที่ใช้ AI ซับซ้อนขึ้น ในปีหน้า หลังเกิดเหตุไซเบอร์หลายครั้ง",
+   "title_en": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
+   "summary_en": "The Hong Kong Monetary Authority plans to test AI tools next year to counter increasingly sophisticated AI-powered online threats, after a series of cybersecurity incidents.",
+   "url": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+   "source": "SCMP Tech"
+  },
+  {
+   "title_th": "จีนใช้ AI เขียนซอฟต์แวร์ออกแบบชิปเลี่ยงมาตรการสหรัฐ แต่ยังพึ่งโมเดลอเมริกัน",
+   "summary_th": "นักวิจัยจีนหันใช้ AI agent เขียนซอฟต์แวร์ออกแบบชิปเพื่อรับมือการคุมเข้มของสหรัฐ แต่งานวิจัยใหม่ชี้ว่าโมเดลในประเทศยังต้องพึ่งโมเดลสหรัฐในงานที่ยากที่สุด",
+   "title_en": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+   "summary_en": "Chinese researchers are using AI agents to write chip-design software to work around US curbs, but new studies show domestic models still depend on more capable American ones for the hardest tasks.",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+   "source": "SCMP Tech"
+  },
+  {
+   "title_th": "เกาหลีใต้ทุ่ม 7 พันล้านดอลลาร์ ตั้งกิจการร่วมค้า AI สู้ Anthropic",
+   "summary_th": "KED Global รายงานว่าเกาหลีใต้ลงทุนราว 7 พันล้านดอลลาร์ในกิจการร่วมค้าด้าน AI เพื่อแข่งกับ Anthropic",
+   "title_en": "South Korea bets $7 bn on AI joint venture to rival Anthropic",
+   "summary_en": "KED Global reports South Korea is putting about $7 billion into an AI joint venture to compete with Anthropic.",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Pd0lYVGhOelp1TlFYZTBzVU9lN3pUcVNmSU5ZZE9DTUJpdzJ4UllHdnN3VU5FMnpOcmEtR0VPRy1xcUEtUkc2dHpZYUpsZklyMUxZNDV1UHota3U2eWRScDNoZVB3WHJ5bEdPXzB5cm5KenNRdnhFb3ZyYVhyRTQ?oc=5",
+   "source": "KED Global"
+  },
+  {
+   "title_th": "Wired: AI agent กำลังทำลายความเป็นส่วนตัวออนไลน์ในรูปแบบใหม่",
+   "summary_th": "Wired เตือนว่าหากการโฆษณาแบบเจาะจงกลุ่มก็น่ากังวลแล้ว การให้ AI agent จัดการชีวิตแทนเราอาจกระทบความเป็นส่วนตัวหนักกว่า",
+   "title_en": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "summary_en": "Wired warns that if targeted advertising is bad, asking AI agents to run your life may be worse for privacy.",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "source": "Wired"
+  }
+ ]
 }
