@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:41:37+07:00",
+ "generated": "2026-12-31T06:42:56+07:00",
  "articles": [
   {
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -192,6 +192,16 @@
    "top": false
   },
   {
+   "title": "RePixel for Windows: Free Local Photo Upscaling With CPU and Generative AI Caveats",
+   "source": "Windows Forum",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1ZLNGJrSjJ2RElFLTdzM0dlUjU5QkIzbV8wU2NGTDgyM3N6SGJrZlVDQTJCX0M5ZUl1dGxMdUl2VVhJRU9NeENvUk5tRmpxVERtbHkyc0JFb1NRT0I1ODBzRlNwSkNhazhDM2Q1b3A5OGs5NG1LbVUyYzBpODg2d0M4Wl9RU0pGRVRPVEFFeGRfLUl2a0hGUVlRaTFYLXd2OGhEd3FZLW52REZMeEE0ZnE2RVRrSkxFeUtN?oc=5",
+   "coverage": 1,
+   "published": "2026-12-30T22:13:53+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "California Limits What Lawyers Can Put Into Generative AI",
    "source": "The Defiant",
    "summary": "",
@@ -258,6 +268,16 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckoxYkRDQ1FTLTRvWnBxOXNHNktnTmZYak5nSnA4cUVNWDVUNFVVWlc5QVZTc180RVB2ZVhDV3FpVUtTUTR4U19tT0lHb3M4Ym9Zbjlka1dXTFBnZDl1bGpidEtBRk93dnQzVzFZTlFrU0FHeEZxUnlpcUllalFvc2lzSE1DbnMzZVJ2dy1PdnhET2M0MThDNUJCeU1uZ3M?oc=5",
    "coverage": 1,
    "published": "2026-12-30T20:33:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Nobody asked for this AI future",
+   "source": "Hacker News",
+   "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 164 # Comments: 147",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "coverage": 1,
+   "published": "2026-12-30T20:14:05+00:00",
    "china": false,
    "top": false
   },
@@ -342,6 +362,16 @@
    "top": false
   },
   {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "source": "Hacker News",
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 409 # Comments: 353",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "coverage": 1,
+   "published": "2026-12-30T18:09:34+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever",
    "source": "Nasdaq",
    "summary": "",
@@ -370,44 +400,14 @@
    "published": "2026-12-30T17:54:28+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Big Tech CEOs will testify before House in February on artificial intelligence",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObExwNlY5LXdoOXI0dk9HVWRIUFFWVXh6VkxkRHBsbGlqNG5QeHdQODBXcWI5X0lGWFRzQm4tYnQ5MURGdFlkdUJ1TFdDczk3N2lLOWFRUFFIX216Y3V1eTJVcVBfRDN2SGpOTlpZUmhWWE9QTlA0OGVudm5TYTFxNk9DWjR5dl8wN2V0SzBWODBEN28yLU9kUXhQcDNlRDZLQmdIOE5zdndmbXBn0gGyAUFVX3lxTE1HdzBWbzl6STYzNmJJQTZnaFpuMi1DMkFsd3JjbXkySWxlbVlqemUtR2tWQ2Y2RzlxTDh0NEZuQU9Fc21QY1N0cXY4RFZnYjZHdV9KYVhJRlVsTWpObVphQmZBNUMyOVFRcTRIcFEwWV92OWF2dmJmcjZyM09Ta2xPVHhqM29QNGpveDNiYUh0em5WU0N2ZWJQZ3NUZHNHTzgzdzJTQUNGUE43aXhEVDh4NXc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-30T17:43:59+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Why Fear of AI May Signal Mediocre Photography",
-   "source": "Fstoppers",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXUtVWdSaTVNZ2N1NUJlYnEzT1hkNUFuaE8xbnRIZlNEQVVaa09hQWhvZEwxN0p0T0VjY0NMYnpvaGlJOG9nMEJEOTJFMUlQNzQxcDBGSEZkY1RNU0k1OXA5RFpWR1NEOE5wSElndTZ6X3luU2tMTGcyNzV6aFNFa3FfeDhnUlY3Z0ZVV0dQOVhQTkdBcDl5NWc1dVRoeFU?oc=5",
-   "coverage": 1,
-   "published": "2026-12-30T17:03:02+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Introduction to Generative AI by Google, a course guide",
-   "source": "Pasquale Pillitteri",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQU9pSUNPOTlDVTItYXItMmpRNHUzdzdwdXdYaWxzX2RqUTNFY0pZODc1V2RaOVJKekRHbklyOVlMSXZqNjZBdUxXRTdPenoya3Q2QlVDSTJrWmxEeXJMajRFYkpDelVVT1l5VkhqeWNPOGVGZF9lMjZzMFZlQ3dwZVRieWRhUU5ybGxxdU91ZXotZmZ4cTBJbTZlVmlObW8?oc=5",
-   "coverage": 1,
-   "published": "2026-12-30T16:57:20+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-  "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
-  "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Pd0lYVGhOelp1TlFYZTBzVU9lN3pUcVNmSU5ZZE9DTUJpdzJ4UllHdnN3VU5FMnpOcmEtR0VPRy1xcUEtUkc2dHpZYUpsZklyMUxZNDV1UHota3U2eWRScDNoZVB3WHJ5bEdPXzB5cm5KenNRdnhFb3ZyYVhyRTQ?oc=5",
-  "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+  "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw?oc=5",
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZGJ1d2hEVnppajlWclJJSXRMa2NpcGtjeG85UWlMaDg4d2NCZmpIYjBCd21DSmFQak9oYTJvS1JNR2pkUzFsRkloa29MQmpZVEFN?oc=5"
  ],
  "past_briefs": {
   "2026-12-30": [
