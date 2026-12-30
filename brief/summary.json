@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-30T21:03:47+07:00",
+ "generated": "2026-12-31T06:41:59+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "Nvidia หนุนบริษัท neocloud จนเติบโต แต่ปี 2027 อาจไม่ราบรื่น",
-   "summary_th": "neocloud คือบริษัทที่ซื้อชิป Nvidia มาให้เช่าพลังประมวลผลแก่ผู้พัฒนา AI โดย Nvidia เคยลงทุนสนับสนุนหลายราย เช่น CoreWeave แต่คาดว่าปี 2027 ธุรกิจนี้จะผันผวนหนัก",
-   "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-   "summary_en": "Neoclouds, which buy Nvidia chips and rent out compute to AI developers, were built with Nvidia's backing, including investment in CoreWeave. The industry is poised for a tumultuous 2027.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "title_th": "FBI สอบสวนเหตุแฮกโค้ดโมเดล Gemini ของ Google",
+   "summary_th": "รายงานระบุว่า FBI กำลังสอบสวนการโจมตีทางไซเบอร์ที่ทำให้แฮกเกอร์ขโมยโค้ดของโมเดล Gemini สองรุ่นที่เพิ่งเปิดตัว โดยอ้างแหล่งข่าวที่ Financial Times รายงาน",
+   "title_en": "Google's Gemini AI code breach is being investigated by the FBI",
+   "summary_en": "The FBI is reportedly investigating the cyberattack that let hackers steal code from two recently released Gemini models, according to the Financial Times citing a person familiar with the matter.",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
    "source": "The Verge"
   },
   {
-   "title_th": "ฮ่องกงเตรียมทดสอบ AI สู้ AI ป้องกันภัยไซเบอร์ภาคการเงิน",
-   "summary_th": "สำนักงานการเงินฮ่องกง (HKMA) วางแผนทดสอบเครื่องมือ AI เพื่อรับมือภัยคุกคามออนไลน์ที่ใช้ AI ซับซ้อนขึ้น ในปีหน้า หลังเกิดเหตุไซเบอร์หลายครั้ง",
-   "title_en": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
-   "summary_en": "The Hong Kong Monetary Authority plans to test AI tools next year to counter increasingly sophisticated AI-powered online threats, after a series of cybersecurity incidents.",
-   "url": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+   "title_th": "บริษัทชิปจีน CVA และ XTX ราคาพุ่งกว่า 100% ในวันแรกที่ซื้อขายในฮ่องกง",
+   "summary_th": "บริษัทชิปจากจีนแผ่นดินใหญ่สองแห่งมีราคาหุ้นเพิ่มขึ้นกว่าเท่าตัวในวันเปิดซื้อขาย ปิดปฏิทิน IPO ของฮ่องกงในปีนี้",
+   "title_en": "Mainland Chinese chip firms CVA, XTX surge over 100% on debut as Hong Kong closes IPO year",
+   "summary_en": "Two Chinese chip companies more than doubled their share prices in their Hong Kong debuts on Wednesday, closing the city's IPO calendar for the year.",
+   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
    "source": "SCMP Tech"
   },
   {
-   "title_th": "จีนใช้ AI เขียนซอฟต์แวร์ออกแบบชิปเลี่ยงมาตรการสหรัฐ แต่ยังพึ่งโมเดลอเมริกัน",
-   "summary_th": "นักวิจัยจีนหันใช้ AI agent เขียนซอฟต์แวร์ออกแบบชิปเพื่อรับมือการคุมเข้มของสหรัฐ แต่งานวิจัยใหม่ชี้ว่าโมเดลในประเทศยังต้องพึ่งโมเดลสหรัฐในงานที่ยากที่สุด",
-   "title_en": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
-   "summary_en": "Chinese researchers are using AI agents to write chip-design software to work around US curbs, but new studies show domestic models still depend on more capable American ones for the hardest tasks.",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+   "title_th": "Huawei ประกาศลงทุนหนักด้านโครงสร้างพื้นฐานคอมพิวเตอร์ AI ในปีหน้า",
+   "summary_th": "ในจดหมายประจำปี Huawei ซึ่งมีรายได้สูงสุดเป็นประวัติการณ์ที่ 1 ล้านล้านหยวนในปีนี้ ระบุว่าจะลงทุนหนักด้านโครงสร้างพื้นฐานคอมพิวเตอร์ AI พร้อมรับมือความเสี่ยงห่วงโซ่อุปทานโลกที่รุนแรงขึ้น",
+   "title_en": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+   "summary_en": "Huawei, which hit a record 1 trillion yuan in revenue this year, says it will bet big on AI computing infrastructure while bracing for intensifying global supply chain risks.",
+   "url": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
    "source": "SCMP Tech"
   },
   {
-   "title_th": "เกาหลีใต้ทุ่ม 7 พันล้านดอลลาร์ ตั้งกิจการร่วมค้า AI สู้ Anthropic",
-   "summary_th": "KED Global รายงานว่าเกาหลีใต้ลงทุนราว 7 พันล้านดอลลาร์ในกิจการร่วมค้าด้าน AI เพื่อแข่งกับ Anthropic",
-   "title_en": "South Korea bets $7 bn on AI joint venture to rival Anthropic",
-   "summary_en": "KED Global reports South Korea is putting about $7 billion into an AI joint venture to compete with Anthropic.",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Pd0lYVGhOelp1TlFYZTBzVU9lN3pUcVNmSU5ZZE9DTUJpdzJ4UllHdnN3VU5FMnpOcmEtR0VPRy1xcUEtUkc2dHpZYUpsZklyMUxZNDV1UHota3U2eWRScDNoZVB3WHJ5bEdPXzB5cm5KenNRdnhFb3ZyYVhyRTQ?oc=5",
-   "source": "KED Global"
+   "title_th": "ผู้ว่าการรัฐสหรัฐฯ 5 คนเรียกร้องให้มีกฎเกณฑ์ AI ที่ประสานกัน",
+   "summary_th": "ผู้ว่าการรัฐสหรัฐฯ 5 คน รวมถึง Mikie Sherrill และ Josh Shapiro เรียกร้องให้มีกฎเกณฑ์ด้าน AI ที่ประสานกันระหว่างรัฐ",
+   "title_en": "Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules",
+   "summary_en": "Five US governors, including Mikie Sherrill and Josh Shapiro, are calling for coordinated AI rules.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw?oc=5",
+   "source": "6abc Philadelphia"
   },
   {
-   "title_th": "Wired: AI agent กำลังทำลายความเป็นส่วนตัวออนไลน์ในรูปแบบใหม่",
-   "summary_th": "Wired เตือนว่าหากการโฆษณาแบบเจาะจงกลุ่มก็น่ากังวลแล้ว การให้ AI agent จัดการชีวิตแทนเราอาจกระทบความเป็นส่วนตัวหนักกว่า",
-   "title_en": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-   "summary_en": "Wired warns that if targeted advertising is bad, asking AI agents to run your life may be worse for privacy.",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-   "source": "Wired"
+   "title_th": "คุรุสภาจับมือ Google เปิดอบรม AI ฟรีให้ครู",
+   "summary_th": "คุรุสภาร่วมกับ Google เปิดอบรม AI ออนไลน์ฟรีสำหรับครู เรียนได้ถึง 30 เม.ย. 2570 ผู้สอบผ่านรับเกียรติบัตร",
+   "title_en": "Teachers Council of Thailand and Google open free AI training for teachers",
+   "summary_en": "The Teachers Council of Thailand and Google offer a free online AI course for teachers, open until 30 April 2027, with a certificate for those who pass.",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZGJ1d2hEVnppajlWclJJSXRMa2NpcGtjeG85UWlMaDg4d2NCZmpIYjBCd21DSmFQak9oYTJvS1JNR2pkUzFsRkloa29MQmpZVEFN?oc=5",
+   "source": "เดลินิวส์"
   }
  ]
 }
