@@ -1,16 +1,6 @@
 {
- "generated": "2026-12-31T21:05:20+07:00",
+ "generated": "2027-01-01T06:41:44+07:00",
  "articles": [
-  {
-   "title": "2026’s biggest power play",
-   "source": "The Verge",
-   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion…",
-   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-   "coverage": 1,
-   "published": "2026-12-31T12:00:00+00:00",
-   "china": false,
-   "top": true
-  },
   {
    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
    "source": "Wired",
@@ -22,22 +12,42 @@
    "top": true
   },
   {
-   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-   "source": "Wired",
-   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "title": "Nubia Watch GT Pro launches in China with AMOLED display, up to 30-day battery life",
+   "source": "Gizmochina",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbld6Q2pvdjVBdHlSbTUyQmd1emxlbWRRYm5oQ1o1VnVSWlZTQUM4TnY0Zl9iMHZMdWVKdkdMUFcyZ3ZISHphZkV4UFRhTjg5MkZFbGh4QXRMUzVOWFF5TmNUQXpzWWlnY3dWRkNWUDVZRXlhaDZVZXBMdHpEZVBjbHU2bFhBemRublpGVnZpcG5nT0MzdGh1VURZUkNUNGxNQUhKbTlPQXhmbERsdl92VDNRMG13TFlNUHN0ZUJB?oc=5",
    "coverage": 1,
-   "published": "2026-12-31T10:30:00+00:00",
-   "china": false,
-   "top": true
+   "published": "2026-12-31T19:15:11+00:00",
+   "china": true,
+   "top": false
   },
   {
-   "title": "China Hospital Deploys Humanoid Robot To Monitor Cancer Treatment: What This Means For Future Of Healthcare",
-   "source": "Health and Me",
+   "title": "China Unveils Fresh Subsidies for EV Buyers | The Wall Street Journal - newspaper",
+   "source": "Magzter",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcDJvUG5Nam0zbkp3bUt1TnRXam5iRHFyM1QtWWdQRUdiN2FOUElGTVJJclFrSHFQZS1DT0xkLU1CRG9fNThYTkROTUl1cDhfNzNpQmxCNXRSNXU4dTg2UmlrMUREdmlvZzVRTWkxcEZOSEhLbXNscS1MV3YwWkhPRU94QzRmR09SM0tVUjZVWGhfQlI1NWFZWUhPZDQzTXh1U1FCMFFDRzNEZGUwY1Vaa1N0Z1Y1NGFxdVZqVzVwOWlNOEF3Rmk4X3lObmN2YXdHY1c4NWhaRUFqWUc4ZEZGZExkZVdES0U2WlQtVjlwVXhzaENsMzVz?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JGTktGZ0xvSnJSNUZ5aXlkTVZOdjB2M0NyM0JjZ1JOaFJ3cmFZZFJfTGRtbmozRTNNOWM1S3lVVGNUWndlQlBZRjFNeDNaOHFycUEzVEdXWEVNLWtYYXB3SnlmQS1MU1g3N0VVMWNUeUlhemxWUEx3NjNudjBCWkQ0RUVXeHVFSHRqdjAxbG5hSXZFVVpBS3FlRGhsbTY1d1ptZDd0aE5oTVhObnc?oc=5",
    "coverage": 1,
-   "published": "2026-12-31T13:30:00+00:00",
+   "published": "2026-12-31T16:34:16+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "China's open-source AI models make major strides in 2026",
+   "source": "CGTN",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNkJpdDNNOTFrRHhLUjRwc1loZ3IzUmFnQmFWeHM0X2M5c2NYNWRJZU1XVTF3VXczaDVmUnVGYUY4aTNwLXpyU3hoYmI3OVctLTJyUjBUX1FZZzh2YjltdnBsZ0RIYkpibWtHU01aYU43WHBremQ5TU9wcE5VTndPbVdZQXVsRjk1a3hseS1xNG40TE1YdkJNZ0F1dU1ORHZMYU9MRzhSMHptNWlrdzQtTms3OA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T15:11:39+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "China's CASBOT raises $4.5M Series A for humanoid robots",
+   "source": "Dealroom",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNSVEdvTWUyVjFoNFdhTXdmbGJGUDB5dHdEMzNoTW5Sa2ZoNEw2dDlYZ3RoMjJjVDZMSXA4bTRYZ2tMdXpCR2xMSThUcTVWNE5yTW9McUVPNmlfX3ZUenJCZnFqcHFuREVuZXdnQlFvZUNxbTRkZW5BTXQ2TVlqc3VBR3o2NmZ3WlZLdjhqemJ5ZDg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T14:28:29+00:00",
    "china": true,
    "top": false
   },
@@ -52,52 +62,12 @@
    "top": false
   },
   {
-   "title": "China is poised to enact AI legislation, major tech enterprises are facing new challenges.",
-   "source": "36Kr",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUY1FBcUZEOTVIa28zNTRFVjFBQzZsSE81ZXRYbVRXRlNxQWlRbUo3eTBheWYyZWpKUHhQeTNTSHgycG0tY2ZaZ010eWVndmRoMl9J?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T10:00:59+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "New Breakthrough in Chinese AI Large Models: Technical Evolution and Engineering Practices of the First Pro-Level Model",
-   "source": "Baidu AI Cloud",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5obkUwMkZaSjhxSHlMOWtuLU9tenlJN1ZULVhVLUlTU2pqTlI2WklWMVRrekZqeWdpYXdyOGJPNzJwTkduX2thcXVWaFAxa1V6YXozcnY4VQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T08:40:15+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals",
-   "source": "SCMP Tech",
-   "summary": "Tencent Holdings has vowed to move all core businesses to the “front lines” of artificial intelligence in 2027, pledging to tear down internal silos and reinvent its operations as the Chinese tech giant faces mounting pressure to keep pace with a rapidly evolving landscape. The…",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
-   "coverage": 1,
-   "published": "2026-12-31T07:47:37+00:00",
-   "china": true,
-   "top": false
-  },
-  {
    "title": "ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove",
    "source": "Pandaily",
    "summary": "ViTai Robotics launched VT-TacGlove, a visuotactile data-collection glove with 2.8 mm fingertip sensors that records touch images, palm pressure and hand pose.",
    "url": "https://pandaily.com/vitai-robotics-vt-tacglove-visuotactile-data-collection-glove",
    "coverage": 1,
    "published": "2026-12-31T07:03:47+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China Telecom Open-Sources Xing4.1-Flash, a 285B Agentic Model Trained on Ascend 910C",
-   "source": "Pandaily",
-   "summary": "China Telecom's XingChen AGI Lab open-sourced Xing4.1-Flash, a 285B MoE model trained on 8,192 Ascend 910C chips, the formal release after November's preview.",
-   "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
-   "coverage": 1,
-   "published": "2026-12-31T07:03:45+00:00",
    "china": true,
    "top": false
   },
@@ -112,22 +82,312 @@
    "top": false
   },
   {
-   "title": "Türkiye marks historic firsts in defense, space, artificial intelligence in 2026",
-   "source": "A News",
+   "title": "MOSI Intelligence Launches Mossdive, a Full-Duplex Voice Agent That Operates Macs",
+   "source": "Pandaily",
+   "summary": "MOSI Intelligence launched Mossdive, a desktop agent built on MOSS-Live that listens, watches the screen and operates a Mac at the same time. It is in invite-code beta.",
+   "url": "https://pandaily.com/mosi-intelligence-mossdive-full-duplex-voice-agent-mac-desktop",
+   "coverage": 1,
+   "published": "2026-12-31T01:42:56+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "ข่าวร้ายรับปีใหม่!ซีอีโอไมโครซอฟต์เตือน มนุษย์เสี่ยงสูญเสียควบคุมAIในปี2027",
+   "source": "ผู้จัดการออนไลน์",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWF9Kb1BxWERkcE1oSF9jNW52S2ZFbm9uVC1wYThHYWpUNDJFc296eGVJVGpDQWZNdnlvR3ZmMU96SXdvM1cwQjFfQkxzZGM4VFR4ZDhGUUhYQXJXeUxkWkRPei16UWJ0NE9xMFZWc0VGWHdtMl9aRkNsYktqODRTT25GbmRENHcySE82VTZGaXJvdVlBd1pUYzNCd1pMam13RmZHZDRQbzFNRW9wbS1oYkxseG9rd19hSXRWU9IBwgFBVV95cUxQRldnY0tQNTRENU01R3ROckd1WkNjZkd6cmFKeDJJYXVUb3RFQTl3X1hDWko3V1BVd3pUTlhVczRBekx0U19rRzh0ZUo1bUVEWmNqLUR0WEtSS3hlenR0UzJ4NXZmUnJudzVaalB6ekxLZXc4MGN2NmpmanpsQjY2M1I5QW1WQkRrQk4yR0dhYjNBUTNneEw5VHNTclNqeVdvUTlCZW04N1dtVWctMVQybnBUMHQxb1ZhREJqN1FBOUljZw?oc=5",
-   "coverage": 2,
-   "published": "2026-12-30T21:26:05+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZWjFsSHZEWmgyczhfQVVoRjJBMXY3NENTY3h0TXczLXZmdHdIS1NzN2lLdWZtUThSVE9mODhDTUk4bFIzWHNtUF9jS3REWUEwdHFTYjAxb1QzYzlpTXc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T22:47:00+00:00",
    "china": false,
    "top": false
   },
   {
-   "title": "YEAR-ENDER - Türkiye marks historic firsts in defense, space, artificial intelligence in 2026",
-   "source": "Anadolu Ajansı",
+   "title": "Cambodian scam compound exposes AI's role in human trafficking",
+   "source": "The Business Journal",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU1GNGpVSzNkNV9RNzBLS2lTNUFBSU5YZDBXaUsyZklfblphUzg2VVpUNFA4eE83VVlOUjlMRkh0R01IYWwyOWZrODNfOXlLSGdpSVhnRklZUnNGb1ZTVzNmTWMxdDJ6TlVWSkFaNXhOWFV3MlVnYlp5N3FGTmh0QnZHUUl6aTQ2NEVYSV9OWTRUOHRWTjB6bWN0SE5GWGNkcHhIWEpsY1ZEcExIMXFKbnF2UFlDc0tfTFZJRE4tbWVDQnl1UlE?oc=5",
-   "coverage": 2,
-   "published": "2026-12-30T16:17:20+00:00",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQalN0ZWFmck5rQ05hODYxaG9TQVRtUkpIR25qZ0xBMkZFREQ0T0VjMUpXUDhLWHMtbGhUazlUUXp3UV81WkYwUDBSVGVYcFNyLUNQR19sTVpOUXRnaWRlc3BpcnJqbW5xWXVFQVhXc1hCZmRBZlVlcERlQnhuczd3aERycnc5dw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T22:27:33+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "2570 โลกเผชิญเสี่ยงรุมเร้า ‘ไทย’ ฝ่าฟองสบู่ AI ซูเปอร์เอลนีโญ ดีลการค้าสหรัฐ",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uSzFWWElHcVpVTHJaMTFaeUlmaUgyV0paTzd6T2tGQktEbWk0a2hiX3U3Q1VqeUxXTFhjM0VsVXhuRE5JTVl0bEhXWV9mLTBLUTJhenZEZ3JTVUtv?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T22:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027",
+   "source": "The National Law Review",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVpSc2hlanRLQklmRmxmMlBzUW5JWHU4dDlBa0pFcjRFazNlYmRQTC1WWXgzQXVtTGlnWWFzU2FLZkduZjZGNFoxU0JlUXlVRzB6TXFsalFGYklkQlBBbzlKSUdhMVRFSDlNVjJFd0FQWXRXR0xWUWhCZXRteWxDc3hlUFl3ZlF0SDl1bUszV2tfbl90U1ppbTRlNzl0d1BWVUdmbl9vTDdCa3FkUzlsWFNfbUVjUdIBuwFBVV95cUxQZnNXSUFQU1VsckhQNGJsUm9iZjcyXzNfeGNIQWRtY0xNaVlSazRTWENfbDJqWi1IdVZnMmdmT1JKWWJNdzVjSFZaZUd4MktEcElNSnFOR19tZnNTR3dVZlJwTmJXTTFUTEdjUFMxUGxpcVdEU3Z0cm9PQTZkSkdPTDJob1Q3amJVR3BmeU9ZNmFZWURweVFtVDZ3X2hlN3VybnlGcnBqcHlCa21aS3AwdGVJYm1oUWUyU05B?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T21:45:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial Intelligence Predicts Who Wins The 2027 Mission League Championship",
+   "source": "Sports Illustrated",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU2RWQnBsbDZ2QXdKdnZhLUQzVVd3SzV4MTctUFh3X0szUDJuU0szZkdSZWJ6NHlGc0ZISmpodHBLOXJzWUMtVl9RSVFuUlJaQ3ktVTdVdWwyY3gwcm44Z3ZBRmRBQm1yWFRRVW9oZEJHbk5vRlFDRTJXaVFsYmM2ZkR3aEtjV3N1RkZqeWJHcHM3QUdlNlg2dHNScjdLY0MzVDMzUEl3R0tyb0JJUTM5V0E0ZVNqd19rZFFfNDlrVWptbDVKNnRFb2dNTFdOZw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T21:35:12+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Jay Philbrick ’25 selected for 2027 Marshall Scholarship",
+   "source": "Brown Daily Herald",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWFlUld4dTJvUXlHaXJINE4tVEJLMGtuYXVDei1Sa3BsNGNOTXNKN0dyMXpDem9CcnRGMFJqTWVmd2FKOUt0VUFVdW03VmFQMWlKSWxKcGd0NC1DR1ktNmlxMU9JNlg0aXpKemNPUjk0SjdLekN2ODFRQnZobzZ1OFJ0OE5Pd2c1OWpUbGdBcm1HcU9lR3FMV0l2NTNBWEVPSXdJel9QNHo?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T20:07:06+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Roastbrief and brandheat Announce Strategic Partnership to Enhance CES 2027 Coverage with Artificial Intelligence",
+   "source": "Roastbrief US",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcl9CYk1NUmh3RTBoVzZGei1YTTJnMC1zbzVVR2hrQXR4WDB1a2t0bkhiM2ZCOERpOU92S1Y3WVl1dW1OZWYydWNzQURPN1g1RzF6el80WGpoZjdERzV4UVEzQWxpekxSWXZZRVJtblJPOUJzaGx5QnpobHJIVEhzZFYtVDZHZ3Y3Z0pGRC1NOWU3VTh0eVdwQ0lfeVpuOXZFNFVlMUFaUEFhRl95Ry0zNTFjN2RablpnRXpYV0t5SmdQYm1pTTN2RUNNVkJHUV9qemc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T20:05:11+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI in 2026: The year the race for artificial intelligence reached its boiling point",
+   "source": "Ynetnews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeFpKTTBFcWdTMWNYa3FrRFRHSVQ2WWdEa2taa3ZSOFA2b1NVY3RSUjI3dEktMFVwdTlGNXFpZTBRMXZ0MlRXdmMyM3kyWXU2V3F3bnBjYXkyU3F5N1lIam1vUTAwOGozSDVIOQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T19:38:33+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "How do you feel about artificial intelligence?",
+   "source": "thepress.net",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFlnT2JuOWw5eEZBci05eGlxalZzdlJuRHliODJqQUo1UUpmN1F0SVR1MWVSZ0M5TXJlb1NIc255OFpQTTdtQzMxMnpZbExzamRndWNPQ1poWmFPZGY0Q2V6UHVadmJSbDc2T0FhNUgyY0g1WkdOZi1RdTJJZEozNU8tS3RJc19MWnRpS0VNMUs1Y19HNkVrVEg5a0ZYR2RRbnBZMk1wd1h3ZUktX1R2SzBNUE15Z1lD?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T19:35:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Xbox reportedly canceled Fable voice acting because of generative AI training clause",
+   "source": "Notebookcheck",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzZlakxENVd0OEpSNlRGcWZOci16M0t2b2Z1ZU16X1FtQ2RudUxWS2czMXBoX1RCTGw1TEZ1R01wS1F0b193YzBjeHMzUWJNVW9QNGdjdGluZW1YSTJBbFVKdHhveHEtYjIyTWJpSEtJN0FZMVpzU1lyRVZNRl95Q2twWHB6dDU3Rks4UUdLMGwwdkttNGtqS05EOHNvVGVsMVNDOFQyRkVMMWFocDltX1Ffd3FRRHNkQURGd3g0TThHQ0doMUx0TQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T19:29:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "source": "TechCrunch",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "coverage": 1,
+   "published": "2026-12-31T19:27:58+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "“ดาวโจนส์” ร่วง 493 จุด กังวลลงทุน AI-เฟดส่งสัญญาณขึ้นดอกเบี้ยปี 70 | ข่าวหุ้นธุรกิจ",
+   "source": "LINE TODAY",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbkdrc2dNeGJkVEJJZ1J1ZXpRVWY2MWtJNVV4aThXUzZSeW5FemFRZUhpNnNPTWlKWm1kMldySEQ4RmpNQWJWOTF3b3dLY2ZrOF9taDB6N1lheEhBeC1wUWtxVDF0dmI1V3lMM0JZNnFrZEhmVjNoYQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T19:23:59+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+   "source": "Reuters",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T19:20:59+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "River AI ระบุว่า ทีมสี่คนสร้าง River-1-Base ได้ในเวลาประมาณ 60 วัน",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQS1qZnJURFFvb29OeWUydlFDOTRrZk5WanQ4MVNRMW41OE9LV0J5Xy0wUW5EaUdJVmlET25ZU1NwZjFScUtTbkV2eU9nNDdndExfbGNOMlB6eWR2TXNaLXgyZkRUQU9temFWbmRIQURaRmNnY0VyWEk2cFZIcTdEWkpsSGgxNzFBbkFUbFEyaUJDTGR2VzNuQw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T19:18:04+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "source": "TechCrunch",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "coverage": 1,
+   "published": "2026-12-31T18:30:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "How artificial intelligence evolved: The Year 2026",
+   "source": "Modern Ghana",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXdkV2SWlXWnRXVGhJVmtMT0tuMTZ0NkpJcnJUZWx5WDNfSkpjYXJITnY3cXdsdi1yel9fMHlvSUNqSFhtQ2doN3hiOE1KY21QamlsRDdaNEV2TFd2aXFz0gFcQVVfeXFMUEhUWGh5cWMxZFpaaUd5MUxQUlFSZjlJaS0wMVFvWE8yVlBTT3JHMkNEdmdFNTR1UnZKclpHLXJJVFkxd1FWQzFmSVNjMkNmbTlOcGpBZFRnem1ySjk?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T18:30:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "The Next Advertising Gold Rush Took Shape Around Artificial Intelligence",
+   "source": "Roastbrief US",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3VsVGhMUFhMQVF0T2xwSXhJNGJpM0VydS1oMXBqWE43c3EzV2dwN1p5SXNMdjhJWmlsUkFUUm5HZDFtd2JlYTFEWWcwb3c5ZHZvQm0tMHFhUXlydmV4aUx0cGs3NmYybnpGX1U3Q1Q4cGlYSms3VVZHYnBkQnotV0FmcGJmRzQ4NThMTmxVTzE2cXhockx5U2xObw?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T18:30:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+   "source": "Security Affairs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1Fnb3BIam5TMDdfSDVTOEtBRnBRNVEyT1I0X1drYTN2UUU5bURpVnhVQUJQZ19CQ090R1NoUGNsendDZlpVMWx5ckRIYjcyU0ozOVdLSjJrMGJJaDFJNUlk0gG-AUFVX3lxTE43bGRWcU9xX2ktM2RXTUVCemZiandoYVVFaWNyNzRmcVpaMGtqWU8xU1kxNjhqT2Z5a0lwSjdZOVk4ZmNrb0R0UzRyTkdwYVlYRW04bXdUYkg4ZFY0d25IaERubmt4Ui1XTnYwS1l0SmpESFJRMTFCUEZOWEJ2NjVZYmNnRjVoOThicVlORHJMNUp3aUJlRThsVHVTVmpRSkZnV3g2OWtERDlLdkg0VW9TWDc2bHFOcTdadUZFcGc?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T18:29:19+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Can artificial intelligence really help you train better?",
+   "source": "Canadian Running Magazine",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHlseVU0RW85WmJwVnVPdGNtMkhsSHhINmp4and4MzJpV0NTQ1BHdUVDQnQyOXd6MUQ3eVJqZzdwS0RZOE0wdUxITE94aXY1SFR5aUhmTktDZDZqSnJSRzJhc2tGWUROTmpDeEx3bFpZZkJ4UEJLckw4NTc1Y3RPc19HR3RSUjk3TnVxUmtKdllWdjRRemI4Zm1mNXB4QmIxTWRJ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T18:27:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "This AI ETF Has Beaten Its Peers Over 1, 3, & 5 Years",
+   "source": "ETF Database",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzlrdXBYVmFTM3NSSUR6Vzl1d2ZmZlZsVWplOWptWnBrTE5neWJiaG1FT2JienJkdlRnRG9kdXZ1U0hpQm5QcndOZHpzdGNkUWVyN0RPd0FNWXpUSTE4bE44QmpLX21mZzJXQzljU0NQZ0VRME5Ydm5jb0tSdWI5NEduNHdwWUFQN1oyeDNJZFhTaTA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T18:12:51+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027",
+   "source": "Nasdaq",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5MT2lKUXdMNXpDTHFZNHZwcTVSclhLcHNQaVRUdkpyME1WQlA4cWp5aXNRWnNLYTVxa1RDSVNrbWNaUHlDcGFIbm1JUjlsYWRYTUltZ2JLeFNJN1IxLTc5ZWZoVnpNTnBtUkZSbVhzbFNULW11N0tKT0U0a3J6RVgtQms0ZFFsd0cyTnc1Mm9IVEQ0SW94WEpmY0ppZkk?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T17:05:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "เกาหลีใต้วางแผนผลักดัน AI ทางกายภาพและพัฒนา AI แนวหน้า",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnFMRnFFNDFnZDdhcGZPd0J5T2hVN0V5dl9oZkRhWkdfY29uUElLSnhRUUdRNHhfQUVqUXVCTW4tX19BeDc3d0pHSTB5dlJLNnV3eVFrVVExR3dDN2lGNXI4YVF5T2RVWnNrT091S3FXM0RsMF84NnpybDQwT0VjM0RTRUJYalNjUEZfRTkxSWY?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T16:50:02+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Tyler Ferdinand Is Turning the Camera on Ambition, Exploring What It Means to Build Something in the Age of Artificial Intelligence",
+   "source": "Business Insider",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYmdaMElmZVBYNGxMQ0RBek9fSW1fbVo3SDk2LUZXOWZHSnFrTE9pQ3Y2N0NlRGE1eFdMSmw5eGhQUHp0dnhqN2VOdk0zMlBzcjJtRkJoVVBFdWd2NXFQZnNSczhZcjdFQXVORmRuRlVzM3hJbXp3emkwMW15a0RiRGV4Wk9ONTVKVXFvWldtNm91a0VPOTBPQkhQQ3luLWRKQXdEVERydHNrY2NsQ2hrQzhhZ25EYW9jN0tYWnNGS2pCemRmT2lXQTE3MUswZ3lGNlVLNFQ4QlQxaXZ4R2ZMQkZwUEhwNjNuR0tsUW1kY0FsLWta?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T16:40:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Commentary: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
+   "source": "Havasu News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNemZVNkMwdVo3emp2WFUxZlNnWjU3em5MYmlHc01zQVlIQ1Zrcml0SG9QNkloR21ua2I2bWx6c09CNHRBUXlJQ2RyWXp2SmxBcXRQTE9vbEpDNTluZmNJeVRZQjFnM0NpdjR0T0VOTjJiTlhYd2RwaU11cGpDYkRERnd4NlRUdjF3YVFicWpjMGZHSjFnMHJpOTUzZENiUFFFZTdqZ0ZHSkd0V3hFN0txc1lXa0lmelZkeWFWcE5BYjhZNGQ5SlQzc3ZWZ0RucTZQeWhxNE1CS2xZRUxtcVZadC1Fb0pNb29kdFpvdUlYZlJMUzBfUmVObS1OazVnTC1DMTZnRg?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T16:33:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Bloomberg CTO Shawn Edwards Recognized on Constellation Research’s 2024-2025 Artificial Intelligence 150",
+   "source": "Bloomberg.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHJ6U1N0TWNGN2VyY2p1U0stTll5cjNhSTBlMjVyZlNiYjhKVXFBSVF0Tld5YUlLaG85NUJwRWc1V052OHFNU203cWpia2Rvb2dNbXdOZlEwRXhpSDV1MWp1QUp1amxIUUxQc0ZaY3RnQ0hDMDlKaEZEY1RESHk1amVCMkZjcXRjU1R0U2YzS1lBTmtzUkg0Umc5ZXViY04wSFNRdVZMSzRNcEU4NzFzN0JZRmVLWmktbTh4ZzZ5NjFRQVpETEdnVkJR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T16:28:33+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
+   "source": "Los Angeles Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T15:30:29+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI Trends to Watch in 2027: Agentic AI, Generative AI and a USD 700 Billion Infrastructure Buildout Drive a Market Heading to USD 4.2 Trillion by 2035",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVhLWGR1akNoMGt5eWd0MUY1SjJXMXZ1bUZicGdiaXQzU2hRRXAyNHNTTjdfUHRxX19xRktVVnJYdG1vYTNONFFNNGprV2J0dndSVHk3NEw0T0d1aVM1TTRSWTQweDg5eUpmRXhILVQtRFQyQlpvRm1BMjBiMThNTWpGT3NZSWN0d0EwcGlZVVVVUm9sdkVr?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T15:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ดาวโจนส์เปิดลบ 118.6 จุด จ่อร่วง 4 วันติด วิตก AI-ดอกเบี้ย-อิหร่าน",
+   "source": "RYT9",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sQVlfUVVhR1RVSXBfUGxYRTJHTzJDTWY1VVRKVWVGN3NEZzVFYUdydlFDQS0xT3RjYXhoVmdSeGNSSl92N1dDMjZR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T14:59:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ชุดคำสั่งปัญญาประดิษฐ์ Gemini ของ Google ถูกขโมยจากการโจมตีทางไซเบอร์",
+   "source": "NHKニュース",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CeHZ3dWdMOWhQS0FNYmRxcnpiY0I1TlgxT3gzdVlpNGRhNjh3cXNkdHM0MWNPTTZoaTZ0MG5WMUVvbXVHY1NJdThiaGRvcnlQZ3plblRCa2Nld214dUZaLWFqd2M?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T14:44:59+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Necropolitics in the age of artificial intelligence: Case study of the Gaza war",
+   "source": "Middle East Monitor",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWRYUDlXQm1UR1BCY1VSZzVGV0JNMWlEQ2NPSHk4Y3ZTMTM3MTY4VHc1UTRHSEMtcW5OYnV1R3dUQkQ5SDVxRHZZdzRXMEgyY3ZBZ0N2TGg3QlAtTXZJckpYTjNVY3hhT3ZoenhwMVlKQzluLW5yZkx1QzRWd3VjZUxsNUpOMnNaOHppc0djTVpERVc0b3E3RmlOcEZtUGZwWm9WanBTN2xhWGc1SmsyOEtQa21XakxQRHdNckN3ONIBxAFBVV95cUxPYkVaeGRFVVhkUWV0eE1YbXgtNl9QTktTVnFQOG9mNzdsWS1iV2RHNHZHVnpyRVZJT0diaGVwTFdqMVVtelZpa1hIMUI5b25tZmg4UllZWkRwME5xbnAyWUdfT3YtbDM3dVRtTUN6SzVrc1pUMDhHUGtCR0tEa2VYNS1idFNOY2xBUVlyZmExcVRsY1lyU1pDeGg5M01KRmc0aHZTWDg5bHJteDdaaDFXeFVVN0RJNzdmbngtczZ5eHUyNFdf?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T14:43:05+00:00",
    "china": false,
    "top": false
   },
@@ -140,266 +400,6 @@
    "published": "2026-12-31T14:00:00+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Artificial intelligence prominent in 2027 New Year Honours",
-   "source": "Computer Weekly",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T13:27:39+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI ทำให้งานเร็วขึ้น แต่ทำไมเราเหนื่อยกว่าเดิม? ถอด 3 บทเรียนคนทำงาน | Digital Frontiers EP.85",
-   "source": "Thairath.co.th",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNzdsUWRONHdZWTEtSUo0Nl95WXJtaFJISzR0YXBqMXJLdXBZcmozeDZfQkVGeVJPelRTdWg4R0I5ZkRYbWtKRThILWdmRGxZQXdZY1l4cFBPM1ROb2pYTnhuV0JfN1U5eGpGczIwY2pSLXdTc2JQOGQ2VTRDZ042LUM3cEN4VXRz?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T13:16:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "News | Hoteliers see industry-wide impact of artificial intelligence",
-   "source": "CoStar",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTJZRzVnQTZhNEkxOEVFVlpDcGJ5cFp4blYteDA5THFaUF96dVM1N2l5LUxfRWk4QzdtNEQ3NThtbTRyazlVS19wRTNob2lDajJvaVNaRUJFeWlVUmZpcE5pdHVyYmR5b19VZUZDV1Ftdk8yTGJkVWdQSjhnUTJoZVNYb3hDekdIX0FrcGRPeTJIbl9aZjdKeHhDZmwzdFdHN2syYw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T13:06:03+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "กรุงเทพธุรกิจ. . AI แฮกแบงก์ทั่วโลก ‘เงินในบัญชี’ ยังปลอดภัย? | Highlight DEED Talk . แบงก์ทั่วโลกตกเป็นเป้าหมายถูกโจมตีทางไซเบอร์ หลัง AI สามารถค้นหาช่องโหว่ของซอฟต์แวร์และระบบปฏิบัติการที่มนุษย์ไม่เคยพบมาก่อนได้อย่างรวดเร็วเพียงเสี้ยววินาที…",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxONDBoRFNyWmdzaXhTMGRzZDF3d2YtRnlpZVlBWnRFZGJ3VTNTSGdxd2JCVnhLTm02bjFXdGQ3dk9pa1p1UnZ0LVYxcXN5amFnUVd3ZjZRZzZQaWJPQVAtX3FLYXYtSjRxREtfOVRVRV9TWTVCLXVMSmd2UzdiWUMyQmRvTXBLbFFNRjM4Wmp4a1dnTnNCYmJKbFpENjZ5c3AzalJaV1BCcWNXM2lMZXhBOEFLUlJ2bU5tZVlScDQ3dFA5VFlCRHFfbjhtRWZIUy1pVzh5N0o4dFk2Q3VLcUVHLUlzZzBRcHVsZjRFOGpOeURENkpGUnRHYk94N2FQVnBHZy1FZ0ppVXhjNnU4WlpCdW1ISmNoazZsUU8weC1RdDd5dzBLYXZTQjhNLWRFZE9rSWt0aHNUQm9nTjQyTjltbW41Y3JteFRWenc4eGdQRXZhQjZIZldydllHZjdTVTlrSmljYjFLSkhnZmhDSXM5cmxtTjBMUGtyTUFJX0FldXBLcFYyZEg1bXZGbUR5cTF0TmpkRHBGTTR5c3hyTmVienRWaVVHdlNpalFXdWlCX0VUcHpQWHU0b3BpaDFhQVA4WVJWSGppbzRmZ1FGMVBJUS1JQmlrRFdtS1lhckRqRWg1VFJ3MVpVbUNBZ3U2UDdDWWxjenFJb0RLazNyYXo0U2pvV3JPbmZ1SGRLN081c29RdDduN0FMUmwydzZaaHA1VXZxYTNPVkZ5TDN6OXlTbWhNTEtwMUluTUtVLVlOY1I3OU56TEFURTBITGFieVotMWRCUVJMOGZNQWJrUGw5S1lsVVNqSXB5YnJDem42MUxtcmR2cWFWM2NQdW5HQ0VKcjRvVVVSUVl6eDBYcTdhcVRFUlUyRHpfSHROdWMzeUp6cFFNNUNlVHpTRVlIX1VHMXpGREhSUF9xMjI2ejBfTjVoQzhFVjRJNWhGbmZ3alRucVRUaWZkc3VkVjRBX2s1aHB5N0V1SzNGcXA0R3NWSkdjRnlHUGJXdkRwdjR6LXotQXJwNnBJblg2Z05haHhpYklnNE9HSUV1SFNFaWc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T13:00:59+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "MINNEAPOLIMEDIA PRESENTS | TALENTTACT™ INTERVIEWS: - S1E3: Beyond the Job Title: Artificial Intelligence, Transferable Capital™ and the Future of Human Talent - with David Edgerton Jr.",
-   "source": "MinneapoliMedia",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0dSZk5QLXRiNmd0NWgtWFEwVWlocE9ha0lkd1FjYXR0djhxcjdaSUJRbHBPN3VIMldSNm02ZzVXUHlyRzdrYVNxdmU3cElWY3l1YkF4VnZEUE9uYjRkNVZ3bnhYWFNPV3RjbjFHX1lFMEFLOFYxRXhxaXpmaDJFcVd3c0ZLUnQ4YnVEbjBBa20yZm80R1I3MHNYTklTNUk0cldnVGpia3ppRUZJVTlFaW5aclZkbkVBV09OTVNUTkMxM3JobXA3UE5lUFVDZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T12:47:40+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Transcribe Video AI: How Artificial Intelligence Is Making Video Transcription Faster and Easier",
-   "source": "The Hype Magazine",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGFnYkNtQzJUTUtyQXFSb21HNzgxbXp3SjdqdEpiTTFMY29UYjIzSTdOODQ4Tk9DamVONVRxTmFDdGZ1S3llZmNrQVAzOWZPc3M5cENiRC12UFdyZGg0RGJiSFlJRDU1eEdFVzNORkdUVmJzMzNDRHRmVXJ1WkxUTkxlUFAtZHpsRTNpM01aZWwxNy11akFPQm5tYk04Vnc4WXcwXy11WThKVmxQVG9vd1BhRzQ1U2JiSmNOSl9yV2FFUm0xdXZMUnlZU0wtUnlZbXZfbVhR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T12:14:41+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "How Artificial Intelligence Changes the Work of Software Engineers",
-   "source": "infoq.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T11:53:15+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "China: Artificial intelligence should not be monopolised by a handful of countries",
-   "source": "TodayPress.tv",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUlp1bUVNYjBNWjBLWFBrWGhkZnBFNDlERi1tY3labEVUTzE5VGJkM1FzM0t1ZGRhUlktUmhpbXBiZDMyamd3NTlDY0RmYTBsOV9uUGk5Z0FjVU9fUjRsdEV3bzdXNUNfMnZ6bFdDSlAyeEE1bkdyaUdCeXZ6RVliNUx3Wmk3VkY5YkVPTFJPVEthbldydHFaaHJGbUZzX0FZak1rNlVEMkVPNnMyUlBCaXVn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T11:51:00+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
-   "source": "SCMP Tech",
-   "summary": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on the threat in three days. Attackers were found to be exploiting flaws…",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
-   "coverage": 1,
-   "published": "2026-12-31T11:30:09+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "ปฏิวัติคนค้าปลีกยุค AI รื้อหลักสูตรเดิม สู่การเรียนควบคู่ทำงานจริง",
-   "source": "thansettakij",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZWEVPS21oLXlPYnJmblY5YnhpMnd3dXdVZzZaaWdxcHV1UU5xbEhIUkFNczNVcklRR1BkMDRBNFdkOGhGVzg4ZGdkZHYwTXpiOS04SllEbzBpcTNSS3Q1aGwxVjI?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T11:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "12 Everyday Things Artificial Intelligence Is Changing Right Under Our Noses",
-   "source": "AOL.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUTZ5STcxUTk4dWFCc254MGlLbUtmZEtRcWM4aHVzZ0xMaTBaMC16bEdXNDlKZlFEd1pud3k0ZUZ4ZlV0Ym5wcXNIakpsUk4xYVJZamswVWpfd2VuSGVlMFM3OTZmbzNDVVJfVDd4MkNJUm9CdHIzSE5oRlJqaHZJUnJvendUaGVhWGYwMEtxbw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T11:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Anthropic`s 2 Trillion Valuation Faces a New Test as AI Agents Go to Work",
-   "source": "efin.finance",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14cVFla3g5YWlTaHBMZWJRak5OVGkyZWxhczJ1aWNsMTBkYmRLUHU4dnlFQVBTUi05WGh2bkFXX2V5NnZxYTlLbGZ0UzFRQ2ZfdXNKUlVBd3ZXUmFDcHAxLV9B?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T10:20:53+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "2026 : โลกอำลาปีแห่งสงคราม, ความหวาดกลัว AI และภัยพิบัติทางสภาพภูมิอากาศ",
-   "source": "Thaipost.net",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxU2lobHE4bVdUa2pyV1c2bWJhTHdiaHgzMGpSSzhVSGhzdmJEaXJiUm9kc0g0VWhfcXZHLWJKSmcwTTlBOUR0UloyZEtNcHVHTkZ6ZU1PRUY?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T10:06:41+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Nvidia reveals that artificial intelligence is no longer just an experiment in retail: 91% of companies are already using or evaluating it",
-   "source": "Revista Merca2.0",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQM2h0eU02S3ZudS1HMTVpeWk2LXpKTER4dDE3VzhhWklUQVR2ai1CVDBWR0tldkI3TG82LTJfWER4cTNTOXZRZFJKRlp6NTBHc09VNEdzZFdkVTB0SVlyQ1lBNVktZFpvdlBsQ2o3bDVRcW9oNGFQT0tYUElKVTVsTjVPanNnWXVSbU5QLXdXWDBZSUQwNE1HNUF5Y1NLeHFrNi1sTmhuSGs5RHd4aFYtNWt6MWN2eEs0QlVQZURhMXhwZE1yM3I5VkQ3ck4yVG52S1M2aElCWklkYWxFWmlvUDNUU25LM19jTnlQVnEwQ2p6ellCUXpoQ2g2T1JwZzZKdS1aY1R6V1ZEOEpEdjBULWRjU1N4d3pwdWlDeXJFT2lGN1NEcHd2RjJUZEZYNUJHMUluN1JEa0l5TFNncWU5b2QxWjlYZHlWd1lha2tLZ1VrbG9QX3hZZ2dtX3FyeTV2cmZLVkZ0dUVJS3VUc21OYmdhUzBSWGh6czRHc3RIaVRkUk5aUlZHSDFXS3lVb085NERZYnBEa0ZCRU1KSXJRSlFjWm8ya0NUMkZMRDdGbGFEaW1QWm5HVU1EVDNHWm9XcUFzMk9yVXQ1c3N0ZjJXVGZYbUtxOTU4SXVEenN0dThWc1E?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:52:17+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity",
-   "source": "The American Bazaar",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:43:18+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AIO คืออะไร? เช็กลิตส์ 5 วิธีทำให้ AI แนะนำร้านคุณเป็นตัวเลือกแรก",
-   "source": "Smart SME",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOV3RJaTRWSU9ZcklCeXcwZGhPOG4xY1VMNVczcUhFdjVyWWU4ZUVXdmpTMWtDVFlFc1I3S0g3TkFCNUF6YzE4RmdTRFdZX0pFSlRuWXRVVjJuWlE5VC1yYVFTbERPcG9NWm5pcDBIMEZXR1ZjMzdwVGJLOXNVUXgyeFFBNVhqTDBNd0RITnVSNjBTNExFQ2hPMFAtV3NocHdEeGFVT1l1NUFadVlIbzRDMV9jTnZsX2tUanVMbU40UFBkTktJNW9WcjNldDlsTkpFR0Q1Ymxsb2E4NXFtOFVmV3ZLc0FNQVFOVzFpTUlSMTgxZTJoZThRbURxVFBMaGdHZWlNMXhaM0IxMm4wcWw1ZkxrLTFGWTFWcWg2S1ExcUFpV2hPR2hMLUFRNDdZbmNTVWEtR1BRQW9SUUZqYVlfMzFKSFNWZw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:35:34+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "กรุงเทพธุรกิจ. . เปิด 8 ความเสี่ยงเศรษฐกิจโลกปี 2027 จับตาฟองสบู่ AI แตก วิกฤติไซเบอร์ จีน-ไต้หวันปะทะ สงครามน้ำมัน และหนี้สหรัฐ ปัจจัยไหนอาจกลายเป็นชนวนวิกฤติเศรษฐกิจโลกครั้งใหม่? . #เศรษฐกิจโลก #เศรษฐกิจ2027 #AI #CyberSecurity #กรุงเทพธุรกิจBRIEF",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAZBVV95cUxONzJrQ0ZOc1Q1MHpaUmV1RmhXeW9fV3BkdHFCQkxiM0lVOWZvR29PR0dZbUx0bTdOSThPU0QwbEtSbnM5NFQzRGdXTm1vTHpPNEhFU3VMUUQ5dUFfWHFrcEV6VlFVaC1iMi1GVkJnS3AybHZtRHBiY2NHM1dPeVg1UW5BeXIzSmcwT3ctbWZhSjVkQnJUV2Z6OTdveGJjTUswZlAtbHFWQmRVNzJITHFqOTBGY3ExX2trdG5EOWQwRmVhUERObmpiakIxWmR4bHMxcDAzSDBCbDRVLTd6MGloMG9qR3c2dEdWUU84N0V3TXFWcUxqTDdsaVI1MkJhTHNGSnV5d1Ata3BPVTk5Mm5WckVBaFpWOGpRNWpUcFpqQVR3c3lBemQwX25GTm5VZTRhdXNUSlMzNDhDM0RielF3TGZLRVcySmYxLWdRVF96eEgyZ3NiUmNFMkVlS3VsbEw2ZkxzM2xqYlNlelpwLW83eFJGQ3BTa0V5N0F1dnZkNkZhVWkyaW1EREZCa25oa0VfTXRnN1ZrUVJvTUtyZkFrbDNjZzdWN1cyTnZUUnhUby1RWUVJWFN5bE1xOFREb0ZDV3VfbWFRSG1JbWpEZFd5U2EtdUpheFZSZXJjQTRwZ1BXYWpEMlV4d0lPSHh4dllwaWxUbWtNbUMta1lzOXd6X21ONWFiZHN4Vk8xakswN2RwNTJGeXVKQ09lcTZSeFVhU0RnNWlMWDVEaF9MbHoxZjAzOE9TWVhuRXBEandSY1FXUnZaVTE1NXpXQW9yRV9aMXV1ZDZkSmNrWjZnVmJOSUNSSF9RaXZoVWFpWFpreEU4OFk0T2dSMVltX1h1aVRqRFNGQmUteXQwaTZtcnM4MG1FdUxnTEdtUUVJRlZVeHNKc3kyLXQ2UDNBTmU4eVdFVlpKbjJNUXFLV0ViRzhYcW40cFZYR0tPZzhOS1FhNkE5WmdnRTloUUtwUUV3clo3aDEyajhfSlZPOXVfMlhRX2tEczdqOVc3a1QwLXR5TlIxT3NxUG4xSG1XYng5dVJZS2lOZklnZkJSM1U2UVhvNkc5c1hqeG9DTkttVmtRQWZvS084TXhtNGtiS1I2WEpfNXBodg?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:30:34+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "Artificial Intelligence Threatens Internet Security: The United States Raises the Alarm",
-   "source": "FrenchBreaches",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVzBsSjVtUU9FSmVIYTJOU0RUY3lJVmpJbHlMSlNVdjl5MlI3cVV0dEIwTjRXYUNzaFZON0xGTjhaUlNTNXVyVWpRWW50SFhiSDM5VExyOTFwVTdaY25RTkJaS0EzSnNWN1JNMTJLVkVoTjlDYWZpUnlxTjJUYXc1OVpDck9RUVpuOWpWejRJYlhjWE9OTzdR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:21:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Jabali.AI aims to lower barriers to video game creation with generative AI platform",
-   "source": "indica News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWRVSDlhQWFoWFI1Q2tQVS14cFRNUnUybV9pcUNhQkpud0t0TW0zLWM1Uks2SFlhVEROdWwyM2xKZVFGQlV6c1FxVENhcGZiVFRUa1pMSEI3REYyR1lRTXFJell3UWk5VEdRM09EeG9Hejg4bktmNlhGNk9ZSWRNY3ZLMFdLU3ZCQ0tYSEtnLTM4cFNGeGd1SEo4bEFtYzNpR2ROdHdKeWJGUG8?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:20:07+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-   "source": "Hacker News",
-   "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 301 # Comments: 309",
-   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-   "coverage": 1,
-   "published": "2026-12-31T09:16:33+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI is advancing colonialism and slavery. Do Americans care?",
-   "source": "National Catholic Reporter",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDdnSnRmY3FEYlZuZUVVaUgzRllVeFZiWWxBa0VIOHhQSlZ1bXN1UFFNRFZjbUI3S0Z0T1R0dzhQYXFOTVBzV211bFF2M0JkYkdWSnJKVVNhVGtDdjB4ZTJfWExfWDA4X01ua09Ca09kX2ZReldjME9MaENneV8wQk5DMmFOSWlybFdUaWNLNXlrcjhuVGxaMlhCbkJocEhEWkR3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:04:45+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "สมรภูมิไอที ยุคที่ AI ไม่ได้แค่คิด แต่ลงมือทำ | The Bangkok Insight",
-   "source": "LINE TODAY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LTEZFWGZCaVVyOTJXZVlyYndhalVKb0RvQWl0QjJyM0J0MVhzb1ZUMUR0ankwcm9WSGhPcXJ6SzA4NzJXMUVpNV91SkpMNjVDMDZvR3d3?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:02:10+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
-   "source": "SCMP Tech",
-   "summary": "Mainland Chinese and Hong Kong stocks endured a frustrating 2026 as Beijing held back from introducing large-scale stimulus measures and tighter global liquidity triggered capital outflows. The CSI 300 Index, which tracks yuan-denominated onshore stocks, ended the year with a 14…",
-   "url": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
-   "coverage": 1,
-   "published": "2026-12-31T09:00:11+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "When AI interviews a designer: the dialogue between Claude and Denis Santachiara",
-   "source": "DomusWeb",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWHN6LWI1dUdEWEU4eVdRNEhpZEJ3dGZfNkhCdXZuRWV5VkZKZDVVeVRMWkxMQ0d5VnphQWpHSmpEOW1tQjlaNE9HbEVuMUNDNVhEdzZTV1BtSENvaEw1VFJmUkNoek5XLUFCdU5qZkdhSVozT0hqUFR4YjhfRlFDbWwzMnB4akNpc2p2NnJ0VGFxZ9IBlwFBVV95cUxPZE5RVzZFRVBneDNxYlg1QVRweVJYQjU2MjlyaHRXazREZDhPY3QzT2tqYXNfbDJZQ3pGbGdmZHdqVEJUbFhObGgyUW43UllaYkxEenNOSjViOU1JbWphSHpLMm1Cd0M2OXhHZ3dHQ1JUY3BHTG5oUV9EdTU4XzlTOC11M3NjaVYzMlowcnpUMExvWDh5LVUw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T09:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "โลกบอกลาปีแห่งสงคราม ความกังวลเรื่อง AI และภัยพิบัติทางสภาพภูมิอากาศ",
-   "source": "THE BETTER",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02TEowQ2RHZkZyWFNrUVRyVndqX0FkVDZySmNOU2R4cTlzbXc1emYzOTdnUXcxcG1icTdLNzB0R0JVTVE0bUhqVjVSckcxSC1SVlJlcDNPWQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T08:07:58+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "กรุงเทพธุรกิจ. . Google ถูกเจาะ ฉกโค้ด Gemini 4 หวั่นสร้าง 'อาวุธไซเบอร์' | Highlights กรุงเทพธุรกิจ INSIGHT . Google เปิดเผยเมื่อวันอังคารที่ 29 ธันวาคม ว่ามีแฮกเกอร์ขโมยสำเนาโค้ดของโมเดลปัญญาประดิษฐ์รุ่น Gemini 4 Hydrogen และ Gemini 4 Carbon บางเวอร์ชันไปได้…",
-   "source": "Facebook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3AVBVV95cUxPdloyZWd3VnA2dUFQdTBORk1HTXFfTldiZHZRUlNra0JhOEJzTnVwNDlQQTVYckJXSmlKNkhEaE9KZy1TQnFVckNBUXhVQmJWOElLQkR4QmlxcDFFNHRPcC1jWmM3N2ZiV3d0eWpnYWlIZG54T09LUjZnMEcxUnYycG5DY2dsbTBLR282YjhtblFWbC1zRE9aTkxINkQtZkxVNW4welpHZnBHZV8xTWNFR3NEXzh1U1hxT3cxSExwb0VtSlJxbndTZmNlYXIyNkc4NzNFSmRUNjY4Sm1CMEFwM0xwYjhDNTljbXVRaHlsblhhMDl1SlBxWFB0NS1sMzQteXZTb1JFODQ2bnVUMlFnTXlfVEc4RjNTcXplQURqcHd6cy1CV1FpVGY3QXNvYVlnREtqM1ppSTc0SzA2VE5DbWJfU3hUekhhMm5KNEVCM2R5U2RoblNoakk0WkQwaXBkbUYyemhOUFJVZzYwYTZxTG5jYS1lWE9FZ05CU3p5S05UMEI4RmthejlVRUoxcG0zVy1SMEM3WE5WSDE0MG9ZamRLbEtwQmJ0UU5VVG1aQTlaUmpCNmdFdy1yeFp0bld3T3lYUzc2aWFVMGRjSjV1NGdmanV4ME5abVpQN2lXQndhWHBfRFc4NHRKNnM1QnpNRWxwRFdjRnhiWGdoS1B2UEFERk1FRVUwX2J2aEZCNEREWnVLSlNvRmdPTDlQX2xLRkdtY1NlTklBNTF1ZVR3NmhKMnRjcGRBbnFzSk5Hcjk0QTZvalNSU2d2M1pQOTlzbV9QWXFFTllZU2U3cGV4dTdKSmN0OTNrRGNXTm1tX2JvbkN3dEpoempxTExPSWVubnBBaHFlOXVFREEyaU00aGtYclc3N19GWE9LN3VFSmViVzhuSV9BTWVvSmZOYXAzUURLbjhjXzRwTVNfS0pjYzRZczBOeHB2YmtMeGpCYzF1LU9ERTV2R2QtSk0?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T08:00:25+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
@@ -410,6 +410,18 @@
   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYM3gtb3UtQ2FQYU8wX3FueXBXTUN5dzFOcWFYT2hJZ2VBZE9nNkd4ZEZYVDJkZUhiWTYyeklDRTBteVlYOHpfOFBWR2tYTWxJWW9HRXdFNTRsQ0Q1cHBJNktRUElSNG9lcEZ6RmdhaFphbkdsWHlR?oc=5"
  ],
  "past_briefs": {
+  "2026-12-31": [
+   "Meta's Louisiana AI data center drives electricity demand and new gas plants",
+   "A nurse explains what patients should know about AI medical scribes",
+   "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals",
+   "China Telecom open-sources Xing4.1-Flash, a 285B model trained on Ascend 910C",
+   "Meta's AI chief apologises over leaked audio calling humans 'stupid'",
+   "Google's Gemini AI code breach is being investigated by the FBI",
+   "Mainland Chinese chip firms CVA, XTX surge over 100% on debut as Hong Kong closes IPO year",
+   "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+   "Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules",
+   "Teachers Council of Thailand and Google open free AI training for teachers"
+  ],
   "2026-12-30": [
    "Nvidia funded an explosion of AI companies — now it might leave them hanging",
    "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
@@ -564,18 +576,6 @@
    "ByteDance's TRAE reveals anonymous model Kuka-T is Volcano Ark's Coze-2.2-Turbo",
    "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "OpenAI reportedly delays smart speaker as it mulls potential business use"
-  ],
-  "2026-12-17": [
-   "Who is responsible for what an AI agent does with your money? No one is sure",
-   "Doubao Work opens custom enterprise workbenches and a live in-meeting AI Coworker",
-   "Hygon bets on new DCU-4G GPU to power China's 10-trillion-parameter AI push",
-   "X Square Robot releases XRZero-G1 for whole-body mobile manipulation from human capture data",
-   "Nearly half of people in the EU use generative AI",
-   "Muse arrives on Meta AI glasses in the US",
-   "Google launches Titanium, its first dedicated frontier cyber model",
-   "Google to pay $1B and let schools switch off AI in Search",
-   "ByteDance CEO: AI short dramas aren't eating our computing capacity",
-   "Meituan launches Tabbit 2.0 AI browser with local task mode"
   ]
  }
 }
