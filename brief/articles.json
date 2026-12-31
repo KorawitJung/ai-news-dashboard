@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:03:37+07:00",
+ "generated": "2026-12-31T21:05:20+07:00",
  "articles": [
   {
    "title": "2026’s biggest power play",
@@ -62,12 +62,12 @@
    "top": false
   },
   {
-   "title": "OPPO Launches 'A7 Ultra' in China With Smartphone Industry's Largest 12,000mAh Battery, Starting at About ¥76,000",
-   "source": "BigGo Finance",
+   "title": "New Breakthrough in Chinese AI Large Models: Technical Evolution and Engineering Practices of the First Pro-Level Model",
+   "source": "Baidu AI Cloud",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEN21hNW1wb0RhcVQ0VHptaEl6bEthWnI0dU1YOU1WM1dkZDQ4TWFXSDdfTlMwZUhOY01CWUJpVC11azBKZlJNQkNEeXNzbXRSU01iZnlUZzJESDlTd0pLQ1NGSmJKQnVZN2t6NUdEWk9JZmxLS1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5obkUwMkZaSjhxSHlMOWtuLU9tenlJN1ZULVhVLUlTU2pqTlI2WklWMVRrekZqeWdpYXdyOGJPNzJwTkduX2thcXVWaFAxa1V6YXozcnY4VQ?oc=5",
    "coverage": 1,
-   "published": "2026-12-31T08:25:00+00:00",
+   "published": "2026-12-31T08:40:15+00:00",
    "china": true,
    "top": false
   },
@@ -128,6 +128,16 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU1GNGpVSzNkNV9RNzBLS2lTNUFBSU5YZDBXaUsyZklfblphUzg2VVpUNFA4eE83VVlOUjlMRkh0R01IYWwyOWZrODNfOXlLSGdpSVhnRklZUnNGb1ZTVzNmTWMxdDJ6TlVWSkFaNXhOWFV3MlVnYlp5N3FGTmh0QnZHUUl6aTQ2NEVYSV9OWTRUOHRWTjB6bWN0SE5GWGNkcHhIWEpsY1ZEcExIMXFKbnF2UFlDc0tfTFZJRE4tbWVDQnl1UlE?oc=5",
    "coverage": 2,
    "published": "2026-12-30T16:17:20+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+   "source": "The Guardian",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2NlUFdSc01LbWpUSkh0bzRKYjdRX1lyVllyZTFOa3FtclRwU0NPTENvNE5EZnBjZ015TElIamtZa0NCdk5xN0VRS3RhbVBxTHViaGJJSVhfQVZNTmhHYU1CNUtoTVZ2Ry1ybWhhM3B1eHBHcmxyR0ljVGFvV216LS1MdVY4bG1pWEpvcUxXQjVST3ZDbk1xR3IyYTlXSEl6?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T14:00:00+00:00",
    "china": false,
    "top": false
   },
@@ -322,6 +332,16 @@
    "top": false
   },
   {
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "source": "Hacker News",
+   "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 301 # Comments: 309",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "coverage": 1,
+   "published": "2026-12-31T09:16:33+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "AI is advancing colonialism and slavery. Do Americans care?",
    "source": "National Catholic Reporter",
    "summary": "",
@@ -380,34 +400,14 @@
    "published": "2026-12-31T08:00:25+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Generative AI certification test gains popularity as Japan lags in AI adoption",
-   "source": "The Japan Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWpZUDBZVXFudDJXNjZVaFlZQXdaTEx6bXgzanF0UC14RUZpV3A4SC1NeHJSVUhjdDRleVB1bkhpU0czME5rN3F0UDlSOU96MnBQNFZQUjJRQ3ROclZrUjJzZGhwc2FIX3ZyNXFBME1UdnNzeXFKQWQ1UVZzZGI0TkxCV2dWUTZjazhRbzlwME9ERnoxNlJwcVlR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T07:43:16+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "หัวหน้าทีม AI ของ Meta ขอโทษแล้ว ปมคลิปเสียงหลุด เรียกมนุษย์ “โง่” เชื่อ AI เก่งกว่า",
-   "source": "LINE TODAY",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYM3gtb3UtQ2FQYU8wX3FueXBXTUN5dzFOcWFYT2hJZ2VBZE9nNkd4ZEZYVDJkZUhiWTYyeklDRTBteVlYOHpfOFBWR2tYTWxJWW9HRXdFNTRsQ0Q1cHBJNktRUElSNG9lcEZ6RmdhaFphbkdsWHlR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T07:35:59+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-  "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
-  "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw?oc=5",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZGJ1d2hEVnppajlWclJJSXRMa2NpcGtjeG85UWlMaDg4d2NCZmpIYjBCd21DSmFQak9oYTJvS1JNR2pkUzFsRkloa29MQmpZVEFN?oc=5"
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+  "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
+  "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYM3gtb3UtQ2FQYU8wX3FueXBXTUN5dzFOcWFYT2hJZ2VBZE9nNkd4ZEZYVDJkZUhiWTYyeklDRTBteVlYOHpfOFBWR2tYTWxJWW9HRXdFNTRsQ0Q1cHBJNktRUElSNG9lcEZ6RmdhaFphbkdsWHlR?oc=5"
  ],
  "past_briefs": {
   "2026-12-30": [
