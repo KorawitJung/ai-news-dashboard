@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:41:44+07:00",
+ "generated": "2027-01-01T06:43:17+07:00",
  "articles": [
   {
    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
@@ -89,6 +89,16 @@
    "coverage": 1,
    "published": "2026-12-31T01:42:56+00:00",
    "china": true,
+   "top": false
+  },
+  {
+   "title": "Tesla เผยโฉม Optimus Gen 3 พร้อมสาธิตเล่นฟุตบอลและหยิบจับสิ่งของได้โดยอัตโนมัติ",
+   "source": "Unite.AI",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaDFHMnpxMnNFUWdaNVdmQzdpR1g3UU0zaW52Y0x6UnpTWXF4NjhVdVplNGdFcEhUWnJpcEI1OTF6Y1NxMVdITUJUeklGZ2g0QlNRcjBZMjFYdHZTcWhqdnRVU1lYLVBmUmJKZVp5UEh3cjlvdG5uQW9mRUpGcEEzdDZKVmIxazREeXhieW1UbE1STUtsRkp4aGIwQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T23:03:06+00:00",
+   "china": false,
    "top": false
   },
   {
@@ -390,24 +400,14 @@
    "published": "2026-12-31T14:43:05+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "Black Box: The Chatbots | Life Raft | Episode 4",
-   "source": "The Guardian",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2NlUFdSc01LbWpUSkh0bzRKYjdRX1lyVllyZTFOa3FtclRwU0NPTENvNE5EZnBjZ015TElIamtZa0NCdk5xN0VRS3RhbVBxTHViaGJJSVhfQVZNTmhHYU1CNUtoTVZ2Ry1ybWhhM3B1eHBHcmxyR0ljVGFvV216LS1MdVY4bG1pWEpvcUxXQjVST3ZDbk1xR3IyYTlXSEl6?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T14:00:00+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-  "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-  "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
-  "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYM3gtb3UtQ2FQYU8wX3FueXBXTUN5dzFOcWFYT2hJZ2VBZE9nNkd4ZEZYVDJkZUhiWTYyeklDRTBteVlYOHpfOFBWR2tYTWxJWW9HRXdFNTRsQ0Q1cHBJNktRUElSNG9lcEZ6RmdhaFphbkdsWHlR?oc=5"
+  "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnFMRnFFNDFnZDdhcGZPd0J5T2hVN0V5dl9oZkRhWkdfY29uUElLSnhRUUdRNHhfQUVqUXVCTW4tX19BeDc3d0pHSTB5dlJLNnV3eVFrVVExR3dDN2lGNXI4YVF5T2RVWnNrT091S3FXM0RsMF84NnpybDQwT0VjM0RTRUJYalNjUEZfRTkxSWY?oc=5",
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
  ],
  "past_briefs": {
   "2026-12-31": [
