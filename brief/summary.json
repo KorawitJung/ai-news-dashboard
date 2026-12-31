@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-31T06:41:59+07:00",
+ "generated": "2026-12-31T21:04:12+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "FBI สอบสวนเหตุแฮกโค้ดโมเดล Gemini ของ Google",
-   "summary_th": "รายงานระบุว่า FBI กำลังสอบสวนการโจมตีทางไซเบอร์ที่ทำให้แฮกเกอร์ขโมยโค้ดของโมเดล Gemini สองรุ่นที่เพิ่งเปิดตัว โดยอ้างแหล่งข่าวที่ Financial Times รายงาน",
-   "title_en": "Google's Gemini AI code breach is being investigated by the FBI",
-   "summary_en": "The FBI is reportedly investigating the cyberattack that let hackers steal code from two recently released Gemini models, according to the Financial Times citing a person familiar with the matter.",
-   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "title_th": "ศูนย์ข้อมูล AI ของ Meta ในรัฐลุยเซียนา ดันความต้องการไฟฟ้าและโรงไฟฟ้าก๊าซ",
+   "summary_th": "ศูนย์ข้อมูล AI แห่งใหม่ของ Meta ในลุยเซียนาคาดว่าจะใช้ไฟฟ้าต่อปีมากกว่าสามเท่าของเมืองนิวออร์ลีนส์ ผู้ให้บริการไฟฟ้า Entergy จึงวางแผนสร้างโรงไฟฟ้าก๊าซใหม่ 3 แห่ง สะท้อนว่าการขยายตัวของ AI กดดันระบบไฟฟ้า",
+   "title_en": "Meta's Louisiana AI data center drives electricity demand and new gas plants",
+   "summary_en": "Meta's new AI data center in Louisiana was expected to use triple the electricity of New Orleans each year, and utility Entergy planned three new gas plants, showing how AI growth is pressuring power grids.",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
    "source": "The Verge"
   },
   {
-   "title_th": "บริษัทชิปจีน CVA และ XTX ราคาพุ่งกว่า 100% ในวันแรกที่ซื้อขายในฮ่องกง",
-   "summary_th": "บริษัทชิปจากจีนแผ่นดินใหญ่สองแห่งมีราคาหุ้นเพิ่มขึ้นกว่าเท่าตัวในวันเปิดซื้อขาย ปิดปฏิทิน IPO ของฮ่องกงในปีนี้",
-   "title_en": "Mainland Chinese chip firms CVA, XTX surge over 100% on debut as Hong Kong closes IPO year",
-   "summary_en": "Two Chinese chip companies more than doubled their share prices in their Hong Kong debuts on Wednesday, closing the city's IPO calendar for the year.",
-   "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+   "title_th": "พยาบาลเตือน AI จดบันทึกการตรวจ: ประโยชน์ ความเสี่ยง และสิทธิของผู้ป่วย",
+   "summary_th": "AI อาจเข้ามาอัดเสียงและถอดความระหว่างการพบแพทย์ของคุณ บทความของพยาบาลผู้หนึ่งอธิบายประโยชน์ ความเสี่ยง และสิทธิที่ผู้ป่วยมี",
+   "title_en": "A nurse explains what patients should know about AI medical scribes",
+   "summary_en": "AI may record and transcribe your next doctor's appointment. A nurse sets out the benefits, risks and the rights patients have.",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "source": "Wired"
+  },
+  {
+   "title_th": "Tencent ประกาศปรับองค์กรรอบด้านสู่ AI ในปี 2027 เพื่อไล่ตามคู่แข่ง",
+   "summary_th": "Tencent ให้คำมั่นว่าจะนำธุรกิจหลักทั้งหมดไปอยู่แนวหน้าด้าน AI ในปี 2027 พร้อมทลายการทำงานแบบแยกส่วนภายในและปรับรูปแบบการดำเนินงาน ท่ามกลางแรงกดดันให้ตามทันคู่แข่ง",
+   "title_en": "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals",
+   "summary_en": "Tencent pledged to move all core businesses to the front lines of AI in 2027, tearing down internal silos and reinventing operations under pressure to keep up with rivals.",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
    "source": "SCMP Tech"
   },
   {
-   "title_th": "Huawei ประกาศลงทุนหนักด้านโครงสร้างพื้นฐานคอมพิวเตอร์ AI ในปีหน้า",
-   "summary_th": "ในจดหมายประจำปี Huawei ซึ่งมีรายได้สูงสุดเป็นประวัติการณ์ที่ 1 ล้านล้านหยวนในปีนี้ ระบุว่าจะลงทุนหนักด้านโครงสร้างพื้นฐานคอมพิวเตอร์ AI พร้อมรับมือความเสี่ยงห่วงโซ่อุปทานโลกที่รุนแรงขึ้น",
-   "title_en": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
-   "summary_en": "Huawei, which hit a record 1 trillion yuan in revenue this year, says it will bet big on AI computing infrastructure while bracing for intensifying global supply chain risks.",
-   "url": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
-   "source": "SCMP Tech"
+   "title_th": "China Telecom เปิดซอร์ส Xing4.1-Flash โมเดล 285B ที่ฝึกบนชิป Ascend 910C",
+   "summary_th": "ห้องปฏิบัติการ XingChen AGI ของ China Telecom เปิดซอร์สโมเดล MoE ขนาด 285B ที่ฝึกด้วยชิป Ascend 910C จำนวน 8,192 ตัว เป็นการเปิดตัวทางการต่อจากรุ่นพรีวิวเมื่อเดือนพฤศจิกายน",
+   "title_en": "China Telecom open-sources Xing4.1-Flash, a 285B model trained on Ascend 910C",
+   "summary_en": "China Telecom's XingChen AGI Lab open-sourced a 285B MoE model trained on 8,192 Ascend 910C chips, the formal release after November's preview.",
+   "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+   "source": "Pandaily"
   },
   {
-   "title_th": "ผู้ว่าการรัฐสหรัฐฯ 5 คนเรียกร้องให้มีกฎเกณฑ์ AI ที่ประสานกัน",
-   "summary_th": "ผู้ว่าการรัฐสหรัฐฯ 5 คน รวมถึง Mikie Sherrill และ Josh Shapiro เรียกร้องให้มีกฎเกณฑ์ด้าน AI ที่ประสานกันระหว่างรัฐ",
-   "title_en": "Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules",
-   "summary_en": "Five US governors, including Mikie Sherrill and Josh Shapiro, are calling for coordinated AI rules.",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw?oc=5",
-   "source": "6abc Philadelphia"
-  },
-  {
-   "title_th": "คุรุสภาจับมือ Google เปิดอบรม AI ฟรีให้ครู",
-   "summary_th": "คุรุสภาร่วมกับ Google เปิดอบรม AI ออนไลน์ฟรีสำหรับครู เรียนได้ถึง 30 เม.ย. 2570 ผู้สอบผ่านรับเกียรติบัตร",
-   "title_en": "Teachers Council of Thailand and Google open free AI training for teachers",
-   "summary_en": "The Teachers Council of Thailand and Google offer a free online AI course for teachers, open until 30 April 2027, with a certificate for those who pass.",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zZGJ1d2hEVnppajlWclJJSXRMa2NpcGtjeG85UWlMaDg4d2NCZmpIYjBCd21DSmFQak9oYTJvS1JNR2pkUzFsRkloa29MQmpZVEFN?oc=5",
-   "source": "เดลินิวส์"
+   "title_th": "หัวหน้าทีม AI ของ Meta ขอโทษ หลังคลิปเสียงหลุดเรียกมนุษย์ว่า “โง่”",
+   "summary_th": "หัวหน้าทีม AI ของ Meta ออกมาขอโทษแล้วกรณีคลิปเสียงหลุดที่เรียกมนุษย์ว่า “โง่” และเชื่อว่า AI เก่งกว่ามนุษย์ ถือเป็นความคืบหน้าจากข่าวคำพูดดังกล่าวเมื่อวันก่อน",
+   "title_en": "Meta's AI chief apologises over leaked audio calling humans 'stupid'",
+   "summary_en": "Meta's AI chief has apologised over the leaked audio calling humans 'stupid' and saying AI is smarter, a new step in the story reported the day before.",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYM3gtb3UtQ2FQYU8wX3FueXBXTUN5dzFOcWFYT2hJZ2VBZE9nNkd4ZEZYVDJkZUhiWTYyeklDRTBteVlYOHpfOFBWR2tYTWxJWW9HRXdFNTRsQ0Q1cHBJNktRUElSNG9lcEZ6RmdhaFphbkdsWHlR?oc=5",
+   "source": "LINE TODAY"
   }
  ]
 }
