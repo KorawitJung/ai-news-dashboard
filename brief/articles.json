@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:41:38+07:00",
+ "generated": "2027-01-02T06:43:30+07:00",
  "articles": [
   {
    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -202,6 +202,16 @@
    "top": false
   },
   {
+   "title": "The most anticipated books of 2027: From artificial intelligence to history, politics and personal memoirs",
+   "source": "Gazeta Express",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUJNNm1Fa0Qwa0NsUGM0LTAzTGI4TEJyMFFLclhaMzV6c3JrMWhwMUxsckRFMUM2WnpDUUQxSnNRVl92ejc2aGIyNW9lVTV6ekx6aVgzb1p0WTVLZ2k3VWU5Zmg1X1E1YlB4U2tQOFprZmc5WDRPYWRULVNBTERVVVhPSzlqTXdJZ0xUbUY5UVY0Nm9xSi11c1oxTmRqcFQ4YmRON2Rob3pfUENaYmZLZ0RXRExmSnoyTmdFMGFjQ09jQlU4aWx5YXlsNDVlNjJrMHlTS2pn?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T19:05:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "How to regain control of your feed if you’re sticking with social media",
    "source": "TechCrunch",
    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
@@ -282,6 +292,26 @@
    "top": false
   },
   {
+   "title": "The frustrations of Show HN in the AI age",
+   "source": "Hacker News",
+   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 260 # Comments: 166",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "coverage": 1,
+   "published": "2027-01-01T15:42:20+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "source": "Hacker News",
+   "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 425 # Comments: 375",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "coverage": 1,
+   "published": "2027-01-01T15:04:49+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "SAS launches the PROMETHEUS project: artificial intelligence to accelerate the development of materials for the production of green hydrogen",
    "source": "Slovenská akadémia vied",
    "summary": "",
@@ -308,6 +338,16 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQndNUGdsVUt4VVJWNm4zWFMyazFMX2FiM2JEVzdtSy01TGsySUM5WGRrNGhJM01Qc3dNRHhMcTNxUF9hRm9ZUG43NmNsR2c3SlltdWhaNHBwSTlBUFFDOGlWWWlLbWRNSWZGOGFjek5NSVplM2JHTFA2d1prbGRLRVlKNTBKcHVlVzEyQW9XbG5UcnNqRFBELXlDNThUTkU?oc=5",
    "coverage": 1,
    "published": "2027-01-01T14:00:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "source": "Hacker News",
+   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 365 # Comments: 776",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "coverage": 1,
+   "published": "2027-01-01T13:04:49+00:00",
    "china": false,
    "top": false
   },
@@ -360,54 +400,14 @@
    "published": "2027-01-01T11:46:33+00:00",
    "china": false,
    "top": false
-  },
-  {
-   "title": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence",
-   "source": "EL PAÍS English",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWi04R0lpbnYzMXlQRy1RV2dETEk3VEVKa1VtanFiR05VVXlYdkIybHRQR0dMUjd6RTI5YzlsSHlYX01HQXNDOTh1Q19EemRkVC1Oc19vN0RJcXF2d0lFTndGMlRrWmdOT3A2ejV6Zi1IYXp6c05oRTdSR2pScm43OHdEYTFYMGJQakxLb3haV29UZ2tJM2NJTDRqYi1uamtoTGdVRzBYVWl1cGd1NVViZVZDakJkVHNQNHZpZkE2dWwtZTlSM1pEVS1TNkRORHlyZzh5T01XV21rTVlDckQ1NEswdm50Z1F6ZGpSZTRSRVl6QdIBhgJBVV95cUxPRDZ0R2xJRXNaRF8yTGZybV9QOTRMWHluTVllOVg3Tm1WUGhLbDlVZUJWOUgtdnNZQXIwbllxN0g0cXhPUFZFUTkyQVNZQWZ4dDJUcGhWb1lnV2l0aWFDT2lTNEtJVWFpOEx0OWxSQnJsdW9WRlBRWEhveHA1c2J0SndHT0FQWElVdzNFelRMRHVvdHhFN2dDNV9fVTdVTmxNQ1RPMkoyWXZ1TnIxbk4tSVQ5MjdQbDY1YzFBRTF5LTVkT0lmVEhyNXY1LTJvY1dac3JmV2pxX0lPNm5yZ2NNaWdYaXBIdGVGel9ScklqOWVCYl9qczBUSm5vakRZWTU0RVExXzRn?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T11:17:26+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
-   "source": "Colorado Newsline",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdXpnMlVXRHR4S3Y0ajMtSlhIR0NDc2NaUDRtZWpqNWxBcU1KQ3N2WDhDdk9YUEt1UmZjYUdSZGtJTUVISmh6UG01WUp0ekFzVHc3aVBuZEF5MmtxWDV3djRuMUxKOXhENUZtcmNlMmk?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T11:07:17+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI ฉลาดเกินควบคุมหรือมนุษย์สูญเสียการควบคุม ?",
-   "source": "ประชาชาติธุรกิจ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yMnhLQjRnTHFLMGE2alNJYnd5R0dKUlpRVDNTV203VG9DSmhDSjJHQW1lY3p5MXNCM0JDME5TeW5BbWctb0dPUXBteExENnJNNktQZ1dMSTlwQ0lHTGtmbDZvOWN5RXFRaDQya3JhNFJ2WFk?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T11:01:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Western looking to implement several tech-based programs in 2027",
-   "source": "WyomingNews.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNandkWndBc2hUUDhpTkVLekFXNWp5VTJ0UHFXNEtGM3dFekNXdWtZbVRQem1BREg0bGcweW1xSXh5bElmNzM0cHRvWDlnZEdwbFRRT1RVN0hzeEdmbDBYTER6X281Wm5GczI4YkthM19kTU12dGZWMzJpdlV4RnVxLWJ6WWU3TnN2YzFNc1g0dHVIOUFqbGpjNGQ1Q2Jwd3hKaThBaGlvT1dhOU90ZHVCRlJlY2Uxb2dPalM0aVM3cXhHcWl5a2IxcWNGaF9DeGxiRGxkZlR0R0Q0dUdMaW91V3htQ0RTYnNibWc?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T11:00:00+00:00",
-   "china": false,
-   "top": false
   }
  ],
  "brief_urls": [
-  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-  "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
-  "https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate",
-  "https://www.scmp.com/tech/tech-trends/article/3379942/beyond-wukong-how-phantom-blade-zero-caps-record-year-chinese-game-exports"
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmFHODl4dWFGS1RySEE5RGhMYXpGM2pzOEJzbWg3WTRpM002T0FGeXJ4NVFHbDRjb0tQRElxa1oyVkZMWjcwNkFMX3pxUnlYZzNMUDIwYXpGZGFBdGNjM3hKRE82bXVPR2ZnWXkyeG9yXzAtdWVraENVbEczMktUSkJZWWZwcTU3ZWo0?oc=5",
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "https://pandaily.com/alibaba-accio-skycua-dual-speed-real-time-computer-use-agent",
+  "https://pandaily.com/metax-open-source-strategic-choice-maca-annual-conference"
  ],
  "past_briefs": {
   "2027-01-01": [
