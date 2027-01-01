@@ -1,6 +1,16 @@
 {
- "generated": "2027-01-01T06:43:17+07:00",
+ "generated": "2027-01-01T09:34:50+07:00",
  "articles": [
+  {
+   "title": "ADA Space Rolls Out Nine Computing Satellites for Group 04 of Its Star-Compute Program",
+   "source": "Pandaily",
+   "summary": "ADA Space says nine computing satellites for Group 04 of its Star-Compute program, including SenseTime Tianquan-1 and Tianquan-2, rolled out in Taizhou ahead of launch.",
+   "url": "https://pandaily.com/ada-space-star-compute-group-04-nine-computing-satellites-rollout",
+   "coverage": 1,
+   "published": "2027-01-01T01:40:38+00:00",
+   "china": true,
+   "top": true
+  },
   {
    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
    "source": "Wired",
@@ -12,12 +22,52 @@
    "top": true
   },
   {
-   "title": "Nubia Watch GT Pro launches in China with AMOLED display, up to 30-day battery life",
-   "source": "Gizmochina",
+   "title": "China’s battery storage suppliers open to price cuts as lithium costs ease",
+   "source": "Green Building Africa",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbld6Q2pvdjVBdHlSbTUyQmd1emxlbWRRYm5oQ1o1VnVSWlZTQUM4TnY0Zl9iMHZMdWVKdkdMUFcyZ3ZISHphZkV4UFRhTjg5MkZFbGh4QXRMUzVOWFF5TmNUQXpzWWlnY3dWRkNWUDVZRXlhaDZVZXBMdHpEZVBjbHU2bFhBemRublpGVnZpcG5nT0MzdGh1VURZUkNUNGxNQUhKbTlPQXhmbERsdl92VDNRMG13TFlNUHN0ZUJB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOck5jd3VjZ3lPSUFkcXo0WW9Bckk0bXBvR09lTVhCMnE0QjhxZEt6b2lGdGRDVUJ4U3hOdU90ajA4TTFGMk9BblJOSk93UXpZNWt0NTdqY01YS2RWakg5SjQ3OUJRQm9FTkpnWVV4ODVJenJGclRrV1ViVnFSUV9wNnlFTWUtUXZrNEYzaUoxYkNsU0M0ZlNQWjBFS2lmekh0QTlUVjEydnd4UnkzUDBaZ3VR?oc=5",
    "coverage": 1,
-   "published": "2026-12-31T19:15:11+00:00",
+   "published": "2027-01-01T02:28:26+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Galbot Says Galbot-RUA Tops RoboDojo Agent Track With 95.65% Task Success Rate",
+   "source": "Pandaily",
+   "summary": "Galbot says its Galbot-RUA robot-use agent ranked first on the RoboDojo Agent Track with a 95.65% task success rate, 12.84 points ahead of the runner-up.",
+   "url": "https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate",
+   "coverage": 1,
+   "published": "2027-01-01T01:40:36+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Ten standout moments for China's humanoids in 2026",
+   "source": "Xinhua",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DbzVSemJVajhvakFuaE9uVTVHaUFtc0IwMVl3V1hka0dBX1dTUU42b3prTTVINE8ySXdUMkpJaUZyMkNWc1JOWnJQcWdyWWdjRDZtMi1WcGlrOFE0QlNXeEZ6VFdaa3d4VTA2NWV2SVBCNkl3Vi1USEgxRmg?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T01:23:32+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?",
+   "source": "South China Morning Post",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2Vw?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T01:00:12+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "Humanoid Robot Magnet Supply Chain: US vs China",
+   "source": "Rare Earth Exchanges",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kNUdNaTY1MFR2TGNyZjNhMi1mMUhqUmlGaW8wZjRndG5obmxpUVEzbHVod3hoblptV3RLckZZT3VvdDBueW1uUFlzNlRoS1o2SGRUMHRoSEhLaENUM0V2ODJsRWxROTB6Wk8xTWI3VlRna19TejRHaWMwNA?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T21:53:02+00:00",
    "china": true,
    "top": false
   },
@@ -28,36 +78,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JGTktGZ0xvSnJSNUZ5aXlkTVZOdjB2M0NyM0JjZ1JOaFJ3cmFZZFJfTGRtbmozRTNNOWM1S3lVVGNUWndlQlBZRjFNeDNaOHFycUEzVEdXWEVNLWtYYXB3SnlmQS1MU1g3N0VVMWNUeUlhemxWUEx3NjNudjBCWkQ0RUVXeHVFSHRqdjAxbG5hSXZFVVpBS3FlRGhsbTY1d1ptZDd0aE5oTVhObnc?oc=5",
    "coverage": 1,
    "published": "2026-12-31T16:34:16+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China's open-source AI models make major strides in 2026",
-   "source": "CGTN",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNkJpdDNNOTFrRHhLUjRwc1loZ3IzUmFnQmFWeHM0X2M5c2NYNWRJZU1XVTF3VXczaDVmUnVGYUY4aTNwLXpyU3hoYmI3OVctLTJyUjBUX1FZZzh2YjltdnBsZ0RIYkpibWtHU01aYU43WHBremQ5TU9wcE5VTndPbVdZQXVsRjk1a3hseS1xNG40TE1YdkJNZ0F1dU1ORHZMYU9MRzhSMHptNWlrdzQtTms3OA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T15:11:39+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China's CASBOT raises $4.5M Series A for humanoid robots",
-   "source": "Dealroom",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNSVEdvTWUyVjFoNFdhTXdmbGJGUDB5dHdEMzNoTW5Sa2ZoNEw2dDlYZ3RoMjJjVDZMSXA4bTRYZ2tMdXpCR2xMSThUcTVWNE5yTW9McUVPNmlfX3ZUenJCZnFqcHFuREVuZXdnQlFvZUNxbTRkZW5BTXQ2TVlqc3VBR3o2NmZ3WlZLdjhqemJ5ZDg?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T14:28:29+00:00",
-   "china": true,
-   "top": false
-  },
-  {
-   "title": "China counts 9.04 GWh of new batteries announced as in service",
-   "source": "energynews.pro",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHRyT1NhUGlUMnU4cHpBV0NkVWEyNzFqbFktcUd4QmRlT3FTaG92ZUpuZUZDWVBsckIyc2l5ZENxNUdBWkFMM1RQb3k2c0dlWDhuZjV5MWlmeFNvcmx0RHRtak83bF9yOXJxcW5XVlZBekU1MVpwTXl1TEwxSmVpaDR3X0JPSXJOemp4bQ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T11:06:09+00:00",
    "china": true,
    "top": false
   },
@@ -82,13 +102,133 @@
    "top": false
   },
   {
-   "title": "MOSI Intelligence Launches Mossdive, a Full-Duplex Voice Agent That Operates Macs",
-   "source": "Pandaily",
-   "summary": "MOSI Intelligence launched Mossdive, a desktop agent built on MOSS-Live that listens, watches the screen and operates a Mac at the same time. It is in invite-code beta.",
-   "url": "https://pandaily.com/mosi-intelligence-mossdive-full-duplex-voice-agent-mac-desktop",
+   "title": "Artificial intelligence, security, misinformation and deepfakes",
+   "source": "The Register-Herald",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ2ZEWlQ3azRmZ0hxeUl5TGl5WlpmTUJMLXE1dXFEUENDUFVtY2k5RmhYWXViMV95eU11T0VTNWlhYjQzeGp0ZzF2TlpXQTNIR1NwRWNZbV9McUNOVnphbVNsOGRYZHh4X2l2elRBakpfN25vbUNWR05sODJ3dHpwTFY0bmRZSFJPb2tibzhHWjhfVVVlYkxSVTdLVzFVNVRwSldXSWpXV3VhUk9QZ2Y1djhzQXM3bWYtSG9BcmN0NXBnajF4UHlDbjBVc1gzcE5haEI5bm5aZFdsUjFIeFY2YzdEVTU1S0tJbHpIQzBxSU1fbTQ?oc=5",
+   "coverage": 2,
+   "published": "2026-12-31T23:52:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI Q&A Part 2 | Artificial intelligence, security, misinformation and deepfakes",
+   "source": "The Tribune-Democrat",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQ3hZcU1OMmthUXQ2ZmVGcXFMakkxajNWMEprbXpHWWxRbnNjX0VFSTZjQ1pSdUFGQ3FtWVBYQkZFcWFpR3VYMXpUM3Jia2RRelVRUG4yeWliNzNRdjlPQk9RaGQwN0FLN0RjQVlEZkM5Wk1vVEhqVm5FbWxxcVA4Mng5dVZOcWpSTEMtQVNVR0ZaQXFhaV9ZSkttc0tWZFNQSm5KeEY3djRPM3l2Tlllb29XTDB1RktuV0YxRWQ2TmZnWFZSbkhxVmJJN05HaHczX1ZoZHF6clhRbWpPc2I0MjFKS19uSFZGOERETTROTTJZWm81dV9SQQ?oc=5",
+   "coverage": 2,
+   "published": "2026-12-31T03:30:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ส่งออกแว่นตา AI จีนพุ่งแรง รู้หรือไม่ครึ่งหนึ่งของโลกผลิตในเมืองตงก่วน (คลิป)",
+   "source": "เดลินิวส์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xeXBZTkhDVWpSSGllVnluR2l2QVRQc2dQSW9BUlZpQ3JZVjQydzU3VzZrU3k4TEJsOHl5SzFzaFZYaTB3UF9KeGFwd1lBSXhPV0Fj?oc=5",
    "coverage": 1,
-   "published": "2026-12-31T01:42:56+00:00",
+   "published": "2027-01-01T02:31:57+00:00",
    "china": true,
+   "top": false
+  },
+  {
+   "title": "ผบ.ตร.ฮึ่ม! ไม่จริง คลิป AI ตำรวจตั้งด่านตรวจเมาทำรถติด เตือนคนปั่น-แชร์คุกหนัก 5 ปี",
+   "source": "เดลินิวส์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DNzYxS1dGMHdRZERlOVZraW42ajBERHVROG1EZml5blM3X3RzNWVVNnhET0x4VjRfaTBwMmVkUUVHamhMZkFUMkZMUjhMVm53SFM0?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T02:28:05+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "เวอร์จิเนียเป็นรัฐที่ 5 ประกาศภาวะฉุกเฉิน ถูกโจมตีทางไซเบอร์",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zRzRRTng3cGJCUEdza3gwMWx3elBWMDkwMjRrOGdtV2VSc2F3Y2hZR1ZaR19OdkkxbWpHUkJDaE9QVWp6aFNpbHpOQlFsQmVYTTI5cGV4WVQ5UQ?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T02:20:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "‘Oh well — back to watching AI work’",
+   "source": "The Washington Post",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWtoMXlrZjd4RHQ5cWVzeHR3VzVGQ2VCT2pvQnNPZ1FSQUd3dWQzWEpKLV81S3A3ekVsWnFoa3JIWExVNVpiWVRNdVVRaFZUM1RDVWNUMjdHbWhUM2hQQ2p4eXBIWXVWSExEZDhZMktkVVRrallwR1BFamhnNFFFN2xuX3p4bm5zVlF0cTB1cEtrd1Q0RC1kUTV3ZFM?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T02:12:07+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "“ดาวโจนส์” ปิดลบ 441 จุด ส่งท้ายปี 69 กังวลปมอิหร่าน-ความไม่แน่นอน AI",
+   "source": "ข่าวหุ้นธุรกิจออนไลน์",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYTVjWW8wQUdvZlRUMXU1Nm9xMkhtMWh0bXIzYTdiN1ZYQmhoRW9aYVpVZm9hVU5UcHo0cjdJdU1YbXJ5cHNCVm1mTQ?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T02:11:27+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "AI อาจจะไม่หยุดแค่การ Disrupt นางเอก JAV",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ncktQTWpid3l0Yno1c18xSlBDcHVWM2hKeGZybkVxMjZ1d1Z0N0k2NmhzeFZQblNlRHZGX053LV8waTJxVXBaZnNMRjBpRHRRMzlSLTBpVko2Zw?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T02:05:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Huawei Says Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Throughput Past 5,000 Tokens/s",
+   "source": "Pandaily",
+   "summary": "Huawei says its Ascend Atlas 650E pushed DeepSeek-V4.1-Flash per-card decode throughput past 5,000 tokens/s at 128K context in a vLLM-Ascend v0.35.0rc proof-of-concept build.",
+   "url": "https://pandaily.com/huawei-ascend-atlas-650e-deepseek-v4-1-flash-inference-optimization",
+   "coverage": 1,
+   "published": "2027-01-01T01:40:36+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "‘จุลพันธ์’ กางแผนแรงงานปี 70 ปั้นคนตรงตลาด ดัน AI-โซลาร์-แพลตฟอร์ม",
+   "source": "Matichon Online",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CU2Y5X0ZYN1p0ZFVZRmhiTGFMNUVwaXJ5TWp4STBwTmQtc1R2SzZUUUp3TDRaeVhqNEcwMmpZV0xyR1BrZ2hkMEI5QUx3bmlERFJuQ1FHYjlrQnZiSnZMRmhWNW1LcWh1d1E?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T01:00:54+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "‘สภาพัฒน์’เปิดลิสต์ความเสี่ยงเศรษฐกิจปี 70 ชี้ภัยไซเบอร์ – AI ชะลอ – สงครามการค้า ฉุดเติบโต",
+   "source": "bangkokbiznews",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FZ2ZyZ045SE1zRkhkMi1sSFQzWWxoZVJrYXJXNk01eEpmRFVld2MwLVNOaUhlUG9pVUZfMlhYNjJDWTFBZGpVY3B1d0FBRWlSN3hjLV91bkdaR1V6?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T00:27:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "นักลงทุนจับตาปี 2027 ‘สงคราม-การโจมตีทางไซเบอร์ - AI’ ส่อกระทบตลาดอย่างหนัก",
+   "source": "ช่อง3",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVlpIdjhINXZQV0FQbDkyLXVnVmNSa2FQNndqVE5ERmtRdDJSSXdKY2Z6bUpfTU9GYzlNTUdjeUhEa3Z4MGN0WUZDYWVYNW8tS0VEdGpVYnotTWV2V3JPQjhUZWI5OE53cENj?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T00:20:28+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship",
+   "source": "Sports Illustrated",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T23:55:39+00:00",
+   "china": false,
    "top": false
   },
   {
@@ -108,6 +248,16 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZWjFsSHZEWmgyczhfQVVoRjJBMXY3NENTY3h0TXczLXZmdHdIS1NzN2lLdWZtUThSVE9mODhDTUk4bFIzWHNtUF9jS3REWUEwdHFTYjAxb1QzYzlpTXc?oc=5",
    "coverage": 1,
    "published": "2026-12-31T22:47:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Generative AI on AWS",
+   "source": "Amazon Web Services",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iVklQZHplNUNmNlMyQnJvS1Joc3ROUENCRTNpU25NZHZhNzRSNXZtNXZ2b1dnWXNzZmlIdVlaMVNkQTZoZjJLVDVRdTBJYW9YMTJWd3FSRDJld3VMSDJR?oc=5",
+   "coverage": 1,
+   "published": "2026-12-31T22:36:58+00:00",
    "china": false,
    "top": false
   },
@@ -248,156 +398,6 @@
    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
    "coverage": 1,
    "published": "2026-12-31T18:30:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "How artificial intelligence evolved: The Year 2026",
-   "source": "Modern Ghana",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXdkV2SWlXWnRXVGhJVmtMT0tuMTZ0NkpJcnJUZWx5WDNfSkpjYXJITnY3cXdsdi1yel9fMHlvSUNqSFhtQ2doN3hiOE1KY21QamlsRDdaNEV2TFd2aXFz0gFcQVVfeXFMUEhUWGh5cWMxZFpaaUd5MUxQUlFSZjlJaS0wMVFvWE8yVlBTT3JHMkNEdmdFNTR1UnZKclpHLXJJVFkxd1FWQzFmSVNjMkNmbTlOcGpBZFRnem1ySjk?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T18:30:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "The Next Advertising Gold Rush Took Shape Around Artificial Intelligence",
-   "source": "Roastbrief US",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3VsVGhMUFhMQVF0T2xwSXhJNGJpM0VydS1oMXBqWE43c3EzV2dwN1p5SXNMdjhJWmlsUkFUUm5HZDFtd2JlYTFEWWcwb3c5ZHZvQm0tMHFhUXlydmV4aUx0cGs3NmYybnpGX1U3Q1Q4cGlYSms3VVZHYnBkQnotV0FmcGJmRzQ4NThMTmxVTzE2cXhockx5U2xObw?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T18:30:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
-   "source": "Security Affairs",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1Fnb3BIam5TMDdfSDVTOEtBRnBRNVEyT1I0X1drYTN2UUU5bURpVnhVQUJQZ19CQ090R1NoUGNsendDZlpVMWx5ckRIYjcyU0ozOVdLSjJrMGJJaDFJNUlk0gG-AUFVX3lxTE43bGRWcU9xX2ktM2RXTUVCemZiandoYVVFaWNyNzRmcVpaMGtqWU8xU1kxNjhqT2Z5a0lwSjdZOVk4ZmNrb0R0UzRyTkdwYVlYRW04bXdUYkg4ZFY0d25IaERubmt4Ui1XTnYwS1l0SmpESFJRMTFCUEZOWEJ2NjVZYmNnRjVoOThicVlORHJMNUp3aUJlRThsVHVTVmpRSkZnV3g2OWtERDlLdkg0VW9TWDc2bHFOcTdadUZFcGc?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T18:29:19+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Can artificial intelligence really help you train better?",
-   "source": "Canadian Running Magazine",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHlseVU0RW85WmJwVnVPdGNtMkhsSHhINmp4and4MzJpV0NTQ1BHdUVDQnQyOXd6MUQ3eVJqZzdwS0RZOE0wdUxITE94aXY1SFR5aUhmTktDZDZqSnJSRzJhc2tGWUROTmpDeEx3bFpZZkJ4UEJLckw4NTc1Y3RPc19HR3RSUjk3TnVxUmtKdllWdjRRemI4Zm1mNXB4QmIxTWRJ?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T18:27:02+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "This AI ETF Has Beaten Its Peers Over 1, 3, & 5 Years",
-   "source": "ETF Database",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzlrdXBYVmFTM3NSSUR6Vzl1d2ZmZlZsVWplOWptWnBrTE5neWJiaG1FT2JienJkdlRnRG9kdXZ1U0hpQm5QcndOZHpzdGNkUWVyN0RPd0FNWXpUSTE4bE44QmpLX21mZzJXQzljU0NQZ0VRME5Ydm5jb0tSdWI5NEduNHdwWUFQN1oyeDNJZFhTaTA?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T18:12:51+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027",
-   "source": "Nasdaq",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5MT2lKUXdMNXpDTHFZNHZwcTVSclhLcHNQaVRUdkpyME1WQlA4cWp5aXNRWnNLYTVxa1RDSVNrbWNaUHlDcGFIbm1JUjlsYWRYTUltZ2JLeFNJN1IxLTc5ZWZoVnpNTnBtUkZSbVhzbFNULW11N0tKT0U0a3J6RVgtQms0ZFFsd0cyTnc1Mm9IVEQ0SW94WEpmY0ppZkk?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T17:05:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "เกาหลีใต้วางแผนผลักดัน AI ทางกายภาพและพัฒนา AI แนวหน้า",
-   "source": "Unite.AI",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnFMRnFFNDFnZDdhcGZPd0J5T2hVN0V5dl9oZkRhWkdfY29uUElLSnhRUUdRNHhfQUVqUXVCTW4tX19BeDc3d0pHSTB5dlJLNnV3eVFrVVExR3dDN2lGNXI4YVF5T2RVWnNrT091S3FXM0RsMF84NnpybDQwT0VjM0RTRUJYalNjUEZfRTkxSWY?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T16:50:02+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Tyler Ferdinand Is Turning the Camera on Ambition, Exploring What It Means to Build Something in the Age of Artificial Intelligence",
-   "source": "Business Insider",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYmdaMElmZVBYNGxMQ0RBek9fSW1fbVo3SDk2LUZXOWZHSnFrTE9pQ3Y2N0NlRGE1eFdMSmw5eGhQUHp0dnhqN2VOdk0zMlBzcjJtRkJoVVBFdWd2NXFQZnNSczhZcjdFQXVORmRuRlVzM3hJbXp3emkwMW15a0RiRGV4Wk9ONTVKVXFvWldtNm91a0VPOTBPQkhQQ3luLWRKQXdEVERydHNrY2NsQ2hrQzhhZ25EYW9jN0tYWnNGS2pCemRmT2lXQTE3MUswZ3lGNlVLNFQ4QlQxaXZ4R2ZMQkZwUEhwNjNuR0tsUW1kY0FsLWta?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T16:40:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Commentary: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
-   "source": "Havasu News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNemZVNkMwdVo3emp2WFUxZlNnWjU3em5MYmlHc01zQVlIQ1Zrcml0SG9QNkloR21ua2I2bWx6c09CNHRBUXlJQ2RyWXp2SmxBcXRQTE9vbEpDNTluZmNJeVRZQjFnM0NpdjR0T0VOTjJiTlhYd2RwaU11cGpDYkRERnd4NlRUdjF3YVFicWpjMGZHSjFnMHJpOTUzZENiUFFFZTdqZ0ZHSkd0V3hFN0txc1lXa0lmelZkeWFWcE5BYjhZNGQ5SlQzc3ZWZ0RucTZQeWhxNE1CS2xZRUxtcVZadC1Fb0pNb29kdFpvdUlYZlJMUzBfUmVObS1OazVnTC1DMTZnRg?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T16:33:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Bloomberg CTO Shawn Edwards Recognized on Constellation Research’s 2024-2025 Artificial Intelligence 150",
-   "source": "Bloomberg.com",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHJ6U1N0TWNGN2VyY2p1U0stTll5cjNhSTBlMjVyZlNiYjhKVXFBSVF0Tld5YUlLaG85NUJwRWc1V052OHFNU203cWpia2Rvb2dNbXdOZlEwRXhpSDV1MWp1QUp1amxIUUxQc0ZaY3RnQ0hDMDlKaEZEY1RESHk1amVCMkZjcXRjU1R0U2YzS1lBTmtzUkg0Umc5ZXViY04wSFNRdVZMSzRNcEU4NzFzN0JZRmVLWmktbTh4ZzZ5NjFRQVpETEdnVkJR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T16:28:33+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
-   "source": "Los Angeles Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T15:30:29+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "AI Trends to Watch in 2027: Agentic AI, Generative AI and a USD 700 Billion Infrastructure Buildout Drive a Market Heading to USD 4.2 Trillion by 2035",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVhLWGR1akNoMGt5eWd0MUY1SjJXMXZ1bUZicGdiaXQzU2hRRXAyNHNTTjdfUHRxX19xRktVVnJYdG1vYTNONFFNNGprV2J0dndSVHk3NEw0T0d1aVM1TTRSWTQweDg5eUpmRXhILVQtRFQyQlpvRm1BMjBiMThNTWpGT3NZSWN0d0EwcGlZVVVVUm9sdkVr?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T15:00:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ดาวโจนส์เปิดลบ 118.6 จุด จ่อร่วง 4 วันติด วิตก AI-ดอกเบี้ย-อิหร่าน",
-   "source": "RYT9",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sQVlfUVVhR1RVSXBfUGxYRTJHTzJDTWY1VVRKVWVGN3NEZzVFYUdydlFDQS0xT3RjYXhoVmdSeGNSSl92N1dDMjZR?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T14:59:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ชุดคำสั่งปัญญาประดิษฐ์ Gemini ของ Google ถูกขโมยจากการโจมตีทางไซเบอร์",
-   "source": "NHKニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CeHZ3dWdMOWhQS0FNYmRxcnpiY0I1TlgxT3gzdVlpNGRhNjh3cXNkdHM0MWNPTTZoaTZ0MG5WMUVvbXVHY1NJdThiaGRvcnlQZ3plblRCa2Nld214dUZaLWFqd2M?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T14:44:59+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Necropolitics in the age of artificial intelligence: Case study of the Gaza war",
-   "source": "Middle East Monitor",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWRYUDlXQm1UR1BCY1VSZzVGV0JNMWlEQ2NPSHk4Y3ZTMTM3MTY4VHc1UTRHSEMtcW5OYnV1R3dUQkQ5SDVxRHZZdzRXMEgyY3ZBZ0N2TGg3QlAtTXZJckpYTjNVY3hhT3ZoenhwMVlKQzluLW5yZkx1QzRWd3VjZUxsNUpOMnNaOHppc0djTVpERVc0b3E3RmlOcEZtUGZwWm9WanBTN2xhWGc1SmsyOEtQa21XakxQRHdNckN3ONIBxAFBVV95cUxPYkVaeGRFVVhkUWV0eE1YbXgtNl9QTktTVnFQOG9mNzdsWS1iV2RHNHZHVnpyRVZJT0diaGVwTFdqMVVtelZpa1hIMUI5b25tZmg4UllZWkRwME5xbnAyWUdfT3YtbDM3dVRtTUN6SzVrc1pUMDhHUGtCR0tEa2VYNS1idFNOY2xBUVlyZmExcVRsY1lyU1pDeGg5M01KRmc0aHZTWDg5bHJteDdaaDFXeFVVN0RJNzdmbngtczZ5eHUyNFdf?oc=5",
-   "coverage": 1,
-   "published": "2026-12-31T14:43:05+00:00",
    "china": false,
    "top": false
   }
