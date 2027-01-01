@@ -1,6 +1,16 @@
 {
- "generated": "2027-01-01T19:41:29+07:00",
+ "generated": "2027-01-01T21:03:31+07:00",
  "articles": [
+  {
+   "title": "Meet the new tech laws of 2027",
+   "source": "The Verge",
+   "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for…",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "coverage": 2,
+   "published": "2027-01-01T13:00:00+00:00",
+   "china": false,
+   "top": true
+  },
   {
    "title": "Beyond Wukong: how Phantom Blade Zero caps a record year for Chinese game exports",
    "source": "SCMP Tech",
@@ -18,16 +28,6 @@
    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
    "coverage": 1,
    "published": "2027-01-01T12:00:59+00:00",
-   "china": false,
-   "top": true
-  },
-  {
-   "title": "AI is coming up with math that even experts find strange",
-   "source": "TechCrunch",
-   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-   "coverage": 1,
-   "published": "2026-12-31T19:27:58+00:00",
    "china": false,
    "top": true
   },
@@ -112,6 +112,56 @@
    "top": false
   },
   {
+   "title": "China publishes draft law on artificial intelligence control",
+   "source": "vijesti.me",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTkyeEhqYUtLT2c2YVF6X3BCWXYwcFdvZ01lUVVhcnlWbWYya20xckN6UzJyUVFlYzJFSUdoaE1JOGoyOTlrOGF2VWZCRzJNSXF2T0dPSmNFVTFhTjc5QlQ3UGU5eFpCcUw3VXJSR2swQnV2VjBuRE1vaFdEX0dUT3FEd0dOTkhKMmZmSEZHc3RRT2lJTml0Zm5tNEtleWxlZEk3eVh30gGaAUFVX3lxTE9GOGpsVE5fd2hKcWVidGp5SkRIRWpseGdhNVh1VS1ITUFrNU9DRXREVVZ6UVhBeDFiVDZMZm5fSG8zaFlsRVZBY29WblNJaEJhX0h3TWJNTG9lckZKd01kMUhOSW1jYWk2eG1vV0VUbm9qQk5hZXQyOEdMc3F4WWpzRVZ5Q0FvNjZ1V09JYjUyR3E0amhZQ2xZZXc?oc=5",
+   "coverage": 2,
+   "published": "2027-01-01T11:11:11+00:00",
+   "china": true,
+   "top": false
+  },
+  {
+   "title": "6 เทรนด์สุขภาพปี 2027 เมื่อ AI, Longevity และ Wellness Tech กำลังเปลี่ยนวิธีดูแลตัวเอง",
+   "source": "thestandard.co",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WTXlDTUpuZk5YLVJLZFR1WVY3aDhmejEtS0JqeHZyV3QxWVYycm8yWGtlUnpsQms2cUZBZ3hvQUw4eG1UbDUzN2ZEOGN2TmlySFpleGxwUjdUN2RKSkg3eDM0YVh1bzg?oc=5",
+   "coverage": 2,
+   "published": "2027-01-01T03:05:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "Secretary of state’s office cautions against investor threats",
+   "source": "Pahrump Valley Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV09ELU9ZYzR2SFBDRGpyUHhWZ3JtTkFzNGZXUTN0M3RMY3pWUnZ3a1FCamREWVJ0R2UwTDU3b1RZek9iVWhzUlVLbUpraGNkcGh2aFd0RnJTQlJlUHREY2toSGFIelFCcFlHNmxSY0kxNThsR01RTlNlQXZTSXpyWUtxa1FYWG5xWGt1UkkwUDYwLXVXX2pHTw?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T12:45:56+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ปากพาซวย อเล็กซานเดอร์ หวัง บิ๊ก AI ของ Meta ขอโทษแล้ว หลังคลิปเสียงเหยียดมนุษย์โง่",
+   "source": "แนวหน้า",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OV2pkTlhCbEpHWFhRbm5qU1dtNTBTbEZZYU5fOXdYVTNVc1B1NEM1NmtUVFduQVhjX3JOMWpkcGVyZURSYzdyRHJKOHZoMDY3SG16WThuOA?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T12:41:55+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "คุณทีฆภัค ศรียุกต์วงศ์ - มิติหุ้น | ชี้ชัดทุกการลงทุน",
+   "source": "มิติหุ้น",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82SmY3TEFPNXhhQWp3SFFlR2xRRWJYanZ4LV9PZGJVY1YyRHlYdXR4WUp0aThPcUtYandSYnhPb3BSUW5zWnZXUnY5MlprQUFYVFRGalRR?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T12:30:10+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "AI Agents in 2027: How Artificial Intelligence Could Handle Everyday Tasks For You",
    "source": "Mashable India",
    "summary": "",
@@ -152,6 +202,16 @@
    "top": false
   },
   {
+   "title": "AI ฉลาดเกินควบคุมหรือมนุษย์สูญเสียการควบคุม ?",
+   "source": "ประชาชาติธุรกิจ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yMnhLQjRnTHFLMGE2alNJYnd5R0dKUlpRVDNTV203VG9DSmhDSjJHQW1lY3p5MXNCM0JDME5TeW5BbWctb0dPUXBteExENnJNNktQZ1dMSTlwQ0lHTGtmbDZvOWN5RXFRaDQya3JhNFJ2WFk?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T11:01:00+00:00",
+   "china": false,
+   "top": false
+  },
+  {
    "title": "Western looking to implement several tech-based programs in 2027",
    "source": "WyomingNews.com",
    "summary": "",
@@ -168,6 +228,16 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GSDIyM1V2bWE0cnVSeUVNU3I5U2NkcHh3ejFjdW0xXzNBeGdUR25wNzZxVmtOS25ldjdRYzk0dEdYRHNNYTBiX3ppb0ZIWWlhQ3F6U2ZyMlZtQ24xQ0dhQjBKX2JXOWVsNXIzM2dhcw?oc=5",
    "coverage": 1,
    "published": "2027-01-01T10:51:10+00:00",
+   "china": false,
+   "top": false
+  },
+  {
+   "title": "ปี 2570 โลกเผชิญเสี่ยงรุมเร้า ‘ไทย’ ฝ่าฟองสบู่ AI ซูเปอร์เอลนีโญ ดีลการค้าสหรัฐ . โลกก้าวเข้าสู่ปี 2570 ท่ามกลางความเสี่ยงหลายด้านที่สะสมมาตลอดปี 2569 ตั้งแต่การลงทุนเทคโนโลยีปัญญาประดิษฐ์ (AI) ที่ขยายตัวมหาศาลบนกองหนี้ ภาระหนี้ภาครัฐและเอกชนที่เสี่ยงสูงขึ้นในยุคดอกเบี้ยขาขึ้น .…",
+   "source": "Facebook",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAdBVV95cUxPaU9tNnNFeHg2c01hWHNaRTRYRTZWLTJoZ3E2aDJhejA3UVdWRHdseWx4TDhENG5yRkFaWVhtUHZOcVJERE1WZFlhRzR5YWlwUXdOSE16RFJZUkozMlNPLUUxb2NveHRpZ3NILUpUazNmbnZQam1LcDY5MzFjSDlUY1djX0VRblhwakVZc01PUjU1OWVfekg1VUtteXFtQnNGSkhpakFLTEhkb1AxV29LNTRwSlJhb2ZVc19DSzBUY2Z1bjVzTmdoVXR2NkJCREJSRURfWDZBMHZ4bDFNSXBHTXhVMzNHemFXOG1kd2VNNXk3dXRLaFZxb3E3NGxiNllMRFRfQ2FkdjhscTFIM1ZtOGdqVkRDM2czUXV0S3kyVnU4cmpHeGxNcUFPZXI3Z01zUTlWdzJyS19qM3h6TlYxSGxfUm1mVjNvbm95NjQ5bDU1aGxxRmFPTUtGRDVPTG85NldmdE5ieDdPWER4Qk9qUnVzU3ZPaG1mb0dKeTFzNE1xdUtRZmpReWdvZlJTNnpGcHBkUHRUaGhqS3VMMVdLNVY1M0VGTW9WdFFTdkpDV0QzS3cyUU1oMTR4MVZDQ1dGQ1hYMWZKWl8zTUJ4UmFtTmVkS1Y2bDdocGNGelhGSmhNSzR3WTlhajVMS0JHTGtlbTVBaC1wMVExREJ5Z0VvVl9XVHZqR3ZMdlh5UExiUkF0OWVyUGVpeF9OczdiY2ZwaDEyN0tKQU04NVY5aEhwUUlJdDNkekNyU3dQQ3FoQ0hSLTJiSG5iYlhER01jRkZ6SjhCbUJ6RVRlQlZfcE9DMFBaTlM4ZHV6VHg1NDNQcGNRbmdpZ3pBTTJPUEZ3bXp5OXluOHppUTV5bjVBSFdqd2lYN09uOXpmZ0pVOTA5Mk83VlNKUUxfRXFnR09kcW9EQW42akRKZjQ4WHVoLXZONk5YYWF0bWpwUzlSNlBVQjZFS2duTDFIaEJTdjZDaEpqMWxvQnhjaVN0ank1SjRGd0lBLWxQck5RNUVQeHlieDhrV2pEQXc5T3AtWnZSaWF6dFF5OU5lbFZZVzV4UFI2amhrQlE5SHY4djE4U0lyTVJ5VHZhTDN4Z3Zzd0xlUVM1SDF0aWZTQnBSc29QVXppdnBPeHBSZXBPWU41a3VTaG1nYWozcGFFS3B6ak5zS042dmo1c0UwZ3RxdWZkY3JZLVlRUzVQcEZxemY0TEc0T2t5OWdaZ1hHVWNQTnE?oc=5",
+   "coverage": 1,
+   "published": "2027-01-01T10:45:25+00:00",
    "china": false,
    "top": false
   },
@@ -328,76 +398,6 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sTzVldTNoTks4cEJ3d0EwRUFVWTFnYWpldWZSVGI3OXptbXdoXy1UTGNuNndFZUtrTFVmT05NcUF3SXJ3NmVTQ2hEbjlKbTdiaE5lenhqWndZMWdKREhtYlJac0ctNDJUeFBsaVZ5TkJvSm12WklN?oc=5",
    "coverage": 1,
    "published": "2027-01-01T08:16:16+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands.",
-   "source": "The Fulcrum",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T07:30:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "นี่คือสิ่งที่จะเกิดขึ้นในปี 2027: AI จะมีความสามารถเหนือกว่าจนมนุษย์จะหางานทำไม่ได้อีก",
-   "source": "THE BETTER",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zeGt6cEszRE9reDFqQTRQSFFSbksyWGZfME1hR1dibUZLaHBjZ0JBY1ZyWkhEaW5pcjFVVUwweG9hZXRmb0xzQWs3dFY3TkUtV2U2amhfa2c?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T07:24:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "วัฏจักร AI ยังหนุนเศรษฐกิจไทยปี 70 แต่ธุรกิจเฉพาะกลุ่มได้อานิสงส์",
-   "source": "Policy Watch",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wWXdFX0VQc3hoOERGc0hCZGdkLXhETFFGUTgzVGx3YjhkaEE5d1FHODBLSDlwMFJxa094QkxqbFMxVlM3U3pSSE44dzU5OUdTeW41TF82YkdDZzEtRnRXNDBVNl80WEk?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T07:19:00+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies?",
-   "source": "The South First",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T07:06:54+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "หญิงวัย 84 หลงรักพระเอกซีรีส์ AI ถึงขั้นหายออกจากบ้าน สุดท้ายต้องพบจิตแพทย์!",
-   "source": "Sanook",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TWmJYWUtORFE0bkFmOTZHZkd1c0RtNlJRQkVmY1RsYzBfc3dCM0hRNUF4T0dIUXRfdFRvMk9KMXItR0FkZlZtU0NrNFlEUQ?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T06:58:42+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "Data Science, Analytics, and Artificial Intelligence",
-   "source": "JPT Homepage",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T06:05:06+00:00",
-   "china": false,
-   "top": false
-  },
-  {
-   "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them",
-   "source": "Cincinnati Enquirer",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTXpXZmotbzJSeDUtbEdMQWVrQWNod0pmclU2X0hEOGtVUTZZT2szOEJzODk5LXJHQTBfdVI1QVF4NEFGRU1zTUtDMlhyVlF2QnRQMGJ0VUxEOGNPQ25ORXZuMHAtM1BUOHdvdVU0NE9PQXJZaGpFcTNHX2pwVW5rMTVreG1HUlJsbGZEc18wT1lEb2cwYVJhcDRGaVpFbVpNdDJIeWdONVlvekNtQ3d1a1RjczZjWDctOEdyYWZ4MllJcl9uYVJSQ2RWRS11U3d4YS1RaTVEeU11dFFxTzZMTW16QlRxZ1V3RnM5dU82dVhHZw?oc=5",
-   "coverage": 1,
-   "published": "2027-01-01T05:43:03+00:00",
    "china": false,
    "top": false
   }
