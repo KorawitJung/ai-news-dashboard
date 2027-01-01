@@ -1,46 +1,46 @@
 {
-  "generated": "2027-01-01T06:42:10+07:00",
-  "model": "claude-sonnet-5-5 (routine)",
-  "items": [
-    {
-      "title_th": "จีนเผยชิปในประเทศคืบหน้า แม้สหรัฐคุมส่งออกเข้มขึ้น",
-      "summary_th": "SCMP รายงานว่าการคุมส่งออกที่เข้มขึ้นของสหรัฐไม่รับประกันชัยชนะเหนือจีนในการแข่งขัน AI เพราะจีนยังเดินหน้าใช้ชิปในประเทศทดแทน และคาดว่าจะมีความก้าวหน้าเพิ่มเติม",
-      "title_en": "China teases domestic chip gains at Z.ai despite tightening US curbs",
-      "summary_en": "SCMP reports that tighter US export controls will not guarantee victory in the AI race, as China keeps advancing domestic chip substitution and expects further breakthroughs.",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
-      "source": "SCMP Tech"
-    },
-    {
-      "title_th": "AI คิดค้นคณิตศาสตร์รูปแบบแปลกใหม่ที่แม้ผู้เชี่ยวชาญยังงุนงง",
-      "summary_th": "TechCrunch ระบุว่า AI อาจเริ่มสร้างแนวคิดของตัวเอง รวมถึงคณิตศาสตร์รูปแบบใหม่ที่ผู้เชี่ยวชาญมองว่าแปลก",
-      "title_en": "AI is coming up with math that even experts find strange",
-      "summary_en": "TechCrunch says AI may now be producing ideas of its own, including a strange new kind of math.",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "source": "TechCrunch"
-    },
-    {
-      "title_th": "FAA ปิดดีลถือหุ้นราว 10% ในสตาร์ทอัป AI Air Space Intelligence",
-      "summary_th": "Reuters อ้างรายงานของ WSJ ว่า FAA สรุปข้อตกลงที่อาจได้หุ้นราว 10% ในสตาร์ทอัป AI Air Space Intelligence",
-      "title_en": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence",
-      "summary_en": "Reuters, citing the WSJ, reports the FAA has finalized a deal that could give it a 10% stake in the AI startup Air Space Intelligence.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title_th": "เกาหลีใต้วางแผนผลักดัน AI เชิงกายภาพและพัฒนา AI ระดับแนวหน้า",
-      "summary_th": "Unite.AI รายงานว่าเกาหลีใต้วางแผนผลักดัน physical AI และพัฒนา AI ระดับแนวหน้า",
-      "title_en": "South Korea plans to push physical AI and develop frontier AI",
-      "summary_en": "Unite.AI reports that South Korea plans to promote physical AI and develop frontier AI.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnFMRnFFNDFnZDdhcGZPd0J5T2hVN0V5dl9oZkRhWkdfY29uUElLSnhRUUdRNHhfQUVqUXVCTW4tX19BeDc3d0pHSTB5dlJLNnV3eVFrVVExR3dDN2lGNXI4YVF5T2RVWnNrT091S3FXM0RsMF84NnpybDQwT0VjM0RTRUJYalNjUEZfRTkxSWY?oc=5",
-      "source": "Unite.AI"
-    },
-    {
-      "title_th": "รวมโปรเจกต์และสตาร์ทอัป AI ที่ล้มเหลวหรือไม่ได้ตามคาด",
-      "summary_th": "TechCrunch รวบรวมโปรเจกต์ AI ที่ปิดตัวหรือไม่ถึงเป้า ตั้งแต่ Siri AI ของ Apple ที่เลื่อนซ้ำ ไปจนถึงการเปิดตัว \"super app\" ของ OpenAI ที่วุ่นวาย",
-      "title_en": "The AI graveyard: projects and startups that didn't make it",
-      "summary_en": "TechCrunch lists AI projects that shut down or missed expectations, from Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch.",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch"
-    }
-  ]
+ "generated": "2027-01-01T21:04:03+07:00",
+ "model": "claude-sonnet-5-5 (routine)",
+ "items": [
+  {
+   "title_th": "กฎหมายเทคโนโลยีใหม่ของหลายรัฐในสหรัฐฯ มีผลบังคับใช้ปี 2027",
+   "summary_th": "ตั้งแต่วันนี้ ผู้ใช้ AI และโซเชียลมีเดียในหลายรัฐอยู่ภายใต้กฎใหม่ เช่น ห้ามฟีดอัลกอริทึมสำหรับเด็ก และต้องเปิดเผยดีปเฟก เพื่อลดผลเสียต่อสุขภาพจิตและต้นทุนพลังงาน",
+   "title_en": "Meet the new tech laws of 2027",
+   "summary_en": "As of today, AI and social media users in many US states live under new rules, including bans on algorithmic feeds for kids and disclosure of AI deepfakes, aimed at online mental health harms and rising energy costs.",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source": "The Verge"
+  },
+  {
+   "title_th": "Physical AI ปีทองของหุ่นยนต์ แต่มีสัญญาณเตือนว่าอาจชะลอตัว",
+   "summary_th": "Ars Technica ระบุว่า Physical AI กำลังเปลี่ยนงาน สงคราม และห่วงโซ่อุปทานหุ่นยนต์ แต่ปีที่ผ่านมามีสัญญาณเตือนว่าการเติบโตอาจชะลอลง",
+   "title_en": "Physical AI's big year came with warning signs of a possible slowdown",
+   "summary_en": "Ars Technica says physical AI is reshaping work, war and robotics supply chains, but the year also showed warning signs that growth may slow.",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "source": "Ars Technica"
+  },
+  {
+   "title_th": "Rednote แอปไลฟ์สไตล์จีน เดินเกม AI เงียบๆ ด้วยโมเดล Dots",
+   "summary_th": "โมเดลโอเพนซอร์สของ Rednote บน Hugging Face มียอดดาวน์โหลดเกือบ 11 ล้านครั้ง ทำให้บริษัทจากเซี่ยงไฮ้กลายเป็นผู้เล่นที่ไม่คาดคิดในวงการ AI โลก",
+   "title_en": "China's lifestyle app Rednote quietly makes AI push with Dots models",
+   "summary_en": "Rednote's open-source models on Hugging Face have drawn nearly 11 million downloads, making the Shanghai firm an unlikely player in global AI.",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+   "source": "SCMP Tech"
+  },
+  {
+   "title_th": "Galbot-RUA ขึ้นอันดับ 1 สาย Agent ของ RoboDojo ด้วยอัตราสำเร็จ 95.65%",
+   "summary_th": "Galbot แจ้งว่าเอเจนต์ควบคุมหุ่นยนต์ Galbot-RUA ครองอันดับหนึ่งในสาย Agent ของ RoboDojo นำอันดับสอง 12.84 จุด",
+   "title_en": "Galbot says Galbot-RUA tops RoboDojo Agent Track with 95.65% task success rate",
+   "summary_en": "Galbot says its robot-use agent Galbot-RUA ranked first on the RoboDojo Agent Track, 12.84 points ahead of the runner-up.",
+   "url": "https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate",
+   "source": "Pandaily"
+  },
+  {
+   "title_th": "เกมจีนส่งออกทำสถิติ Phantom Blade Zero ต่อจาก Black Myth: Wukong",
+   "summary_th": "หลัง Black Myth: Wukong วงการเกมจีนเผชิญคำถามว่าจะมีบล็อกบัสเตอร์ระดับโลกอีกหรือไม่ สตูดิโอเล็กในปักกิ่งตอบด้วย Phantom Blade Zero ในไตรมาส 3 ปี 2026 ปิดปีที่ยอดส่งออกเกมจีนสูงสุดเป็นประวัติการณ์",
+   "title_en": "Beyond Wukong: how Phantom Blade Zero caps a record year for Chinese game exports",
+   "summary_en": "After Black Myth: Wukong, a small Beijing studio answered whether China could make another global AAA hit with Phantom Blade Zero in Q3 2026, capping a record year for Chinese game exports.",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379942/beyond-wukong-how-phantom-blade-zero-caps-record-year-chinese-game-exports",
+   "source": "SCMP Tech"
+  }
+ ]
 }
