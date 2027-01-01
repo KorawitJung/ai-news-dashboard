@@ -1,46 +1,46 @@
 {
- "generated": "2027-01-01T21:04:03+07:00",
+ "generated": "2027-01-02T06:42:06+07:00",
  "model": "claude-sonnet-5-5 (routine)",
  "items": [
   {
-   "title_th": "กฎหมายเทคโนโลยีใหม่ของหลายรัฐในสหรัฐฯ มีผลบังคับใช้ปี 2027",
-   "summary_th": "ตั้งแต่วันนี้ ผู้ใช้ AI และโซเชียลมีเดียในหลายรัฐอยู่ภายใต้กฎใหม่ เช่น ห้ามฟีดอัลกอริทึมสำหรับเด็ก และต้องเปิดเผยดีปเฟก เพื่อลดผลเสียต่อสุขภาพจิตและต้นทุนพลังงาน",
-   "title_en": "Meet the new tech laws of 2027",
-   "summary_en": "As of today, AI and social media users in many US states live under new rules, including bans on algorithmic feeds for kids and disclosure of AI deepfakes, aimed at online mental health harms and rising energy costs.",
-   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "title_th": "Plaud แจ้งข้อมูลรั่ว แฮกเกอร์เข้าถึงเสียงบันทึกของผู้ใช้เครื่องบันทึกเสียง AI",
+   "summary_th": "Plaud ประกาศว่าเกิดเหตุข้อมูลรั่วไหลและแฮกเกอร์เข้าถึงข้อมูลได้จริง ผู้ใช้อาจถูกเข้าถึงทั้งเสียงบันทึก ข้อความถอดเสียง และสรุปจาก AI ของบทสนทนาส่วนตัว",
+   "title_en": "Plaud says a hacker may have accessed private recordings from its AI recorders",
+   "summary_en": "Plaud announced a data breach in which a hacker actually accessed data. Users' recordings, transcriptions and AI summaries of private conversations may have been exposed.",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
    "source": "The Verge"
   },
   {
-   "title_th": "Physical AI ปีทองของหุ่นยนต์ แต่มีสัญญาณเตือนว่าอาจชะลอตัว",
-   "summary_th": "Ars Technica ระบุว่า Physical AI กำลังเปลี่ยนงาน สงคราม และห่วงโซ่อุปทานหุ่นยนต์ แต่ปีที่ผ่านมามีสัญญาณเตือนว่าการเติบโตอาจชะลอลง",
-   "title_en": "Physical AI's big year came with warning signs of a possible slowdown",
-   "summary_en": "Ars Technica says physical AI is reshaping work, war and robotics supply chains, but the year also showed warning signs that growth may slow.",
-   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-   "source": "Ars Technica"
+   "title_th": "จีนเปิดร่างกฎหมาย AI ฉบับแรก เน้นควบคุม 'ความเสี่ยงสุดโหด'",
+   "summary_th": "จีนเผยแพร่ร่างกฎหมายปัญญาประดิษฐ์ที่เรียกร้องให้ควบคุมอย่างเข้มงวดเพื่อลด 'ความเสี่ยงร้ายแรง' ตามรายงานของสื่อหลายสำนัก",
+   "title_en": "China unveils draft AI law targeting 'extreme risks'",
+   "summary_en": "China has published a draft artificial intelligence law calling for strict controls to curb 'extreme risks', according to several outlets.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRmFHODl4dWFGS1RySEE5RGhMYXpGM2pzOEJzbWg3WTRpM002T0FGeXJ4NVFHbDRjb0tQRElxa1oyVkZMWjcwNkFMX3pxUnlYZzNMUDIwYXpGZGFBdGNjM3hKRE82bXVPR2ZnWXkyeG9yXzAtdWVraENVbEczMktUSkJZWWZwcTU3ZWo0?oc=5",
+   "source": "Geo News"
   },
   {
-   "title_th": "Rednote แอปไลฟ์สไตล์จีน เดินเกม AI เงียบๆ ด้วยโมเดล Dots",
-   "summary_th": "โมเดลโอเพนซอร์สของ Rednote บน Hugging Face มียอดดาวน์โหลดเกือบ 11 ล้านครั้ง ทำให้บริษัทจากเซี่ยงไฮ้กลายเป็นผู้เล่นที่ไม่คาดคิดในวงการ AI โลก",
-   "title_en": "China's lifestyle app Rednote quietly makes AI push with Dots models",
-   "summary_en": "Rednote's open-source models on Hugging Face have drawn nearly 11 million downloads, making the Shanghai firm an unlikely player in global AI.",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
-   "source": "SCMP Tech"
+   "title_th": "Anthropic ยอมรับส่งชื่อแชต Claude และข้อมูลตำแหน่งให้ Sift โดยไม่ตั้งใจ นานกว่า 2 ปี",
+   "summary_th": "Anthropic ระบุว่าส่งชื่อแชตของ Claude และข้อมูลตำแหน่งให้แพลตฟอร์มป้องกันการฉ้อโกง Sift โดยไม่ตั้งใจ และยอมรับว่า Sift ไม่จำเป็นต้องได้ข้อมูลเหล่านี้",
+   "title_en": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+   "summary_en": "Anthropic said it unintentionally sent Claude chat titles and location data to fraud-prevention platform Sift for more than two years, adding that Sift does not need this data and it should not have been sent.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge"
   },
   {
-   "title_th": "Galbot-RUA ขึ้นอันดับ 1 สาย Agent ของ RoboDojo ด้วยอัตราสำเร็จ 95.65%",
-   "summary_th": "Galbot แจ้งว่าเอเจนต์ควบคุมหุ่นยนต์ Galbot-RUA ครองอันดับหนึ่งในสาย Agent ของ RoboDojo นำอันดับสอง 12.84 จุด",
-   "title_en": "Galbot says Galbot-RUA tops RoboDojo Agent Track with 95.65% task success rate",
-   "summary_en": "Galbot says its robot-use agent Galbot-RUA ranked first on the RoboDojo Agent Track, 12.84 points ahead of the runner-up.",
-   "url": "https://pandaily.com/galbot-rua-robodojo-agent-track-top-success-rate",
+   "title_th": "Alibaba เปิดซอร์ส SkyCUA เอเจนต์ควบคุมคอมพิวเตอร์แบบสองความเร็ว",
+   "summary_th": "ทีม Accio ของ Alibaba และพันธมิตรเปิดซอร์ส SkyCUA โดยผู้พัฒนารายงานว่าใช้เวลาประมวลผลของโมเดลบนงานเดสก์ท็อปและเว็บเร็วขึ้นสูงสุด 4 เท่า",
+   "title_en": "Alibaba's Accio team open-sources SkyCUA, a dual-speed computer-use agent",
+   "summary_en": "Alibaba's Accio team and collaborators open-sourced SkyCUA; the authors report up to 4x faster model time on desktop and web tasks.",
+   "url": "https://pandaily.com/alibaba-accio-skycua-dual-speed-real-time-computer-use-agent",
    "source": "Pandaily"
   },
   {
-   "title_th": "เกมจีนส่งออกทำสถิติ Phantom Blade Zero ต่อจาก Black Myth: Wukong",
-   "summary_th": "หลัง Black Myth: Wukong วงการเกมจีนเผชิญคำถามว่าจะมีบล็อกบัสเตอร์ระดับโลกอีกหรือไม่ สตูดิโอเล็กในปักกิ่งตอบด้วย Phantom Blade Zero ในไตรมาส 3 ปี 2026 ปิดปีที่ยอดส่งออกเกมจีนสูงสุดเป็นประวัติการณ์",
-   "title_en": "Beyond Wukong: how Phantom Blade Zero caps a record year for Chinese game exports",
-   "summary_en": "After Black Myth: Wukong, a small Beijing studio answered whether China could make another global AAA hit with Phantom Blade Zero in Q3 2026, capping a record year for Chinese game exports.",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379942/beyond-wukong-how-phantom-blade-zero-caps-record-year-chinese-game-exports",
-   "source": "SCMP Tech"
+   "title_th": "MetaX ผู้ผลิต GPU จีนชูโอเพนซอร์สเป็นกลยุทธ์ มีกว่า 70 โปรเจกต์บน GitHub ในปี 2026",
+   "summary_th": "CTO ของ MetaX กล่าวในงาน MACA Open Source Annual Conference 2026 ว่าบริษัทเลือกโอเพนซอร์สเป็นกลยุทธ์ และมีโปรเจกต์บน GitHub กว่า 70 โปรเจกต์ในปีนี้",
+   "title_en": "MetaX makes open source a strategic choice, citing 70+ GitHub projects in 2026",
+   "summary_en": "MetaX CTO Yang Jian said at the MACA Open Source Annual Conference 2026 that the GPU maker has made open source a strategic choice, citing 70+ GitHub projects in 2026.",
+   "url": "https://pandaily.com/metax-open-source-strategic-choice-maca-annual-conference",
+   "source": "Pandaily"
   }
  ]
 }
